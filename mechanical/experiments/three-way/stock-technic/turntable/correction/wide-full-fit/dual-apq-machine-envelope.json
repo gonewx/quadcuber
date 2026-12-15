@@ -1,0 +1,117 @@
+{
+  "includes_actual_dual_APQ_local_constraints": true,
+  "test": {
+    "turn clockwise": {
+      "samples": 361,
+      "worst_AABB_mm": 2.0,
+      "nearest": {
+        "pair": [
+          "input-cross-shaft",
+          "ring-bearer--8--40"
+        ],
+        "sample": 237
+      },
+      "nonmating_strict_crossings": {},
+      "continuous_lower_mm": 1.901343,
+      "continuous_pair_sample": [
+        "input-cross-shaft",
+        "ring-bearer--8--40",
+        237
+      ]
+    },
+    "turn counterclockwise": {
+      "samples": 361,
+      "worst_AABB_mm": 2.0,
+      "nearest": {
+        "pair": [
+          "input-cross-shaft",
+          "bottom-lip-anchor--24--32"
+        ],
+        "sample": 360
+      },
+      "nonmating_strict_crossings": {},
+      "continuous_lower_mm": 1.901343,
+      "continuous_pair_sample": [
+        "input-cross-shaft",
+        "ring-bearer--8--40",
+        237
+      ]
+    },
+    "hold and flip": {
+      "samples": 4501,
+      "worst_AABB_mm": 0.8,
+      "nearest": {
+        "pair": [
+          "vertical-1-tyre-12",
+          "bottom-lip-32"
+        ],
+        "sample": 4500
+      },
+      "nonmating_strict_crossings": {},
+      "continuous_lower_mm": 0.623204,
+      "continuous_pair_sample": [
+        "vertical-1-tyre-12",
+        "bottom-lip-32",
+        4500
+      ]
+    },
+    "reseated release": {
+      "samples": 97,
+      "worst_AABB_mm": 0.8,
+      "nearest": {
+        "pair": [
+          "vertical-1-tyre-12",
+          "bottom-lip-32"
+        ],
+        "sample": 0
+      },
+      "nonmating_strict_crossings": {},
+      "continuous_lower_mm": 0.7375,
+      "continuous_pair_sample": [
+        "vertical-1-tyre-12",
+        "bottom-lip-32",
+        0
+      ]
+    },
+    "open recover": {
+      "samples": 451,
+      "worst_AABB_mm": 2.0,
+      "nearest": {
+        "pair": [
+          "input-cross-shaft",
+          "ring-bearer--8--40"
+        ],
+        "sample": 0
+      },
+      "nonmating_strict_crossings": {},
+      "continuous_lower_mm": 1.995811,
+      "continuous_pair_sample": [
+        "input-cross-shaft",
+        "ring-bearer--8--40",
+        0
+      ]
+    },
+    "reindex full yaw": {
+      "samples": 361,
+      "worst_AABB_mm": 2.020608,
+      "nearest": {
+        "pair": [
+          "input-cross-shaft",
+          "bottom-lip-anchor--24--32"
+        ],
+        "sample": 270
+      },
+      "nonmating_strict_crossings": {},
+      "continuous_lower_mm": 1.625978,
+      "continuous_pair_sample": [
+        "input-cross-shaft",
+        "ring-bearer--8--40",
+        60
+      ]
+    }
+  },
+  "limit": "Right and left original 12-mm fixtures in old 56-mm cup sequence coordinates, no mechanical pretension, input mounting, OEM coupled case or actual force. Lipschitz bounds per part minus half sample increments cover continuous clearance to all tested cup/case surfaces. They are not manufactured clearances.",
+  "smooth_motion_analytic_roll_bound_rad_per_rad": 15.80895559241914,
+  "inboard_retention_release": false,
+  "physicalAcceptance": false
+}
