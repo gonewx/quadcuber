@@ -124,3 +124,5 @@
 
 - 四臂 [原厂32526后置摇臂负证](four-arm/recovery/tongue-jaws/STOCK-SPLIT-R-32526-ROCKER-HOLD.md)：定长几何能闭合，但是零位撞原 U48 轴与真横锁，远端未成座。保留原横锁及正边反力，不扩大成四翼可夹。
 - 转台 [独立 EV3 转子/7229 轴肩筛选](turntable/correction/bottom-D-study/low-stop-precheck/ROTOR-7229-NOGEAR-HOLD.md)：低位没有外架碰撞但圆袖包入十字孔，高位真撞承梁。更短原厂轴零键入或撞真毂；不再试换小止环，下一步换可装而有真实双挡的轴承/输出架构。
+
+- 单手 [双独立轮槽与轴座拒绝](in-hand/two-phase-coupon/dual-seat/DUAL-42610-README.md)：名义肩及轮槽有局部双挡，轴座自身仍可外退，带偏时部分初始姿就硬撞；不算实物概率。保留中央托柱，[最少实物量测计划](in-hand/two-phase-coupon/dual-seat/BENCH-MINIMUM-MEASUREMENTS.md)先零点与无载止挡，再讨论分载。现不要求用户拆件或带方。
