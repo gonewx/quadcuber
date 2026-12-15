@@ -49,3 +49,9 @@
 - [四翼实脚、裸滑站与旧底座的原生 MPD](four-arm/compact/models/S1-4F-foundation-bare-review.mpd)：它是审核用组件加原基座，不是整机 BOM。24 个原厂孔位与实际脚架匹配，新增腿在所测盘位未出现非配合交叉。负载、双接口夹端、退让卡销与电机轴另验。竖装架另一分线的 [原厂 11L 两轴修正证据](four-arm/axial/narrow-root/housing-129/short-tie-11L-candidate/README.md)只属于 X104 的 129 件壳版本。
 - [四臂横销捕获台架](four-arm/captive-latch/README.md)：实际 43857、6558 和 64179 构成挡壁反力回路，有带符号的防退出和名义样本；同一执行器如何换路仍须真实零件摆位。不把试件的独立手拨当自动。
 - [整合转台原生 MPD](turntable/correction/turntable-stock-integrated-study.mpd)：已纠正旧同层纵轨重叠，并放入双侧夹架与两只 EV3。仍缺抗浮的真正力链、现有舵机的实物固定尺寸/力、反馈和真实持方试验。联合动态数据有范围限制，不得以图命令真实机器。
+
+### 当前接续：三案均未放行
+
+- 四臂：[3L 双偏轴裸输出](four-arm/axial/narrow-root/housing-129/twin-axial-port-3L-experiment/README.md)已独立复算，适用 129 件退鼻台架，不等于短导、W24 或四翼组合通过。首先验证后向实体防窜、真正夹指、空回、取放和正反受载，不合并不同架构的净距结论。
+- 转台：[8.4 mm 轴距齿条的反例](turntable/correction/rack-inward-float-proof.json)显示内浮与相位叠加会卡齿。分别推进原厂防浮与无齿相双摇臂，不以 PWM 到位代替两侧实际持方；已有[实机数据空表](turntable/correction/turntable-loaded-acceptance.csv)，未测不填。
+- 单手：中柱不退。实体托鞋回位和下止挡修正未冻结前，先按独立支撑实验设计核对夹鞋受力和接管顺序；仍不能提交物理层转或宣布可解。
