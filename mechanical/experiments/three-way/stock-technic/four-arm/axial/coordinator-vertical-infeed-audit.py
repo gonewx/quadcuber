@@ -1,15 +1,23 @@
 """Signed 3-axis ideal-feed tolerance, true stock bare vertical module only."""
 from __future__ import annotations
-import importlib.util
 import json
 from math import radians,sin,isfinite
 from pathlib import Path
 import numpy as np
 
 P=Path(__file__).resolve().parent
-s=importlib.util.spec_from_file_location('v',P/'coordinator-quarter-housing-screen.py')
-Q=importlib.util.module_from_spec(s)
-s.loader.exec_module(Q)
+import sys
+
+def _native():
+    if (P.parent/'nose16'/'nose24.py').exists():
+        stock=P.parent
+        sys.path[:0]=[str(stock/'nose16'),str(stock/'checks')]
+    else:
+        root=Path('/tmp/qc-stock-only')
+        sys.path[:0]=[str(root/'one'/'nose24'),str(root/'two')]
+    import nose24 as N
+    import sweep_samples as SAT
+    return N,SAT
 
 def bounds_each_axis(cube_mm,euler_each_deg,translation_each_mm):
     if not all(isinstance(x,(float,int)) and not isinstance(x,bool) and isfinite(x)
@@ -27,8 +35,11 @@ def bounds_each_axis(cube_mm,euler_each_deg,translation_each_mm):
 def witness_x96():
     h=np.array([28.,67.,28.])
     c=np.array([0.,-39.,0.])
-    sat=Q.L.SAT
-    for name,part,tri in Q.static('L',96.,90.,16.):
+    N,sat=_native()
+    y=N.C.m.ARM_ROT['L']
+    origin=y@np.array([-96.,0.,0.]); rot=y@N.rX(90.)
+    parts=(("L:"+p['id'],p['part'],N.mesh(p)@rot.T+origin) for p in N.one(16.,0.,True))
+    for name,part,tri in parts:
         x=tri-c
         inds=np.flatnonzero(np.all(x.max(axis=1)>-h,axis=1)&np.all(x.min(axis=1)<h,axis=1))
         score=sat.sat(x[inds],h)
@@ -41,13 +52,13 @@ def witness_x96():
     return None
 
 def main():
-    Q.L.R.BASE.assets()
+    N,_=_native()
     cases={}
     detail={}
     for s in (0.,8.,16.):
         rec={}
         for phi in (0.,90.):
-            rec[phi]={p['id']: float(Q.N.mesh(p)[:,:,0].max()) for p in Q.N.one(s,phi,s==16.)}
+            rec[phi]={p['id']: float(N.mesh(p)[:,:,0].max()) for p in N.one(s,phi,s==16.)}
         assert rec[0.].keys()==rec[90.].keys()
         assert all(abs(rec[0.][k]-rec[90.][k])<1e-7 for k in rec[0.])
         cases[s]=rec[0.]
