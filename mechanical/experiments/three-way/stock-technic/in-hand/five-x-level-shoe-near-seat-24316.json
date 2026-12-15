@@ -1,0 +1,2292 @@
+{
+  "status": "REJECT_NEAR_TRIANGLE_24316_AXIAL_CAPTURE_AND_STOCK_CLEARANCE",
+  "stand_motion_mm": 0,
+  "layer_commits": 0,
+  "power": false,
+  "root_pitches_mm": [
+    8,
+    8,
+    8
+  ],
+  "part_6632_holes": "OEM 6632.dat axlehol4 at both ends, peghole at middle. Not all-round thin.",
+  "part_43857_holes": "OEM 43857.dat two round holes, actual thickness 8 mm. This is not a thin liftarm.",
+  "radial_clocking_note": "The circular lower and upper test seats by themselves do not prove anti-torque. Upper cross orientation keyed by one 6632 end at -30 deg; the other 43857 has a round aperture. Closed fixed-frame force path still needs bench evidence.",
+  "stand_released_or_move_commit": false,
+  "do_not_purchase_based_on_this": true,
+  "sides": {
+    "x-p": [
+      {
+        "wheel_X_abs_position_mm": 72.0,
+        "positions_determined_by_true_pitch_not_synthetic_slots": true,
+        "triangle_apex_world_mm": [
+          72.0,
+          -33.0717968,
+          12.0
+        ],
+        "set_part_instances": [
+          {
+            "id": "x-p-level-near-upper-3713-with-true-axle-phase",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.0,
+              76.0
+            ]
+          },
+          {
+            "id": "x-p-level-near-lower-3713",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.0,
+              76.0
+            ]
+          },
+          {
+            "id": "x-p-level-near-24316-primary",
+            "part": "24316.dat",
+            "signed_abs_axial_span_mm": [
+              67.2,
+              91.0
+            ]
+          },
+          {
+            "id": "x-p-level-6632-base-centre-round-upper-cross",
+            "part": "6632.dat",
+            "signed_abs_axial_span_mm": [
+              76.0,
+              80.0
+            ]
+          },
+          {
+            "id": "x-p-level-thick-43857-second-leg",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              80.0,
+              88.0
+            ]
+          },
+          {
+            "id": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              88.0,
+              96.0
+            ]
+          },
+          {
+            "id": "x-p-level-4519-B-bearing-with-independent-phase",
+            "part": "4519.dat",
+            "signed_abs_axial_span_mm": [
+              76.0,
+              100.0
+            ]
+          }
+        ],
+        "named_stock_coaxial_fits": [
+          {
+            "a": "x-p-level-near-lower-3713",
+            "b": "x-p-level-moving-crossshaft--40",
+            "parts": [
+              "3713.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              68.0,
+              -38.16,
+              0.8050008
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-near-24316-primary",
+            "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+            "parts": [
+              "24316.dat",
+              "3713.dat"
+            ],
+            "point_mm": [
+              76.0,
+              -34.9564927,
+              13.4210163
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-single-fixed-crossshaft",
+            "parts": [
+              "6632.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              79.2,
+              -40.8,
+              13.7859435
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-near-24316-primary",
+            "parts": [
+              "6632.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              80.0,
+              -34.8848785,
+              10.4596503
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-thick-43857-second-leg",
+            "b": "x-p-level-near-24316-primary",
+            "parts": [
+              "43857.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              80.8,
+              -30.7434363,
+              11.5358026
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "b": "x-p-level-single-fixed-crossshaft",
+            "parts": [
+              "43857.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              88.8,
+              -37.7594771,
+              15.2
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-4519-B-bearing-with-independent-phase",
+            "b": "x-p-level-thick-43857-second-leg",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              80.8,
+              -42.4,
+              8.0
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-4519-B-bearing-with-independent-phase",
+            "b": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              88.8,
+              -42.3258,
+              7.6266667
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        ],
+        "unexplained_strict_native_hard_crossings": [
+          {
+            "a": "x-p-level-near-24316-primary",
+            "b": "x-p-level-rod-3L--40",
+            "parts": [
+              "24316.dat",
+              "32523.dat"
+            ],
+            "point_mm": [
+              67.2,
+              -36.1192008,
+              11.1834506
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-fixed-eye-pin--48",
+            "parts": [
+              "6632.dat",
+              "32073.dat"
+            ],
+            "point_mm": [
+              76.2718589,
+              -48.8,
+              16.9452636
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-fixed-rod-keeper--48-78",
+            "parts": [
+              "6632.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              76.9109015,
+              -48.9687684,
+              17.0932485
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-thick-43857-second-leg",
+            "b": "x-p-level-single-fixed-crossshaft-collar-86",
+            "parts": [
+              "43857.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              84.0,
+              -38.3358984,
+              13.1176915
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          }
+        ],
+        "primary_24316_shoulder_slice": [
+          {
+            "trial_axis_shift_outward_mm": -1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  67.0,
+                  -36.0888604,
+                  12.3966858
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  67.1,
+                  -36.1192008,
+                  11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.01,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  67.19,
+                  -36.1192008,
+                  11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 0,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  67.2,
+                  -36.1192008,
+                  11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.01,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  68.01,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  67.21,
+                  -36.1192008,
+                  11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  68.1,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  67.3,
+                  -36.1192008,
+                  11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  69.0,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          }
+        ],
+        "true_band_neighbors_including_new_bearing": [
+          {
+            "id": "x-p-level-single-fixed-crossshaft-collar-70",
+            "surface_distance_minus_radius_mm": -0.0282021,
+            "strict": true,
+            "tube_centre_mm": [
+              72.0,
+              -36.1260589,
+              14.0527744
+            ],
+            "triangle_mm": [
+              [
+                72.0,
+                -36.674,
+                14.622
+              ],
+              [
+                72.0,
+                -37.454,
+                13.454
+              ],
+              [
+                71.0,
+                -37.454,
+                13.454
+              ]
+            ]
+          }
+        ],
+        "assumed_belt_length_minus_nominal_free_mm": 4.1110455,
+        "primary_stop_is_complete": false,
+        "grounded_opposite_axial_wall_exists": false,
+        "torsional_and_slip_tested": false
+      },
+      {
+        "wheel_X_abs_position_mm": 72.8,
+        "positions_determined_by_true_pitch_not_synthetic_slots": true,
+        "triangle_apex_world_mm": [
+          72.8,
+          -33.0717968,
+          12.0
+        ],
+        "set_part_instances": [
+          {
+            "id": "x-p-level-near-upper-3713-with-true-axle-phase",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.8,
+              76.8
+            ]
+          },
+          {
+            "id": "x-p-level-near-lower-3713",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.8,
+              76.8
+            ]
+          },
+          {
+            "id": "x-p-level-near-24316-primary",
+            "part": "24316.dat",
+            "signed_abs_axial_span_mm": [
+              68.0,
+              91.8
+            ]
+          },
+          {
+            "id": "x-p-level-6632-base-centre-round-upper-cross",
+            "part": "6632.dat",
+            "signed_abs_axial_span_mm": [
+              76.8,
+              80.8
+            ]
+          },
+          {
+            "id": "x-p-level-thick-43857-second-leg",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              80.8,
+              88.8
+            ]
+          },
+          {
+            "id": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              88.8,
+              96.8
+            ]
+          },
+          {
+            "id": "x-p-level-4519-B-bearing-with-independent-phase",
+            "part": "4519.dat",
+            "signed_abs_axial_span_mm": [
+              76.8,
+              100.8
+            ]
+          }
+        ],
+        "named_stock_coaxial_fits": [
+          {
+            "a": "x-p-level-near-lower-3713",
+            "b": "x-p-level-moving-crossshaft--40",
+            "parts": [
+              "3713.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              68.8,
+              -38.16,
+              0.8050008
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-near-24316-primary",
+            "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+            "parts": [
+              "24316.dat",
+              "3713.dat"
+            ],
+            "point_mm": [
+              76.8,
+              -34.9564927,
+              13.4210163
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-single-fixed-crossshaft",
+            "parts": [
+              "6632.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              80.0,
+              -40.8,
+              13.7859435
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-near-24316-primary",
+            "parts": [
+              "6632.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              80.8,
+              -34.8848785,
+              10.4596503
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-thick-43857-second-leg",
+            "b": "x-p-level-near-24316-primary",
+            "parts": [
+              "43857.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              81.6,
+              -30.7434363,
+              11.5358026
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "b": "x-p-level-single-fixed-crossshaft",
+            "parts": [
+              "43857.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              89.6,
+              -37.7594771,
+              15.2
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-4519-B-bearing-with-independent-phase",
+            "b": "x-p-level-thick-43857-second-leg",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              81.6,
+              -42.4,
+              8.0
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-4519-B-bearing-with-independent-phase",
+            "b": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              89.6,
+              -42.3258,
+              7.6266667
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        ],
+        "unexplained_strict_native_hard_crossings": [
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-fixed-eye-pin--48",
+            "parts": [
+              "6632.dat",
+              "32073.dat"
+            ],
+            "point_mm": [
+              80.0,
+              -48.7282032,
+              16.8823085
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-fixed-rod-keeper--48-78",
+            "parts": [
+              "6632.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              77.7109015,
+              -48.9687684,
+              17.0932485
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-thick-43857-second-leg",
+            "b": "x-p-level-single-fixed-crossshaft-collar-86",
+            "parts": [
+              "43857.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              84.0,
+              -39.0287187,
+              12.7176915
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          }
+        ],
+        "primary_24316_shoulder_slice": [
+          {
+            "trial_axis_shift_outward_mm": -1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  67.0,
+                  -36.1192008,
+                  11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.01,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.01,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  68.81,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  68.9,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  69.8,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          }
+        ],
+        "true_band_neighbors_including_new_bearing": [],
+        "assumed_belt_length_minus_nominal_free_mm": 4.1110455,
+        "primary_stop_is_complete": false,
+        "grounded_opposite_axial_wall_exists": false,
+        "torsional_and_slip_tested": false
+      },
+      {
+        "wheel_X_abs_position_mm": 73.6,
+        "positions_determined_by_true_pitch_not_synthetic_slots": true,
+        "triangle_apex_world_mm": [
+          73.6,
+          -33.0717968,
+          12.0
+        ],
+        "set_part_instances": [
+          {
+            "id": "x-p-level-near-upper-3713-with-true-axle-phase",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              69.6,
+              77.6
+            ]
+          },
+          {
+            "id": "x-p-level-near-lower-3713",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              69.6,
+              77.6
+            ]
+          },
+          {
+            "id": "x-p-level-near-24316-primary",
+            "part": "24316.dat",
+            "signed_abs_axial_span_mm": [
+              68.8,
+              92.6
+            ]
+          },
+          {
+            "id": "x-p-level-6632-base-centre-round-upper-cross",
+            "part": "6632.dat",
+            "signed_abs_axial_span_mm": [
+              77.6,
+              81.6
+            ]
+          },
+          {
+            "id": "x-p-level-thick-43857-second-leg",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              81.6,
+              89.6
+            ]
+          },
+          {
+            "id": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              89.6,
+              97.6
+            ]
+          },
+          {
+            "id": "x-p-level-4519-B-bearing-with-independent-phase",
+            "part": "4519.dat",
+            "signed_abs_axial_span_mm": [
+              77.6,
+              101.6
+            ]
+          }
+        ],
+        "named_stock_coaxial_fits": [
+          {
+            "a": "x-p-level-near-lower-3713",
+            "b": "x-p-level-moving-crossshaft--40",
+            "parts": [
+              "3713.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              69.6,
+              -38.16,
+              0.8050008
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-near-24316-primary",
+            "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+            "parts": [
+              "24316.dat",
+              "3713.dat"
+            ],
+            "point_mm": [
+              77.6,
+              -34.9564927,
+              13.4210163
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-single-fixed-crossshaft",
+            "parts": [
+              "6632.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              80.8,
+              -40.8,
+              13.7859435
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-near-24316-primary",
+            "parts": [
+              "6632.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              81.6,
+              -34.8848785,
+              10.4596503
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-thick-43857-second-leg",
+            "b": "x-p-level-near-24316-primary",
+            "parts": [
+              "43857.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              82.4,
+              -30.7434363,
+              11.5358026
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "b": "x-p-level-single-fixed-crossshaft",
+            "parts": [
+              "43857.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              90.4,
+              -37.7594771,
+              15.2
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-4519-B-bearing-with-independent-phase",
+            "b": "x-p-level-thick-43857-second-leg",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              82.4,
+              -42.4,
+              8.0
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-p-level-4519-B-bearing-with-independent-phase",
+            "b": "x-p-level-thick-43857-ground-two-short-axle-bearings",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              90.4,
+              -42.3258,
+              7.6266667
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        ],
+        "unexplained_strict_native_hard_crossings": [
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-fixed-eye-pin--48",
+            "parts": [
+              "6632.dat",
+              "32073.dat"
+            ],
+            "point_mm": [
+              80.0,
+              -48.7282032,
+              16.8823085
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-6632-base-centre-round-upper-cross",
+            "b": "x-p-level-fixed-rod-keeper--48-78",
+            "parts": [
+              "6632.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              78.5109015,
+              -48.9687684,
+              17.0932485
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-p-level-thick-43857-second-leg",
+            "b": "x-p-level-single-fixed-crossshaft-collar-86",
+            "parts": [
+              "43857.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              84.4200037,
+              -39.3578051,
+              12.5276933
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          }
+        ],
+        "primary_24316_shoulder_slice": [
+          {
+            "trial_axis_shift_outward_mm": -1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.01,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.01,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  69.61,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  69.7,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-p-level-24316-preserved-integral-shoulder-face",
+                "b": "x-p-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  70.6,
+                  -30.9999789,
+                  11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          }
+        ],
+        "true_band_neighbors_including_new_bearing": [],
+        "assumed_belt_length_minus_nominal_free_mm": 4.1110455,
+        "primary_stop_is_complete": false,
+        "grounded_opposite_axial_wall_exists": false,
+        "torsional_and_slip_tested": false
+      }
+    ],
+    "x-n": [
+      {
+        "wheel_X_abs_position_mm": 72.0,
+        "positions_determined_by_true_pitch_not_synthetic_slots": true,
+        "triangle_apex_world_mm": [
+          -72.0,
+          -33.0717968,
+          -12.0
+        ],
+        "set_part_instances": [
+          {
+            "id": "x-n-level-near-upper-3713-with-true-axle-phase",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.0,
+              76.0
+            ]
+          },
+          {
+            "id": "x-n-level-near-lower-3713",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.0,
+              76.0
+            ]
+          },
+          {
+            "id": "x-n-level-near-24316-primary",
+            "part": "24316.dat",
+            "signed_abs_axial_span_mm": [
+              67.2,
+              91.0
+            ]
+          },
+          {
+            "id": "x-n-level-6632-base-centre-round-upper-cross",
+            "part": "6632.dat",
+            "signed_abs_axial_span_mm": [
+              76.0,
+              80.0
+            ]
+          },
+          {
+            "id": "x-n-level-thick-43857-second-leg",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              80.0,
+              88.0
+            ]
+          },
+          {
+            "id": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              88.0,
+              96.0
+            ]
+          },
+          {
+            "id": "x-n-level-4519-B-bearing-with-independent-phase",
+            "part": "4519.dat",
+            "signed_abs_axial_span_mm": [
+              76.0,
+              100.0
+            ]
+          }
+        ],
+        "named_stock_coaxial_fits": [
+          {
+            "a": "x-n-level-near-lower-3713",
+            "b": "x-n-level-moving-crossshaft--40",
+            "parts": [
+              "3713.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -68.0,
+              -38.16,
+              -0.8050008
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-near-24316-primary",
+            "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+            "parts": [
+              "24316.dat",
+              "3713.dat"
+            ],
+            "point_mm": [
+              -76.0,
+              -34.9564927,
+              -13.4210163
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-single-fixed-crossshaft",
+            "parts": [
+              "6632.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -79.2,
+              -40.8,
+              -13.7859435
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-near-24316-primary",
+            "parts": [
+              "6632.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              -80.0,
+              -34.8848785,
+              -10.4596503
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-thick-43857-second-leg",
+            "b": "x-n-level-near-24316-primary",
+            "parts": [
+              "43857.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              -80.8,
+              -30.7434363,
+              -11.5358026
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "b": "x-n-level-single-fixed-crossshaft",
+            "parts": [
+              "43857.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -88.8,
+              -37.7594771,
+              -15.2
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-4519-B-bearing-with-independent-phase",
+            "b": "x-n-level-thick-43857-second-leg",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              -80.8,
+              -42.4,
+              -8.0
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-4519-B-bearing-with-independent-phase",
+            "b": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              -88.8,
+              -42.3258,
+              -7.6266667
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        ],
+        "unexplained_strict_native_hard_crossings": [
+          {
+            "a": "x-n-level-near-24316-primary",
+            "b": "x-n-level-rod-3L--40",
+            "parts": [
+              "24316.dat",
+              "32523.dat"
+            ],
+            "point_mm": [
+              -67.2,
+              -36.1192008,
+              -11.1834506
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-fixed-eye-pin--48",
+            "parts": [
+              "6632.dat",
+              "32073.dat"
+            ],
+            "point_mm": [
+              -76.2718589,
+              -48.8,
+              -16.9452636
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-fixed-rod-keeper--48-78",
+            "parts": [
+              "6632.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              -76.9109015,
+              -48.9687684,
+              -17.0932485
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-thick-43857-second-leg",
+            "b": "x-n-level-single-fixed-crossshaft-collar-86",
+            "parts": [
+              "43857.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              -84.0,
+              -38.3358984,
+              -13.1176915
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          }
+        ],
+        "primary_24316_shoulder_slice": [
+          {
+            "trial_axis_shift_outward_mm": -1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  -67.0,
+                  -36.0888604,
+                  -12.3966858
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  -67.1,
+                  -36.1192008,
+                  -11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.01,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  -67.19,
+                  -36.1192008,
+                  -11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 0,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  -67.2,
+                  -36.1192008,
+                  -11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.01,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -68.01,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  -67.21,
+                  -36.1192008,
+                  -11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -68.1,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  -67.3,
+                  -36.1192008,
+                  -11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": 1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -69.0,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          }
+        ],
+        "true_band_neighbors_including_new_bearing": [
+          {
+            "id": "x-n-level-single-fixed-crossshaft-collar-70",
+            "surface_distance_minus_radius_mm": -0.0282021,
+            "strict": true,
+            "tube_centre_mm": [
+              -72.0,
+              -36.1260589,
+              -14.0527744
+            ],
+            "triangle_mm": [
+              [
+                -72.0,
+                -36.674,
+                -14.622
+              ],
+              [
+                -72.0,
+                -37.454,
+                -13.454
+              ],
+              [
+                -71.0,
+                -37.454,
+                -13.454
+              ]
+            ]
+          }
+        ],
+        "assumed_belt_length_minus_nominal_free_mm": 4.1110455,
+        "primary_stop_is_complete": false,
+        "grounded_opposite_axial_wall_exists": false,
+        "torsional_and_slip_tested": false
+      },
+      {
+        "wheel_X_abs_position_mm": 72.8,
+        "positions_determined_by_true_pitch_not_synthetic_slots": true,
+        "triangle_apex_world_mm": [
+          -72.8,
+          -33.0717968,
+          -12.0
+        ],
+        "set_part_instances": [
+          {
+            "id": "x-n-level-near-upper-3713-with-true-axle-phase",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.8,
+              76.8
+            ]
+          },
+          {
+            "id": "x-n-level-near-lower-3713",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              68.8,
+              76.8
+            ]
+          },
+          {
+            "id": "x-n-level-near-24316-primary",
+            "part": "24316.dat",
+            "signed_abs_axial_span_mm": [
+              68.0,
+              91.8
+            ]
+          },
+          {
+            "id": "x-n-level-6632-base-centre-round-upper-cross",
+            "part": "6632.dat",
+            "signed_abs_axial_span_mm": [
+              76.8,
+              80.8
+            ]
+          },
+          {
+            "id": "x-n-level-thick-43857-second-leg",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              80.8,
+              88.8
+            ]
+          },
+          {
+            "id": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              88.8,
+              96.8
+            ]
+          },
+          {
+            "id": "x-n-level-4519-B-bearing-with-independent-phase",
+            "part": "4519.dat",
+            "signed_abs_axial_span_mm": [
+              76.8,
+              100.8
+            ]
+          }
+        ],
+        "named_stock_coaxial_fits": [
+          {
+            "a": "x-n-level-near-lower-3713",
+            "b": "x-n-level-moving-crossshaft--40",
+            "parts": [
+              "3713.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -68.8,
+              -38.16,
+              -0.8050008
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-near-24316-primary",
+            "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+            "parts": [
+              "24316.dat",
+              "3713.dat"
+            ],
+            "point_mm": [
+              -76.8,
+              -34.9564927,
+              -13.4210163
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-single-fixed-crossshaft",
+            "parts": [
+              "6632.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -80.0,
+              -40.8,
+              -13.7859435
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-near-24316-primary",
+            "parts": [
+              "6632.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              -80.8,
+              -34.8848785,
+              -10.4596503
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-thick-43857-second-leg",
+            "b": "x-n-level-near-24316-primary",
+            "parts": [
+              "43857.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              -81.6,
+              -30.7434363,
+              -11.5358026
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "b": "x-n-level-single-fixed-crossshaft",
+            "parts": [
+              "43857.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -89.6,
+              -37.7594771,
+              -15.2
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-4519-B-bearing-with-independent-phase",
+            "b": "x-n-level-thick-43857-second-leg",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              -81.6,
+              -42.4,
+              -8.0
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-4519-B-bearing-with-independent-phase",
+            "b": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              -89.6,
+              -42.3258,
+              -7.6266667
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        ],
+        "unexplained_strict_native_hard_crossings": [
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-fixed-eye-pin--48",
+            "parts": [
+              "6632.dat",
+              "32073.dat"
+            ],
+            "point_mm": [
+              -80.0,
+              -48.7282032,
+              -16.8823085
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-fixed-rod-keeper--48-78",
+            "parts": [
+              "6632.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              -77.7109015,
+              -48.9687684,
+              -17.0932485
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-thick-43857-second-leg",
+            "b": "x-n-level-single-fixed-crossshaft-collar-86",
+            "parts": [
+              "43857.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              -84.0,
+              -39.0287187,
+              -12.7176915
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          }
+        ],
+        "primary_24316_shoulder_slice": [
+          {
+            "trial_axis_shift_outward_mm": -1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-rod-3L--40",
+                "parts": [
+                  "24316.dat",
+                  "32523.dat"
+                ],
+                "point_mm": [
+                  -67.0,
+                  -36.1192008,
+                  -11.1834506
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ]
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.01,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.01,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -68.81,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -68.9,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -69.8,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          }
+        ],
+        "true_band_neighbors_including_new_bearing": [],
+        "assumed_belt_length_minus_nominal_free_mm": 4.1110455,
+        "primary_stop_is_complete": false,
+        "grounded_opposite_axial_wall_exists": false,
+        "torsional_and_slip_tested": false
+      },
+      {
+        "wheel_X_abs_position_mm": 73.6,
+        "positions_determined_by_true_pitch_not_synthetic_slots": true,
+        "triangle_apex_world_mm": [
+          -73.6,
+          -33.0717968,
+          -12.0
+        ],
+        "set_part_instances": [
+          {
+            "id": "x-n-level-near-upper-3713-with-true-axle-phase",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              69.6,
+              77.6
+            ]
+          },
+          {
+            "id": "x-n-level-near-lower-3713",
+            "part": "3713.dat",
+            "signed_abs_axial_span_mm": [
+              69.6,
+              77.6
+            ]
+          },
+          {
+            "id": "x-n-level-near-24316-primary",
+            "part": "24316.dat",
+            "signed_abs_axial_span_mm": [
+              68.8,
+              92.6
+            ]
+          },
+          {
+            "id": "x-n-level-6632-base-centre-round-upper-cross",
+            "part": "6632.dat",
+            "signed_abs_axial_span_mm": [
+              77.6,
+              81.6
+            ]
+          },
+          {
+            "id": "x-n-level-thick-43857-second-leg",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              81.6,
+              89.6
+            ]
+          },
+          {
+            "id": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "part": "43857.dat",
+            "signed_abs_axial_span_mm": [
+              89.6,
+              97.6
+            ]
+          },
+          {
+            "id": "x-n-level-4519-B-bearing-with-independent-phase",
+            "part": "4519.dat",
+            "signed_abs_axial_span_mm": [
+              77.6,
+              101.6
+            ]
+          }
+        ],
+        "named_stock_coaxial_fits": [
+          {
+            "a": "x-n-level-near-lower-3713",
+            "b": "x-n-level-moving-crossshaft--40",
+            "parts": [
+              "3713.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -69.6,
+              -38.16,
+              -0.8050008
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-near-24316-primary",
+            "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+            "parts": [
+              "24316.dat",
+              "3713.dat"
+            ],
+            "point_mm": [
+              -77.6,
+              -34.9564927,
+              -13.4210163
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-single-fixed-crossshaft",
+            "parts": [
+              "6632.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -80.8,
+              -40.8,
+              -13.7859435
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-near-24316-primary",
+            "parts": [
+              "6632.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              -81.6,
+              -34.8848785,
+              -10.4596503
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-thick-43857-second-leg",
+            "b": "x-n-level-near-24316-primary",
+            "parts": [
+              "43857.dat",
+              "24316.dat"
+            ],
+            "point_mm": [
+              -82.4,
+              -30.7434363,
+              -11.5358026
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "b": "x-n-level-single-fixed-crossshaft",
+            "parts": [
+              "43857.dat",
+              "3708.dat"
+            ],
+            "point_mm": [
+              -90.4,
+              -37.7594771,
+              -15.2
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-4519-B-bearing-with-independent-phase",
+            "b": "x-n-level-thick-43857-second-leg",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              -82.4,
+              -42.4,
+              -8.0
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          },
+          {
+            "a": "x-n-level-4519-B-bearing-with-independent-phase",
+            "b": "x-n-level-thick-43857-ground-two-short-axle-bearings",
+            "parts": [
+              "4519.dat",
+              "43857.dat"
+            ],
+            "point_mm": [
+              -90.4,
+              -42.3258,
+              -7.6266667
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        ],
+        "unexplained_strict_native_hard_crossings": [
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-fixed-eye-pin--48",
+            "parts": [
+              "6632.dat",
+              "32073.dat"
+            ],
+            "point_mm": [
+              -80.0,
+              -48.7282032,
+              -16.8823085
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-6632-base-centre-round-upper-cross",
+            "b": "x-n-level-fixed-rod-keeper--48-78",
+            "parts": [
+              "6632.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              -78.5109015,
+              -48.9687684,
+              -17.0932485
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          },
+          {
+            "a": "x-n-level-thick-43857-second-leg",
+            "b": "x-n-level-single-fixed-crossshaft-collar-86",
+            "parts": [
+              "43857.dat",
+              "32123a.dat"
+            ],
+            "point_mm": [
+              -84.4200037,
+              -39.3578051,
+              -12.5276933
+            ],
+            "a_interface": "body",
+            "b_interface": "explicit contact classification still required"
+          }
+        ],
+        "primary_24316_shoulder_slice": [
+          {
+            "trial_axis_shift_outward_mm": -1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.1,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": -0.01,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0,
+            "shoulder_against_true_wheel": [],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.01,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -69.61,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 0.1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -69.7,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          },
+          {
+            "trial_axis_shift_outward_mm": 1,
+            "shoulder_against_true_wheel": [
+              {
+                "a": "x-n-level-24316-preserved-integral-shoulder-face",
+                "b": "x-n-level-near-upper-3713-with-true-axle-phase",
+                "parts": [
+                  "24316.dat",
+                  "3713.dat"
+                ],
+                "point_mm": [
+                  -70.6,
+                  -30.9999789,
+                  -11.7275958
+                ],
+                "a_interface": "body",
+                "b_interface": "body"
+              }
+            ],
+            "shoulder_crosses_original_non_stop_members": []
+          }
+        ],
+        "true_band_neighbors_including_new_bearing": [],
+        "assumed_belt_length_minus_nominal_free_mm": 4.1110455,
+        "primary_stop_is_complete": false,
+        "grounded_opposite_axial_wall_exists": false,
+        "torsional_and_slip_tested": false
+      }
+    ]
+  },
+  "supplemental_native_source_sha256": {
+    "6632": "a79de214f796e2cfcae6e2327e69ae0674f3a9727b64ab3d644203d18fde394a",
+    "24316": "9dc8ccbeff15c6a7ef20e9109d8d5eac17a4ef9e9a7ff229cec58a56880062f0"
+  }
+}
