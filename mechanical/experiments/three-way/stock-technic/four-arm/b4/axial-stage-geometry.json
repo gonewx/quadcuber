@@ -1,0 +1,543 @@
+{
+  "ring_18938_size_mm": [
+    61.39840000000001,
+    16.0,
+    61.39840000000001
+  ],
+  "R_b5_fully_open_min_native_world_X_mm": 15.35056933182768,
+  "no_cube_face_overlap_retreat_lower_mm": 12.64943066817232,
+  "face_margin_1mm_retreat_lower_mm": 13.64943066817232,
+  "modular_test_retreat_mm": 16.0,
+  "hard_support_note": "No source shaft/OPV gear/guide moves as modeled here. Any implied new telescoping joint is an unbuilt study, not approval.",
+  "operational_resolution": {
+    "mechanical_load": "Dual co-rotating pads actively orbit the cube face center together; stationary arm brake path must remain engaged until independent holders confirm both target support contacts.",
+    "modes": [
+      "TRAY support, vertical pair confirm",
+      "Opposite vertical pair holds cube and same-axis active R moves only target face",
+      "Stop roll, verify counterpart still supports before increasing jaw clearance",
+      "After sufficient clearance verify axial park reached (geometry/feedback, not pulse count); then empty roll/return",
+      "Stop roll and approach along face axis only when receiving face support safe; no internally counted turn before measured completion."
+    ],
+    "forbidden": [
+      "90-degree horizontal stationary gripper bearing across the target face layer",
+      "Opening further against 30-degree backed mechanical stop",
+      "Changing firmware or claiming a virtual translated mesh models a true moving carrier",
+      "Releasing the last valid support pair or changing two loaded degrees freely"
+    ]
+  },
+  "sparse_collision_comparison": [
+    {
+      "study": "existing",
+      "phi_deg": 90.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 10,
+        "R own stator": 3
+      },
+      "first_witness_mm": {
+        "F complete static": [
+          [
+            "R-B5-upper-4L-cheek-P",
+            "F-098"
+          ],
+          [
+            24.03517919509029,
+            4.572442074357683,
+            63.132804443407544
+          ]
+        ],
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            146.6394529804214,
+            2.240919780506924,
+            -0.7999999999999999
+          ]
+        ]
+      }
+    },
+    {
+      "study": "existing",
+      "phi_deg": 75.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 6,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": [
+          [
+            "R-B5-upper-4L-cheek-P",
+            "F-097"
+          ],
+          [
+            24.03517919509029,
+            -9.956987414379395,
+            62.691921906017875
+          ]
+        ],
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            2.3387730705886973,
+            0.30790467655329007
+          ]
+        ]
+      }
+    },
+    {
+      "study": "existing",
+      "phi_deg": 60.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            2.129312079490474,
+            1.0502269806886075
+          ]
+        ]
+      }
+    },
+    {
+      "study": "existing",
+      "phi_deg": 45.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 1,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": [
+          [
+            "R-B5-upper-outer-seat",
+            "F-B5-upper-root-end-32-N"
+          ],
+          [
+            16.0,
+            -36.032205555207156,
+            37.65701865508162
+          ]
+        ],
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            2.0975379551089928,
+            1.0977709195693843
+          ]
+        ]
+      }
+    },
+    {
+      "study": "existing",
+      "phi_deg": 30.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            1.4361138193936132,
+            1.8714197655840459
+          ]
+        ]
+      }
+    },
+    {
+      "study": "existing",
+      "phi_deg": 15.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            0.7630353086705796,
+            2.248270219519647
+          ]
+        ]
+      }
+    },
+    {
+      "study": "existing",
+      "phi_deg": 0.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 3
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            146.6394529804214,
+            0.8,
+            2.2409197805069248
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_full_head_16",
+      "phi_deg": 90.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 28
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-089",
+            "R-087"
+          ],
+          [
+            152.86767645162894,
+            2.311383552550076,
+            -0.4456446942415083
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_full_head_16",
+      "phi_deg": 75.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 52
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-089",
+            "R-087"
+          ],
+          [
+            152.86767645162894,
+            2.3182219830937645,
+            0.6211657082460499
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_full_head_16",
+      "phi_deg": 60.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 51
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-089",
+            "R-087"
+          ],
+          [
+            152.86767645162894,
+            2.078460969082653,
+            1.2000000000000004
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_full_head_16",
+      "phi_deg": 45.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 58
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-089",
+            "R-087"
+          ],
+          [
+            152.86767645162894,
+            1.9495133692291877,
+            1.3192765986332355
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_full_head_16",
+      "phi_deg": 30.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 61
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-089",
+            "R-087"
+          ],
+          [
+            152.86767645162894,
+            1.2,
+            2.078460969082653
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_full_head_16",
+      "phi_deg": 15.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 66
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-089",
+            "R-087"
+          ],
+          [
+            152.86767645162894,
+            0.6211657082460499,
+            2.3182219830937645
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_full_head_16",
+      "phi_deg": 0.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 41
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-089",
+            "R-087"
+          ],
+          [
+            152.86767645162894,
+            0.4456446942415085,
+            2.311383552550076
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_nose_only_16",
+      "phi_deg": 90.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 3
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            146.6394529804214,
+            2.240919780506924,
+            -0.7999999999999999
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_nose_only_16",
+      "phi_deg": 75.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            2.3387730705886973,
+            0.30790467655329007
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_nose_only_16",
+      "phi_deg": 60.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            2.129312079490474,
+            1.0502269806886075
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_nose_only_16",
+      "phi_deg": 45.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            2.0975379551089928,
+            1.0977709195693843
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_nose_only_16",
+      "phi_deg": 30.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            1.4361138193936132,
+            1.8714197655840459
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_nose_only_16",
+      "phi_deg": 15.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 5
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            150.6394529804214,
+            0.7630353086705796,
+            2.248270219519647
+          ]
+        ]
+      }
+    },
+    {
+      "study": "virtual_nose_only_16",
+      "phi_deg": 0.0,
+      "W_orientation": "F stays vertical 0 deg",
+      "crossings": {
+        "F complete static": 0,
+        "R own stator": 3
+      },
+      "first_witness_mm": {
+        "F complete static": null,
+        "R own stator": [
+          [
+            "R-088",
+            "R-087"
+          ],
+          [
+            146.6394529804214,
+            0.8,
+            2.2409197805069248
+          ]
+        ]
+      }
+    }
+  ]
+}
