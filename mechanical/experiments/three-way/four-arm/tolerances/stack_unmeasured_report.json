@@ -1,0 +1,55 @@
+{
+  "status": "HOLD_MISSING_INPUTS",
+  "physical_acceptance": false,
+  "input_id": "ACTUAL_QUADCUBER_CHECK_NOT_YET_MEASURED",
+  "screen_target_mm": {
+    "hard": 0.5,
+    "rubber": 0.5
+  },
+  "model_scope": "Fixed orthogonal support head; adjacent layer contributes conservative full radial sweep, signed axial intervals are deterministic bounds. No force, stiffness, collision or motion certification.",
+  "cases": [
+    {
+      "id": "actual_R_support_with_F_turn",
+      "direction": "replace_with_cw_ccw_reversal",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "Replace with timestamp, rig, cube, arm, selected neighbor, direction, load range and physical action window",
+      "conditions": {
+        "load_torque_Nm": null
+      },
+      "status": "HOLD_MISSING_INPUTS",
+      "missing": [
+        "cube.x_size_mm",
+        "cube.y_size_mm",
+        "cube.seam_positive_mm",
+        "cube.seam_negative_mm",
+        "actual_R_support_with_F_turn.head_shift_mm.x.combined_measured",
+        "actual_R_support_with_F_turn.head_shift_mm.y.combined_measured",
+        "actual_R_support_with_F_turn.head_shift_mm.z.combined_measured",
+        "actual_R_support_with_F_turn.head_roll_deg.combined_measured",
+        "envelopes.hard.hard_fork_near_side.x_mm",
+        "envelopes.hard.hard_fork_near_side.y_mm",
+        "envelopes.hard.hard_fork_near_side.z_mm",
+        "envelopes.rubber.tread_unloaded_profile.x_mm",
+        "envelopes.rubber.tread_unloaded_profile.y_mm",
+        "envelopes.rubber.tread_unloaded_profile.z_mm",
+        "actual_R_support_with_F_turn.rubber_extra_z_mm.positive",
+        "actual_R_support_with_F_turn.rubber_extra_z_mm.negative",
+        "actual_R_support_with_F_turn.rubber_extra_radial_mm"
+      ],
+      "confidence": [],
+      "radial_sweep_outer_mm": null,
+      "totals": {
+        "head_shift_mm": {
+          "x": null,
+          "y": null,
+          "z": null
+        },
+        "head_roll_deg": null
+      },
+      "materials": {}
+    }
+  ]
+}

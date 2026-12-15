@@ -1,0 +1,650 @@
+{
+  "source": "Frozen four-arm CAD: original clamp, full set of modules marked head in candidate.py, not the 10197 alternative.",
+  "scope": "Discrete point witnesses only, no full mesh separation, radiused cube model, dynamic displacement, force or hardware acceptance.",
+  "coordinates": "LDraw model mm: +Y down; fixed head local X roll, cube neighbor rotation around Z; positive head shift means head relative to cube.",
+  "inside_distance": "Minimum distance to one of the six box bounding planes at this angle when positive. Negative values and no sampled hits do not prove full clearance.",
+  "method": "Native triangles' vertices, edge midpoints and centroids, inverse mapped into both 56-mm nominal moving outer-layer boxes at each angle.",
+  "head_part_instances": 73,
+  "head_points_sampled": 681401,
+  "nominal_cube_edge_mm": 56.0,
+  "angle_step_max_deg": 0.25,
+  "end_deg": 90.0,
+  "cases": [
+    {
+      "id": "nominal",
+      "shift_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "roll_deg": 0.0,
+      "provenance": "CAD nominal",
+      "evaluations": {
+        "-1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.6726893,
+          "end_sample_score_mm": -2.6726893,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -3.25,
+            "inside_distance_mm": -1.3333333,
+            "instance": 137,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -27.4405917,
+              30.8468893,
+              -8.0
+            ]
+          }
+        },
+        "-1Z / -1 angle / tire": {
+          "start_sample_score_mm": -6.3333333,
+          "end_sample_score_mm": -6.3333333,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 0.0,
+            "inside_distance_mm": -6.3333333,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -30.7946014,
+              34.2297721,
+              -3.0
+            ]
+          }
+        },
+        "-1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.6726893,
+          "end_sample_score_mm": -2.6726893,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 3.25,
+            "inside_distance_mm": -1.3333333,
+            "instance": 146,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -27.4405917,
+              -30.8468893,
+              -8.0
+            ]
+          }
+        },
+        "-1Z / +1 angle / tire": {
+          "start_sample_score_mm": -6.3333333,
+          "end_sample_score_mm": -6.3333333,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 0.0,
+            "inside_distance_mm": -6.3333333,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -30.7946014,
+              34.2297721,
+              -3.0
+            ]
+          }
+        },
+        "+1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.6726893,
+          "end_sample_score_mm": -2.6726893,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -3.25,
+            "inside_distance_mm": -1.3333333,
+            "instance": 138,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -27.4405917,
+              30.8468893,
+              8.0
+            ]
+          }
+        },
+        "+1Z / -1 angle / tire": {
+          "start_sample_score_mm": -6.3333333,
+          "end_sample_score_mm": -6.3333333,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 0.0,
+            "inside_distance_mm": -6.3333333,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -17.7231262,
+              32.5300817,
+              3.0
+            ]
+          }
+        },
+        "+1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.6726893,
+          "end_sample_score_mm": -2.6726893,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 3.25,
+            "inside_distance_mm": -1.3333333,
+            "instance": 147,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -27.4405917,
+              -30.8468893,
+              8.0
+            ]
+          }
+        },
+        "+1Z / +1 angle / tire": {
+          "start_sample_score_mm": -6.3333333,
+          "end_sample_score_mm": -6.3333333,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 0.0,
+            "inside_distance_mm": -6.3333333,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -17.7231262,
+              32.5300817,
+              3.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "sensitivity-0p5mm-1deg",
+      "shift_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "roll_deg": -1.0,
+      "provenance": "ASSUMED error combination, not a measured deviation",
+      "evaluations": {
+        "-1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.5283984,
+          "end_sample_score_mm": -2.5283984,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -14.5,
+            "inside_distance_mm": -1.2132577,
+            "instance": 137,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.6807961,
+              35.4542933,
+              -8.1200756
+            ]
+          }
+        },
+        "-1Z / -1 angle / tire": {
+          "start_sample_score_mm": -6.2357162,
+          "end_sample_score_mm": -6.2357162,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -14.5,
+            "inside_distance_mm": -6.1144764,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -23.2400358,
+              41.157103,
+              -3.2188569
+            ]
+          }
+        },
+        "-1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.5283984,
+          "end_sample_score_mm": -2.5283984,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 75.0,
+            "inside_distance_mm": -1.2132577,
+            "instance": 137,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.6807961,
+              35.4542933,
+              -8.1200756
+            ]
+          }
+        },
+        "-1Z / +1 angle / tire": {
+          "start_sample_score_mm": -6.2357162,
+          "end_sample_score_mm": -6.2357162,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 73.5,
+            "inside_distance_mm": -6.1144764,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -23.2400358,
+              41.157103,
+              -3.2188569
+            ]
+          }
+        },
+        "+1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.5283984,
+          "end_sample_score_mm": -2.5283984,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -76.0,
+            "inside_distance_mm": -0.2372482,
+            "instance": 147,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.5884889,
+              -34.0798784,
+              9.0960851
+            ]
+          }
+        },
+        "+1Z / -1 angle / tire": {
+          "start_sample_score_mm": -5.2537988,
+          "end_sample_score_mm": -5.2537988,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -72.75,
+            "inside_distance_mm": -5.1174256,
+            "instance": 154,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -21.9399626,
+              -40.9881459,
+              4.2159077
+            ]
+          }
+        },
+        "+1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.5283984,
+          "end_sample_score_mm": -2.5283984,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 13.75,
+            "inside_distance_mm": -0.2372482,
+            "instance": 147,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.5884889,
+              -34.0798784,
+              9.0960851
+            ]
+          }
+        },
+        "+1Z / +1 angle / tire": {
+          "start_sample_score_mm": -5.2537988,
+          "end_sample_score_mm": -5.2537988,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 16.5,
+            "inside_distance_mm": -5.1174256,
+            "instance": 154,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -21.9399626,
+              -40.9881459,
+              4.2159077
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "counterexample-0p5mm-2deg",
+      "shift_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "roll_deg": -2.0,
+      "provenance": "ASSUMED error combination, not a measured deviation",
+      "evaluations": {
+        "-1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -14.25,
+            "inside_distance_mm": -0.6194744,
+            "instance": 137,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.4979703,
+              34.620731,
+              -8.7138589
+            ]
+          }
+        },
+        "-1Z / -1 angle / tire": {
+          "start_sample_score_mm": -5.6632197,
+          "end_sample_score_mm": -5.6632197,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -15.5,
+            "inside_distance_mm": -5.3967524,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -23.2400358,
+              41.0859316,
+              -3.936581
+            ]
+          }
+        },
+        "-1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 75.5,
+            "inside_distance_mm": -0.6194744,
+            "instance": 137,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.4979703,
+              34.620731,
+              -8.7138589
+            ]
+          }
+        },
+        "-1Z / +1 angle / tire": {
+          "start_sample_score_mm": -5.6632197,
+          "end_sample_score_mm": -5.6632197,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 74.5,
+            "inside_distance_mm": -5.3967524,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -23.2400358,
+              41.0859316,
+              -3.936581
+            ]
+          }
+        },
+        "+1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": {
+            "angle_deg": -76.25,
+            "inside_distance_mm": 0.0156407,
+            "instance": 147,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.6790074,
+              -33.2286,
+              9.6652446
+            ]
+          },
+          "best_sample": {
+            "angle_deg": -78.25,
+            "inside_distance_mm": 0.3127718,
+            "instance": 147,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -21.4471495,
+              -32.6805162,
+              9.6461051
+            ]
+          }
+        },
+        "+1Z / -1 angle / tire": {
+          "start_sample_score_mm": -4.6906529,
+          "end_sample_score_mm": -4.6906529,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -71.75,
+            "inside_distance_mm": -4.4254649,
+            "instance": 154,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -20.8036408,
+              -40.2637106,
+              4.9078684
+            ]
+          }
+        },
+        "+1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": {
+            "angle_deg": 6.5,
+            "inside_distance_mm": 0.1077143,
+            "instance": 147,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -23.848681,
+              -30.7899553,
+              9.5800853
+            ]
+          },
+          "best_sample": {
+            "angle_deg": 11.75,
+            "inside_distance_mm": 0.3127718,
+            "instance": 147,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -21.4471495,
+              -32.6805162,
+              9.6461051
+            ]
+          }
+        },
+        "+1Z / +1 angle / tire": {
+          "start_sample_score_mm": -4.6906529,
+          "end_sample_score_mm": -4.6906529,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 17.0,
+            "inside_distance_mm": -4.4254649,
+            "instance": 154,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -20.8036408,
+              -40.2637106,
+              4.9078684
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mirror-counterexample",
+      "shift_mm": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "roll_deg": 2.0,
+      "provenance": "ASSUMED error combination, not a measured deviation",
+      "evaluations": {
+        "-1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": {
+            "angle_deg": -76.25,
+            "inside_distance_mm": 0.0156407,
+            "instance": 146,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.6790074,
+              -33.2286,
+              -9.6652446
+            ]
+          },
+          "best_sample": {
+            "angle_deg": -77.5,
+            "inside_distance_mm": 0.3106661,
+            "instance": 146,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -21.0292479,
+              -32.6202168,
+              -9.6439994
+            ]
+          }
+        },
+        "-1Z / -1 angle / tire": {
+          "start_sample_score_mm": -4.6907995,
+          "end_sample_score_mm": -4.6907995,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -72.5,
+            "inside_distance_mm": -4.424331,
+            "instance": 154,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -21.2421278,
+              -40.3047777,
+              -4.9090023
+            ]
+          }
+        },
+        "-1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": {
+            "angle_deg": 6.5,
+            "inside_distance_mm": 0.1077143,
+            "instance": 146,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -23.848681,
+              -30.7899553,
+              -9.5800853
+            ]
+          },
+          "best_sample": {
+            "angle_deg": 11.75,
+            "inside_distance_mm": 0.3106661,
+            "instance": 146,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -21.0292479,
+              -32.6202168,
+              -9.6439994
+            ]
+          }
+        },
+        "-1Z / +1 angle / tire": {
+          "start_sample_score_mm": -4.6907995,
+          "end_sample_score_mm": -4.6907995,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 17.0,
+            "inside_distance_mm": -4.424331,
+            "instance": 154,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -21.2421278,
+              -40.3047777,
+              -4.9090023
+            ]
+          }
+        },
+        "+1Z / -1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -14.25,
+            "inside_distance_mm": -0.6194744,
+            "instance": 138,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.4979703,
+              34.620731,
+              8.7138589
+            ]
+          }
+        },
+        "+1Z / -1 angle / tire": {
+          "start_sample_score_mm": -5.6641138,
+          "end_sample_score_mm": -5.6641138,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": -15.5,
+            "inside_distance_mm": -5.3967524,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -23.2400358,
+              41.0859316,
+              3.936581
+            ]
+          }
+        },
+        "+1Z / +1 angle / rigid": {
+          "start_sample_score_mm": -2.3748083,
+          "end_sample_score_mm": -2.3748083,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 75.5,
+            "inside_distance_mm": -0.6194744,
+            "instance": 138,
+            "part": "32449.dat",
+            "description": "压头支承薄梁",
+            "point_cube_xyz_mm": [
+              -20.4979703,
+              34.620731,
+              8.7138589
+            ]
+          }
+        },
+        "+1Z / +1 angle / tire": {
+          "start_sample_score_mm": -5.6641138,
+          "end_sample_score_mm": -5.6641138,
+          "first_strict_inside_sample": null,
+          "best_sample": {
+            "angle_deg": 74.5,
+            "inside_distance_mm": -5.3967524,
+            "instance": 145,
+            "part": "50945_nominal.dat",
+            "description": "橡胶胎",
+            "point_cube_xyz_mm": [
+              -23.2400358,
+              41.0859316,
+              3.936581
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

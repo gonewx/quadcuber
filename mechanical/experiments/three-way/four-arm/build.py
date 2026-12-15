@@ -156,7 +156,7 @@ def build():
   motion(f'layer-{a}',label+' 分层拧动',[(0,TRAVEL,Z,CC,0,'F/B竖直承担反扭矩；R夹待转外层'),(1500,TRAVEL,[a,0,0,0],CC,0,'R到位，F/B仍固定中层','layer',-a)],'名义动画，未验证轮胎打滑及相邻层动态净空。')
  motion('flip','R/L 整方翻转 90°',[(0,TRAVEL,Z,LR,0,'R/L夹紧承重，F/B张开保持竖直','flip',0),(1500,TRAVEL,[-90,90,0,0],LR,0,'R/L同一世界轴转动整方，F/B让开','flip',90)],'名义动画，未验证同步、受载偏移及掉电保持。')
  motion('park','托盘接回 → 停靠',[(0,TRAVEL,[50,50,0,0],FB,0,'F/B承重，其余不动'),(1200,0,[50,50,0,0],FB,0,'托盘上位，确认接住才松 F/B'),(2200,0,[50,50,0,0],OO,0,'托盘承重，F/B已松开'),(3100,0,[50]*4,OO,0,'停靠姿态，不上电')],warns)
- scene=dict(id='four-arm',label='优化四臂',status='实尺寸几何原型，未通过实物验收',description='R5 双层闭合框＋主线四臂＋低走短杠杆。带双柱框架接口；两端止点、预紧、实际负载与联锁尚待验收；已知库存少一只完整旋转驱动。',units='mm',axes='RH_Y_UP',cube=56,cubeCenter=[0,140,0],nodes=nodes,joints=joints,actions=actions)
+ scene=dict(id='four-arm',label='优化四臂',status='名义运动学 · 原夹头实机曾跨层，不可用于带载放行',warning='本视图按理想对中；已观察实机夹到邻层。夹头松旷、回差、受力下垂和轮胎压缩未被这套求解动画消除。杠杆的4.47 mm净空不表示夹头层缝净空。',description='R5 双层闭合框＋主线四臂＋低走短杠杆。带双柱框架接口；两端止点、预紧、实际负载与联锁尚待验收；已知库存少一只完整旋转驱动。',units='mm',axes='RH_Y_UP',cube=56,cubeCenter=[0,140,0],nodes=nodes,joints=joints,actions=actions)
 
  jaw_samples=[]
  for k in range(13):

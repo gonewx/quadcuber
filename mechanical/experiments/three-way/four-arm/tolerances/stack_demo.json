@@ -1,0 +1,900 @@
+{
+  "input_id": "SYNTHETIC_56_ORIGINAL_HEAD_R6_CROSS_CHECK_ONLY",
+  "screen_target_mm": {
+    "hard": 0.5,
+    "rubber": 0.5
+  },
+  "cube": {
+    "x_size_mm": {
+      "range": [
+        56,
+        56
+      ],
+      "evidence": "CAD",
+      "ref": "名义56 mm；非实物公差"
+    },
+    "y_size_mm": {
+      "range": [
+        56,
+        56
+      ],
+      "evidence": "CAD",
+      "ref": "名义56 mm；非实物公差"
+    },
+    "seam_positive_mm": {
+      "range": [
+        9.333333333333334,
+        9.333333333333334
+      ],
+      "evidence": "CAD",
+      "ref": "56 / 6 名义等层，非实测缝"
+    },
+    "seam_negative_mm": {
+      "range": [
+        9.333333333333334,
+        9.333333333333334
+      ],
+      "evidence": "CAD",
+      "ref": "56 / 6 名义等层，非实测缝"
+    }
+  },
+  "envelopes": {
+    "baseline": {
+      "hard": [
+        {
+          "id": "illustrative_original_fork",
+          "x_mm": {
+            "range": [
+              26,
+              38
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "y_mm": {
+            "range": [
+              -34,
+              34
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "z_mm": {
+            "range": [
+              -8,
+              8
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          }
+        }
+      ],
+      "rubber": [
+        {
+          "id": "illustrative_original_tread",
+          "x_mm": {
+            "range": [
+              26,
+              38
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "y_mm": {
+            "range": [
+              -34,
+              34
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "z_mm": {
+            "range": [
+              -3,
+              3
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          }
+        }
+      ]
+    },
+    "narrow_goal": {
+      "hard": [
+        {
+          "id": "hypothetical_inboard_fork",
+          "x_mm": {
+            "range": [
+              26,
+              38
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "y_mm": {
+            "range": [
+              -34,
+              34
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "z_mm": {
+            "range": [
+              -6.8,
+              6.8
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          }
+        }
+      ],
+      "rubber": [
+        {
+          "id": "unchanged_illustrative_tread",
+          "x_mm": {
+            "range": [
+              26,
+              38
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "y_mm": {
+            "range": [
+              -34,
+              34
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          },
+          "z_mm": {
+            "range": [
+              -3,
+              3
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量"
+          }
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "nominal",
+      "geometry": "baseline",
+      "direction": "static",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "head_shift_mm": {
+        "x": {
+          "assumed_axial_or_radial_x": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_axial_or_radial_x"
+            ]
+          }
+        },
+        "y": {
+          "assumed_radial_y": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_radial_y"
+            ]
+          }
+        },
+        "z": {
+          "seat": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "seat"
+            ]
+          },
+          "frame": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "frame"
+            ]
+          }
+        }
+      },
+      "head_roll_deg": {
+        "directional_zero_plus_backlash": {
+          "range": [
+            0,
+            0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量",
+          "covers": [
+            "directional_zero_plus_backlash"
+          ]
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        },
+        "negative": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": [
+          0,
+          0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成敏感性示例，非实机测量"
+      }
+    },
+    {
+      "id": "old_bias_0p5_roll_1",
+      "geometry": "baseline",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "head_shift_mm": {
+        "x": {
+          "assumed_axial_or_radial_x": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_axial_or_radial_x"
+            ]
+          }
+        },
+        "y": {
+          "assumed_radial_y": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_radial_y"
+            ]
+          }
+        },
+        "z": {
+          "seat": {
+            "range": [
+              0.5,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "seat"
+            ]
+          },
+          "frame": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "frame"
+            ]
+          }
+        }
+      },
+      "head_roll_deg": {
+        "directional_zero_plus_backlash": {
+          "range": [
+            1,
+            1
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量",
+          "covers": [
+            "directional_zero_plus_backlash"
+          ]
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        },
+        "negative": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": [
+          0,
+          0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成敏感性示例，非实机测量"
+      }
+    },
+    {
+      "id": "old_bias_0p5_roll_2",
+      "geometry": "baseline",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "head_shift_mm": {
+        "x": {
+          "assumed_axial_or_radial_x": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_axial_or_radial_x"
+            ]
+          }
+        },
+        "y": {
+          "assumed_radial_y": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_radial_y"
+            ]
+          }
+        },
+        "z": {
+          "seat": {
+            "range": [
+              0.5,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "seat"
+            ]
+          },
+          "frame": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "frame"
+            ]
+          }
+        }
+      },
+      "head_roll_deg": {
+        "directional_zero_plus_backlash": {
+          "range": [
+            2,
+            2
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量",
+          "covers": [
+            "directional_zero_plus_backlash"
+          ]
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        },
+        "negative": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": [
+          0,
+          0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成敏感性示例，非实机测量"
+      }
+    },
+    {
+      "id": "reverse_with_directional_slop",
+      "geometry": "baseline",
+      "direction": "ccw",
+      "turn_deg": [
+        -180,
+        0
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "head_shift_mm": {
+        "x": {
+          "assumed_axial_or_radial_x": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_axial_or_radial_x"
+            ]
+          }
+        },
+        "y": {
+          "assumed_radial_y": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_radial_y"
+            ]
+          }
+        },
+        "z": {
+          "seat": {
+            "range": [
+              -0.65,
+              -0.55
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "seat"
+            ]
+          },
+          "frame": {
+            "range": [
+              -0.15,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "frame"
+            ]
+          }
+        }
+      },
+      "head_roll_deg": {
+        "directional_zero_plus_backlash": {
+          "range": [
+            -2.2,
+            -1.4
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量",
+          "covers": [
+            "directional_zero_plus_backlash"
+          ]
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": [
+            0,
+            0.15
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        },
+        "negative": {
+          "range": [
+            0,
+            0.15
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": [
+          0,
+          0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成敏感性示例，非实机测量"
+      }
+    },
+    {
+      "id": "reversal_and_compression",
+      "geometry": "baseline",
+      "direction": "reversal",
+      "turn_deg": [
+        -90,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "head_shift_mm": {
+        "x": {
+          "assumed_axial_or_radial_x": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_axial_or_radial_x"
+            ]
+          }
+        },
+        "y": {
+          "assumed_radial_y": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_radial_y"
+            ]
+          }
+        },
+        "z": {
+          "seat": {
+            "range": [
+              -0.5,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "seat"
+            ]
+          },
+          "frame": {
+            "range": [
+              -0.2,
+              0.25
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "frame"
+            ]
+          }
+        }
+      },
+      "head_roll_deg": {
+        "directional_zero_plus_backlash": {
+          "range": [
+            -2.2,
+            2.5
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量",
+          "covers": [
+            "directional_zero_plus_backlash"
+          ]
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": [
+            0,
+            0.3
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        },
+        "negative": {
+          "range": [
+            0,
+            0.3
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": [
+          0,
+          0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成敏感性示例，非实机测量"
+      }
+    },
+    {
+      "id": "support_registration_targets",
+      "geometry": "baseline",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "head_shift_mm": {
+        "x": {
+          "assumed_axial_or_radial_x": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_axial_or_radial_x"
+            ]
+          }
+        },
+        "y": {
+          "assumed_radial_y": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_radial_y"
+            ]
+          }
+        },
+        "z": {
+          "seat": {
+            "range": [
+              -0.25,
+              0.25
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "seat"
+            ]
+          },
+          "frame": {
+            "range": [
+              -0.1,
+              0.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "frame"
+            ]
+          }
+        }
+      },
+      "head_roll_deg": {
+        "directional_zero_plus_backlash": {
+          "range": [
+            -1,
+            1
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量",
+          "covers": [
+            "directional_zero_plus_backlash"
+          ]
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        },
+        "negative": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": [
+          0,
+          0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成敏感性示例，非实机测量"
+      }
+    },
+    {
+      "id": "narrow_goal_same_error",
+      "geometry": "narrow_goal",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "head_shift_mm": {
+        "x": {
+          "assumed_axial_or_radial_x": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_axial_or_radial_x"
+            ]
+          }
+        },
+        "y": {
+          "assumed_radial_y": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "assumed_radial_y"
+            ]
+          }
+        },
+        "z": {
+          "seat": {
+            "range": [
+              0.5,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "seat"
+            ]
+          },
+          "frame": {
+            "range": [
+              0,
+              0
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成敏感性示例，非实机测量",
+            "covers": [
+              "frame"
+            ]
+          }
+        }
+      },
+      "head_roll_deg": {
+        "directional_zero_plus_backlash": {
+          "range": [
+            2,
+            2
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量",
+          "covers": [
+            "directional_zero_plus_backlash"
+          ]
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        },
+        "negative": {
+          "range": [
+            0,
+            0.0
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成敏感性示例，非实机测量"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": [
+          0,
+          0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成敏感性示例，非实机测量"
+      }
+    }
+  ]
+}

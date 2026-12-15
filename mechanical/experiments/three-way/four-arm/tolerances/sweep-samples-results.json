@@ -1,0 +1,517 @@
+{
+  "scope": "73 native rigid parts incl. 2 separably reported nominal tires, at each sampled rigid pose. No compliance, force, or physical tolerance estimate.",
+  "method": "Independent 13-axis SAT lower bound for triangle/box at fixed angles, strict inward clipping witness; angular sampling guard 2*r*sin(step/4). First observed sample is not true first onset.",
+  "cases": [
+    {
+      "id": "ideal",
+      "params": {},
+      "step_deg": 2.0,
+      "sides": {
+        "positive": {
+          "rigid": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 1.3333333333333357,
+            "certified_clearance_lower_bound_mm": 0.6422269814908179,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 6.333333333333336,
+            "certified_clearance_lower_bound_mm": 5.642226981490818,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        },
+        "negative": {
+          "rigid": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 1.3333333333333357,
+            "certified_clearance_lower_bound_mm": 0.6422269814908179,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 6.333333333333336,
+            "certified_clearance_lower_bound_mm": 5.642226981490818,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        }
+      }
+    },
+    {
+      "id": "offset_+1.34",
+      "params": {
+        "dz_mm": 1.34
+      },
+      "step_deg": 2.0,
+      "sides": {
+        "positive": {
+          "rigid": {
+            "classification": "sampled_strict_intersection",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 0.0,
+            "certified_clearance_lower_bound_mm": 0.0,
+            "first_observed_sample_by_travel": {
+              "+90": {
+                "angle_deg": 8.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-147",
+                      "index": 147,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 109,
+                    "point_mm": [
+                      -23.191839930807664,
+                      -31.26517438522878,
+                      9.336666716666667
+                    ],
+                    "interior_depth_mm": 0.003333383333330886
+                  }
+                ]
+              },
+              "-90": {
+                "angle_deg": -8.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 122,
+                    "point_mm": [
+                      -23.847927510962283,
+                      31.08829242517064,
+                      9.335555622222222
+                    ],
+                    "interior_depth_mm": 0.0022222888888858705
+                  }
+                ]
+              },
+              "+180": {
+                "angle_deg": 8.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-147",
+                      "index": 147,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 109,
+                    "point_mm": [
+                      -23.191839930807664,
+                      -31.26517438522878,
+                      9.336666716666667
+                    ],
+                    "interior_depth_mm": 0.003333383333330886
+                  }
+                ]
+              },
+              "-180": {
+                "angle_deg": -8.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 122,
+                    "point_mm": [
+                      -23.847927510962283,
+                      31.08829242517064,
+                      9.335555622222222
+                    ],
+                    "interior_depth_mm": 0.0022222888888858705
+                  }
+                ]
+              }
+            },
+            "witness_sample_angles_positive_quarter_deg": [
+              8.0,
+              10.0,
+              12.0,
+              78.0,
+              80.0,
+              82.0
+            ]
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 4.993333333333336,
+            "certified_clearance_lower_bound_mm": 4.3022269814908185,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        },
+        "negative": {
+          "rigid": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 2.6733333333333356,
+            "certified_clearance_lower_bound_mm": 1.9822269814908178,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 7.673333333333336,
+            "certified_clearance_lower_bound_mm": 6.982226981490818,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        }
+      }
+    },
+    {
+      "id": "mix_dz0.5_roll1",
+      "params": {
+        "dz_mm": 0.5,
+        "roll_deg": 1.0
+      },
+      "step_deg": 2.0,
+      "sides": {
+        "positive": {
+          "rigid": {
+            "classification": "miss_possible_use_analytic_envelope",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 0.24940364165816042,
+            "certified_clearance_lower_bound_mm": 0.0,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 5.206229459506992,
+            "certified_clearance_lower_bound_mm": 4.515123107664474,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        },
+        "negative": {
+          "rigid": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 1.2394644594703292,
+            "certified_clearance_lower_bound_mm": 0.5483581076278115,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 6.172927684104884,
+            "certified_clearance_lower_bound_mm": 5.481821332262367,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        }
+      }
+    },
+    {
+      "id": "mix_dz0.8_roll1",
+      "params": {
+        "dz_mm": 0.8,
+        "roll_deg": 1.0
+      },
+      "step_deg": 2.0,
+      "sides": {
+        "positive": {
+          "rigid": {
+            "classification": "sampled_strict_intersection",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 0.0,
+            "certified_clearance_lower_bound_mm": 0.0,
+            "first_observed_sample_by_travel": {
+              "+90": {
+                "angle_deg": 78.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 118,
+                    "point_mm": [
+                      -21.37776585344327,
+                      32.169508054484176,
+                      9.343116037991761
+                    ],
+                    "interior_depth_mm": 0.009782704658425345
+                  }
+                ]
+              },
+              "-90": {
+                "angle_deg": -8.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 120,
+                    "point_mm": [
+                      -22.49107212962402,
+                      31.31053053388368,
+                      9.338130632887808
+                    ],
+                    "interior_depth_mm": 0.004797299554471834
+                  }
+                ]
+              },
+              "+180": {
+                "angle_deg": 78.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 118,
+                    "point_mm": [
+                      -21.37776585344327,
+                      32.169508054484176,
+                      9.343116037991761
+                    ],
+                    "interior_depth_mm": 0.009782704658425345
+                  }
+                ]
+              },
+              "-180": {
+                "angle_deg": -8.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 120,
+                    "point_mm": [
+                      -22.49107212962402,
+                      31.31053053388368,
+                      9.338130632887808
+                    ],
+                    "interior_depth_mm": 0.004797299554471834
+                  }
+                ]
+              }
+            },
+            "witness_sample_angles_positive_quarter_deg": [
+              78.0,
+              80.0,
+              82.0
+            ]
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 4.9062696938372286,
+            "certified_clearance_lower_bound_mm": 4.21516334199471,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        },
+        "negative": {
+          "rigid": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 1.5394187680172478,
+            "certified_clearance_lower_bound_mm": 0.84831241617473,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 6.472903251243854,
+            "certified_clearance_lower_bound_mm": 5.781796899401336,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        }
+      }
+    },
+    {
+      "id": "two_jaw_loaded_pose",
+      "params": {
+        "dz_mm": 0.8,
+        "roll_deg": 2.0,
+        "dy_mm": -0.5
+      },
+      "step_deg": 2.0,
+      "sides": {
+        "positive": {
+          "rigid": {
+            "classification": "sampled_strict_intersection",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 0.0,
+            "certified_clearance_lower_bound_mm": 0.0,
+            "first_observed_sample_by_travel": {
+              "+90": {
+                "angle_deg": 76.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 116,
+                    "point_mm": [
+                      -20.671545226331965,
+                      32.80017833113809,
+                      9.560734085960458
+                    ],
+                    "interior_depth_mm": 0.00740669349304568
+                  }
+                ]
+              },
+              "-90": {
+                "angle_deg": -6.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 122,
+                    "point_mm": [
+                      -23.78665008833075,
+                      30.31941774795353,
+                      9.515584050809176
+                    ],
+                    "interior_depth_mm": 0.18225071747584032
+                  }
+                ]
+              },
+              "+180": {
+                "angle_deg": 76.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 116,
+                    "point_mm": [
+                      -20.671545226331965,
+                      32.80017833113809,
+                      9.560734085960458
+                    ],
+                    "interior_depth_mm": 0.00740669349304568
+                  }
+                ]
+              },
+              "-180": {
+                "angle_deg": -6.0,
+                "witnesses": [
+                  {
+                    "part": {
+                      "id": "L-138",
+                      "index": 138,
+                      "ldraw": "32449.dat",
+                      "description": "压头支承薄梁",
+                      "material": "rigid",
+                      "triangles": 1248
+                    },
+                    "triangle_index": 122,
+                    "point_mm": [
+                      -23.78665008833075,
+                      30.31941774795353,
+                      9.515584050809176
+                    ],
+                    "interior_depth_mm": 0.18225071747584032
+                  }
+                ]
+              }
+            },
+            "witness_sample_angles_positive_quarter_deg": [
+              76.0,
+              78.0,
+              80.0,
+              82.0,
+              84.0
+            ]
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 4.2726624267997915,
+            "certified_clearance_lower_bound_mm": 3.5815560749572737,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        },
+        "negative": {
+          "rigid": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 0.9680886981214645,
+            "certified_clearance_lower_bound_mm": 0.2769823462789467,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          },
+          "rubber": {
+            "classification": "continuous_separation_certified_from_samples",
+            "sampling_guard_mm": 0.6911063518425178,
+            "minimum_sample_lower_bound_mm": 5.8451382897716755,
+            "certified_clearance_lower_bound_mm": 5.154031937929158,
+            "first_observed_sample_by_travel": {},
+            "witness_sample_angles_positive_quarter_deg": []
+          }
+        }
+      }
+    }
+  ]
+}

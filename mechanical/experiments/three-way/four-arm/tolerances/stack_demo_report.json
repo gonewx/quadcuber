@@ -1,0 +1,754 @@
+{
+  "status": "HOLD_POTENTIAL_INTRUSION",
+  "physical_acceptance": false,
+  "input_id": "SYNTHETIC_56_ORIGINAL_HEAD_R6_CROSS_CHECK_ONLY",
+  "screen_target_mm": {
+    "hard": 0.5,
+    "rubber": 0.5
+  },
+  "model_scope": "Fixed orthogonal support head; adjacent layer contributes conservative full radial sweep, signed axial intervals are deterministic bounds. No force, stiffness, collision or motion certification.",
+  "cases": [
+    {
+      "id": "nominal",
+      "direction": "static",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "status": "HOLD_UNMEASURED_MODEL",
+      "missing": [],
+      "confidence": [
+        "ASSUMED",
+        "CAD"
+      ],
+      "radial_sweep_outer_mm": 39.5979797,
+      "totals": {
+        "head_shift_mm": {
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "z": [
+            0.0,
+            0.0
+          ]
+        },
+        "head_roll_deg": [
+          0.0,
+          0.0
+        ]
+      },
+      "materials": {
+        "hard": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 1.3333333,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 0.0,
+            "local_corner_yz_mm": [
+              34.0,
+              8.0
+            ],
+            "side_directed_extent_mm": 8.0,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 1.3333333,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 0.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -8.0
+            ],
+            "side_directed_extent_mm": 8.0,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        },
+        "rubber": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 6.3333333,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 0.0,
+            "local_corner_yz_mm": [
+              34.0,
+              3.0
+            ],
+            "side_directed_extent_mm": 3.0,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 6.3333333,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 0.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -3.0
+            ],
+            "side_directed_extent_mm": 3.0,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        }
+      }
+    },
+    {
+      "id": "old_bias_0p5_roll_1",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "status": "HOLD_BELOW_SCREEN_TARGET",
+      "missing": [],
+      "confidence": [
+        "ASSUMED",
+        "CAD"
+      ],
+      "radial_sweep_outer_mm": 39.5979797,
+      "totals": {
+        "head_shift_mm": {
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "z": [
+            0.5,
+            0.5
+          ]
+        },
+        "head_roll_deg": [
+          1.0,
+          1.0
+        ]
+      },
+      "materials": {
+        "hard": {
+          "positive": {
+            "status": "BELOW_SCREEN_TARGET",
+            "min_mm": 0.24117,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 1.0,
+            "local_corner_yz_mm": [
+              34.0,
+              8.0
+            ],
+            "side_directed_extent_mm": 9.0921634,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 1.24117,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 1.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -8.0
+            ],
+            "side_directed_extent_mm": 8.0921634,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        },
+        "rubber": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 5.2404084,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 1.0,
+            "local_corner_yz_mm": [
+              34.0,
+              3.0
+            ],
+            "side_directed_extent_mm": 4.0929249,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 6.2404084,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 1.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -3.0
+            ],
+            "side_directed_extent_mm": 3.0929249,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        }
+      }
+    },
+    {
+      "id": "old_bias_0p5_roll_2",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "status": "HOLD_POTENTIAL_INTRUSION",
+      "missing": [],
+      "confidence": [
+        "ASSUMED",
+        "CAD"
+      ],
+      "radial_sweep_outer_mm": 39.5979797,
+      "totals": {
+        "head_shift_mm": {
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "z": [
+            0.5,
+            0.5
+          ]
+        },
+        "head_roll_deg": [
+          2.0,
+          2.0
+        ]
+      },
+      "materials": {
+        "hard": {
+          "positive": {
+            "status": "POTENTIAL_INTRUSION",
+            "min_mm": -0.3483762,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              34.0,
+              8.0
+            ],
+            "side_directed_extent_mm": 9.6817095,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 0.6516238,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -8.0
+            ],
+            "side_directed_extent_mm": 8.6817095,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        },
+        "rubber": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 4.648578,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              34.0,
+              3.0
+            ],
+            "side_directed_extent_mm": 4.6847554,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 5.648578,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -3.0
+            ],
+            "side_directed_extent_mm": 3.6847554,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        }
+      }
+    },
+    {
+      "id": "reverse_with_directional_slop",
+      "direction": "ccw",
+      "turn_deg": [
+        -180,
+        0
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "status": "HOLD_POTENTIAL_INTRUSION",
+      "missing": [],
+      "confidence": [
+        "ASSUMED",
+        "CAD"
+      ],
+      "radial_sweep_outer_mm": 39.5979797,
+      "totals": {
+        "head_shift_mm": {
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "z": [
+            -0.8,
+            -0.55
+          ]
+        },
+        "head_roll_deg": [
+          -2.2,
+          -1.4
+        ]
+      },
+      "materials": {
+        "hard": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 0.5840445,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": -2.2,
+            "local_corner_yz_mm": [
+              -34.0,
+              8.0
+            ],
+            "side_directed_extent_mm": 8.7492888,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "POTENTIAL_INTRUSION",
+            "min_mm": -0.7659555,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": -2.2,
+            "local_corner_yz_mm": [
+              34.0,
+              -8.0
+            ],
+            "side_directed_extent_mm": 10.0992888,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        },
+        "rubber": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 5.4303591,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": -2.2,
+            "local_corner_yz_mm": [
+              -34.0,
+              3.0
+            ],
+            "side_directed_extent_mm": 3.7529743,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.15,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 4.0803591,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": -2.2,
+            "local_corner_yz_mm": [
+              34.0,
+              -3.0
+            ],
+            "side_directed_extent_mm": 5.1029743,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.15,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        }
+      }
+    },
+    {
+      "id": "reversal_and_compression",
+      "direction": "reversal",
+      "turn_deg": [
+        -90,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "status": "HOLD_POTENTIAL_INTRUSION",
+      "missing": [],
+      "confidence": [
+        "ASSUMED",
+        "CAD"
+      ],
+      "radial_sweep_outer_mm": 39.5979797,
+      "totals": {
+        "head_shift_mm": {
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "z": [
+            -0.7,
+            0.75
+          ]
+        },
+        "head_roll_deg": [
+          -2.2,
+          2.5
+        ]
+      },
+      "materials": {
+        "hard": {
+          "positive": {
+            "status": "POTENTIAL_INTRUSION",
+            "min_mm": -0.8921116,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 2.5,
+            "local_corner_yz_mm": [
+              34.0,
+              8.0
+            ],
+            "side_directed_extent_mm": 10.2254449,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "POTENTIAL_INTRUSION",
+            "min_mm": -0.8421116,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 2.5,
+            "local_corner_yz_mm": [
+              -34.0,
+              -8.0
+            ],
+            "side_directed_extent_mm": 10.1754449,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        },
+        "rubber": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 3.8031295,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 2.5,
+            "local_corner_yz_mm": [
+              34.0,
+              3.0
+            ],
+            "side_directed_extent_mm": 5.2302038,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.3,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 3.8531295,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 2.5,
+            "local_corner_yz_mm": [
+              -34.0,
+              -3.0
+            ],
+            "side_directed_extent_mm": 5.1802038,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.3,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        }
+      }
+    },
+    {
+      "id": "support_registration_targets",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "status": "HOLD_BELOW_SCREEN_TARGET",
+      "missing": [],
+      "confidence": [
+        "ASSUMED",
+        "CAD"
+      ],
+      "radial_sweep_outer_mm": 39.5979797,
+      "totals": {
+        "head_shift_mm": {
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "z": [
+            -0.35,
+            0.35
+          ]
+        },
+        "head_roll_deg": [
+          -1.0,
+          1.0
+        ]
+      },
+      "materials": {
+        "hard": {
+          "positive": {
+            "status": "BELOW_SCREEN_TARGET",
+            "min_mm": 0.39117,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": 1.0,
+            "local_corner_yz_mm": [
+              34.0,
+              8.0
+            ],
+            "side_directed_extent_mm": 8.9421634,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "BELOW_SCREEN_TARGET",
+            "min_mm": 0.39117,
+            "box_id": "illustrative_original_fork",
+            "roll_deg": -1.0,
+            "local_corner_yz_mm": [
+              34.0,
+              -8.0
+            ],
+            "side_directed_extent_mm": 8.9421634,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        },
+        "rubber": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 5.3904084,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": 1.0,
+            "local_corner_yz_mm": [
+              34.0,
+              3.0
+            ],
+            "side_directed_extent_mm": 3.9429249,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 5.3904084,
+            "box_id": "illustrative_original_tread",
+            "roll_deg": -1.0,
+            "local_corner_yz_mm": [
+              34.0,
+              -3.0
+            ],
+            "side_directed_extent_mm": 3.9429249,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        }
+      }
+    },
+    {
+      "id": "narrow_goal_same_error",
+      "direction": "cw",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "演示近邻两侧，+X 轴支撑/+Z 侧邻层；并非合成物料或实机验收",
+      "conditions": {
+        "load_torque_Nm": null,
+        "measured": false
+      },
+      "status": "HOLD_UNMEASURED_MODEL",
+      "missing": [],
+      "confidence": [
+        "ASSUMED",
+        "CAD"
+      ],
+      "radial_sweep_outer_mm": 39.5979797,
+      "totals": {
+        "head_shift_mm": {
+          "x": [
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0
+          ],
+          "z": [
+            0.5,
+            0.5
+          ]
+        },
+        "head_roll_deg": [
+          2.0,
+          2.0
+        ]
+      },
+      "materials": {
+        "hard": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 0.8508928,
+            "box_id": "hypothetical_inboard_fork",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              34.0,
+              6.8
+            ],
+            "side_directed_extent_mm": 8.4824405,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 1.8508928,
+            "box_id": "hypothetical_inboard_fork",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -6.8
+            ],
+            "side_directed_extent_mm": 7.4824405,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        },
+        "rubber": {
+          "positive": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 4.648578,
+            "box_id": "unchanged_illustrative_tread",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              34.0,
+              3.0
+            ],
+            "side_directed_extent_mm": 4.6847554,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          },
+          "negative": {
+            "status": "ABOVE_SCREEN_TARGET",
+            "min_mm": 5.648578,
+            "box_id": "unchanged_illustrative_tread",
+            "roll_deg": 2.0,
+            "local_corner_yz_mm": [
+              -34.0,
+              -3.0
+            ],
+            "side_directed_extent_mm": 3.6847554,
+            "seam_low_mm": 9.333333333333334,
+            "outward_bulge_high_mm": 0.0,
+            "min_box_radius_mm": 26.0,
+            "radial_excluded": []
+          }
+        }
+      }
+    }
+  ]
+}

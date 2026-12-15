@@ -1,0 +1,134 @@
+{
+  "input_id": "ACTUAL_QUADCUBER_CHECK_NOT_YET_MEASURED",
+  "screen_target_mm": {
+    "hard": 0.5,
+    "rubber": 0.5
+  },
+  "cube": {
+    "x_size_mm": {
+      "range": null,
+      "evidence": "MEASURED",
+      "ref": "待在同一夹具与加载方向记录实测上下限"
+    },
+    "y_size_mm": {
+      "range": null,
+      "evidence": "MEASURED",
+      "ref": "待在同一夹具与加载方向记录实测上下限"
+    },
+    "seam_positive_mm": {
+      "range": null,
+      "evidence": "MEASURED",
+      "ref": "待在同一夹具与加载方向记录实测上下限"
+    },
+    "seam_negative_mm": {
+      "range": null,
+      "evidence": "MEASURED",
+      "ref": "待在同一夹具与加载方向记录实测上下限"
+    }
+  },
+  "envelopes": {
+    "baseline": {
+      "hard": [
+        {
+          "id": "hard_fork_near_side",
+          "x_mm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          },
+          "y_mm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          },
+          "z_mm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          }
+        }
+      ],
+      "rubber": [
+        {
+          "id": "tread_unloaded_profile",
+          "x_mm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          },
+          "y_mm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          },
+          "z_mm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          }
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "actual_R_support_with_F_turn",
+      "direction": "replace_with_cw_ccw_reversal",
+      "turn_deg": [
+        0,
+        90
+      ],
+      "scope": "Replace with timestamp, rig, cube, arm, selected neighbor, direction, load range and physical action window",
+      "conditions": {
+        "load_torque_Nm": null
+      },
+      "head_shift_mm": {
+        "x": {
+          "combined_measured": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          }
+        },
+        "y": {
+          "combined_measured": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          }
+        },
+        "z": {
+          "combined_measured": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待在同一夹具与加载方向记录实测上下限"
+          }
+        }
+      },
+      "head_roll_deg": {
+        "combined_measured": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待在同一夹具与加载方向记录实测上下限"
+        }
+      },
+      "rubber_extra_z_mm": {
+        "positive": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待在同一夹具与加载方向记录实测上下限"
+        },
+        "negative": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待在同一夹具与加载方向记录实测上下限"
+        }
+      },
+      "rubber_extra_radial_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待在同一夹具与加载方向记录实测上下限"
+      }
+    }
+  ]
+}

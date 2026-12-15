@@ -1,0 +1,153 @@
+{
+  "status": "sensitivity_only_no_measured_tolerance_or_build_acceptance",
+  "assumptions": "Closed fixed R head; neighboring +Z/-Z layers remain rigid with square 56 mm cross section and nominal ±9.333 mm seams. All error examples are assumed. Roll around R local X; axes LDraw Y down.",
+  "method": "Clip every native R part triangle into each outer-layer slab; find nearest projected point to the Z axis. The union of positions visited by a square cross-section in any full 90° rotation is its circumscribed disk. Positive swept overlap means a potential geometric intrusion in at least one angle, not a contact-force or jam prediction.",
+  "exclusions": "No dynamic torsion/drift during a case, measured offsets or wheel deformation. Ideal square slab omits corner rounding and neighboring faces/arm-arm collisions. Tests same union for ±90° and 180°, not the timing or first corresponding angle.",
+  "outer_layer_start_mm": 9.333333333333334,
+  "swept_radius_mm": 39.59797974644666,
+  "cases": [
+    {
+      "head_roll_deg": 0,
+      "head_side_offset_mm": 0,
+      "head_vertical_offset_mm_in_ldraw_y_down": 0,
+      "hits": []
+    },
+    {
+      "head_roll_deg": 0,
+      "head_side_offset_mm": 1,
+      "head_vertical_offset_mm_in_ldraw_y_down": 0,
+      "hits": []
+    },
+    {
+      "head_roll_deg": 0,
+      "head_side_offset_mm": 1.34,
+      "head_vertical_offset_mm_in_ldraw_y_down": 0,
+      "hits": [
+        {
+          "part_instance": 136,
+          "part": "32449.dat",
+          "note": "压头支承薄梁",
+          "moving_side": "+Z",
+          "radial_intrusion_into_quarter_sweep_mm": 0.929563,
+          "nominal_sweep_witness_xyz_mm": [
+            22.4924121,
+            31.4537409,
+            9.3333334
+          ]
+        },
+        {
+          "part_instance": 145,
+          "part": "32449.dat",
+          "note": "压头支承薄梁",
+          "moving_side": "+Z",
+          "radial_intrusion_into_quarter_sweep_mm": 0.929563,
+          "nominal_sweep_witness_xyz_mm": [
+            22.4924121,
+            -31.4537409,
+            9.3333334
+          ]
+        }
+      ]
+    },
+    {
+      "head_roll_deg": 0,
+      "head_side_offset_mm": -1.34,
+      "head_vertical_offset_mm_in_ldraw_y_down": 0,
+      "hits": [
+        {
+          "part_instance": 137,
+          "part": "32449.dat",
+          "note": "压头支承薄梁",
+          "moving_side": "-Z",
+          "radial_intrusion_into_quarter_sweep_mm": 0.929563,
+          "nominal_sweep_witness_xyz_mm": [
+            22.4924121,
+            31.4537409,
+            -9.34
+          ]
+        },
+        {
+          "part_instance": 146,
+          "part": "32449.dat",
+          "note": "压头支承薄梁",
+          "moving_side": "-Z",
+          "radial_intrusion_into_quarter_sweep_mm": 0.929563,
+          "nominal_sweep_witness_xyz_mm": [
+            22.4924121,
+            -31.4537409,
+            -9.34
+          ]
+        }
+      ]
+    },
+    {
+      "head_roll_deg": 1,
+      "head_side_offset_mm": 0.8,
+      "head_vertical_offset_mm_in_ldraw_y_down": 0,
+      "hits": [
+        {
+          "part_instance": 136,
+          "part": "32449.dat",
+          "note": "压头支承薄梁",
+          "moving_side": "+Z",
+          "radial_intrusion_into_quarter_sweep_mm": 1.046938,
+          "nominal_sweep_witness_xyz_mm": [
+            22.4924121,
+            31.3093311,
+            9.347725
+          ]
+        }
+      ]
+    },
+    {
+      "head_roll_deg": 2,
+      "head_side_offset_mm": 0.8,
+      "head_vertical_offset_mm_in_ldraw_y_down": 0,
+      "hits": [
+        {
+          "part_instance": 136,
+          "part": "32449.dat",
+          "note": "压头支承薄梁",
+          "moving_side": "+Z",
+          "radial_intrusion_into_quarter_sweep_mm": 1.171861,
+          "nominal_sweep_witness_xyz_mm": [
+            22.4924121,
+            31.1553842,
+            9.8928463
+          ]
+        }
+      ]
+    },
+    {
+      "head_roll_deg": 2,
+      "head_side_offset_mm": 0.8,
+      "head_vertical_offset_mm_in_ldraw_y_down": -0.5,
+      "hits": [
+        {
+          "part_instance": 136,
+          "part": "32449.dat",
+          "note": "压头支承薄梁",
+          "moving_side": "+Z",
+          "radial_intrusion_into_quarter_sweep_mm": 1.576128,
+          "nominal_sweep_witness_xyz_mm": [
+            22.4924121,
+            30.6553842,
+            9.8928463
+          ]
+        },
+        {
+          "part_instance": 142,
+          "part": "32062.dat",
+          "note": "轮毂贯穿轴",
+          "moving_side": "+Z",
+          "radial_intrusion_into_quarter_sweep_mm": 0.350817,
+          "nominal_sweep_witness_xyz_mm": [
+            23.141537,
+            31.6987227,
+            9.9292805
+          ]
+        }
+      ]
+    }
+  ]
+}
