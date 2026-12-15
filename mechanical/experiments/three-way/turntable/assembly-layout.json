@@ -3034,12 +3034,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-rod-left-24",
+          "id": "jaw-rod-front-left",
           "parent": "jaw-left",
           "position": [
             -44,
             40,
-            24
+            14
           ],
           "quaternion": [
             0,
@@ -3047,18 +3047,38 @@
             0,
             1
           ],
-          "partId": "32525",
-          "meshId": "32525.dat",
+          "partId": "32523",
+          "meshId": "32523.dat",
           "color": 72,
           "includeInBom": true
         },
         {
-          "id": "jaw-finger-left--16",
+          "id": "jaw-stop-left",
+          "parent": "jaw-left",
+          "position": [
+            -32,
+            8,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "partId": "32316",
+          "meshId": "32316.dat",
+          "color": 14,
+          "includeInBom": true,
+          "note": "One centered 5L hard stop, ends at z=±19.6. It avoids the cup lip at y=-20 after 90° roll. Verify real load and tolerances."
+        },
+        {
+          "id": "jaw-finger-left--8",
           "parent": "jaw-left",
           "position": [
             -40,
             24,
-            -16
+            -8
           ],
           "quaternion": [
             0.7071067811865475,
@@ -3072,32 +3092,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-stop-left--16",
-          "parent": "jaw-left",
-          "position": [
-            -32,
-            8,
-            -16
-          ],
-          "quaternion": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "partId": "32523",
-          "meshId": "32523.dat",
-          "color": 14,
-          "includeInBom": true,
-          "note": "Hard geometric stop for the upper two layers; force path enters both struts. Actual clamp force is not claimed."
-        },
-        {
-          "id": "jaw-wheel-left--16",
+          "id": "jaw-wheel-left--8",
           "parent": "jaw-left",
           "position": [
             -35,
             8,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3111,12 +3111,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-tire-left--16",
+          "id": "jaw-tire-left--8",
           "parent": "jaw-left",
           "position": [
             -35,
             8,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3131,12 +3131,12 @@
           "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
         },
         {
-          "id": "jaw-pad-axle-left--16",
+          "id": "jaw-pad-axle-left--8",
           "parent": "jaw-left",
           "position": [
             -35,
             8,
-            -16
+            -8
           ],
           "quaternion": [
             0.0,
@@ -3144,18 +3144,18 @@
             0.0,
             0.7071067811865476
           ],
-          "partId": "4519",
-          "meshId": "4519.dat",
+          "partId": "32062",
+          "meshId": "32062.dat",
           "color": 0,
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-left-16--16",
+          "id": "jaw-joint-left-16--8",
           "parent": "jaw-left",
           "position": [
             -40,
             16,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3169,12 +3169,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-left-32--16",
+          "id": "jaw-joint-left-32--8",
           "parent": "jaw-left",
           "position": [
             -40,
             32,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3188,12 +3188,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-finger-left-16",
+          "id": "jaw-finger-left-8",
           "parent": "jaw-left",
           "position": [
             -40,
             24,
-            16
+            8
           ],
           "quaternion": [
             0.7071067811865475,
@@ -3207,32 +3207,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-stop-left-16",
-          "parent": "jaw-left",
-          "position": [
-            -32,
-            8,
-            16
-          ],
-          "quaternion": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "partId": "32523",
-          "meshId": "32523.dat",
-          "color": 14,
-          "includeInBom": true,
-          "note": "Hard geometric stop for the upper two layers; force path enters both struts. Actual clamp force is not claimed."
-        },
-        {
-          "id": "jaw-wheel-left-16",
+          "id": "jaw-wheel-left-8",
           "parent": "jaw-left",
           "position": [
             -35,
             8,
-            16
+            8
           ],
           "quaternion": [
             0,
@@ -3246,12 +3226,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-tire-left-16",
+          "id": "jaw-tire-left-8",
           "parent": "jaw-left",
           "position": [
             -35,
             8,
-            16
+            8
           ],
           "quaternion": [
             0,
@@ -3266,12 +3246,12 @@
           "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
         },
         {
-          "id": "jaw-pad-axle-left-16",
+          "id": "jaw-pad-axle-left-8",
           "parent": "jaw-left",
           "position": [
             -35,
             8,
-            16
+            8
           ],
           "quaternion": [
             0.0,
@@ -3279,18 +3259,18 @@
             0.0,
             0.7071067811865476
           ],
-          "partId": "4519",
-          "meshId": "4519.dat",
+          "partId": "32062",
+          "meshId": "32062.dat",
           "color": 0,
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-left-16-16",
+          "id": "jaw-joint-left-16-8",
           "parent": "jaw-left",
           "position": [
             -40,
             16,
-            16
+            8
           ],
           "quaternion": [
             0,
@@ -3304,12 +3284,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-left-32-16",
+          "id": "jaw-joint-left-32-8",
           "parent": "jaw-left",
           "position": [
             -40,
             32,
-            16
+            8
           ],
           "quaternion": [
             0,
@@ -3437,12 +3417,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-rod-right-24",
+          "id": "jaw-rod-front-right",
           "parent": "jaw-right",
           "position": [
             44,
             40,
-            24
+            14
           ],
           "quaternion": [
             0,
@@ -3450,18 +3430,38 @@
             0,
             1
           ],
-          "partId": "32525",
-          "meshId": "32525.dat",
+          "partId": "32523",
+          "meshId": "32523.dat",
           "color": 72,
           "includeInBom": true
         },
         {
-          "id": "jaw-finger-right--16",
+          "id": "jaw-stop-right",
+          "parent": "jaw-right",
+          "position": [
+            32,
+            8,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "partId": "32316",
+          "meshId": "32316.dat",
+          "color": 14,
+          "includeInBom": true,
+          "note": "One centered 5L hard stop, ends at z=±19.6. It avoids the cup lip at y=-20 after 90° roll. Verify real load and tolerances."
+        },
+        {
+          "id": "jaw-finger-right--8",
           "parent": "jaw-right",
           "position": [
             40,
             24,
-            -16
+            -8
           ],
           "quaternion": [
             0.7071067811865475,
@@ -3475,32 +3475,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-stop-right--16",
-          "parent": "jaw-right",
-          "position": [
-            32,
-            8,
-            -16
-          ],
-          "quaternion": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "partId": "32523",
-          "meshId": "32523.dat",
-          "color": 14,
-          "includeInBom": true,
-          "note": "Hard geometric stop for the upper two layers; force path enters both struts. Actual clamp force is not claimed."
-        },
-        {
-          "id": "jaw-wheel-right--16",
+          "id": "jaw-wheel-right--8",
           "parent": "jaw-right",
           "position": [
             35,
             8,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3514,12 +3494,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-tire-right--16",
+          "id": "jaw-tire-right--8",
           "parent": "jaw-right",
           "position": [
             35,
             8,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3534,12 +3514,12 @@
           "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
         },
         {
-          "id": "jaw-pad-axle-right--16",
+          "id": "jaw-pad-axle-right--8",
           "parent": "jaw-right",
           "position": [
             35,
             8,
-            -16
+            -8
           ],
           "quaternion": [
             0.0,
@@ -3547,18 +3527,18 @@
             0.0,
             0.7071067811865476
           ],
-          "partId": "4519",
-          "meshId": "4519.dat",
+          "partId": "32062",
+          "meshId": "32062.dat",
           "color": 0,
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-right-16--16",
+          "id": "jaw-joint-right-16--8",
           "parent": "jaw-right",
           "position": [
             40,
             16,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3572,12 +3552,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-right-32--16",
+          "id": "jaw-joint-right-32--8",
           "parent": "jaw-right",
           "position": [
             40,
             32,
-            -16
+            -8
           ],
           "quaternion": [
             0,
@@ -3591,12 +3571,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-finger-right-16",
+          "id": "jaw-finger-right-8",
           "parent": "jaw-right",
           "position": [
             40,
             24,
-            16
+            8
           ],
           "quaternion": [
             0.7071067811865475,
@@ -3610,32 +3590,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-stop-right-16",
-          "parent": "jaw-right",
-          "position": [
-            32,
-            8,
-            16
-          ],
-          "quaternion": [
-            0,
-            0,
-            0,
-            1
-          ],
-          "partId": "32523",
-          "meshId": "32523.dat",
-          "color": 14,
-          "includeInBom": true,
-          "note": "Hard geometric stop for the upper two layers; force path enters both struts. Actual clamp force is not claimed."
-        },
-        {
-          "id": "jaw-wheel-right-16",
+          "id": "jaw-wheel-right-8",
           "parent": "jaw-right",
           "position": [
             35,
             8,
-            16
+            8
           ],
           "quaternion": [
             0,
@@ -3649,12 +3609,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-tire-right-16",
+          "id": "jaw-tire-right-8",
           "parent": "jaw-right",
           "position": [
             35,
             8,
-            16
+            8
           ],
           "quaternion": [
             0,
@@ -3669,12 +3629,12 @@
           "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
         },
         {
-          "id": "jaw-pad-axle-right-16",
+          "id": "jaw-pad-axle-right-8",
           "parent": "jaw-right",
           "position": [
             35,
             8,
-            16
+            8
           ],
           "quaternion": [
             0.0,
@@ -3682,18 +3642,18 @@
             0.0,
             0.7071067811865476
           ],
-          "partId": "4519",
-          "meshId": "4519.dat",
+          "partId": "32062",
+          "meshId": "32062.dat",
           "color": 0,
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-right-16-16",
+          "id": "jaw-joint-right-16-8",
           "parent": "jaw-right",
           "position": [
             40,
             16,
-            16
+            8
           ],
           "quaternion": [
             0,
@@ -3707,12 +3667,12 @@
           "includeInBom": true
         },
         {
-          "id": "jaw-joint-right-32-16",
+          "id": "jaw-joint-right-32-8",
           "parent": "jaw-right",
           "position": [
             40,
             32,
-            16
+            8
           ],
           "quaternion": [
             0,

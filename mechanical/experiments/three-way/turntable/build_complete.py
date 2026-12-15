@@ -117,15 +117,16 @@ def parts():
     for sign,label,height in [(-1,'left',54),(1,'right',42)]:
         node=f'jaw-{label}'; N(node,'coupler')
         P(f'jaw-rack-{label}',87761,(0,height,-52),I if sign>0 else R('x',180),node,0)
-        for z in [-48,-24,0,24]:
+        for z in [-48,-24,0]:
             P(f'jaw-rod-{label}-{z}',32525,(44*sign,40,z),zbeam,node,72)
-        for z in [-16,16]:
+        P(f'jaw-rod-front-{label}',32523,(44*sign,40,14),zbeam,node,72)
+        P(f'jaw-stop-{label}',32316,(32*sign,8,0),zbeam,node,14,
+          note='One centered 5L hard stop, ends at z=±19.6. It avoids the cup lip at y=-20 after 90° roll. Verify real load and tolerances.')
+        for z in [-8,8]:
             P(f'jaw-finger-{label}-{z}',32316,(40*sign,24,z),ybeam,node,4)
-            P(f'jaw-stop-{label}-{z}',32523,(32*sign,8,z),zbeam,node,14,
-              note='Hard geometric stop for the upper two layers; force path enters both struts. Actual clamp force is not claimed.')
             P(f'jaw-wheel-{label}-{z}',42610,(35*sign,8,z),parent=node,color=72)
             P(f'jaw-tire-{label}-{z}',50945,(35*sign,8,z),parent=node,color=0)
-            P(f'jaw-pad-axle-{label}-{z}',4519,(35*sign,8,z),pin_z,node,0)
+            P(f'jaw-pad-axle-{label}-{z}',32062,(35*sign,8,z),pin_z,node,0)
             for y in [16,32]:
                 P(f'jaw-joint-{label}-{y}-{z}',2780,(40*sign,y,z),parent=node,color=0)
         for z in [-48,-32]:
