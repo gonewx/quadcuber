@@ -92,3 +92,9 @@
 - **单掌 472 外侧装轴**：[夹鞋外门装配研究与原生 3D](in-hand/five-x-level-shoe-stock-outboard-notes.md)：解决了原轮在位阻挡固定轮支架的数字装配次序；门外轴套缺失仍可脱出。原中央支撑不撤、无实测持力。[独立全转负证](in-hand/five-x-level-shoe-stock-472-roll-negative.md)已检出 472 原外门结构与固定 EV3 框在正、负转角均硬碰，只保留断电低位检修研究，不作为可转动设计。
 - **转台 N4 对照**：[原厂前架和原杯首触证据](turntable/correction/600-independent-front-catch-study.md)：前架必须撤出才有完整转杯净空，名义直落由原杯先触或两端同时相切；独立后向接方仍未证明。不改600断电首验范围。
 - **四臂 R8 对照**：[窄轮和弹性回位拒绝记录](four-arm/wing-r8/narrow-contact/README.md)，与OUT8分开；显示的夹头样点不代表能避开邻层并可靠握紧。
+
+### 单翼机械门与下层接方门
+
+- 四臂 [W16 单R原厂模型](four-arm/recovery/w16-single-r/README.md)能通过改托盘、改侧桥后的 0→16 mm 连续开爪直伸。不能夹持和同相转层：+52.5°、−11.5°已有硬碰，±90°未到，周期开环且无实测夹力。下一步找能让实际6536通过并为锁夹提供真实反力的独立原厂架构。
+- 转台 [600 杯下真实旋转边界](turntable/correction/lower-guide-principle/README.md)用于限定独立低位导流，不等于接方支撑、N−1 或实测。下一步应有不随18938旋转的真正反力支点，不能让导流件自身进入盘转；继续把600一页单保留为断电无方的唯一首验。
+- [新三案离线 3D](native-viewer/QuadCuber-offline-inspection.html)：OUT8、600、472为原厂冻结 CAD。不是连续自动解方，单R改架另在上方自己的MPD，不在该静态查看器串成动作。
