@@ -44,11 +44,11 @@ def build():
             t=A(f'adaptor-Z-gap-{nid}-{z}','32123a',(83,y,z+2),qZ,7);F(k,t)
         for cap in (in_z-6,-18):
             t=A(f'adaptor-Z-end-{nid}-{cap}','32123a',(83,y,cap),qZ,0);F(k,t)
-    riser=A('adaptor-right-L',32526,(91,-32,-24),upL)
+    riser=A('adaptor-right-frame',64179,(91,-16,0),d.rot('z',-90))
     for nid in (1,2):F(riser,f'adaptor-outlet-pin-{nid}')
-    # Both positions Z=-8,-16 belong to the legacy and alternative full factory 32526 L.
+    # Z=0 and -16 align with both 32526 variants; the 7×5 right frame gives a clear return at Z=0.
     yoke=A('adaptor-X-PQ-L',32526,(71,-32,0),d.rot('z',-90))
-    for z in (-16,-8):
+    for z in (-16,0):
         axle=A(f'adaptor-X-axle-{z}',32073,(81,-32,z),qZ,0)
         F(axle,yoke);F(axle,riser)
         # The 8mm spacer at Z=-16 is a bench substitute for the actual 8mm Q follower, on this same shaft.
