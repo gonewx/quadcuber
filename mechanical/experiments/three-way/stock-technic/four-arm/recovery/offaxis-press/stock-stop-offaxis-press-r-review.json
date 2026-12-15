@@ -1,0 +1,348 @@
+{
+  "scope": "Single native unpowered station gauge: one real off-axis heel, no built holding latch.",
+  "state": "PRESS_GAUGE_ONLY_CLAMP_REMAINS_HOLD",
+  "source": "cdd8e07bb484081a500c3e7e0cf0a2cf76a1c676",
+  "platform_or_old_lock_models_unchanged": true,
+  "unpowered_unloaded_no_shoe_no_reaction_certificate": true,
+  "existing_rotor_side_id": "rotor-side-64179--1",
+  "existing_bore_center_UVW_mm": [
+    56.0,
+    -24.0,
+    -24.0
+  ],
+  "actual_rotor_bore_radial_profile_mm": [
+    2.3539263230005067,
+    2.400057030077056
+  ],
+  "separate_heel_round_bore_center_UVW_mm": [
+    56.0,
+    -24.0,
+    -16.0
+  ],
+  "actual_heel_bore_radial_profile_mm": [
+    2.3539263230005085,
+    2.4000570300770527
+  ],
+  "old_true_crossbolt_location_U56_Vpositive8_is_distinct": true,
+  "real_interface_pieces": {
+    "real-60483-off-axis-contact-heel": {
+      "native_id": "60483.dat",
+      "origin_UVW_mm": [
+        64.0,
+        -24.0,
+        -16.0
+      ]
+    },
+    "real-2780-heel-W-pivot": {
+      "native_id": "2780.dat",
+      "origin_UVW_mm": [
+        56.0,
+        -24.0,
+        -20.0
+      ]
+    },
+    "24316-off-axis-press-gauge": {
+      "native_id": "24316.dat",
+      "origin_UVW_mm": [
+        64.0,
+        -58.0,
+        -16.0
+      ]
+    }
+  },
+  "nominal_hard_unmatched": [],
+  "positive_oem_diagnostics_contact": [
+    {
+      "ids": [
+        "real-60483-off-axis-contact-heel",
+        "real-2780-heel-W-pivot"
+      ],
+      "ldraw": [
+        "60483.dat",
+        "2780.dat"
+      ],
+      "material": [
+        "hard",
+        "hard"
+      ],
+      "witness_world_mm": [
+        53.958084129459934,
+        -26.410285768393692,
+        -19.829836521686243
+      ]
+    },
+    {
+      "ids": [
+        "real-2780-heel-W-pivot",
+        "rotor-side-64179--1"
+      ],
+      "ldraw": [
+        "2780.dat",
+        "64179.dat"
+      ],
+      "material": [
+        "hard",
+        "hard"
+      ],
+      "witness_world_mm": [
+        53.04358859448677,
+        -22.775257361386036,
+        -20.79994436335011
+      ]
+    }
+  ],
+  "bench_gauge_pusher_no_modeled_fixed_actuator_guide_or_automatic_lock": true,
+  "original_fixed_phi0_contact_seek": {
+    "eligible_native_part_pairs": 1,
+    "eligible_native_triangle_pairs": 1252,
+    "exact_surface_encounters_including_touch": [
+      {
+        "ids": [
+          "24316-off-axis-press-gauge",
+          "real-60483-off-axis-contact-heel"
+        ],
+        "ldraw": [
+          "24316.dat",
+          "60483.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 1252,
+        "encountering_native_triangle_pairs": 916,
+        "first_exact_encounter": {
+          "s_enter_mm": 18.399999999999995,
+          "s_exit_mm": 18.4,
+          "actual_mesh_triangles": [
+            128,
+            535
+          ]
+        }
+      }
+    ]
+  },
+  "strict_first_contact_bracket_not_permitted_overtravel": [
+    {
+      "UVW_plus_V_pressed_mm": 18.39,
+      "strict": null
+    },
+    {
+      "UVW_plus_V_pressed_mm": 18.4,
+      "strict": null
+    },
+    {
+      "UVW_plus_V_pressed_mm": 18.41,
+      "strict": {
+        "witness_UVW_mm": [
+          64.0502890932983,
+          -27.59,
+          -16.0
+        ],
+        "moving_triangle": 120,
+        "fixed_triangle": 1
+      }
+    },
+    {
+      "UVW_plus_V_pressed_mm": 18.5,
+      "strict": {
+        "witness_UVW_mm": [
+          64.50289093298292,
+          -27.5,
+          -16.0
+        ],
+        "moving_triangle": 120,
+        "fixed_triangle": 1
+      }
+    }
+  ],
+  "separation_at_reached_park_excludes_guide_and_motor": {
+    "genuine_parked_24316_native_minimum_radius_mm": 47.74767010022583,
+    "old_native_rotor_lock_pin_max_radius_mm": 44.3293060455496,
+    "added_heel_any_cant_angle_bound_from_real_pivot_mm": 41.114699523854284,
+    "continuous_any_phi_separation_lower_bound_for_gauge_only_mm": 3.418364054676232
+  },
+  "old_fork_unmodified_diagnostic_if_both_concepts_shown_simultaneously_not_an_installation": {
+    "strict_against_parked_fork": [
+      {
+        "ids": [
+          "24316-off-axis-press-gauge",
+          "fork-bridge-Vneg8"
+        ],
+        "ldraw": [
+          "24316.dat",
+          "3705.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "witness_world_mm": [
+          64.66520619129784,
+          -69.73237603206826,
+          -14.87621655622262
+        ]
+      }
+    ],
+    "old_fork_not_removed_to_achieve_any_certified_mechanism_pose": true
+  },
+  "local_heel_angular_snapshots_no_hold_no_continuous_proof": [
+    {
+      "local_about_W_deg": 0.0,
+      "scope": "sample, not linked toggle",
+      "unexpected": [],
+      "first_fully_rigid_pusher_native_contact": [
+        {
+          "ids": [
+            "24316-off-axis-press-gauge",
+            "real-60483-off-axis-contact-heel"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "60483.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 1252,
+          "encountering_native_triangle_pairs": 916,
+          "first_exact_encounter": {
+            "s_enter_mm": 18.399999999999995,
+            "s_exit_mm": 18.4,
+            "actual_mesh_triangles": [
+              128,
+              535
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "local_about_W_deg": 2.0,
+      "scope": "sample, not linked toggle",
+      "unexpected": [],
+      "first_fully_rigid_pusher_native_contact": [
+        {
+          "ids": [
+            "24316-off-axis-press-gauge",
+            "real-60483-off-axis-contact-heel"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "60483.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 936,
+          "encountering_native_triangle_pairs": 725,
+          "first_exact_encounter": {
+            "s_enter_mm": 18.56542533408463,
+            "s_exit_mm": 18.67717179645822,
+            "actual_mesh_triangles": [
+              127,
+              535
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "local_about_W_deg": 5.0,
+      "scope": "sample, not linked toggle",
+      "unexpected": [],
+      "first_fully_rigid_pusher_native_contact": [
+        {
+          "ids": [
+            "24316-off-axis-press-gauge",
+            "real-60483-off-axis-contact-heel"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "60483.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 920,
+          "encountering_native_triangle_pairs": 676,
+          "first_exact_encounter": {
+            "s_enter_mm": 18.806194169768386,
+            "s_exit_mm": 19.08615789305134,
+            "actual_mesh_triangles": [
+              127,
+              535
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "local_about_W_deg": 8.0,
+      "scope": "sample, not linked toggle",
+      "unexpected": [],
+      "first_fully_rigid_pusher_native_contact": [
+        {
+          "ids": [
+            "24316-off-axis-press-gauge",
+            "real-60483-off-axis-contact-heel"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "60483.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 816,
+          "encountering_native_triangle_pairs": 591,
+          "first_exact_encounter": {
+            "s_enter_mm": 19.03921674550445,
+            "s_exit_mm": 19.488947416552108,
+            "actual_mesh_triangles": [
+              127,
+              535
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "same_legacy_fixture_layer_only_geometric_budget": {
+    "nominal_cube_56mm_layer_half_width_mm": 9.333333333333334,
+    "legacy_fork_width_mm": 16.0,
+    "relative_layer_axis_offset_roll_width_sufficient_not_necessary": true,
+    "lever_sensitivity_mm": 39.59797974644666,
+    "scenario_is_not_manufacturing_tolerance": true,
+    "tests": [
+      {
+        "scenario_e_abs_mm": 0.0,
+        "starting_roll_abs_deg": 0.0,
+        "remaining_one_side_mm": 1.333333333333334,
+        "full_rigid_width_upper_budget_mm": 18.666666666666668,
+        "full_rigid_width_leaving_half_mm_reserve": 17.666666666666668
+      },
+      {
+        "scenario_e_abs_mm": 0.8,
+        "starting_roll_abs_deg": 1.0,
+        "remaining_one_side_mm": -0.1565282645481041,
+        "full_rigid_width_upper_budget_mm": 15.68689578361508,
+        "full_rigid_width_leaving_half_mm_reserve": 14.686743455571172
+      },
+      {
+        "scenario_e_abs_mm": 1.0,
+        "starting_roll_abs_deg": 2.0,
+        "remaining_one_side_mm": -1.0437428464062481,
+        "full_rigid_width_upper_budget_mm": 13.911241892184579,
+        "full_rigid_width_leaving_half_mm_reserve": 12.910632347885757
+      }
+    ]
+  },
+  "existing_geekservo_8mm_crank_theoretical_max_before_any_link_angle_or_lost_motion_mm": 16.0,
+  "sixteen_mm_crank_minimum_ideal_deflection_deg_for_first_touch": 70.19926439078702,
+  "whole_arm_phi_anti_torque_needs_positive_index_or_drivetrain_not_this_gauge": true
+}
