@@ -129,3 +129,6 @@
 
 - 四臂 [双侧外走廊真件对照](four-arm/recovery/outboard-corridor/STOCK-SPLIT-OUTBOARD-CORRIDORS-R-HOLD.md)：实际拉杆在假设正交邻扫内留出几何余量，但合装后旧叉一退出即碰新负侧拉杆，独立长舌又碰导圈。独立退叉旧结论不变；不能把两组各过的子系统合称全机过。
 - 转台 [降20 轴盒](turntable/correction/bottom-D-study/drop20-cassette/CASSETTE-DROP20-HOLD.md)与[保高中心通道](turntable/correction/bottom-D-study/center-drive-datum/CENTER-DRIVE-LIMITS.md)：原机床、EV3、承杯三处均制约直接降位；单环通孔不是整机贯通。应比较可独立回框的新台面驱动子模块，不能仅挪轮轴、删旧承力或假定接孔。
+
+- 转台 [600 单页离线轨迹技术预览](turntable/offline-trace/review/README.md)可独立选择两份数学日志、逐帧看名义轴和缺证理由。Node 真解压及逻辑复核；真实 Chromium 无法在本次环境跑，不能称浏览器验收；不替代原厂三案 3D 或实机复原。
+- 四臂 [新夹担反向退叉](four-arm/recovery/outboard-corridor/STOCK-SPLIT-OUTBOARD-OPPOSITE-INPUT-R-HOLD.md)即使保持U56真锁并先拔U64键，反向才0.410 mm便硬撞长舌。正反两路皆排除；下一轮换接口，不重复微调此叉。
