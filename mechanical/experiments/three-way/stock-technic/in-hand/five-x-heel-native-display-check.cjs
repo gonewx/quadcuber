@@ -4,7 +4,8 @@ const input=p.resolve(process.argv[2]??p.join(__dirname,'five-x-heel-short-stop-
 const expected=Number(process.argv[3]??427);
 const root=process.argv[4]??p.resolve(__dirname,'../../../../..');
 const pack=fs.readFileSync(input,'utf8');
-assert.match(pack,/^0 FILE .+\n0 DIGITAL STOCK HOLD/m);
+const isolate=process.env.QC_ISOLATED_NATIVE==='1';
+assert.match(pack,isolate?/^0 FILE .+\n0 ISOLATED STOCK/m:/^0 FILE .+\n0 DIGITAL STOCK HOLD/m);
 const names=[...pack.matchAll(/^0 FILE (.+)$/gm)].map(m=>m[1]);
 const deck=JSON.parse(fs.readFileSync(p.join(root,'web/native-presentation.json'),'utf8'));
 const {LDrawLoader,LDrawConditionalLineMaterial}=new Function(deck.library+'\nreturn {LDrawLoader,LDrawConditionalLineMaterial};')();
@@ -17,13 +18,13 @@ async function main(){
  const G=await new Promise((resolve,reject)=>loader.parse(d,resolve,reject));
  assert.equal(G.children.length,expected);
  let faces=0;G.traverse(o=>{if(o.isMesh)faces+=(o.geometry.index?.count??o.geometry.attributes.position.count)/3;});
- assert(faces>400000);
+ assert(faces>(isolate?1000:400000));
  assert.equal(urls,0);
  const fixedId=[...pack.matchAll(/^0 QC (center-(?:cap|rod)-[-0-9]+)\n(1 .+)$/gm)].map(m=>[m[1],m[2]]);
  const a=fs.readFileSync(p.join(__dirname,'five-x-direct-v4.mpd'),'utf8');
  const old=new Map([...a.matchAll(/^0 QC (center-(?:cap|rod)-[-0-9]+)\n(1 .+)$/gm)].map(m=>[m[1],m[2]]));
- assert.equal(fixedId.length,8);
+ assert.equal(fixedId.length,isolate?0:8);
  assert(fixedId.every(([n,l])=>old.get(n).trim().split(/\s+/).slice(2).join(' ')===l.trim().split(/\s+/).slice(2).join(' ')));
- console.log(JSON.stringify({status:'OFFLINE_RENDER_HOLD',partRoots:G.children.length,nativeMeshTriangles:faces,networkRequests:urls,fixedOriginalCenterCapRodCount:8,layerCommits:0,loadTest:false},null,2));
+ console.log(JSON.stringify({status:'OFFLINE_RENDER_HOLD',partRoots:G.children.length,nativeMeshTriangles:faces,networkRequests:urls,fixedOriginalCenterCapRodCount:fixedId.length,layerCommits:0,loadTest:false},null,2));
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});
