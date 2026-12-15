@@ -1,5 +1,7 @@
 # Original-stock journal reaction path: independent candidate
 
+**动态结论更正：原 `coupled.py` 五阶段扫描结论暂撤。** 对比旧机架实体时，原始 LDraw 网格少了基准所需的 Y/Z 轴变换。改正并逐点校验以前，原本‘0 新严格交线’的五阶段结果不能用于选型或放行。该错误不影响各自独立的静态原生零件/签向检查、MPD 实体几何和离线能打开的结论，也不影响使用独立脚本的宽齿条 551/572/600 方案。
+
 **Build/test candidate; no powered turn, no complete original-stock solver.** Do not combine the older separate 5713 positive-axial-capture result with this longer 8L journal model as if it were one assembly.
 
 - Actual lower guide uprights in the integrated turntable provide two genuine downward snap holes at X=±43 / Y=8 / Z=−76. The 15100 side ports are verified in those holes in the original geometry. One rear 24/48 mm diagonal and its stock index rail form the triangulated planar support. The two 5×7 64179 OEM frames attach separately in two real holes per side, bolted in adjoining layers. The top accepts the original-stock 9L cross-beam. A genuine 6558 3L snap joins three parts through each shared hole rather than two competing 2780 peaks. Two 5L return members and two original pins support the 7L round-hole journal. This path goes to the true guide and main carrier, not the earlier absolutely positioned but disconnected 32526 returns.

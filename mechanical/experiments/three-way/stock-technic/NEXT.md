@@ -80,3 +80,5 @@
 - 四臂：[RK 新裸架](four-arm/recovery/RK-REPRODUCTION.md)更正旧 R2 前后端销对顶，仅覆盖名义空载手动循环；持方时的固定件与动夹口都必须扫过相邻层，全轮次不按裸架外推。[独立 R8 前端](four-arm/wing-r8/front-reviews/README.md)仍有实三角碰方和单向防脱门。
 - 转台：[572 件原厂随动支点](turntable/correction/551-combined-preload-and-seated-return.md)对自由端仅做到数字几何；牵引端弹性、半空失持时独立接方、实际舵机和三驱动实测仍是门。另有[纯离线的观测记录验证器](turntable/physical-witness/README.md)，没有任何控制输出，合成测试不是机器试验。
 - 仿生单手：[436 件平动托鞋双挡](in-hand/five-x-level-shoe-two-stops-notes.md)允许查看原厂小样的相邻位姿，中央支柱原位；回位预压、持续分载及实际握持仍未测，禁止据图撤柱／上电。
+
+- 无齿相分支更正：**动态结论更正：原 `coupled.py` 五阶段扫描结论暂撤。** 对比旧机架实体时，原始 LDraw 网格少了基准所需的 Y/Z 轴变换。改正并逐点校验以前，原本‘0 新严格交线’的五阶段结果不能用于选型或放行。该错误不影响各自独立的静态原生零件/签向检查、MPD 实体几何和离线能打开的结论，也不影响使用独立脚本的宽齿条 551/572/600 方案。

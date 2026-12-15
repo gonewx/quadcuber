@@ -1,6 +1,8 @@
 # Opposed clamp linkage without a rack/pinion tooth phase
 **Independent stock-only prototype. HOLD, not an installable clamp or a runnable solver.**
 
+**动态结论更正：原 `coupled.py` 五阶段扫描结论暂撤。** 对比旧机架实体时，原始 LDraw 网格少了基准所需的 Y/Z 轴变换。改正并逐点校验以前，原本‘0 新严格交线’的五阶段结果不能用于选型或放行。该错误不影响各自独立的静态原生零件/签向检查、MPD 实体几何和离线能打开的结论，也不影响使用独立脚本的宽齿条 551/572/600 方案。
+
 The test replaces the 12T/opposed-rack drive only. The genuine 434-piece corrected turntable's jaw carriers, guide rods, jaw shore/hard stops, cup, motors, and real four-bar are not displaced. The racks, their drive, and their dedicated supporting rails are excluded. Removing their mount exposes an ungrounded bearing reaction path; do not infer a connection from a draw-tree parent. CAD placed components are not an installation instruction.
 
 ## Physical geometry and motion
