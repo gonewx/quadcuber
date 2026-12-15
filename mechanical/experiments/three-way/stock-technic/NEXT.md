@@ -117,3 +117,7 @@
 
 - 四臂 [单R径向外叉](four-arm/recovery/radial-input-fork/README.md)：在零位先拔独立键，沿真实64 mm 路径退、回名义至少0.400 mm，原机械真锁保留。不是有了自动退叉，也未闭合两侧夹力、转层和保持；下一步改查夹力从滑舌到原厂夹口的真反力。
 - 单手 [停站原厂滚轮试样](in-hand/two-phase-coupon/station/STOCK-STATION-README.md)：两侧各27姿对原生32140纯向上接触；X96固定横梁进装几何通过，X72互撞。轮和固定横梁尚无导轨或可靠联接，掌杯的两侧低位正锁、到位读回以及分载未完成，不撤中柱。
+
+### 三案实机验收入口
+
+[三案实机验收矩阵](PHYSICAL_ACCEPTANCE_MATRIX.md)：分清数字几何、真实持力/失持保护和独立六面复原记录，不假设三案已通过。转台 [32209同姿侧入](turntable/correction/bottom-D-study/low-stop-precheck/PARKED-PATH-ADDENDUM.md)只有局部名义装配窗口，键面、实际相位和两个方向止退仍各自待证。
