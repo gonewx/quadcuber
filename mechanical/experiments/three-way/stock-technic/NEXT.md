@@ -114,3 +114,6 @@
 - **600 转台**：[底层 D 的齿轮与杯轴实形碰撞](turntable/correction/bottom-D-study/README.md)，及[原轴装配窗口与双向止退失败](turntable/correction/bottom-D-study/stock-assembly/README.md)。数学解方轨迹保留，但底层所需的物理动作不可用。原相位穿齿和杯脚碰驱动轴是两条独立问题，降轴名义可得到净空但未正止退。首验仍限断电无方。
 - **四臂**：[原厂横锁、假锁与两条退叉拒绝](four-arm/recovery/indexed-input-lock/README.md)。停站锁住的是滑舌，不是魔方。两股外置叉若能独立退出才可考虑推进，旧叉的停放余量不代表能从工作位走过去。
 - **单手**：[两相闭框与真假锁证据](in-hand/two-phase-coupon/TWO-PHASE-COUPON-README.md)；[原厂端位套筒](in-hand/two-phase-coupon/end-sleeve/STOCK-ENDPOINT-README.md)退后和指定旋转件分离，但接入受旧轴挡阻止。下一候选只在停站由固定侧托举原32140，不能以上一小桩证明支架或受力。中央托柱继续保留。
+
+- 四臂 [单R径向外叉](four-arm/recovery/radial-input-fork/README.md)：在零位先拔独立键，沿真实64 mm 路径退、回名义至少0.400 mm，原机械真锁保留。不是有了自动退叉，也未闭合两侧夹力、转层和保持；下一步改查夹力从滑舌到原厂夹口的真反力。
+- 单手 [停站原厂滚轮试样](in-hand/two-phase-coupon/station/STOCK-STATION-README.md)：两侧各27姿对原生32140纯向上接触；X96固定横梁进装几何通过，X72互撞。轮和固定横梁尚无导轨或可靠联接，掌杯的两侧低位正锁、到位读回以及分载未完成，不撤中柱。
