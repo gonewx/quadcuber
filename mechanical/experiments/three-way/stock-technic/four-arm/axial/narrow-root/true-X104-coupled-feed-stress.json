@@ -1,0 +1,59 @@
+{
+  "status": "HOLD_JOINT_INSTALLATION_AND_INFEED_TOLERANCE",
+  "scope": "x104 vertical bare real R structural tie; one signed mounting+cube angle and translation collision example. Physical elastic response is unknown. 'No hit' isolated cases are not universal at their sampled angles; conservative separate envelope proof is kept separately.",
+  "cube_path_centre_y_mm": [
+    -78.0,
+    0.0
+  ],
+  "cube_mm": 56.0,
+  "world_Z_is_yaw_axis_of_this_screen": "Rz in XY, a pitch of the feeding square around world Z; not the unrelated jaw roll.",
+  "cases": [
+    {
+      "label": "nominal",
+      "station_Rz_deg": 0.0,
+      "station_world_X_mm": 0.0,
+      "cube_Rz_deg": 0.0,
+      "cube_world_X_mm": 0.0,
+      "strict_witness": null
+    },
+    {
+      "label": "cube error only",
+      "station_Rz_deg": 0.0,
+      "station_world_X_mm": 0.0,
+      "cube_Rz_deg": 2.0,
+      "cube_world_X_mm": 1.0,
+      "strict_witness": null
+    },
+    {
+      "label": "station error only",
+      "station_Rz_deg": -2.0,
+      "station_world_X_mm": -1.0,
+      "cube_Rz_deg": 0.0,
+      "cube_world_X_mm": 0.0,
+      "strict_witness": null
+    },
+    {
+      "label": "coupled same-direction adverse",
+      "station_Rz_deg": -2.0,
+      "station_world_X_mm": -1.0,
+      "cube_Rz_deg": 2.0,
+      "cube_world_X_mm": 1.0,
+      "strict_witness": {
+        "part_id": "R:fixed-structural-tie-12L-48.0",
+        "part": "3708.dat",
+        "native_world_point_mm": [
+          29.28817722994462,
+          -47.825598827771984,
+          -0.15592823683706597
+        ],
+        "cube_center_xyz_mm": [
+          1.0,
+          -40.0,
+          0.0
+        ],
+        "nearest_cube_face_depth_mm": 0.002164623787820119,
+        "triangle": 7
+      }
+    }
+  ]
+}
