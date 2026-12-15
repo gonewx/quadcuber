@@ -7,3 +7,16 @@
 前轴套只控制一个几何方向，轴/套靠夹紧沿U定位，没有实测且没有后向独立正锁。真实防窜、双向扭矩、整机底脚、输出梁后的夹头、夹持力和容错联锁均未实现或未实测。禁止拿裸口上电或冒称已持方。
 
 在 axial/ 用 Python -B 复跑 coordinator-twin-axial-port-test.py（3回归）、coordinator-twin-axial-port.py、coordinator-twin-port-cylinder.py。依赖已发布 nose16 和 coordinator_native_housing.py。
+
+
+## 不可直接接旧底盘或 B5.1
+
+[装回旧件的独立复验](twin-8184-install-reverified.json)锁定同一份 MPD。在 X104、固定 +90° 下，名义和装配偏移／转角假定盒的 64 个有符号角点，右导架 32524 与 55615 壁均相交；四个现有 4F 轴位没有同轴的贯穿孔。旧 B5.1 也会碰定架，不能直接延伸过去。壁单移 8 mm 绕开相交的试算没有对应重接孔和承力路径，不是修复。
+
+从 `axial/` 目录执行下列命令，冻结 checkout 仍为 dd9887f 旧三案；Git 对象库还需包含原厂分支提交 8184d9f。
+
+```sh
+OPENBLAS_NUM_THREADS=1 python -B twin_stock_8184_install.py \
+  --baseline /path/to/quadcuber-dd9887f --stock-sources .. \
+  --out /tmp/twin-8184-install.json
+```
