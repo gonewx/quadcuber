@@ -1,0 +1,694 @@
+{
+  "physicalAcceptance": false,
+  "automaticPoweredRelease": false,
+  "old_floor_and_rocker_unchanged": true,
+  "part_recipe": [
+    {
+      "id": "E1-upper-full-32523",
+      "parent": "frame",
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "position": [
+        48,
+        -72,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "E1-lower-full-32523",
+      "parent": "frame",
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "position": [
+        48,
+        -88,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "E1-oem-shaft-long-key-up",
+      "parent": "frame",
+      "partId": "32209",
+      "meshId": "32209.dat",
+      "position": [
+        48,
+        0,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "E1-width-return-43857--8",
+      "parent": "frame",
+      "partId": "43857",
+      "meshId": "43857.dat",
+      "position": [
+        52,
+        -80,
+        -8
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "E1-full-6558-3-layers--8",
+      "parent": "frame",
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "position": [
+        48,
+        -80,
+        -8
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "E1-width-return-43857-8",
+      "parent": "frame",
+      "partId": "43857",
+      "meshId": "43857.dat",
+      "position": [
+        52,
+        -80,
+        8
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "E1-full-6558-3-layers-8",
+      "parent": "frame",
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "position": [
+        48,
+        -80,
+        8
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    }
+  ],
+  "no_gear_tooth_used_as_axial_thrust": true,
+  "native_shoulder_pos_and_neg": {
+    "stocks": "32209 integral native 6.4mm diameter shoulder vs two 32523 full width stock centres",
+    "native_only_shoulder_bounds_mm": [
+      [
+        44.8,
+        -80.0,
+        -3.2
+      ],
+      [
+        51.2,
+        -79.2,
+        3.2
+      ]
+    ],
+    "sample_resolution_mm": 0.05,
+    "first_each_sampled_phase_direction": {
+      "upper": [
+        {
+          "axis_rotation_deg": 0.0,
+          "first_tested_axial_hard_mm": 4.05,
+          "witness_mm": [
+            50.3986,
+            -75.15,
+            -0.0072
+          ]
+        },
+        {
+          "axis_rotation_deg": 22.5,
+          "first_tested_axial_hard_mm": 3.25,
+          "witness_mm": [
+            50.6478,
+            -75.95,
+            -1.6865
+          ]
+        },
+        {
+          "axis_rotation_deg": 45.0,
+          "first_tested_axial_hard_mm": 3.25,
+          "witness_mm": [
+            49.4704,
+            -75.95,
+            -2.7923
+          ]
+        },
+        {
+          "axis_rotation_deg": 67.5,
+          "first_tested_axial_hard_mm": 3.25,
+          "witness_mm": [
+            48.6123,
+            -75.95,
+            -3.0782
+          ]
+        }
+      ],
+      "lower": [
+        {
+          "axis_rotation_deg": 0.0,
+          "first_tested_axial_hard_mm": -4.8500000000000005,
+          "witness_mm": [
+            50.2188,
+            -84.85,
+            -0.9113
+          ]
+        },
+        {
+          "axis_rotation_deg": 22.5,
+          "first_tested_axial_hard_mm": -4.05,
+          "witness_mm": [
+            50.3061,
+            -84.0,
+            -2.1979
+          ]
+        },
+        {
+          "axis_rotation_deg": 45.0,
+          "first_tested_axial_hard_mm": -4.05,
+          "witness_mm": [
+            49.4704,
+            -84.05,
+            -2.7923
+          ]
+        },
+        {
+          "axis_rotation_deg": 67.5,
+          "first_tested_axial_hard_mm": -4.05,
+          "witness_mm": [
+            45.8021,
+            -84.0,
+            -2.3062
+          ]
+        }
+      ]
+    },
+    "note": "Only the native shoulder triangles participate. No bush friction credited. First mesh-crossing increments, not measured stop/play, load, free bore rotation or latch force."
+  },
+  "inspected_stock_e1_core_boxes": {
+    "E1-upper-full-32523": {
+      "nominal_world_aabb_mm": [
+        [
+          44.4,
+          -76.0,
+          -11.6
+        ],
+        [
+          51.6,
+          -68.0,
+          11.6
+        ]
+      ],
+      "above_gear_bottom_Y_minus52": false
+    },
+    "E1-lower-full-32523": {
+      "nominal_world_aabb_mm": [
+        [
+          44.4,
+          -92.0,
+          -11.6
+        ],
+        [
+          51.6,
+          -84.0,
+          11.6
+        ]
+      ],
+      "above_gear_bottom_Y_minus52": false
+    },
+    "E1-width-return-43857--8": {
+      "nominal_world_aabb_mm": [
+        [
+          44.4,
+          -84.0,
+          -11.6
+        ],
+        [
+          59.6,
+          -76.0,
+          -4.4
+        ]
+      ],
+      "above_gear_bottom_Y_minus52": false
+    },
+    "E1-full-6558-3-layers--8": {
+      "nominal_world_aabb_mm": [
+        [
+          44.8796,
+          -92.0,
+          -11.200212
+        ],
+        [
+          51.1204,
+          -68.0,
+          -4.799788
+        ]
+      ],
+      "above_gear_bottom_Y_minus52": false
+    },
+    "E1-width-return-43857-8": {
+      "nominal_world_aabb_mm": [
+        [
+          44.4,
+          -84.0,
+          4.4
+        ],
+        [
+          59.6,
+          -76.0,
+          11.6
+        ]
+      ],
+      "above_gear_bottom_Y_minus52": false
+    },
+    "E1-full-6558-3-layers-8": {
+      "nominal_world_aabb_mm": [
+        [
+          44.8796,
+          -92.0,
+          4.799788
+        ],
+        [
+          51.1204,
+          -68.0,
+          11.200212
+        ]
+      ],
+      "above_gear_bottom_Y_minus52": false
+    }
+  },
+  "candidate_maximum_top_of_its_native_supports": {
+    "whole_36T_pinion_included_in_this_assembly": false,
+    "stock_supports_highest_y_mm": -68.0,
+    "full_stock_shaft_world_aabb_mm": [
+      [
+        44.8,
+        -87.2,
+        -3.2
+      ],
+      [
+        51.2,
+        -44.2,
+        3.2
+      ]
+    ],
+    "bare_shaft_vs_original_cup_through_axial_slab": {
+      "slab_Y_mm": [
+        -52.0,
+        -44.2
+      ],
+      "bare_shaft_min_world_X_mm": 45.6,
+      "original_native_all_cup_max_radius_mm": 30.701379574165966,
+      "most_extreme_original_member": "rotating-ring",
+      "continuous_axis_box_lower_bound_mm": 14.898620425834036,
+      "scope": "Rotation about the cup world Y axis preserves the radial norm. Polygon slab clipping and convex norm bound; actual shaft and all unchanged cup parts, but no 36T or loaded tolerance included."
+    },
+    "original_36T_pinion_mounting_not_claimed": true
+  },
+  "same_parked_cup_and_rocker_for_entire_side_slide": {
+    "cup_yaw_deg": 90,
+    "rocker_crank_deg": 0,
+    "jaw_slide_mm": 12
+  },
+  "known_return_rows_not_a_completed_fixed_anchor": {
+    "native_32278_front_and_back": [
+      [
+        "fix-underpan-right-0",
+        [
+          48,
+          -112,
+          0
+        ]
+      ],
+      [
+        "fix-underpan-right-48",
+        [
+          48,
+          -112,
+          48
+        ]
+      ]
+    ],
+    "candidate_two_full_body_43857_outer_holes": [
+      [
+        56,
+        -80,
+        -8
+      ],
+      [
+        56,
+        -80,
+        8
+      ]
+    ],
+    "note": "Need positive pinned continuation between these two genuine pairs, fore-aft torsion support and actual fit. Do not call existing floor proof of new mount."
+  },
+  "original_assembly_gate": {
+    "all_legacy_including_turntable_output_motor": {
+      "sweep_samples": 129,
+      "states_with_original_hard_crossing": 60,
+      "first_each_actual_part_pair": {
+        "E1-upper-full-32523 + foundation-72-16": {
+          "first_offset_X_mm": 31.0,
+          "witness": [
+            75.6,
+            -70.1597,
+            -9.0058
+          ]
+        },
+        "E1-lower-full-32523 + foundation-low-72-16": {
+          "first_offset_X_mm": 31.0,
+          "witness": [
+            75.6,
+            -86.1597,
+            -9.0058
+          ]
+        },
+        "E1-lower-full-32523 + fix-upper-column-pin-72-0": {
+          "first_offset_X_mm": 30.5,
+          "witness": [
+            75.05,
+            -91.6565,
+            -8.7542
+          ]
+        },
+        "E1-full-6558-3-layers--8 + foundation-low-72-16": {
+          "first_offset_X_mm": 30.5,
+          "witness": [
+            75.6,
+            -84.7349,
+            -9.3088
+          ]
+        },
+        "E1-full-6558-3-layers-8 + foundation-low-72-16": {
+          "first_offset_X_mm": 30.5,
+          "witness": [
+            75.6,
+            -84.7349,
+            6.6912
+          ]
+        },
+        "E1-full-6558-3-layers--8 + foundation-72-16": {
+          "first_offset_X_mm": 30.0,
+          "witness": [
+            75.6,
+            -68.8,
+            -8.9982
+          ]
+        },
+        "E1-full-6558-3-layers-8 + foundation-72-16": {
+          "first_offset_X_mm": 30.0,
+          "witness": [
+            75.6,
+            -68.8,
+            7.0018
+          ]
+        },
+        "E1-oem-shaft-long-key-up + foundation-72-16": {
+          "first_offset_X_mm": 29.5,
+          "witness": [
+            75.1369,
+            -68.8,
+            -0.1858
+          ]
+        },
+        "E1-oem-shaft-long-key-up + foundation-low-72-16": {
+          "first_offset_X_mm": 29.5,
+          "witness": [
+            75.1707,
+            -84.0,
+            -0.3556
+          ]
+        },
+        "E1-full-6558-3-layers--8 + fix-upper-column-pin-72-0": {
+          "first_offset_X_mm": 29.5,
+          "witness": [
+            74.45,
+            -84.3435,
+            -8.7542
+          ]
+        },
+        "E1-oem-shaft-long-key-up + input-pin-64": {
+          "first_offset_X_mm": 29.0,
+          "witness": [
+            74.7851,
+            -45.5591,
+            -0.8
+          ]
+        },
+        "E1-oem-shaft-long-key-up + input-link-64": {
+          "first_offset_X_mm": 21.0,
+          "witness": [
+            66.9729,
+            -44.5349,
+            0.6783
+          ]
+        },
+        "E1-upper-full-32523 + motor-table": {
+          "first_offset_X_mm": 7.0,
+          "witness": [
+            51.5504,
+            -76.0,
+            -0.7563
+          ]
+        },
+        "E1-upper-full-32523 + motor-table-actual-rotor": {
+          "first_offset_X_mm": 7.0,
+          "witness": [
+            51.4,
+            -70.9909,
+            -2.0181
+          ]
+        },
+        "E1-lower-full-32523 + motor-table": {
+          "first_offset_X_mm": 7.0,
+          "witness": [
+            51.5504,
+            -84.0,
+            -0.7563
+          ]
+        },
+        "E1-lower-full-32523 + motor-table-actual-rotor": {
+          "first_offset_X_mm": 7.0,
+          "witness": [
+            51.4,
+            -86.9909,
+            -2.0181
+          ]
+        },
+        "E1-oem-shaft-long-key-up + motor-table": {
+          "first_offset_X_mm": 6.5,
+          "witness": [
+            51.5255,
+            -79.2,
+            -1.1339
+          ]
+        },
+        "E1-oem-shaft-long-key-up + motor-table-actual-rotor": {
+          "first_offset_X_mm": 5.5,
+          "witness": [
+            51.1322,
+            -69.7263,
+            -0.1619
+          ]
+        },
+        "E1-width-return-43857--8 + motor-table": {
+          "first_offset_X_mm": 4.5,
+          "witness": [
+            49.0526,
+            -76.0,
+            -7.2326
+          ]
+        },
+        "E1-width-return-43857-8 + motor-table": {
+          "first_offset_X_mm": 4.5,
+          "witness": [
+            50.3456,
+            -76.0,
+            5.193
+          ]
+        },
+        "E1-oem-shaft-long-key-up + pinion-20": {
+          "first_offset_X_mm": 4.0,
+          "witness": [
+            49.7973,
+            -45.8226,
+            -0.8
+          ]
+        },
+        "E1-full-6558-3-layers--8 + motor-table": {
+          "first_offset_X_mm": 4.0,
+          "witness": [
+            50.243,
+            -84.3896,
+            -5.3994
+          ]
+        },
+        "E1-full-6558-3-layers-8 + motor-table": {
+          "first_offset_X_mm": 4.0,
+          "witness": [
+            48.9233,
+            -84.0,
+            7.3803
+          ]
+        },
+        "E1-full-6558-3-layers--8 + motor-table-actual-rotor": {
+          "first_offset_X_mm": 3.5,
+          "witness": [
+            49.8254,
+            -84.4531,
+            -5.3443
+          ]
+        },
+        "E1-full-6558-3-layers-8 + motor-table-actual-rotor": {
+          "first_offset_X_mm": 3.5,
+          "witness": [
+            48.4322,
+            -84.2565,
+            7.3356
+          ]
+        }
+      },
+      "stays_closed_and_translated_as_one_same_orientation": true
+    },
+    "independent_interface_after_withdrawal_of_legacy_turntable_output_only": {
+      "sweep_samples": 129,
+      "states_with_original_hard_crossing": 45,
+      "first_each_actual_part_pair": {
+        "E1-upper-full-32523 + foundation-72-16": {
+          "first_offset_X_mm": 31.0,
+          "witness": [
+            75.6,
+            -70.1597,
+            -9.0058
+          ]
+        },
+        "E1-lower-full-32523 + foundation-low-72-16": {
+          "first_offset_X_mm": 31.0,
+          "witness": [
+            75.6,
+            -86.1597,
+            -9.0058
+          ]
+        },
+        "E1-lower-full-32523 + fix-upper-column-pin-72-0": {
+          "first_offset_X_mm": 30.5,
+          "witness": [
+            75.05,
+            -91.6565,
+            -8.7542
+          ]
+        },
+        "E1-full-6558-3-layers--8 + foundation-low-72-16": {
+          "first_offset_X_mm": 30.5,
+          "witness": [
+            75.6,
+            -84.7349,
+            -9.3088
+          ]
+        },
+        "E1-full-6558-3-layers-8 + foundation-low-72-16": {
+          "first_offset_X_mm": 30.5,
+          "witness": [
+            75.6,
+            -84.7349,
+            6.6912
+          ]
+        },
+        "E1-full-6558-3-layers--8 + foundation-72-16": {
+          "first_offset_X_mm": 30.0,
+          "witness": [
+            75.6,
+            -68.8,
+            -8.9982
+          ]
+        },
+        "E1-full-6558-3-layers-8 + foundation-72-16": {
+          "first_offset_X_mm": 30.0,
+          "witness": [
+            75.6,
+            -68.8,
+            7.0018
+          ]
+        },
+        "E1-oem-shaft-long-key-up + foundation-72-16": {
+          "first_offset_X_mm": 29.5,
+          "witness": [
+            75.1369,
+            -68.8,
+            -0.1858
+          ]
+        },
+        "E1-oem-shaft-long-key-up + foundation-low-72-16": {
+          "first_offset_X_mm": 29.5,
+          "witness": [
+            75.1707,
+            -84.0,
+            -0.3556
+          ]
+        },
+        "E1-full-6558-3-layers--8 + fix-upper-column-pin-72-0": {
+          "first_offset_X_mm": 29.5,
+          "witness": [
+            74.45,
+            -84.3435,
+            -8.7542
+          ]
+        },
+        "E1-oem-shaft-long-key-up + input-pin-64": {
+          "first_offset_X_mm": 29.0,
+          "witness": [
+            74.7851,
+            -45.5591,
+            -0.8
+          ]
+        },
+        "E1-oem-shaft-long-key-up + input-link-64": {
+          "first_offset_X_mm": 21.0,
+          "witness": [
+            66.9729,
+            -44.5349,
+            0.6783
+          ]
+        }
+      },
+      "stays_closed_and_translated_as_one_same_orientation": true
+    }
+  },
+  "E2_comparison": "For a 360 degree rotating cup, a congruent fixture rotated by +90 about cup Y is merely a phase shift. A directly observed cup intersection cannot be erased by azimuth; a fixed frame counterpart or genuinely different height/envelope can differ, untested here.",
+  "release": "All mechanical and physical acceptance withheld. This is one true closed shoulder study and its rigid side-cassette insertion test. Bore model, effective gear keys, full 36T runout/gears, motor relocation and native frame-lock continuation are separate."
+}
