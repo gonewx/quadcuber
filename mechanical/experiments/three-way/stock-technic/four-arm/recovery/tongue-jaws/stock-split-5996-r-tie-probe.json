@@ -1,0 +1,1312 @@
+{
+  "scope": "Native 5996 vs failed 40490 at the identical R negative branch and cube transform.",
+  "status": "HOLD",
+  "native_sources": {
+    "5996.dat": {
+      "source": "https://library.ldraw.org/library/official/parts/5996.dat",
+      "sha256": "6f797d38fc5feb09edf1d3fcaa448fa30f2612508f79a545e693231573f47e37"
+    },
+    "s/2739as01.dat": {
+      "source": "https://library.ldraw.org/library/official/parts/s/2739as01.dat",
+      "sha256": "e57abc6aaa93ca929765e63d4253a4dfeeea5b42dac969cb5ceabbe87fc58fe7"
+    },
+    "1-4con10.dat": {
+      "source": "https://library.ldraw.org/library/official/p/1-4con10.dat",
+      "sha256": "769e66e0abea62533d437bb46f663288e75e28304709fb959eac4709174ce728"
+    },
+    "s/5996s01.dat": {
+      "source": "https://library.ldraw.org/library/official/parts/s/5996s01.dat",
+      "sha256": "dc6ed3839779a3fe855ea0d4b30bf782ca8755945b5a0f46cad930ed6c720e2f"
+    },
+    "6628.dat": {
+      "source": "https://library.ldraw.org/library/official/parts/6628.dat",
+      "sha256": "7edaf557f971dee8aa60abdc7989937920b879d573c97fbe4746ffc61e9abf09"
+    },
+    "8-8sphe.dat": {
+      "source": "https://library.ldraw.org/library/official/p/8-8sphe.dat",
+      "sha256": "27a7d82cce6d579b6a83ddcccee1c38ec1e37781831dae65b2cdf704d84d64b1"
+    },
+    "1-8sphe.dat": {
+      "source": "https://library.ldraw.org/library/official/p/1-8sphe.dat",
+      "sha256": "c38f9b8df6f260a26e920d8bbfb2d6b11667026e0675733d7fc2d3653ef92c53"
+    },
+    "4-4cyl1sph2.dat": {
+      "source": "https://library.ldraw.org/library/official/p/4-4cyl1sph2.dat",
+      "sha256": "5899ab994c9e2c2a6ed54f01d195c3ff2990f617b64243c06e6b53abfbb3771a"
+    }
+  },
+  "exact_original_right_side_axial_key_separate_rotate_stop_unchanged": true,
+  "measured_force_pullout_or_snap_elasticity": false,
+  "no_real_distal_or_proximal_anchor_for_balls": true,
+  "frozen_negative_each_ball_P_J_pitch_mm": 56.0,
+  "LDraw_anchors_in_native_mm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      56.0
+    ]
+  ],
+  "cube_translation_world_UVW_mm": [
+    1.0,
+    -1.0,
+    -1.0
+  ],
+  "cube_rotation_vector_world_rad": [
+    -0.006061464880752039,
+    -0.03437627557846027,
+    0.0
+  ],
+  "same_40490_negative_witness": [
+    {
+      "id": "negative-true-bore-tie-40490",
+      "part": "40490.dat",
+      "material": "hard",
+      "assumption_only": false,
+      "radial_inside_envelope_mm": 0.43630922177706566,
+      "native_triangle": 2768,
+      "point_UVW_mm": [
+        37.875711827954945,
+        -9.953235243301025,
+        -12.369615680781996
+      ],
+      "actual_mesh_point_world_UVW_mm": [
+        39.27743279358731,
+        -11.024069488258268,
+        -12.0
+      ],
+      "positive_quarter_angle": [
+        30.276326698186256,
+        [
+          27.691482790587216,
+          -27.691482790587212
+        ],
+        0.30851720941278415
+      ],
+      "negative_quarter_angle": [
+        -59.72367330181375,
+        [
+          27.691482790587212,
+          27.691482790587216
+        ],
+        0.30851720941278415
+      ]
+    }
+  ],
+  "unchanged_positive_collar_round_shoulder_unchanged_rejected": true,
+  "comparisons": [
+    {
+      "same_U_V_projected_pivot_locations_W_mm": 0.0,
+      "near_ball_world": [
+        48.0,
+        8.0,
+        0.0
+      ],
+      "distal_ball_world": [
+        33.764466340962585,
+        -46.160406030996604,
+        0.0
+      ],
+      "true_ball_socket_separation_mm": 56.00000000000001,
+      "actual_rod_total_native_W_span_mm": [
+        -2.7680000000000002,
+        2.9164000000000003
+      ],
+      "internal_shank_away_from_both_sockets_W_span_mm": [
+        -2.7680000000000002,
+        2.9164000000000003
+      ],
+      "same_perturbation_5996": [],
+      "conservative_positive_surface_margin_mm_same_case_only": {
+        "new-negative-native-towball-link-5996": 6.0439453125,
+        "one-piece-6628-proximal": 4.96893310546875,
+        "one-piece-6628-distal": 12.92755126953125
+      },
+      "same_perturbation_provisional_6628_studs": [],
+      "seated_rod_stud_pairs_strict_diagnostic": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-proximal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            45.15781531947838,
+            9.332179522571113,
+            -0.1818763183677481
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-distal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            30.633667634390065,
+            -45.93759692665038,
+            -0.1251979258074667
+          ]
+        }
+      ],
+      "old_mating_collar_and_jaw_still_rejected_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-jaw-native-stem-5713"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "5713.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            39.69802494631508,
+            -33.37195305089884,
+            -0.9704000000000002
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-true-drive-collar-6536"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6536.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.246667303426506,
+            -49.69252968404797,
+            2.4000000000000004
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-near-half-bush-not-positive-capture"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "32123a.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            32.82794122390802,
+            -41.66361944840647,
+            -0.9704000000000002
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-true-drive-collar-6536"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "6536.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            35.68632723227388,
+            -44.754646030996604,
+            -1.9914191086887008
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.595706813535344,
+            -44.82866789590073,
+            -2.691005294099799
+          ]
+        }
+      ],
+      "unchanged_positive_and_lock_pieces_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "slide-32523-shuttle"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "32523.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.946224833381144,
+            11.6,
+            2.4000000000000004
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "slide-32523-shuttle"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "32523.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            49.8917055487053,
+            9.40576,
+            -2.021574451294698
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "original_positive_and_negative-common-W-key"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "3705.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.8,
+            9.327713070794447,
+            -2.700982617801048
+          ]
+        }
+      ]
+    },
+    {
+      "same_U_V_projected_pivot_locations_W_mm": -2.0,
+      "near_ball_world": [
+        48.0,
+        8.0,
+        -2.0
+      ],
+      "distal_ball_world": [
+        33.764466340962585,
+        -46.160406030996604,
+        -2.0
+      ],
+      "true_ball_socket_separation_mm": 56.00000000000001,
+      "actual_rod_total_native_W_span_mm": [
+        -4.768000000000001,
+        0.9164000000000003
+      ],
+      "internal_shank_away_from_both_sockets_W_span_mm": [
+        -4.768000000000001,
+        0.9164000000000003
+      ],
+      "same_perturbation_5996": [],
+      "conservative_positive_surface_margin_mm_same_case_only": {
+        "new-negative-native-towball-link-5996": 4.045166015625,
+        "one-piece-6628-proximal": 4.90386962890625,
+        "one-piece-6628-distal": 12.87799072265625
+      },
+      "same_perturbation_provisional_6628_studs": [],
+      "seated_rod_stud_pairs_strict_diagnostic": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-proximal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            45.15781531947838,
+            9.332179522571113,
+            -2.181876318367748
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-distal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            30.633667634390065,
+            -45.93759692665038,
+            -2.1251979258074667
+          ]
+        }
+      ],
+      "old_mating_collar_and_jaw_still_rejected_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-jaw-native-stem-5713"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "5713.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            39.732013379705094,
+            -33.87162799007771,
+            -2.0
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-true-drive-collar-6536"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6536.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.246667303426506,
+            -49.69252968404797,
+            0.40000000000000036
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-near-half-bush-not-positive-capture"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "32123a.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            32.770955961830886,
+            -41.09241512205577,
+            -2.111652385016
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            33.978747004575865,
+            -49.31778486031655,
+            -4.4
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-true-drive-collar-6536"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "6536.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            36.337700267664154,
+            -44.781156424804934,
+            -3.1999999999999997
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.595706813535344,
+            -44.82866789590073,
+            -4.691005294099798
+          ]
+        }
+      ],
+      "unchanged_positive_and_lock_pieces_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "slide-32523-shuttle"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "32523.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.946224833381144,
+            11.6,
+            0.40000000000000036
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "slide-32523-shuttle"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "32523.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            50.57323392670157,
+            9.379249606191669,
+            -3.2
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "original_positive_and_negative-common-W-key"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "3705.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.8,
+            9.327713070794447,
+            -4.700982617801048
+          ]
+        }
+      ]
+    },
+    {
+      "same_U_V_projected_pivot_locations_W_mm": -4.0,
+      "near_ball_world": [
+        48.0,
+        8.0,
+        -4.0
+      ],
+      "distal_ball_world": [
+        33.764466340962585,
+        -46.160406030996604,
+        -4.0
+      ],
+      "true_ball_socket_separation_mm": 56.00000000000001,
+      "actual_rod_total_native_W_span_mm": [
+        -6.768000000000001,
+        -1.0835999999999997
+      ],
+      "internal_shank_away_from_both_sockets_W_span_mm": [
+        -6.768000000000001,
+        -1.0835999999999997
+      ],
+      "same_perturbation_5996": [],
+      "conservative_positive_surface_margin_mm_same_case_only": {
+        "new-negative-native-towball-link-5996": 2.39984130859375,
+        "one-piece-6628-proximal": 4.83880615234375,
+        "one-piece-6628-distal": 12.82843017578125
+      },
+      "same_perturbation_provisional_6628_studs": [],
+      "seated_rod_stud_pairs_strict_diagnostic": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-proximal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            45.15781531947838,
+            9.332179522571113,
+            -4.181876318367748
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-distal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            30.633667634390065,
+            -45.93759692665038,
+            -4.125197925807466
+          ]
+        }
+      ],
+      "old_mating_collar_and_jaw_still_rejected_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-jaw-native-stem-5713"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "5713.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            36.83131842976795,
+            -38.22154282617664,
+            -1.7327542508313938
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-true-drive-collar-6536"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6536.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.246667303426506,
+            -49.69252968404797,
+            -1.5999999999999996
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            30.729490251790665,
+            -46.986707610714085,
+            -4.8
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-true-drive-collar-6536"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "6536.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            35.68632723227388,
+            -44.754646030996604,
+            -2.008580891311299
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.595706813535344,
+            -44.82866789590073,
+            -6.691005294099798
+          ]
+        }
+      ],
+      "unchanged_positive_and_lock_pieces_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "slide-32523-shuttle"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "32523.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.946224833381144,
+            11.6,
+            -1.5999999999999996
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "slide-32523-shuttle"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "32523.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            49.8917055487053,
+            9.40576,
+            -1.9784255487053017
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "original_positive_and_negative-common-W-key"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "3705.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.8,
+            9.327713070794447,
+            -6.700982617801048
+          ]
+        }
+      ]
+    },
+    {
+      "same_U_V_projected_pivot_locations_W_mm": -6.0,
+      "near_ball_world": [
+        48.0,
+        8.0,
+        -6.0
+      ],
+      "distal_ball_world": [
+        33.764466340962585,
+        -46.160406030996604,
+        -6.0
+      ],
+      "true_ball_socket_separation_mm": 56.00000000000001,
+      "actual_rod_total_native_W_span_mm": [
+        -8.768,
+        -3.0835999999999997
+      ],
+      "internal_shank_away_from_both_sockets_W_span_mm": [
+        -8.768,
+        -3.0835999999999997
+      ],
+      "same_perturbation_5996": [],
+      "conservative_positive_surface_margin_mm_same_case_only": {
+        "new-negative-native-towball-link-5996": 1.90850830078125,
+        "one-piece-6628-proximal": 4.77374267578125,
+        "one-piece-6628-distal": 12.7789306640625
+      },
+      "same_perturbation_provisional_6628_studs": [],
+      "seated_rod_stud_pairs_strict_diagnostic": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-proximal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            45.15781531947838,
+            9.332179522571113,
+            -6.181876318367748
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-distal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            30.633667634390065,
+            -45.93759692665038,
+            -6.125197925807466
+          ]
+        }
+      ],
+      "old_mating_collar_and_jaw_still_rejected_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-true-drive-collar-6536"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6536.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.246667303426506,
+            -49.69252968404797,
+            -3.5999999999999996
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            33.978747004575865,
+            -49.31778486031655,
+            -3.5999999999999996
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.595733260544215,
+            -44.82866448843271,
+            -8.690996847672883
+          ]
+        }
+      ],
+      "unchanged_positive_and_lock_pieces_strict": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "slide-32523-shuttle"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "32523.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            49.009909224609665,
+            10.999179273601268,
+            -3.5999999999999996
+          ]
+        },
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "original_positive_and_negative-common-W-key"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "3705.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.8,
+            9.327713070794447,
+            -8.70098261780105
+          ]
+        }
+      ]
+    },
+    {
+      "same_U_V_projected_pivot_locations_W_mm": -8.0,
+      "near_ball_world": [
+        48.0,
+        8.0,
+        -8.0
+      ],
+      "distal_ball_world": [
+        33.764466340962585,
+        -46.160406030996604,
+        -8.0
+      ],
+      "true_ball_socket_separation_mm": 56.00000000000001,
+      "actual_rod_total_native_W_span_mm": [
+        -10.768,
+        -5.0836
+      ],
+      "internal_shank_away_from_both_sockets_W_span_mm": [
+        -10.768,
+        -5.0836
+      ],
+      "same_perturbation_5996": [],
+      "conservative_positive_surface_margin_mm_same_case_only": {
+        "new-negative-native-towball-link-5996": 0.55126953125,
+        "one-piece-6628-proximal": 4.70867919921875,
+        "one-piece-6628-distal": 12.7294921875
+      },
+      "same_perturbation_provisional_6628_studs": [],
+      "seated_rod_stud_pairs_strict_diagnostic": [
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-proximal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            45.15781531947838,
+            9.332179522571115,
+            -8.181876318367747
+          ]
+        },
+        {
+          "ids": [
+            "new-negative-native-towball-link-5996",
+            "one-piece-6628-distal"
+          ],
+          "ldraw": [
+            "5996.dat",
+            "6628.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            30.633667634390065,
+            -45.93759692665038,
+            -8.125197925807466
+          ]
+        }
+      ],
+      "old_mating_collar_and_jaw_still_rejected_strict": [
+        {
+          "ids": [
+            "one-piece-6628-distal",
+            "negative-drive-pin-2780"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "2780.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            34.595733260544215,
+            -44.82866448843271,
+            -10.690996847672883
+          ]
+        }
+      ],
+      "unchanged_positive_and_lock_pieces_strict": [
+        {
+          "ids": [
+            "one-piece-6628-proximal",
+            "original_positive_and_negative-common-W-key"
+          ],
+          "ldraw": [
+            "6628.dat",
+            "3705.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            48.8,
+            9.327713070794447,
+            -10.70098261780105
+          ]
+        }
+      ]
+    }
+  ],
+  "isolated_ball_joint_signed_relative_probe_no_assembly_permission": [
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": -2.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          49.00301403896384,
+          6.311338023341186,
+          2.4000000000000004
+        ],
+        "moving_triangle": 12,
+        "fixed_triangle": 104
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": -1.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          50.80225512395276,
+          7.031184568516535,
+          -0.800943000674947
+        ],
+        "moving_triangle": 80,
+        "fixed_triangle": 37
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": -0.5,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          50.67515214485421,
+          6.547609514668351,
+          -0.55353090566277
+        ],
+        "moving_triangle": 80,
+        "fixed_triangle": 43
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": -0.25,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          50.61160065530494,
+          6.30582198774426,
+          -0.13324743810746353
+        ],
+        "moving_triangle": 80,
+        "fixed_triangle": 43
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": 0.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.15781531947838,
+          9.332179522571113,
+          -0.1818763183677481
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 27
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": 0.25,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.38839934469506,
+          9.69417801225574,
+          -0.13324743810746487
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 27
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": 0.5,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.32484785514579,
+          9.452390485331648,
+          -0.5535309056627749
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 27
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": 1.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.19774487604724,
+          8.968815431483465,
+          -0.8009430006749476
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 21
+      }
+    },
+    {
+      "direction": "lengthwise nominal pull/push",
+      "millimeters": 2.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          49.70128559144386,
+          8.974025257076386,
+          2.4000000000000004
+        ],
+        "moving_triangle": 0,
+        "fixed_triangle": 67
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": -2.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          49.009909224609665,
+          10.999179273601268,
+          -4.4
+        ],
+        "moving_triangle": 32,
+        "fixed_triangle": 272
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": -1.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.58485995927362,
+          9.834983388067005,
+          0.5720555466750836
+        ],
+        "moving_triangle": 128,
+        "fixed_triangle": 91
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": -0.5,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.22741790590798,
+          9.475056075371711,
+          -0.07091551772214588
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 27
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": -0.25,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.19261661269318,
+          9.403617798971412,
+          -0.1263959180449472
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 27
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": 0.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.15781531947838,
+          9.332179522571113,
+          -0.1818763183677481
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 27
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": 0.25,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.12301402626358,
+          9.260741246170817,
+          -0.23735671869054897
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 27
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": 0.5,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.097913880982716,
+          9.20921697938006,
+          -0.20768193422882897
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 21
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": 1.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          45.04917935699464,
+          9.109177294837055,
+          -0.13546609171776947
+        ],
+        "moving_triangle": 64,
+        "fixed_triangle": 21
+      }
+    },
+    {
+      "direction": "along the cup opening",
+      "millimeters": 2.0,
+      "mesh_strict": {
+        "witness_UVW_mm": [
+          44.9573904006536,
+          7.584626864368311,
+          0.37612891864077114
+        ],
+        "moving_triangle": 164,
+        "fixed_triangle": 118
+      }
+    }
+  ]
+}
