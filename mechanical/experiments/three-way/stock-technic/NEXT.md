@@ -43,3 +43,9 @@
 - [原厂横销双约束台架](four-arm/and-latch/README.md)出现真正硬挡、能避免已证伪的直槽时序，但横销尚未被固定止壁闭环捕获，且实际同一执行器没有驱动到位。
 - [转台原厂双侧 A/P/Q 与对置夹持 MPD](turntable/correction/dual-APQ-opposed-12.mpd)是实件模块，543 个开合/输入样点未见非配合严格交线。尚未装合完整舵机固定部和齿条抗浮，不能上电验证或宣称整机。
 - [单手水平容差 A2 与独立弹簧 C](in-hand/five-x-tolerant-notes.md)分别是几何容错与弹簧反力方向试样；[直接合装反例](in-hand/five-x-tolerant-c-integration.json)说明必须改支架/受力路径。保持托柱，使用[测力模板](in-hand/five-x-tolerant-force-template.csv)而非数值假定左右成功分载。
+
+### 最新原厂实体模型入口
+
+- [四翼实脚、裸滑站与旧底座的原生 MPD](four-arm/compact/models/S1-4F-foundation-bare-review.mpd)：它是审核用组件加原基座，不是整机 BOM。24 个原厂孔位与实际脚架匹配，新增腿在所测盘位未出现非配合交叉。负载、双接口夹端、退让卡销与电机轴另验。竖装架另一分线的 [原厂 11L 两轴修正证据](four-arm/axial/narrow-root/housing-129/short-tie-11L-candidate/README.md)只属于 X104 的 129 件壳版本。
+- [四臂横销捕获台架](four-arm/captive-latch/README.md)：实际 43857、6558 和 64179 构成挡壁反力回路，有带符号的防退出和名义样本；同一执行器如何换路仍须真实零件摆位。不把试件的独立手拨当自动。
+- [整合转台原生 MPD](turntable/correction/turntable-stock-integrated-study.mpd)：已纠正旧同层纵轨重叠，并放入双侧夹架与两只 EV3。仍缺抗浮的真正力链、现有舵机的实物固定尺寸/力、反馈和真实持方试验。联合动态数据有范围限制，不得以图命令真实机器。
