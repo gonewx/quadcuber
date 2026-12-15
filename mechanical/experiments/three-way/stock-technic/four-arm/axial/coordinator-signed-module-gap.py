@@ -12,7 +12,7 @@ P=Path(__file__).resolve().parent
 spec=importlib.util.spec_from_file_location("q",P/"coordinator-quarter-housing-screen.py")
 Q=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(Q)
-L,N=Q.L,Q.N
+H,N=Q.H,Q.N
 X,INDEX=104.,90.
 
 @lru_cache(None)
@@ -37,8 +37,8 @@ def bounds():
     return rows,lever
 
 def axial_compass_boxes(a):
-    A=L.R.E.M.ARM_ROT[a]@N.rX(INDEX)
-    o=L.R.E.M.ARM_ROT[a]@np.array([-X,0.,0.])
+    A=H.M.ARM_ROT[a]@N.rX(INDEX)
+    o=H.M.ARM_ROT[a]@np.array([-X,0.,0.])
     out=[]
     for name,lo,hi in bounds()[0]:
         c=(lo+hi)/2
@@ -69,12 +69,12 @@ def angular_bound(e_deg):
     return 2*acos(min(1.,max(-1.,q_min)))
 
 def main():
-    L.R.BASE.assets()
     angular=angular_bound(2.)
     lever=bounds()[1]
     one=2.*lever*sin(angular/2.)+sqrt(3.)
     out={"status":"HOLD_WIRES_MOUNTING_AND_OUTPUT_GRIP_ABSENT",
-         "footprint":"Actual stock 105-piece bare modules at X104 and +90 degree stator index. Only geometry loaded by nose24.one. No bridges or supports beyond those modeled.",
+         "source_geometry":H.source_geometry(),
+         "footprint":"Actual stock bare modules at X104 and +90 degree stator index. Only geometry loaded by nose24.one. No bridges or supports beyond those modeled.",
          "method":"Per-part conservative world-aligned bounds over every 0…16mm input and full rotary phase. Rotating rows are enclosed by a cylinder about U; nonrotating rows translate affinely between source endpoint positions. Endpoint dock pins included for whole envelope. The distance between enclosing boxes lower-bounds every underlying part distance. Per-module assumptions worsen both sides independently.",
          "independent_install_bound_deg_each_euler_axis":2.,
          "independent_install_bound_mm_along_each_translation_axis":1.,
@@ -87,7 +87,7 @@ def main():
         n["after_two_full_install_reserves_lower_mm"]=n["nominal_swept_aabb_distance_lower_mm"]-2.*one
         out["part_pair_bounds"].append(n)
     assert all(x["after_two_full_install_reserves_lower_mm"]>0. for x in out["part_pair_bounds"]),out
-    (P/'narrow-root'/'true-X104-signed-module-gap.json').write_text(json.dumps(out,indent=2)+"\n")
+    (H.output_dir()/'true-X104-signed-module-gap.json').write_text(json.dumps(out,indent=2)+"\n")
     print(json.dumps(out,indent=2))
 
 if __name__=='__main__':main()

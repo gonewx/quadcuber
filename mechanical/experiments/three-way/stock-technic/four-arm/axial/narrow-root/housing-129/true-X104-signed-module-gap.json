@@ -1,0 +1,73 @@
+{
+  "status": "HOLD_WIRES_MOUNTING_AND_OUTPUT_GRIP_ABSENT",
+  "source_geometry": {
+    "nose_source_sha256": "8df38a8a7d7223d12d853620fb93e0b5f5d97ad6d1b426142ac0c9deacc7c741",
+    "load_adapter_sha256": "8df38a8a7d7223d12d853620fb93e0b5f5d97ad6d1b426142ac0c9deacc7c741",
+    "core_source_sha256": "c7158b69134a4437a18456fd62166f3cafcd8ca2d32edb16686c7f10a3741360",
+    "docked_module_native_instances": 129,
+    "retracted_module_native_instances": 127
+  },
+  "footprint": "Actual stock bare modules at X104 and +90 degree stator index. Only geometry loaded by nose24.one. No bridges or supports beyond those modeled.",
+  "method": "Per-part conservative world-aligned bounds over every 0\u202616mm input and full rotary phase. Rotating rows are enclosed by a cylinder about U; nonrotating rows translate affinely between source endpoint positions. Endpoint dock pins included for whole envelope. The distance between enclosing boxes lower-bounds every underlying part distance. Per-module assumptions worsen both sides independently.",
+  "independent_install_bound_deg_each_euler_axis": 2.0,
+  "independent_install_bound_mm_along_each_translation_axis": 1.0,
+  "lever_radius_from_stator_origin_mm": 87.88720043328266,
+  "net_rigid_attitude_bound_degrees": 3.48402180930907,
+  "one_module_farthest_point_displacement_bound_mm": 7.075441767102989,
+  "part_pair_bounds": [
+    {
+      "pair": "LR",
+      "nominal_swept_aabb_distance_lower_mm": 64.0,
+      "boundary_part_ids": [
+        "L:fixed-structural-tie-12L--48.0",
+        "R:fixed-structural-tie-12L--48.0"
+      ],
+      "after_two_full_install_reserves_lower_mm": 49.849116465794026
+    },
+    {
+      "pair": "LF",
+      "nominal_swept_aabb_distance_lower_mm": 26.18396455848502,
+      "boundary_part_ids": [
+        "L:common-centred-vertical-riser-48-40",
+        "F:dock-side-5L-riser-front-P"
+      ],
+      "after_two_full_install_reserves_lower_mm": 12.033081024279042
+    },
+    {
+      "pair": "LB",
+      "nominal_swept_aabb_distance_lower_mm": 26.18396455848502,
+      "boundary_part_ids": [
+        "L:dock-side-5L-riser-front-P",
+        "B:common-centred-vertical-riser-48-40"
+      ],
+      "after_two_full_install_reserves_lower_mm": 12.033081024279042
+    },
+    {
+      "pair": "RF",
+      "nominal_swept_aabb_distance_lower_mm": 26.18396455848502,
+      "boundary_part_ids": [
+        "R:dock-side-5L-riser-front-P",
+        "F:common-centred-vertical-riser-48-40"
+      ],
+      "after_two_full_install_reserves_lower_mm": 12.033081024279042
+    },
+    {
+      "pair": "RB",
+      "nominal_swept_aabb_distance_lower_mm": 26.18396455848502,
+      "boundary_part_ids": [
+        "R:common-centred-vertical-riser-48-40",
+        "B:dock-side-5L-riser-front-P"
+      ],
+      "after_two_full_install_reserves_lower_mm": 12.033081024279042
+    },
+    {
+      "pair": "FB",
+      "nominal_swept_aabb_distance_lower_mm": 64.0,
+      "boundary_part_ids": [
+        "F:fixed-structural-tie-12L--48.0",
+        "B:fixed-structural-tie-12L--48.0"
+      ],
+      "after_two_full_install_reserves_lower_mm": 49.849116465794026
+    }
+  ]
+}

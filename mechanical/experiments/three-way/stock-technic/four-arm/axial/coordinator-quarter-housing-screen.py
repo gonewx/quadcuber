@@ -5,7 +5,6 @@ and a housing index are separate; no rotating shaft or final grip is approved.
 Old frame bases are excluded from positive mesh-permitted case; mounting feet,
 gravity reaction, and gap-to-jaws remain unsolved.
 """
-import importlib.util
 from functools import lru_cache
 from itertools import combinations
 import json
@@ -13,14 +12,12 @@ from pathlib import Path
 import numpy as np
 
 P=Path(__file__).resolve().parent
-sp=importlib.util.spec_from_file_location("tm",P/"coordinator-true-module-mount.py")
-T=importlib.util.module_from_spec(sp)
-sp.loader.exec_module(T)
-L,N,Q=T.L,T.N,T.L.Q
+import coordinator_native_housing as H
+N,Q=H.N,H
 
 @lru_cache(None)
 def static(arm, x, index, travel):
-    y=L.R.E.M.ARM_ROT[arm]
+    y=H.M.ARM_ROT[arm]
     o=y@np.array([-x,0.,0.])
     r=y@N.rX(index)
     return tuple((arm+':'+k['id'],k['part'],N.mesh(k)@r.T+o)
@@ -28,10 +25,9 @@ def static(arm, x, index, travel):
 
 @lru_cache(None)
 def moving_tray():
-    return tuple((a,b,c) for a,b,c,d in L.O.fixture(48.8) if d in ('moving','short-lever'))
+    return H.moving_tray()
 
 def main():
-    L.R.BASE.assets()
     rows=[]
     # Opposed stations share the same assembly index in native local sites.
     for x in (96.,104.,112.,120.):
@@ -46,13 +42,13 @@ def main():
                 res={s+t:Q.first(p[s],p[t]) for s,t in combinations('LRFB',2)}
                 info["four_pair_detail"]=res
                 info["lowest_stroked_pair_check"]=Q.first(static('R',x,lr,0.),static('F',x,fb,16.))
-                info["per_arm_cube"]={k:L.first_cube(v) for k,v in p.items()}
+                info["per_arm_cube"]={k:H.first_cube(v) for k,v in p.items()}
                 info["per_arm_moving_tray"]={k:Q.first(v,moving_tray()) for k,v in p.items()}
             print(x,lr,fb,"RF",None if few is None else few['parts'],
                   "all pair",None if info["four_pair_detail"] is None else [q for q,v in info["four_pair_detail"].items() if v],flush=True)
             rows.append(info)
-    (P/'narrow-root'/'quarter-housing-screen.json').write_text(json.dumps({
+    (H.output_dir()/'quarter-housing-screen.json').write_text(json.dumps({
         "scope":__doc__,"status":"HOLD_NO_MOTOR_MOUNT_OR_CUBE_GRIP",
-        "checked_near_dock":True,"records":rows},indent=2)+'\n')
+        "source_geometry":H.source_geometry(),"checked_near_dock":True,"records":rows},indent=2)+'\n')
 
 if __name__=='__main__': main()

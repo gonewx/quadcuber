@@ -1,4 +1,5 @@
-"""Sweep the genuine four bare modules at fixed +90° housing index in x=96 mount plan."""
+"""Sweep the genuine four bare modules at fixed +90° housing index in X104 mount plan."""
+import argparse
 import importlib.util
 from functools import lru_cache
 from itertools import combinations,product
@@ -10,9 +11,9 @@ P=Path(__file__).resolve().parent
 sp=importlib.util.spec_from_file_location('q',P/'coordinator-quarter-housing-screen.py')
 Q=importlib.util.module_from_spec(sp)
 sp.loader.exec_module(Q)
-L,N,A=Q.L,Q.N,Q.Q
-X,INDEX=96.,90.
-POSES=list(product((0.,8.,16.),(0.,45.,90.)))
+H,N,A=Q.H,Q.N,Q.Q
+X,INDEX=104.,90.
+POSES=list(product((0.,8.,16.),(-90.,0.,90.)))
 
 @lru_cache(None)
 def local(s,phi):
@@ -28,13 +29,17 @@ def static_ids():
 
 @lru_cache(None)
 def world(arm,s,phi):
-    y=L.R.E.M.ARM_ROT[arm]
+    y=H.M.ARM_ROT[arm]
     o=y@np.array([-X,0.,0.])
     r=y@N.rX(INDEX)
     return tuple((arm+':'+name,part,mesh@r.T+o) for name,p,v,mesh,part in local(s,phi))
 
 def main():
-    L.R.BASE.assets()
+    global X
+    pa=argparse.ArgumentParser(description=__doc__)
+    pa.add_argument("--origin-mm",type=float,default=X)
+    args=pa.parse_args()
+    X=args.origin_mm
     constrained=static_ids()
     def state(arm,s,phi,keep_static):
         return tuple((n,p,t) for n,p,t in world(arm,s,phi) if (n.split(':',1)[1] in constrained)==keep_static)
@@ -58,12 +63,13 @@ def main():
         for s,p in POSES:
             q=world(a,s,p)
             world_checks.append(dict(arm=a,travel_mm=s,phi_deg=p,
-                 cube=L.first_cube(q),only_moving_tray_and_lever=A.first(q,tray)))
+                 cube=H.first_cube(q),only_moving_tray_and_lever=A.first(q,tray)))
     out={"status":"HOLD_FOOTING_SHAFT_ADAPTER_CLAMP_FORCE_ABSENT",
          "method":"Static shell all six combinations, plus exact triangles of the moving stock rows against partner shell and moving hardware at independent paired samples.",
-         "scope":"Four bare 105-piece modules, no new mounting brackets, no actual jaw attachment and no motor. 48.8 tray moving components and lever only, not historical common-base or side walls. No continuous guarantee.",
+         "source_geometry":H.source_geometry(),
+         "scope":"Four bare modules, no new mounting brackets, no actual jaw attachment and no motor. 48.8 tray moving components and lever only, not historical common-base or side walls. No continuous guarantee.",
          "fixed_housing_index_deg":INDEX,"radial_origin_mm":X,"native_locally_fixed_part_count":len(constrained),
          "pair_results":data,"world_checks":world_checks}
-    (P/'narrow-root'/'vertical-housing-motion.json').write_text(json.dumps(out,indent=2)+'\n')
+    (H.output_dir()/f'vertical-housing-motion-X{X:g}.json').write_text(json.dumps(out,indent=2)+'\n')
 
 if __name__=='__main__': main()

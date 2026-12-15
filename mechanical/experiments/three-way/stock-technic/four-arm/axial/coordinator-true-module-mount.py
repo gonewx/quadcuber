@@ -14,7 +14,7 @@ P=Path(__file__).resolve().parent
 s=importlib.util.spec_from_file_location("l",P/"coordinator-loader-sequence.py")
 L=importlib.util.module_from_spec(s)
 s.loader.exec_module(L)
-STOCK=L.R.E.STOCK/'nose24'
+STOCK=(L.R.E.STOCK/'nose16' if (L.R.E.STOCK/'nose16'/'nose24.py').is_file() else L.R.E.STOCK/'nose24')
 sys.path.insert(0,str(STOCK))
 import nose24 as N
 
