@@ -63,4 +63,29 @@ class RightRackFixture(unittest.TestCase):
             self.assertFalse(v['motor_input_hub_keyed'])
             self.assertFalse(v['guide_adapter_to_main_yoke'])
 
+    def test_integrated_right_PQ_includes_real_key_and_rotating_Q_not_spacer(self):
+        r=load('rack-right-PQ-replacement-proof.json')
+        a=r['replacement_local_link_check']
+        self.assertEqual(a['sample_count'],1083)
+        self.assertEqual(a['moving_strict_crossings_mm'],{})
+        self.assertIn('A-keyed-and-offset-factory + A-transmit-offset-round', a['expected_nominal_pin_surface_witnesses'])
+        self.assertIn('adaptor-X-inner8--16',r['removed_original_fixed_wing_and_legacy_pin_positions'])
+        self.assertGreater(r['right_offset_adapter_continuous_yaw_cup_X_gap_mm'],15.7)
+        self.assertGreater(r['right_offset_adapter_continuous_motor_case_X_gap_mm'],9.3)
+        self.assertFalse(r['physicalAcceptance'])
+
+    def test_stock_8_4_seats_are_real_faces_and_not_a_mount_confirmation(self):
+        r=load('rack-stock-8p4-datum-proof.json')
+        self.assertEqual(r['stock_closed_datum_faces_Y_mm'],[35.6,60.4])
+        self.assertEqual(r['rack_seated_axis_centres_Y_mm'],[39.6,56.4])
+        self.assertEqual(r['actual_geometric_12mm_phase_perturbation_241_samples'],{'-0.5':{},'0':{},'0.5':{}})
+        self.assertFalse(r['physicalAcceptance'])
+
+    def test_shorter_symmetric_gage_keeps_physical_approval_false(self):
+        r=load('symmetric-12mm-option-proof.json')
+        self.assertEqual(r['open_inner_hard_face_stop_after_plus4_stock_bush_mm'],{'-36':12.,'-68':12.})
+        self.assertAlmostEqual(r['right_with_replacement_adaptor_empty_return']['native_vertex_AABB_min_mm'],4.2)
+        self.assertFalse(r['physicalAcceptance'])
+        self.assertTrue(r['left_upper_rack_mate_height_56p5_unverified'])
+
 if __name__=='__main__':unittest.main()

@@ -70,7 +70,7 @@ def one(stage=0.,phi=0.,docked=False,phase=DRIVE_PHASE_DEG):
             add(f'16mm-rear-stop-anchor-{d:+g}-{w:g}','2780',[4.,0.,w*d],I,'stator',4,0)
     # The pitch plane of the manual gear pair matches the original 8mm grid.
     # Their axes are parallel. Both gear faces span x=-12..-4.
-    for y,name in ((0.,'lower'),(DRIVER_Y,'upper')):
+    for y,name in ((0.,'lower'),):
         add('input-back-bridge-'+name,'32524',[-16,y,0],T.TO_W_HOLES_X,step=4)
         for w in (-24.,24.):
             part,x0,edge=('32073',-4.,14.) if name=='lower' else ('3705',-8.,6.)
@@ -79,18 +79,9 @@ def one(stage=0.,phi=0.,docked=False,phase=DRIVE_PHASE_DEG):
             for x in (-22.,edge):
                 add(f'fixed-back-bridge-end-{name}-{w:g}-{x:g}','32123a',[x,y,w],GEAR_X,step=4)
 
-    add('position-fixed-turning-12T','32270',[INPUT_X,0,0],rX(phi)@GEAR_X, 'roll-input-gear',5,14,
-        'Rotates in a fixed 8 mm axial pocket. Cross hole drives sliding output spindle.')
-    drive_angle=phase-phi*12/20
-    add('working-hand-crank-axle','32073',[-12,DRIVER_Y,0],rX(drive_angle), 'roll-input-driver',5,0)
-    add('working-driver-20T','32269',[INPUT_X,DRIVER_Y,0],rX(drive_angle)@GEAR_X,'roll-input-driver',5,72)
-    for x in (-22.,6.):
-        add('manual-turn-driver-collar-'+str(x),'32123a',[x,DRIVER_Y,0],rX(drive_angle)@GEAR_X,'roll-input-driver')
-    add('manual-Crank-2L','41677',[-26,DRIVER_Y,0],rX(drive_angle)@T.TO_W_HOLES_X,'roll-input-driver',6,14)
-    pin_coord=np.array([-34.,DRIVER_Y,0.])+rX(drive_angle)@[0.,0.,8.]
-    add('manual-crank-turn-grip','32062',pin_coord,rX(drive_angle),'roll-input-driver',6,0,
-        'Stock input axle hand lever only; not an EV3 automatically installed.')
-
+    add('turning-stock-60483-manual-key','60483',[INPUT_X,0,0],rX(phi)@T.TO_W_HOLES_X,
+        'roll-input-manual',5,14,
+        'Actual OEM axial-fixed 8mm hand-turn key. Its own second hole/body is the grasp/phase cue. No 20T/12T or imagined motor attached.')
     # 55013 nominal length 64. Molded shoulder front face is +32 and inner face +31.2 from datum.
     # With center a-15.2, the inner stop face is a+16; the extreme front +16.8.
     add('moving-8L-stop-spindle','55013',[a-15.2,0,0],rX(phi),'nose-slide-roll',7,19,
@@ -117,15 +108,31 @@ def one(stage=0.,phi=0.,docked=False,phase=DRIVE_PHASE_DEG):
         add(f'stock-preload-vertical-compression-rib-{w:g}','32523',[a-8.,-8.,w],T.UP_HOLES_X,'dock-mover',10,4)
         for y in (-16.,0.):
             add(f'preload-rib-2780-through-{w:g}-{y:g}','2780',[a-4.,y,w],I,'dock-mover',10,0)
-    for w,q in [(-16.,'N'),(16.,'P')]:
+    lock_w_axis=np.array([[0.,0.,-1],[0,1,0],[1,0,0]])
+    lock_side_beam=np.array([[-1.,0,0],[0,0,1],[0,1,0]])
+    for sign,q in [(-1.,'N'),(1.,'P')]:
+        wp=24.*sign
         for x,label in ((8.,'rear'),(56.,'front')):
-            add(f'lower-dock-fixed-15100-{label}-{q}','15100',[x,-16.,w],np.diag([-1.,1,-1.]),'dock-stator',9,0)
-            add(f'lower-dock-fixed-join-{label}-{q}','2780',[x,-20.,w],RXY,'dock-stator',9,0)
-        add('lower-dock-7L-rail-'+q,'32524',[32.,-24.,w],BEAM_X_HOLES_Y,'dock-stator',9,14)
-        add('lower-moving-dock-eye-'+q,'15100',[a+8.,-16.,w],np.diag([-1.,1,-1.]),'dock-mover',10,0)
+            # These are SIDE piers, not in the moving yoke's vacuum.
+            r=lock_side_beam if x==8. else T.PIN_INTO_X_WITH_W_HOLE
+            add(f'dock-side-15100-{label}-{q}','15100',[x,-16.,wp],r,'dock-stator',9,0)
+            add(f'dock-side-5L-riser-{label}-{q}','32316',[x,-16.,40.*sign],lock_side_beam,'dock-stator',9,71)
+            for z,tag in [(-16.,'upper'),(-24.,'lower')]:
+                add(f'dock-side-through-pin-{label}-{q}-{tag}','3705',[x,z,32.*sign],lock_w_axis,'dock-stator',9,0)
+                add(f'dock-side-cross-spacer-{label}-{q}-{tag}','3713',[x,z,32.*sign],I,'dock-stator',9)
+                for j in (18.,46.):
+                    add(f'dock-side-end-bush-{label}-{q}-{tag}-{j:g}','32123a',[x,z,j*sign],I,'dock-stator',9)
+        add('dock-W-round-hole-7L-rail-'+q,'32524',[32.,-24.,wp],T.TO_X_HOLES_Z,'dock-stator',9,14)
+        # X key is OUTSIDE the ribs, at w=±16; original 6536's W hole is 8mm
+        # below it. Axis load arrives from the yoke through the seat's x face.
+        inn=16.*sign
+        r=np.diag([1.,-1.,-1.])
+        add('moving-dock-hard-seat-'+q,'6536',[a-8.,-16.,inn],r,'dock-mover',10,72)
+        add('moving-dock-seat-guiding-axle-'+q,'32062',[a-4.,-16.,inn],I,'dock-mover',10,0,
+            'Short 2L X guide; loaded compression goes face-to-face, not through X clutch. Check axial migration on release.')
         if docked:
-            add('LOAD-DUAL-MANUAL-DOCK-PIN-'+q,'2780',[24.,-20.,w],RXY,'manual-dock-lock',11,4,
-                'Remove both before axial travel. Real round bore mechanical shear, no physical installation or endurance claim.')
+            add('LOAD-DUAL-MANUAL-DOCK-PIN-'+q,'2780',[24.,-24.,20.*sign],lock_w_axis,'manual-dock-lock',11,4,
+                'Opposed W pins. Remove both before axial travel. Real round bore shear only, not a factory load rating.')
     return pp
 
 def mesh(p):
@@ -138,21 +145,21 @@ def proof(p):
     u=lambda q:[float(mesh(q)[...,0].min()),float(mesh(q)[...,0].max())]
     x0=u(row(a0,'moving-8L-stop-spindle'))
     x1=u(row(a1,'moving-8L-stop-spindle'))
-    gear=u(row(a1,'position-fixed-turning-12T'))
-    keyed=dict(spindle_axial_bounds_mm=[x0,x1],input_12t_axial_mm=gear,
+    gear=u(row(a1,'turning-stock-60483-manual-key'))
+    keyed=dict(spindle_axial_bounds_mm=[x0,x1],actual_60483_input_axial_mm=gear,
         full_key_engagement_depth_at_retract_deploy_mm=[min(z[1],gear[1])-max(z[0],gear[0]) for z in (x0,x1)],
-        gear_axial_stations_mm=[-16.,0.],front_gear_bearing='real 32316 front center bridge on two 12L guides; captive between rear spacers and real 8mm stop inserts',gear_pitch_centre_distance_mm=16.,
+        key_capture_station_centres_mm=[-16.,0.],front_key_bearing='real 32316 front center bridge on two 12L guides; captive between rear spacers and real 8mm stop inserts',
         output_hub_axial_at_extended_mm=u(row(a1,'front-output-key-bearing')),
         fork_mount_true_axis_y_mm=8.)
-    return dict(run_status='OEM CAD as-is verification pending; not an assembled robot', release=False,
-        constrained_motion=dict(slide_mm=[0.,16.],turn_input='independent 20T→12T',manual_dock_only_at_s_mm=16.,
+    return dict(run_status='Native original-part manual keyed stage (no gears, independent axial and roll). Not an assembled robot.', release=False,
+        constrained_motion=dict(slide_mm=[0.,16.],turn_input='hand torque onto an 8 mm OEM 60483 keyed block, captured axially; no motor/gears',manual_dock_only_at_s_mm=16.,
         physical_body_linkage='Fixed X rails + moving 32316 stator. Input key rotates phi but stays fixed in X. Long 55013 both slides s and rotates phi, driven output key block offers the actual W-axis connection for axial and roll torque.',
         pad_evidence='Not present: bare original 6536 keyed output port only. Off-axis spring compression pilot can load output axle via rear bracket; does not prove actual independent right/left cube-pad precompression. No 56mm cube torque, servo gear or automated nose installed.'),
         keyed_transfer=keyed,
         lock_details=dict(movable_eyes_x_mm=[8.,24.],stationary_lock_x_aliases_mm=[8,16,24,32,40,48,56], fixed_selected_dock_x_mm=24.,
-                         axes='Two Y snap pins W±16 at Y−20 at extension, positively block s under ideal intact pin shear while allowing independent spin.',
+                         axes='Two opposed W snap pins centered W±20 at Y−24 at extension, positively block s under ideal intact pin shear while allowing independent spin.',
                          caveat='Fixed rail has many grid holes; fixture-only assemble label both x24 holes. Other positions are not authorized. Safety performance and lip engagement are not proven.'),
-        axle_preload_path='For outward load on W output eye, hard key block face→real 32123a compression face→travelling 32316 square rear face→two genuine 32523 vertical compression ribs→original lower moving 32316 (hard registered pair)→6536 hard seats→two Y dock pins through the true round seats→fixed lower beam pair→stator bridges. Axis reverse-service take-up rear collar is friction fit, not a certified shutter.',
+        axle_preload_path='For outward load on W output eye, hard key block face→real 32123a compression face→travelling 32316 square rear face→two genuine 32523 vertical compression ribs→original lower moving 32316 (hard registered pair)→6536 hard seats→two W dock pins through the true round seats→fixed side beam pair→stator bridges. Axis reverse-service take-up rear collar is friction fit, not a certified shutter.',
         parts=dict(Counter(q['part'] for q in p)),geometry_only_release=False,
         sources=T.UPSTREAM)
 

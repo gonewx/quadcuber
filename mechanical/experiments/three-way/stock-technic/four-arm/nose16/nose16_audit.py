@@ -34,7 +34,7 @@ def mate(p,q):
         return 'new original 2780 x axial snap-pin, round holes'
     if 'moving-8L-stop-spindle' in ids and len(ids&{'moving-round-through-hole-crossbar','input-back-bridge-lower'}):
         return 'native round spindle running bearings'
-    if 'moving-8L-stop-spindle' in ids and len(ids&{'position-fixed-turning-12T','rear-yoke-follow-collar','front-real-compression-spacer','front-output-key-bearing'}):
+    if 'moving-8L-stop-spindle' in ids and len(ids&{'turning-stock-60483-manual-key','rear-yoke-follow-collar','front-real-compression-spacer','front-output-key-bearing'}):
         return 'intentional native keyed driven shaft, bush or output; confirm clutch force'
     if 'working-hand-crank-axle' in ids and len(ids&{'input-back-bridge-upper','fixed-top-tie-0.0','manual-Crank-2L','working-driver-20T'}):
         return 'driver axle in genuine keyed gear/handle or round bearing'
@@ -52,13 +52,17 @@ def mate(p,q):
         return 'original snap at the registered hard compression rib'
     if together('moving-dock-seat-guiding-axle','moving-dock-hard-seat') or together('moving-dock-seat-guiding-axle','lower-moving-round-crossbar'):
         return 'dock hard seat physically located by the native short X key in the original cross/round holes'
+    if together('dock-side-through-pin','dock-side-cross-spacer') or together('dock-side-through-pin','dock-side-end-bush'):
+        return 'original axle is through the matched stock spacing and end stops'
+    if together('dock-side-15100','dock-lower-fixed-bridge') or together('dock-side-through-pin','dock-side-15100') or together('dock-side-through-pin','dock-side-5L-riser') or together('dock-side-through-pin','dock-W-round-hole-7L-rail'):
+        return 'side dock pier anchored in original orthogonal round stock holes'
     if together('LOAD-DUAL-MANUAL-DOCK-PIN','moving-dock-hard-seat'):
         return 'stock pin in the actual Y lock bore, nonrotating lower frame'
     if together('twin-follower-eye','moving-round-through-hole-crossbar') or together('twin-follower-eye','lower-moving-round-crossbar') or together('lower-moving-dock-eye','lower-moving-round-crossbar'):
         return 'native round snap into intended crossbar'
     if together('twin-follower-tie','twin-follower-eye') or together('twin-follower-tie','twin-follower-spacer'):
         return 'follower vertical lap and spacer'
-    if together('LOAD-DUAL-MANUAL-DOCK-PIN','lower-dock-7L-rail') or together('LOAD-DUAL-MANUAL-DOCK-PIN','lower-moving-dock-eye'):
+    if together('LOAD-DUAL-MANUAL-DOCK-PIN','dock-W-round-hole-7L-rail') or together('LOAD-DUAL-MANUAL-DOCK-PIN','lower-moving-dock-eye'):
         return 'loaded removable OEM vertical lock pin in the two actual holes'
     return None
 
@@ -81,8 +85,8 @@ def preload_and_gear():
     X=(0,1,2)
     yx=(1,0,2)
     checks=[
-        ('drive12-gear-rear-thrust', 'input-back-bridge-lower','position-fixed-turning-12T',X,-12.),
-        ('drive12-front-thrust-central-captive-bearing', 'gear-positive-front-retaining-bearing','position-fixed-turning-12T',X,-4.),
+        ('manual-key-rear-thrust', 'input-back-bridge-lower','turning-stock-60483-manual-key',X,-12.),
+        ('manual-key-front-thrust-central-captive-bearing', 'gear-positive-front-retaining-bearing','turning-stock-60483-manual-key',X,-4.),
         ('fresh-master-spindle-molded-cap', 'moving-8L-stop-spindle','front-output-key-bearing',X,48.),
         ('front-hard-nose-spacer', 'front-real-compression-spacer','front-output-key-bearing',X,40.),
         ('spacer-into-movable-frame', 'moving-round-through-hole-crossbar','front-real-compression-spacer',X,36.),
@@ -96,16 +100,15 @@ def preload_and_gear():
         record=positive_area_patch(meshes[left],meshes[right],coords,axis)
         interfaces.append(dict(id=id,left=left,right=right,axis_value=axis,**record))
 
-    gears=[]
-    for phi in range(0,91,5):
-        pp=body_parts(A.one(16,phi,True))
-        a=A.mesh(pp['working-driver-20T'])
-        b=A.mesh(pp['position-fixed-turning-12T'])
-        search=cKDTree(a.reshape(-1,3)); d,ii=search.query(b.reshape(-1,3))
-        rt=A.CORE.mesh_cross(a,b)
-        gears.append(dict(output_phi=phi,closest_native_vertex_pair_mm=float(np.min(d)),strict_surfaces_cross=rt is not None))
-    return dict(interface_planar_witnesses=interfaces,paired_gear_study=gears,
-        limitation='Plane projection samples are only solid positive contact/collision geometry. No estimate of friction, shaft backlash or spring rate.')
+    intervals=[]
+    for phi in range(-180,181,15):
+        q=body_parts(A.one(16,phi,True)); drive=A.mesh(q['turning-stock-60483-manual-key'])
+        front=positive_area_patch(A.mesh(q['gear-positive-front-retaining-bearing']),drive,X,-4.)
+        rear=positive_area_patch(A.mesh(q['input-back-bridge-lower']),drive,X,-12.)
+        intervals.append(dict(phi_deg=phi,front_captive_projection=front['sample_points_in_both_face_projections'],
+                              rear_captive_projection=rear['sample_points_in_both_face_projections']))
+    return dict(interface_planar_witnesses=interfaces,direct_key_face_sweep=intervals,
+        limitation='Plane projection is solid contact evidence only. No friction, backlash, retention endurance or preload stiffness.')
 
 def scan(s,phi,locked):
     ps=A.one(s,phi,locked)
