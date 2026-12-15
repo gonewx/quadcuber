@@ -24,3 +24,19 @@ python -B five-x-cup-link-empty-audit.py /path/to/checkout
 python -B five-x-direct-v4-export.py /path/to/checkout
 python -B five-x-stand-negative.py
 ```
+
+## 四帧不降柱的完整 MPD
+
+[原生四姿态顺序](five-x-direct-v4-sequence.mpd)：01双退（40/40）、02正侧先到位（0/40）、03双侧到位但拔销（0/0）、04两横销图形入孔但仍停在HOLD。前3帧375件，末帧381件。组件坐标逐条验证中央帽和中央联件不变，带中EV3的正侧与右侧套口同步随架平移；整个演示未改变魔方轴向角或贴纸。
+
+除闭合静态MPD外，重新生成四帧与证据：
+
+```sh
+python -B five-x-direct-v4-sequence.py /path/to/checkout
+python -B five-x-direct-v4-signed-check.py /path/to/checkout
+node --max-old-space-size=4096 five-x-direct-v4-sequence-check.cjs /path/to/checkout
+```
+
+对应[整段带符号检查](five-x-direct-v4-signed-check.json)和[逐帧离线加载记录](five-x-direct-v4-sequence-verify.json)。独立新增桥的73档空载角扫不包含魔方、中央柱及整掌的加载体，故只能作为桥与邻固定结构的数字净空筛查。
+
+**顺序依赖：** 先读V2纯机械锁定台架（280件）、再看[V3同轴直驱样件](five-x-direct-v3-notes.md)（325件，尚未把杯芯连到套口），最后才是V4（381件，完成可指出每个真实销孔的几何链）。不要把V3当作当前整段力路，也不要把V4数字链当作实机验收。
