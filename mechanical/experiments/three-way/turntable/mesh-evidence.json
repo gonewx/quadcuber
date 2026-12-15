@@ -1,0 +1,77 @@
+{
+  "method": "Original native mesh vertices and polygon centroids in posed cubes. Strict positive depth is a collision witness only for the model; AABB overlap is only a candidate. Sampled at <=2 deg or <=2 mm per moving segment; wire/hands/insertion not covered.",
+  "epsilon_mm": 0.05,
+  "ignored_pairs": [
+    "tower tracks / moving arm carriage support contact requires dedicated fit check",
+    "gear teeth and turntable bearing intentional mating; no inference about actual backlash, loaded mesh or axial alignment"
+  ],
+  "geometry_mesh_count": 17,
+  "physical_acceptance": false,
+  "results": {
+    "whole-yaw": {
+      "sample_count": 46,
+      "native_mesh_points_inside_cube": {},
+      "arm_to_table_or_frame_aabb_candidates": {}
+    },
+    "flip-reseat": {
+      "sample_count": 203,
+      "native_mesh_points_inside_cube": {},
+      "arm_to_table_or_frame_aabb_candidates": {
+        "roll-axle/motor-arm": {
+          "signed_aabb_mm": -27.8,
+          "tMs": 281
+        },
+        "yoke-back/motor-arm": {
+          "signed_aabb_mm": -7.6,
+          "tMs": 883
+        },
+        "yoke-side--48/tower--48": {
+          "signed_aabb_mm": -7.6,
+          "tMs": 4149
+        },
+        "yoke-side-48/tower-48": {
+          "signed_aabb_mm": -7.6,
+          "tMs": 4149
+        },
+        "yoke-side--48/tower-tie": {
+          "signed_aabb_mm": -7.6,
+          "tMs": 3723
+        },
+        "yoke-side-48/tower-tie": {
+          "signed_aabb_mm": -7.6,
+          "tMs": 3723
+        },
+        "pad-wheel--35-16/tower-tie": {
+          "signed_aabb_mm": -4.0,
+          "tMs": 3634
+        },
+        "pad-wheel-35-16/tower-tie": {
+          "signed_aabb_mm": -4.0,
+          "tMs": 3634
+        },
+        "pad-tire--35-16/tower-tie": {
+          "signed_aabb_mm": -3.0,
+          "tMs": 3619
+        },
+        "pad-tire-35-16/tower-tie": {
+          "signed_aabb_mm": -3.0,
+          "tMs": 3619
+        }
+      }
+    },
+    "turn-bottom": {
+      "sample_count": 135,
+      "native_mesh_points_inside_cube": {},
+      "arm_to_table_or_frame_aabb_candidates": {
+        "roll-axle/motor-arm": {
+          "signed_aabb_mm": -27.8,
+          "tMs": 281
+        },
+        "yoke-back/motor-arm": {
+          "signed_aabb_mm": -7.6,
+          "tMs": 1763
+        }
+      }
+    }
+  }
+}

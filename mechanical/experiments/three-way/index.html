@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuadCuber · 三案机构实验</title>
+<style>
+:root{color-scheme:dark;--ink:#e7edf7;--muted:#a8b7cd;--panel:#162235;--line:#354660;--accent:#73d8d0;--amber:#ffc383;background:#0d1421;color:var(--ink);font:16px/1.5 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1500px;padding:clamp(13px,3vw,42px);margin:auto}.kicker{color:var(--accent);font-size:.78rem;letter-spacing:.14em;margin:0}h1{font-size:clamp(1.65rem,4vw,3.3rem);letter-spacing:-.04em;margin:.05em 0}h2{font-size:1.15rem;margin:0 0 .45em}.intro,.muted{color:var(--muted)}.intro{margin:.3em 0 1.15em}button,select{font:inherit;padding:.48em .8em;border:1px solid var(--line);border-radius:.55em;background:#1b2a41;color:var(--ink);cursor:pointer}button:hover:not(:disabled){border-color:var(--accent)}button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#102629;font-weight:700}button:disabled{opacity:.48;cursor:not-allowed}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}#schemes,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}#schemes{margin-bottom:.75rem}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,330px);gap:.75rem}.stage,.side{border:1px solid var(--line);border-radius:1rem;background:var(--panel);min-width:0}.stage{display:grid;min-height:400px;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}#stage{position:relative;min-height:clamp(360px,60vh,720px);height:100%;width:100%;touch-action:none;background:#0b1423}#stage canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}#stage-error{margin:1em;position:absolute;inset:0 auto auto 0;color:var(--amber);z-index:1}.viewbar{padding:.68rem .8rem;display:flex;align-items:center;justify-content:space-between;gap:.4rem;flex-wrap:wrap;font-size:.86rem}.side{padding:1rem;display:grid;align-content:start;gap:.72rem}.side p{margin:0;overflow-wrap:anywhere}.side select,.side input[type=range]{display:block;width:100%;margin-top:.25rem}.side input[type=range]{accent-color:var(--accent)}.facts{border-top:1px solid var(--line);padding-top:.6rem;display:grid;gap:.45rem}.warning{color:var(--amber);font-size:.87rem}.badge{color:var(--accent);font-weight:650}footer{color:var(--muted);font-size:.85rem;margin-top:1rem}@media(max-width:840px){.layout{grid-template-columns:1fr}#stage{min-height:clamp(320px,52vh,560px)}.stage{min-height:0}}
+</style>
+<script defer src="viewer/runtime.js"></script>
+<script defer src="viewer/meshes.js"></script>
+<script defer src="viewer/viewer.js"></script>
+<script defer src="four-arm/viewer-proposal.js"></script>
+<script defer src="in-hand/model.js"></script>
+<script defer src="turntable/scene.js"></script>
+<body><main>
+<p class="kicker">QUADCUBER / MECHANICAL LAB</p>
+<h1>三案机构实验</h1><p class="intro">在同一个 56 mm 魔方基准下，拖动模型，逐步比较夹持、翻面和转层。</p>
+<nav id="schemes" aria-label="实验方案"></nav>
+<div class="layout"><section class="stage" aria-label="可操作三维模型">
+<div id="stage" tabindex="0" aria-label="三维模型，方向键旋转，加减键缩放"><p id="stage-error" hidden></p></div>
+<div class="viewbar"><span class="muted">拖动旋转 · 滚轮或双指缩放</span><div class="tools"><button id="zoom-out" aria-label="缩小">−</button><button id="zoom-in" aria-label="放大">＋</button><button id="reset-view">复位视角</button></div></div>
+</section><section class="side" aria-label="动作控制">
+<div><h2 id="scene-title">载入方案中</h2><p id="scene-status" class="badge"></p><p id="scene-note" class="muted" hidden></p></div>
+<label for="action">动作<select id="action"></select></label>
+<div class="tools"><button id="previous">上一步</button><button id="next">下一步</button><button id="play">播放</button></div>
+<label for="timeline">动作进度 <span id="step"></span><input id="timeline" type="range" min="0" max="0" value="0" step="1"></label>
+<div class="facts" id="current-state" aria-live="polite"><p id="mode"></p><p id="contact"></p><p id="warning" class="warning"></p></div>
+<p id="assets" class="muted"></p>
+</section></div>
+<footer>离线查看，不发送硬件指令。动画和 CAD 不能替代实物保持力、间隙、供电及联锁验收。</footer>
+<noscript>启用 JavaScript 后可运行离线 3D 查看器。</noscript>
+</main></body></html>
