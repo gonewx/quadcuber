@@ -30,3 +30,9 @@
 - [四臂：两种原厂夹头的可拖动 3D 对照、BOM 与复测证据](four-arm/README.md)。45590 方向的邻层几何优先，但必须排除防脱和原装料路线反例再进入整机。
 - [单臂＋转台：重新审计 205 件版并列出可复算碰撞](turntable/turntable-gate.md)；[8 mm 网格四杆运动学改进](turntable/KINEMATIC-SCREEN.md)。数字复原与真实可装配是两件事。
 - [掌内单手：只验证 U/U′ 的样机，原厂齿轮轴距和下套正锁](in-hand/five-single-palm.md)。中央持续承重；正交夹爪还不能安全接管。
+
+## 继续验证的路线
+
+- 四臂：短 B 通过短 X 定位梁的[装卸路径初筛](four-arm/checks/two_B_short_locator_readiness.json)，未解决机械防脱；B2.1 与[缩短的 B3](four-arm/b2/b3-assembly.md)并非可替换整机，独立扫描发现完全夹持时相邻 B3 的 5L 梁硬交。架构备选是只沿轴退让窄鼻，保留现有两个执行器；[偏心条件下的夹持负例](four-arm/axial/coordinator-axial-contact.json)要求独立被动顺从或机械找正。
+- 转台：[落低 EV3 的局部原厂底座](turntable/correction/README.md)已回接两个原厂安装位，三维验证检查的是支架/壳体，不代表夹头已装妥。
+- 单手：[短托鞋、外置轴承和 2L 原厂连桥](in-hand/five-x-coupling-notes.md)已检查指定原生接口，先在中央不撤的实验验证两侧分载。中 EV3 固定、传力链受载以及 X/Z 组合仍开放。
