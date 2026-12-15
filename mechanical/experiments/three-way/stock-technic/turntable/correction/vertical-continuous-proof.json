@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "held flip cup=90": {
+      "sample_count": 4501,
+      "continuous_gap_lower_mm": 0.623204,
+      "nearest": {
+        "parts": [
+          "vertical--1-tyre-12",
+          "bottom-lip--32"
+        ],
+        "fraction": 1.0,
+        "sample_gap_mm": 0.8
+      },
+      "worst_sample_gap_mm": 0.8,
+      "accepted_collision_bound_only": true
+    },
+    "release seated at 90": {
+      "sample_count": 129,
+      "continuous_gap_lower_mm": 0.7375,
+      "nearest": {
+        "parts": [
+          "vertical--1-tyre-12",
+          "bottom-lip--32"
+        ],
+        "fraction": 0.0,
+        "sample_gap_mm": 0.8
+      },
+      "worst_sample_gap_mm": 0.8,
+      "accepted_collision_bound_only": true
+    },
+    "empty head return": {
+      "sample_count": 361,
+      "continuous_gap_lower_mm": 5.990046,
+      "nearest": {
+        "parts": [
+          "vertical--1-tyre-12",
+          "bottom-lip--32"
+        ],
+        "fraction": 0.0,
+        "sample_gap_mm": 8.2
+      },
+      "worst_sample_gap_mm": 8.2,
+      "accepted_collision_bound_only": true
+    },
+    "clamp approach home": {
+      "sample_count": 129,
+      "continuous_gap_lower_mm": 19.9375,
+      "nearest": {
+        "parts": [
+          "vertical--1-axle--12",
+          "bottom-lip--32"
+        ],
+        "fraction": 0.0625,
+        "sample_gap_mm": 20.0
+      },
+      "worst_sample_gap_mm": 20.0,
+      "accepted_collision_bound_only": true
+    },
+    "full cup yaw under held cube": {
+      "sample_count": 361,
+      "continuous_gap_lower_mm": 19.619808,
+      "nearest": {
+        "parts": [
+          "vertical--1-axle--12",
+          "bottom-lip--32"
+        ],
+        "fraction": 0.0,
+        "sample_gap_mm": 20.0
+      },
+      "worst_sample_gap_mm": 20.0,
+      "accepted_collision_bound_only": true
+    },
+    "lift to re-index cup=0": {
+      "sample_count": 321,
+      "continuous_gap_lower_mm": 19.340709,
+      "nearest": {
+        "parts": [
+          "vertical--1-axle--12",
+          "bottom-lip--32"
+        ],
+        "fraction": 0.0,
+        "sample_gap_mm": 20.0
+      },
+      "worst_sample_gap_mm": 20.0,
+      "accepted_collision_bound_only": true
+    },
+    "lift to re-index cup=90": {
+      "sample_count": 321,
+      "continuous_gap_lower_mm": 19.340709,
+      "nearest": {
+        "parts": [
+          "vertical--1-axle--12",
+          "bottom-lip--32"
+        ],
+        "fraction": 0.0,
+        "sample_gap_mm": 20.0
+      },
+      "worst_sample_gap_mm": 20.0,
+      "accepted_collision_bound_only": true
+    },
+    "re-index full cup yaw with head at 20": {
+      "sample_count": 721,
+      "continuous_gap_lower_mm": 35.274442,
+      "nearest": {
+        "parts": [
+          "vertical--1-axle-12",
+          "bottom-lip-32"
+        ],
+        "fraction": 0.0,
+        "sample_gap_mm": 35.464538
+      },
+      "worst_sample_gap_mm": 35.464538,
+      "accepted_collision_bound_only": true
+    }
+  },
+  "physicalAcceptance": false,
+  "closed_gate": [
+    "rack attachment and antirotation guides",
+    "stock independent hard travel stops",
+    "physical preload, traction, feedback, no-drop"
+  ],
+  "proof_boundary": "New stock cartridge components vs original rotating cup and corrected EV3 outer assembly; not the full assembled machine."
+}
