@@ -1,0 +1,2778 @@
+{
+  "status": "HOLD_R_ONLY_COMPONENT_PATH_REPAIRED_PENDING_TEST_AND_LOCK",
+  "replaced_no_parallel_overlap": true,
+  "published_donor_commit": "8184d9f06438a79e61b1a0ea0e2d4e50962d1ad6",
+  "old_R6_invalid_support_volume": {
+    "old_oem_3705": [
+      15.999999999999998,
+      48.0
+    ],
+    "added_R6_4519": [
+      36.0,
+      60.0
+    ],
+    "impossible_same_axis_overlap_mm": 12.0
+  },
+  "R6_axle_overlap_explicit_point_in_both_solids": [
+    {
+      "point_native": [
+        96.15,
+        37.2,
+        -24.21
+      ],
+      "material_in_original_3705": true,
+      "material_in_added_4519": true
+    },
+    {
+      "point_native": [
+        96.15,
+        41.125,
+        -24.21
+      ],
+      "material_in_original_3705": true,
+      "material_in_added_4519": true
+    },
+    {
+      "point_native": [
+        96.15,
+        46.7,
+        -24.21
+      ],
+      "material_in_original_3705": true,
+      "material_in_added_4519": true
+    }
+  ],
+  "R6_duplicate_half_bush_material_double_claim": [
+    {
+      "p": [
+        98.75,
+        46.75,
+        -24.12
+      ],
+      "old": true,
+      "added": true
+    },
+    {
+      "p": [
+        96.1,
+        46.75,
+        -21.02
+      ],
+      "old": true,
+      "added": true
+    },
+    {
+      "p": [
+        93.15,
+        46.75,
+        -24.2
+      ],
+      "old": true,
+      "added": true
+    }
+  ],
+  "retained_existing_OEM_donor_bush": "dock-side-end-bush-rear-P-lower-46",
+  "R8_native_3706_axis_world_centre": [
+    96.0,
+    40.0,
+    -24.000000000000004
+  ],
+  "R8_native_3706_plane_reach_Y_mm": [
+    16.2,
+    63.8
+  ],
+  "goal": "one 6L actual cross axle replaces old 4L + invalid extra 3L; spans all old registered bodies with no extra co-location; Y46 old half bush, two 32056 thickness4 at Y50/54, only Y58 new half bush",
+  "same_donor_known_stock_mate_count": 5,
+  "real_old_donor_apertures": [
+    {
+      "body": "dock-side-5L-riser-rear-P",
+      "part": "32316.dat",
+      "verified_hole_datum": [
+        [
+          96.0,
+          40.0,
+          -24.000000000000004
+        ]
+      ],
+      "native_aperture_kind": "true LDraw round bearing window",
+      "matching_primitive_reference_lines": [],
+      "face_intersection_radius_mm": 2.37943742224922,
+      "strict_surface_mating_witness": {
+        "parts": [
+          "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps",
+          "dock-side-5L-riser-rear-P"
+        ],
+        "ldraw": [
+          "3706.dat",
+          "32316.dat"
+        ],
+        "point_native_mm": [
+          98.24092,
+          36.8,
+          -23.2
+        ],
+        "triangles": [
+          145,
+          632
+        ]
+      },
+      "classification": "named fitting geometry only, known OEM insertion/axial retention not concluded"
+    },
+    {
+      "body": "dock-side-end-bush-rear-P-lower-18",
+      "part": "32123a.dat",
+      "verified_hole_datum": [
+        [
+          96.0,
+          18.0,
+          -24.0
+        ]
+      ],
+      "native_aperture_kind": "stock molded half-bush cross aperture",
+      "matching_primitive_reference_lines": [
+        "1 16 0 0 -5 1 0 0 0 0 1 0 10 0 axl2hole.dat"
+      ],
+      "face_intersection_radius_mm": 2.3794371988211958,
+      "strict_surface_mating_witness": {
+        "parts": [
+          "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps",
+          "dock-side-end-bush-rear-P-lower-18"
+        ],
+        "ldraw": [
+          "3706.dat",
+          "32123a.dat"
+        ],
+        "point_native_mm": [
+          98.24091980282003,
+          16.999999570997044,
+          -23.200000112210574
+        ],
+        "triangles": [
+          90,
+          26
+        ]
+      },
+      "classification": "named fitting geometry only, known OEM insertion/axial retention not concluded"
+    },
+    {
+      "body": "dock-side-end-bush-rear-P-lower-46",
+      "part": "32123a.dat",
+      "verified_hole_datum": [
+        [
+          96.0,
+          46.0,
+          -24.0
+        ]
+      ],
+      "native_aperture_kind": "stock molded half-bush cross aperture",
+      "matching_primitive_reference_lines": [
+        "1 16 0 0 -5 1 0 0 0 0 1 0 10 0 axl2hole.dat"
+      ],
+      "face_intersection_radius_mm": 2.379437422249219,
+      "strict_surface_mating_witness": {
+        "parts": [
+          "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps",
+          "dock-side-end-bush-rear-P-lower-46"
+        ],
+        "ldraw": [
+          "3706.dat",
+          "32123a.dat"
+        ],
+        "point_native_mm": [
+          98.24092,
+          44.0,
+          -23.200000000000003
+        ],
+        "triangles": [
+          145,
+          166
+        ]
+      },
+      "classification": "named fitting geometry only, known OEM insertion/axial retention not concluded"
+    },
+    {
+      "body": "dock-W-round-hole-7L-rail-P",
+      "part": "32524.dat",
+      "verified_hole_datum": [
+        [
+          96.0,
+          24.0,
+          -24.0
+        ]
+      ],
+      "native_aperture_kind": "true LDraw round bearing window",
+      "matching_primitive_reference_lines": [],
+      "face_intersection_radius_mm": 2.37943742224922,
+      "strict_surface_mating_witness": {
+        "parts": [
+          "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps",
+          "dock-W-round-hole-7L-rail-P"
+        ],
+        "ldraw": [
+          "3706.dat",
+          "32524.dat"
+        ],
+        "point_native_mm": [
+          98.24092,
+          27.2,
+          -23.2
+        ],
+        "triangles": [
+          145,
+          2594
+        ]
+      },
+      "classification": "named fitting geometry only, known OEM insertion/axial retention not concluded"
+    }
+  ],
+  "novel_hard_inner_pairs": [],
+  "declared_matched_legacy_aperture_part_keys": [
+    "dock-W-round-hole-7L-rail-P",
+    "dock-side-5L-riser-rear-P",
+    "dock-side-cross-spacer-rear-P-lower",
+    "dock-side-end-bush-rear-P-lower-18",
+    "dock-side-end-bush-rear-P-lower-46"
+  ],
+  "native_parts_new_stand": [
+    {
+      "id": "R96-original-3707-replaced-by-16L",
+      "part": "50451.dat",
+      "xyz_mm": [
+        96.0,
+        84.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": 0,
+      "step": 2,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "R104-second-independent-12L-Y",
+      "part": "3708.dat",
+      "xyz_mm": [
+        104.0,
+        92.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": 0,
+      "step": 2,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "paired-OEM-32056-folded-link-50",
+      "part": "32056.dat",
+      "xyz_mm": [
+        96.0,
+        50.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": 71,
+      "step": 3,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "paired-OEM-32056-folded-link-54",
+      "part": "32056.dat",
+      "xyz_mm": [
+        96.0,
+        54.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": 71,
+      "step": 3,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-96-half-bush-34",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        96.0,
+        34.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-96-half-bush-46",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        96.0,
+        46.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-96-half-bush-58",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        96.0,
+        58.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-104-half-bush-46",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        104.0,
+        46.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-104-half-bush-58",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        104.0,
+        58.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-104-half-bush-134",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        104.0,
+        134.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-104-half-bush-106",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        104.0,
+        106.0,
+        -32.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "actual-original-eye-half-bush-58",
+      "part": "32123a.dat",
+      "xyz_mm": [
+        96.0,
+        58.0,
+        -24.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "color": 72,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "R-new-7L-outer-upright",
+      "part": "32525.dat",
+      "xyz_mm": [
+        88.0,
+        96.0,
+        0.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "color": 71,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "R-inner-9L-moved-down-8",
+      "part": "32525.dat",
+      "xyz_mm": [
+        72.0,
+        96.0,
+        0.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "color": 71,
+      "step": 4,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "R-original-top-crossbrace-relocated-Y56",
+      "part": "32523.dat",
+      "xyz_mm": [
+        80.0,
+        128.0,
+        8.0
+      ],
+      "rot": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "color": 71,
+      "step": 5,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "R-original-top-crossbrace-pin-72-Y56",
+      "part": "2780.dat",
+      "xyz_mm": [
+        72.0,
+        128.0,
+        4.0
+      ],
+      "rot": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "color": 0,
+      "step": 5,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "R-original-top-crossbrace-pin-88-Y56",
+      "part": "2780.dat",
+      "xyz_mm": [
+        88.0,
+        128.0,
+        4.0
+      ],
+      "rot": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "color": 0,
+      "step": 5,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "shifted-wall-receiver-3L",
+      "part": "32523.dat",
+      "xyz_mm": [
+        88.0,
+        72.0,
+        8.0
+      ],
+      "rot": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "color": 71,
+      "step": 5,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "shifted-wall-true-pin-axis-72",
+      "part": "2780.dat",
+      "xyz_mm": [
+        88.0,
+        72.0,
+        4.0
+      ],
+      "rot": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "color": 0,
+      "step": 5,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "shifted-wall-true-pin-axis-80",
+      "part": "2780.dat",
+      "xyz_mm": [
+        88.0,
+        80.0,
+        4.0
+      ],
+      "rot": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "color": 0,
+      "step": 5,
+      "group": "true OEM partial R pilot"
+    },
+    {
+      "id": "shifted-wall-integral-55615-on-new-receiver",
+      "part": "55615.dat",
+      "xyz_mm": [
+        104.0,
+        64.0,
+        16.0
+      ],
+      "rot": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "color": 71,
+      "step": 6,
+      "group": "true OEM partial R pilot"
+    }
+  ],
+  "model_tests": [
+    {
+      "tray_mm": 0.0,
+      "actual_mesh_results": {
+        "new_to_donor": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "dock-side-5L-riser-rear-P"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32316.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                36.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                172
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "paired-OEM-32056-folded-link-50",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32056.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                48.8,
+                -21.759080219493075
+              ],
+              "triangles": [
+                1008,
+                159
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            },
+            {
+              "parts": [
+                "paired-OEM-32056-folded-link-54",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32056.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                52.8,
+                -21.759080219493075
+              ],
+              "triangles": [
+                1008,
+                159
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            },
+            {
+              "parts": [
+                "actual-original-eye-half-bush-58",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32123a.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                56.0,
+                -26.240919780506925
+              ],
+              "triangles": [
+                12,
+                155
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            }
+          ],
+          "strict_nonmating": []
+        },
+        "new_to_original_platform": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-2:R5 frame B4"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32278.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                108.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                2792
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-49:R5 frame B51"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32278.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                124.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                2792
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-61:R5 frame B63"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "40490.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                123.2,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                788
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-10:post collar N-96-74"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                76.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-11:post collar N-96-86"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                88.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-12:post collar N-96-90"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                92.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-13:post collar N-96-102"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                104.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-14:post collar N-96-134"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                136.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-15:post crossblock N-96-80"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "6536.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                84.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                738
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-16:post crossblock N-96-96"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "6536.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                100.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                738
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "R_foot55615"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "55615.dat"
+              ],
+              "point_native_mm": [
+                89.98919956456118,
+                102.74012126726774,
+                -2.059929875317726
+              ],
+              "triangles": [
+                2644,
+                1812
+              ],
+              "reason": "unchanged OEM integral foot connector in existing R outer Y104 round bore"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R_low48_pin72_104"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.41028576838933,
+                101.9580841294534,
+                -3.829836521691275
+              ],
+              "triangles": [
+                2708,
+                778
+              ],
+              "reason": "same established low-stop pins through actual same old x72/y104,112 holes"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R_low48_pin72_112"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.41028576838933,
+                109.9580841294534,
+                -3.829836521691275
+              ],
+              "triangles": [
+                3144,
+                778
+              ],
+              "reason": "same established low-stop pins through actual same old x72/y104,112 holes"
+            }
+          ],
+          "strict_nonmating": []
+        },
+        "donor_to_original_platform": {
+          "no_pair_if_none": null
+        },
+        "new_internal": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "paired-OEM-32056-folded-link-50"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32056.dat"
+              ],
+              "point_native_mm": [
+                93.75908,
+                48.0,
+                -31.2
+              ],
+              "triangles": [
+                147,
+                444
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "paired-OEM-32056-folded-link-54"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32056.dat"
+              ],
+              "point_native_mm": [
+                93.75908,
+                52.000000000000014,
+                -31.2
+              ],
+              "triangles": [
+                147,
+                444
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-34"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                32.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-46"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                44.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-58"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                56.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "R-original-top-crossbrace-pin-88-Y56"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                125.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                3920,
+                26
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "shifted-wall-true-pin-axis-72"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                69.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                868,
+                26
+              ],
+              "reason": "restored wall attachment via original pitch new outer upright"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "shifted-wall-true-pin-axis-80"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                77.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                1304,
+                26
+              ],
+              "reason": "restored wall attachment via original pitch new outer upright"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R-original-top-crossbrace-pin-72-Y56"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.4102857684109,
+                125.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                3920,
+                26
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-original-top-crossbrace-relocated-Y56",
+                "R-original-top-crossbrace-pin-72-Y56"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                73.22474263861396,
+                130.95641140551322,
+                4.799920901191457
+              ],
+              "triangles": [
+                608,
+                768
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-original-top-crossbrace-relocated-Y56",
+                "R-original-top-crossbrace-pin-88-Y56"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                89.22474263861396,
+                130.95641140551322,
+                4.799920901191457
+              ],
+              "triangles": [
+                1066,
+                768
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-true-pin-axis-72"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                69.95808412948568,
+                4.170163478333604
+              ],
+              "triangles": [
+                172,
+                778
+              ],
+              "reason": "new wall two W fasteners in real matching round holes"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-true-pin-axis-80"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                77.95808412948568,
+                4.170163478333604
+              ],
+              "triangles": [
+                608,
+                778
+              ],
+              "reason": "new wall two W fasteners in real matching round holes"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-integral-55615-on-new-receiver"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "55615.dat"
+              ],
+              "point_native_mm": [
+                86.74012126726875,
+                62.01080043543815,
+                5.940070124678885
+              ],
+              "triangles": [
+                979,
+                2172
+              ],
+              "reason": "wall integral pin into native W round receiver; retain wall load path"
+            }
+          ],
+          "strict_nonmating": []
+        }
+      }
+    },
+    {
+      "tray_mm": 24.4,
+      "actual_mesh_results": {
+        "new_to_donor": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "dock-side-5L-riser-rear-P"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32316.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                36.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                172
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "paired-OEM-32056-folded-link-50",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32056.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                48.8,
+                -21.759080219493075
+              ],
+              "triangles": [
+                1008,
+                159
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            },
+            {
+              "parts": [
+                "paired-OEM-32056-folded-link-54",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32056.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                52.8,
+                -21.759080219493075
+              ],
+              "triangles": [
+                1008,
+                159
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            },
+            {
+              "parts": [
+                "actual-original-eye-half-bush-58",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32123a.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                56.0,
+                -26.240919780506925
+              ],
+              "triangles": [
+                12,
+                155
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            }
+          ],
+          "strict_nonmating": []
+        },
+        "new_to_original_platform": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-2:R5 frame B4"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32278.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                108.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                2792
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-49:R5 frame B51"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32278.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                124.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                2792
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-61:R5 frame B63"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "40490.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                123.2,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                788
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-10:post collar N-96-74"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                76.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-11:post collar N-96-86"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                88.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-12:post collar N-96-90"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                92.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-13:post collar N-96-102"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                104.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-14:post collar N-96-134"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                136.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-15:post crossblock N-96-80"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "6536.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                84.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                738
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-16:post crossblock N-96-96"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "6536.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                100.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                738
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "R_foot55615"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "55615.dat"
+              ],
+              "point_native_mm": [
+                89.98919956456118,
+                102.74012126726774,
+                -2.059929875317726
+              ],
+              "triangles": [
+                2644,
+                1812
+              ],
+              "reason": "unchanged OEM integral foot connector in existing R outer Y104 round bore"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R_low48_pin72_104"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.41028576838933,
+                101.9580841294534,
+                -3.829836521691275
+              ],
+              "triangles": [
+                2708,
+                778
+              ],
+              "reason": "same established low-stop pins through actual same old x72/y104,112 holes"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R_low48_pin72_112"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.41028576838933,
+                109.9580841294534,
+                -3.829836521691275
+              ],
+              "triangles": [
+                3144,
+                778
+              ],
+              "reason": "same established low-stop pins through actual same old x72/y104,112 holes"
+            }
+          ],
+          "strict_nonmating": []
+        },
+        "donor_to_original_platform": {
+          "no_pair_if_none": null
+        },
+        "new_internal": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "paired-OEM-32056-folded-link-50"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32056.dat"
+              ],
+              "point_native_mm": [
+                93.75908,
+                48.0,
+                -31.2
+              ],
+              "triangles": [
+                147,
+                444
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "paired-OEM-32056-folded-link-54"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32056.dat"
+              ],
+              "point_native_mm": [
+                93.75908,
+                52.000000000000014,
+                -31.2
+              ],
+              "triangles": [
+                147,
+                444
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-34"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                32.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-46"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                44.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-58"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                56.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "R-original-top-crossbrace-pin-88-Y56"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                125.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                3920,
+                26
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "shifted-wall-true-pin-axis-72"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                69.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                868,
+                26
+              ],
+              "reason": "restored wall attachment via original pitch new outer upright"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "shifted-wall-true-pin-axis-80"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                77.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                1304,
+                26
+              ],
+              "reason": "restored wall attachment via original pitch new outer upright"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R-original-top-crossbrace-pin-72-Y56"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.4102857684109,
+                125.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                3920,
+                26
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-original-top-crossbrace-relocated-Y56",
+                "R-original-top-crossbrace-pin-72-Y56"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                73.22474263861396,
+                130.95641140551322,
+                4.799920901191457
+              ],
+              "triangles": [
+                608,
+                768
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-original-top-crossbrace-relocated-Y56",
+                "R-original-top-crossbrace-pin-88-Y56"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                89.22474263861396,
+                130.95641140551322,
+                4.799920901191457
+              ],
+              "triangles": [
+                1066,
+                768
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-true-pin-axis-72"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                69.95808412948568,
+                4.170163478333604
+              ],
+              "triangles": [
+                172,
+                778
+              ],
+              "reason": "new wall two W fasteners in real matching round holes"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-true-pin-axis-80"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                77.95808412948568,
+                4.170163478333604
+              ],
+              "triangles": [
+                608,
+                778
+              ],
+              "reason": "new wall two W fasteners in real matching round holes"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-integral-55615-on-new-receiver"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "55615.dat"
+              ],
+              "point_native_mm": [
+                86.74012126726875,
+                62.01080043543815,
+                5.940070124678885
+              ],
+              "triangles": [
+                979,
+                2172
+              ],
+              "reason": "wall integral pin into native W round receiver; retain wall load path"
+            }
+          ],
+          "strict_nonmating": []
+        }
+      }
+    },
+    {
+      "tray_mm": 48.8,
+      "actual_mesh_results": {
+        "new_to_donor": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "dock-side-5L-riser-rear-P"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32316.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                36.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                172
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "paired-OEM-32056-folded-link-50",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32056.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                48.8,
+                -21.759080219493075
+              ],
+              "triangles": [
+                1008,
+                159
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            },
+            {
+              "parts": [
+                "paired-OEM-32056-folded-link-54",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32056.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                52.8,
+                -21.759080219493075
+              ],
+              "triangles": [
+                1008,
+                159
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            },
+            {
+              "parts": [
+                "actual-original-eye-half-bush-58",
+                "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps"
+              ],
+              "ldraw": [
+                "32123a.dat",
+                "3706.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                56.0,
+                -26.240919780506925
+              ],
+              "triangles": [
+                12,
+                155
+              ],
+              "reason": "real new two round thin bores and stock same axis half bush seating"
+            }
+          ],
+          "strict_nonmating": []
+        },
+        "new_to_original_platform": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-2:R5 frame B4"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32278.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                108.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                2792
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-49:R5 frame B51"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32278.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                124.8,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                2792
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "frame-61:R5 frame B63"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "40490.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                123.2,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                788
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-10:post collar N-96-74"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                76.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-11:post collar N-96-86"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                88.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-12:post collar N-96-90"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                92.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-13:post collar N-96-102"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                104.00000000000001,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-14:post collar N-96-134"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                136.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                160
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-15:post crossblock N-96-80"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "6536.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                84.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                738
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "pivot-16:post crossblock N-96-96"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "6536.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                100.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                738
+              ],
+              "reason": "all original host/key sleeves retained, true original Y axis"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "R_foot55615"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "55615.dat"
+              ],
+              "point_native_mm": [
+                89.98919956456118,
+                102.74012126726774,
+                -2.059929875317726
+              ],
+              "triangles": [
+                2644,
+                1812
+              ],
+              "reason": "unchanged OEM integral foot connector in existing R outer Y104 round bore"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R_low48_pin72_104"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.41028576838933,
+                101.9580841294534,
+                -3.829836521691275
+              ],
+              "triangles": [
+                2708,
+                778
+              ],
+              "reason": "same established low-stop pins through actual same old x72/y104,112 holes"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R_low48_pin72_112"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.41028576838933,
+                109.9580841294534,
+                -3.829836521691275
+              ],
+              "triangles": [
+                3144,
+                778
+              ],
+              "reason": "same established low-stop pins through actual same old x72/y104,112 holes"
+            }
+          ],
+          "strict_nonmating": []
+        },
+        "donor_to_original_platform": {
+          "no_pair_if_none": null
+        },
+        "new_internal": {
+          "known_round_or_key_mate": [
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "paired-OEM-32056-folded-link-50"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32056.dat"
+              ],
+              "point_native_mm": [
+                93.75908,
+                48.0,
+                -31.2
+              ],
+              "triangles": [
+                147,
+                444
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "paired-OEM-32056-folded-link-54"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32056.dat"
+              ],
+              "point_native_mm": [
+                93.75908,
+                52.000000000000014,
+                -31.2
+              ],
+              "triangles": [
+                147,
+                444
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-34"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                32.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-46"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                44.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R96-original-3707-replaced-by-16L",
+                "actual-original-96-half-bush-58"
+              ],
+              "ldraw": [
+                "50451.dat",
+                "32123a.dat"
+              ],
+              "point_native_mm": [
+                95.2,
+                56.0,
+                -29.75908
+              ],
+              "triangles": [
+                145,
+                174
+              ],
+              "reason": "intentional true Y through axle location"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "R-original-top-crossbrace-pin-88-Y56"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                125.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                3920,
+                26
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "shifted-wall-true-pin-axis-72"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                69.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                868,
+                26
+              ],
+              "reason": "restored wall attachment via original pitch new outer upright"
+            },
+            {
+              "parts": [
+                "R-new-7L-outer-upright",
+                "shifted-wall-true-pin-axis-80"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                77.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                1304,
+                26
+              ],
+              "reason": "restored wall attachment via original pitch new outer upright"
+            },
+            {
+              "parts": [
+                "R-inner-9L-moved-down-8",
+                "R-original-top-crossbrace-pin-72-Y56"
+              ],
+              "ldraw": [
+                "32525.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                74.4102857684109,
+                125.95808412948568,
+                3.8298365216663957
+              ],
+              "triangles": [
+                3920,
+                26
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-original-top-crossbrace-relocated-Y56",
+                "R-original-top-crossbrace-pin-72-Y56"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                73.22474263861396,
+                130.95641140551322,
+                4.799920901191457
+              ],
+              "triangles": [
+                608,
+                768
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "R-original-top-crossbrace-relocated-Y56",
+                "R-original-top-crossbrace-pin-88-Y56"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                89.22474263861396,
+                130.95641140551322,
+                4.799920901191457
+              ],
+              "triangles": [
+                1066,
+                768
+              ],
+              "reason": "existing top crossbrace moved by one pitch, two real round bores"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-true-pin-axis-72"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                69.95808412948568,
+                4.170163478333604
+              ],
+              "triangles": [
+                172,
+                778
+              ],
+              "reason": "new wall two W fasteners in real matching round holes"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-true-pin-axis-80"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "2780.dat"
+              ],
+              "point_native_mm": [
+                90.4102857684109,
+                77.95808412948568,
+                4.170163478333604
+              ],
+              "triangles": [
+                608,
+                778
+              ],
+              "reason": "new wall two W fasteners in real matching round holes"
+            },
+            {
+              "parts": [
+                "shifted-wall-receiver-3L",
+                "shifted-wall-integral-55615-on-new-receiver"
+              ],
+              "ldraw": [
+                "32523.dat",
+                "55615.dat"
+              ],
+              "point_native_mm": [
+                86.74012126726875,
+                62.01080043543815,
+                5.940070124678885
+              ],
+              "triangles": [
+                979,
+                2172
+              ],
+              "reason": "wall integral pin into native W round receiver; retain wall load path"
+            }
+          ],
+          "strict_nonmating": []
+        }
+      }
+    }
+  ]
+}

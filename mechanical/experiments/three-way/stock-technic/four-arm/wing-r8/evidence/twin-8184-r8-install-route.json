@@ -1,0 +1,56 @@
+{
+  "status": "HOLD_STILL_BENCH_ONLY",
+  "planned_order_not_physical_acceptance": true,
+  "no_clamp_or_motor": true,
+  "original_offsets_still_require_real_pin_force": true,
+  "one_long_axle_not_two": true,
+  "main_parts": [
+    3706,
+    3708,
+    50451
+  ],
+  "critical_paths": [
+    {
+      "component": "R8-3706-single-shaft-retains-old-dock-and-new-32056-laps",
+      "feed_direction_before_seat": "+Y",
+      "sample_step_mm": 0.5,
+      "samples": 145,
+      "tray_drop_mm": 48.8,
+      "steps": "Before lower brace is captive: remove old 3705; place original collars and 3713 on one line. Feed replacement 3706 from below (+Y) through both 32056, the donor riser and 32524 rail. Add new Y58 collar only after seating.",
+      "explicit_original_platform_parts_omitted_temporarily": [],
+      "new_parts_added_after": [
+        "actual-original-eye-half-bush-58"
+      ],
+      "blocked": []
+    },
+    {
+      "component": "shifted-wall-true-pin-axis-80",
+      "feed_direction_before_seat": "+Z",
+      "sample_step_mm": 0.5,
+      "samples": 37,
+      "tray_drop_mm": 48.8,
+      "steps": "Fit Y80 OEM screwless pin with rear hand lever/tab detached and stock wall still off; both old frame bores stay matched.",
+      "explicit_original_platform_parts_omitted_temporarily": [
+        "short-lever-1:R3 low lever link",
+        "short-lever-3:short hand tab"
+      ],
+      "new_parts_added_after": [
+        "shifted-wall-integral-55615-on-new-receiver"
+      ],
+      "blocked": []
+    },
+    {
+      "component": "shifted-wall-integral-55615-on-new-receiver",
+      "feed_direction_before_seat": "+Z",
+      "sample_step_mm": 0.5,
+      "samples": 49,
+      "tray_drop_mm": 48.8,
+      "steps": "Slide wall integral pins into the retained 32523 receiver from +W with hand tab detached. Reinstall the untouched hand lever after its own prescribed service path is cleared.",
+      "explicit_original_platform_parts_omitted_temporarily": [
+        "short-lever-3:short hand tab"
+      ],
+      "new_parts_added_after": [],
+      "blocked": []
+    }
+  ]
+}

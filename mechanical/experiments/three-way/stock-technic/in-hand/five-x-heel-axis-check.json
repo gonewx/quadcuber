@@ -1,0 +1,938 @@
+{
+  "status": "DIGITAL_STOP_CHECK_ONLY",
+  "right_to_remove_center_column": false,
+  "no_power": true,
+  "force_N": null,
+  "torque_Nmm": null,
+  "layer_commits": 0,
+  "four_mirrored_pairs": {
+    "x-n-heel--1": {
+      "rejected_original_axis_pair": {
+        "historical_3706_X_bounds": [
+          [
+            -59.8,
+            -42.4,
+            13.6
+          ],
+          [
+            -12.2,
+            -37.6,
+            18.4
+          ]
+        ],
+        "historical_3705_Y_bounds": [
+          [
+            -50.4,
+            -56.0,
+            13.6
+          ],
+          [
+            -45.6,
+            -24.0,
+            18.4
+          ]
+        ],
+        "center_line_cross_mm": [
+          -48,
+          -40,
+          15.999999999999996
+        ],
+        "strict_mesh": {
+          "a": "x-n-heel--1-short-keyed-shoe-axis",
+          "b": "x-n-heel--1-spine-inside-axle",
+          "parts": [
+            "3706.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -50.3701708,
+            -42.3701708,
+            16.150084
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        }
+      },
+      "short_test": {
+        "new_axes_separation_along_X_mm": 0.8,
+        "horizontal_87083_bounds_mm": [
+          [
+            -44.8,
+            -43.2,
+            12.8
+          ],
+          [
+            -13.0,
+            -36.8,
+            19.2
+          ]
+        ],
+        "outer_head_triangle_crossing_short_probe": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.05,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.1,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.2,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.4,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -1.6,
+            "strict_native": null
+          }
+        ],
+        "inner_key_stop_approach": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 0.05,
+            "strict_native": {
+              "a": "x-n-heel--1-keyed-heel-link-24",
+              "b": "x-n-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.05,
+                -37.0439132,
+                14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.1,
+            "strict_native": {
+              "a": "x-n-heel--1-keyed-heel-link-24",
+              "b": "x-n-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.1,
+                -37.0439132,
+                14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.2,
+            "strict_native": {
+              "a": "x-n-heel--1-keyed-heel-link-24",
+              "b": "x-n-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.2,
+                -37.0439132,
+                14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.4,
+            "strict_native": {
+              "a": "x-n-heel--1-keyed-heel-link-24",
+              "b": "x-n-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.4,
+                -37.0439132,
+                14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 1.6,
+            "strict_native": {
+              "a": "x-n-heel--1-keyed-heel-link-24",
+              "b": "x-n-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.8,
+                -40.48,
+                18.3046
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          }
+        ],
+        "independent_positive_radial_containment": {
+          "section_rays": 720,
+          "sections": {
+            "molded_shoulder_before_shift": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            },
+            "nominal_eye_mouth": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": false
+            },
+            "nominal_eye_throat": {
+              "nearest_radius_min_mm": 2.3536119,
+              "nearest_radius_max_mm": 2.4,
+              "ray_17_deg_radius_mm": [
+                2.36549219,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            }
+          },
+          "local_axial_translation_example_mm": -1.9,
+          "shared_solid_witness_after_translation_mm": [
+            -42.5,
+            -37.3223467,
+            16.8186408
+          ],
+          "mouth_larger_than_throat": true,
+          "meaning": "Native coaxial rigid containment witness, not an exact stop angle, slack threshold, fit tolerance or carrying-force result."
+        }
+      }
+    },
+    "x-n-heel-1": {
+      "rejected_original_axis_pair": {
+        "historical_3706_X_bounds": [
+          [
+            -59.8,
+            -42.4,
+            -18.4
+          ],
+          [
+            -12.2,
+            -37.6,
+            -13.6
+          ]
+        ],
+        "historical_3705_Y_bounds": [
+          [
+            -50.4,
+            -56.0,
+            -18.4
+          ],
+          [
+            -45.6,
+            -24.0,
+            -13.6
+          ]
+        ],
+        "center_line_cross_mm": [
+          -48,
+          -40,
+          -16.000000000000004
+        ],
+        "strict_mesh": {
+          "a": "x-n-heel-1-short-keyed-shoe-axis",
+          "b": "x-n-heel-1-spine-inside-axle",
+          "parts": [
+            "3706.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -50.3701708,
+            -42.3701708,
+            -15.849916
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        }
+      },
+      "short_test": {
+        "new_axes_separation_along_X_mm": 0.8,
+        "horizontal_87083_bounds_mm": [
+          [
+            -44.8,
+            -43.2,
+            -19.2
+          ],
+          [
+            -13.0,
+            -36.8,
+            -12.8
+          ]
+        ],
+        "outer_head_triangle_crossing_short_probe": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.05,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.1,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.2,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.4,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -1.6,
+            "strict_native": null
+          }
+        ],
+        "inner_key_stop_approach": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 0.05,
+            "strict_native": {
+              "a": "x-n-heel-1-keyed-heel-link-24",
+              "b": "x-n-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.05,
+                -37.0439132,
+                -17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.1,
+            "strict_native": {
+              "a": "x-n-heel-1-keyed-heel-link-24",
+              "b": "x-n-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.1,
+                -37.0439132,
+                -17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.2,
+            "strict_native": {
+              "a": "x-n-heel-1-keyed-heel-link-24",
+              "b": "x-n-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.2,
+                -37.0439132,
+                -17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.4,
+            "strict_native": {
+              "a": "x-n-heel-1-keyed-heel-link-24",
+              "b": "x-n-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.4,
+                -37.0439132,
+                -17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 1.6,
+            "strict_native": {
+              "a": "x-n-heel-1-keyed-heel-link-24",
+              "b": "x-n-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                -28.8,
+                -40.48,
+                -13.6954
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          }
+        ],
+        "independent_positive_radial_containment": {
+          "section_rays": 720,
+          "sections": {
+            "molded_shoulder_before_shift": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            },
+            "nominal_eye_mouth": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": false
+            },
+            "nominal_eye_throat": {
+              "nearest_radius_min_mm": 2.3536119,
+              "nearest_radius_max_mm": 2.4,
+              "ray_17_deg_radius_mm": [
+                2.36549219,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            }
+          },
+          "local_axial_translation_example_mm": -1.9,
+          "shared_solid_witness_after_translation_mm": [
+            -42.5,
+            -37.3223467,
+            -15.1813592
+          ],
+          "mouth_larger_than_throat": true,
+          "meaning": "Native coaxial rigid containment witness, not an exact stop angle, slack threshold, fit tolerance or carrying-force result."
+        }
+      }
+    },
+    "x-p-heel--1": {
+      "rejected_original_axis_pair": {
+        "historical_3706_X_bounds": [
+          [
+            12.2,
+            -42.4,
+            -18.4
+          ],
+          [
+            59.8,
+            -37.6,
+            -13.6
+          ]
+        ],
+        "historical_3705_Y_bounds": [
+          [
+            45.6,
+            -56.0,
+            -18.4
+          ],
+          [
+            50.4,
+            -24.0,
+            -13.6
+          ]
+        ],
+        "center_line_cross_mm": [
+          48,
+          -40,
+          -16
+        ],
+        "strict_mesh": {
+          "a": "x-p-heel--1-short-keyed-shoe-axis",
+          "b": "x-p-heel--1-spine-inside-axle",
+          "parts": [
+            "3706.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            50.3701708,
+            -42.3701708,
+            -16.150084
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        }
+      },
+      "short_test": {
+        "new_axes_separation_along_X_mm": 0.8,
+        "horizontal_87083_bounds_mm": [
+          [
+            13.0,
+            -43.2,
+            -19.2
+          ],
+          [
+            44.8,
+            -36.8,
+            -12.8
+          ]
+        ],
+        "outer_head_triangle_crossing_short_probe": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.05,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.1,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.2,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.4,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -1.6,
+            "strict_native": null
+          }
+        ],
+        "inner_key_stop_approach": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 0.05,
+            "strict_native": {
+              "a": "x-p-heel--1-keyed-heel-link-24",
+              "b": "x-p-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.05,
+                -37.0439132,
+                -14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.1,
+            "strict_native": {
+              "a": "x-p-heel--1-keyed-heel-link-24",
+              "b": "x-p-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.1,
+                -37.0439132,
+                -14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.2,
+            "strict_native": {
+              "a": "x-p-heel--1-keyed-heel-link-24",
+              "b": "x-p-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.2,
+                -37.0439132,
+                -14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.4,
+            "strict_native": {
+              "a": "x-p-heel--1-keyed-heel-link-24",
+              "b": "x-p-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.4,
+                -37.0439132,
+                -14.7754356
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 1.6,
+            "strict_native": {
+              "a": "x-p-heel--1-keyed-heel-link-24",
+              "b": "x-p-heel--1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.8,
+                -40.48,
+                -18.3046
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          }
+        ],
+        "independent_positive_radial_containment": {
+          "section_rays": 720,
+          "sections": {
+            "molded_shoulder_before_shift": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            },
+            "nominal_eye_mouth": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": false
+            },
+            "nominal_eye_throat": {
+              "nearest_radius_min_mm": 2.3536119,
+              "nearest_radius_max_mm": 2.4,
+              "ray_17_deg_radius_mm": [
+                2.36549219,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            }
+          },
+          "local_axial_translation_example_mm": -1.9,
+          "shared_solid_witness_after_translation_mm": [
+            42.5,
+            -37.3223467,
+            -15.1813592
+          ],
+          "mouth_larger_than_throat": true,
+          "meaning": "Native coaxial rigid containment witness, not an exact stop angle, slack threshold, fit tolerance or carrying-force result."
+        }
+      }
+    },
+    "x-p-heel-1": {
+      "rejected_original_axis_pair": {
+        "historical_3706_X_bounds": [
+          [
+            12.2,
+            -42.4,
+            13.6
+          ],
+          [
+            59.8,
+            -37.6,
+            18.4
+          ]
+        ],
+        "historical_3705_Y_bounds": [
+          [
+            45.6,
+            -56.0,
+            13.6
+          ],
+          [
+            50.4,
+            -24.0,
+            18.4
+          ]
+        ],
+        "center_line_cross_mm": [
+          48,
+          -40,
+          16
+        ],
+        "strict_mesh": {
+          "a": "x-p-heel-1-short-keyed-shoe-axis",
+          "b": "x-p-heel-1-spine-inside-axle",
+          "parts": [
+            "3706.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            50.3701708,
+            -42.3701708,
+            15.849916
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        }
+      },
+      "short_test": {
+        "new_axes_separation_along_X_mm": 0.8,
+        "horizontal_87083_bounds_mm": [
+          [
+            13.0,
+            -43.2,
+            12.8
+          ],
+          [
+            44.8,
+            -36.8,
+            19.2
+          ]
+        ],
+        "outer_head_triangle_crossing_short_probe": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.05,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.1,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.2,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.4,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": -1.6,
+            "strict_native": null
+          }
+        ],
+        "inner_key_stop_approach": [
+          {
+            "shift_local_mm": 0,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 0.05,
+            "strict_native": {
+              "a": "x-p-heel-1-keyed-heel-link-24",
+              "b": "x-p-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.05,
+                -37.0439132,
+                17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.1,
+            "strict_native": {
+              "a": "x-p-heel-1-keyed-heel-link-24",
+              "b": "x-p-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.1,
+                -37.0439132,
+                17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.2,
+            "strict_native": {
+              "a": "x-p-heel-1-keyed-heel-link-24",
+              "b": "x-p-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.2,
+                -37.0439132,
+                17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.4,
+            "strict_native": {
+              "a": "x-p-heel-1-keyed-heel-link-24",
+              "b": "x-p-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.4,
+                -37.0439132,
+                17.2245644
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          },
+          {
+            "shift_local_mm": 0.8,
+            "strict_native": null
+          },
+          {
+            "shift_local_mm": 1.6,
+            "strict_native": {
+              "a": "x-p-heel-1-keyed-heel-link-24",
+              "b": "x-p-heel-1-fixed-round-eye-32",
+              "parts": [
+                "6536.dat",
+                "15100.dat"
+              ],
+              "point_mm": [
+                28.8,
+                -40.48,
+                13.6954
+              ],
+              "a_interface": "body",
+              "b_interface": "explicit contact classification still required"
+            }
+          }
+        ],
+        "independent_positive_radial_containment": {
+          "section_rays": 720,
+          "sections": {
+            "molded_shoulder_before_shift": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            },
+            "nominal_eye_mouth": {
+              "nearest_radius_min_mm": 3.13837628,
+              "nearest_radius_max_mm": 3.20036529,
+              "ray_17_deg_radius_mm": [
+                3.1541375,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": false
+            },
+            "nominal_eye_throat": {
+              "nearest_radius_min_mm": 2.3536119,
+              "nearest_radius_max_mm": 2.4,
+              "ray_17_deg_radius_mm": [
+                2.36549219,
+                3.54875728
+              ],
+              "at_r2p8_ray_17deg_inside_solid": true
+            }
+          },
+          "local_axial_translation_example_mm": -1.9,
+          "shared_solid_witness_after_translation_mm": [
+            42.5,
+            -37.3223467,
+            16.8186408
+          ],
+          "mouth_larger_than_throat": true,
+          "meaning": "Native coaxial rigid containment witness, not an exact stop angle, slack threshold, fit tolerance or carrying-force result."
+        }
+      }
+    }
+  }
+}
