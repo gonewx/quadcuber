@@ -1,0 +1,47 @@
+{
+  "stock_crank": "32056 at its two 16mm separated cross holes (do not use perpendicular leg as pivot).",
+  "stock_link": "32524 round holes 48 mm apart, stacked in W +6 mm relative to crank.",
+  "crank_shaft_xy_mm": [
+    -28.0,
+    -8.0
+  ],
+  "slide_axis_y_mm": 0.0,
+  "ranges": {
+    "45_135": {
+      "net_travel_mm": 22.62741699796952,
+      "slide_pin_u_mm": [
+        8.571772974879075,
+        31.199189972848593
+      ],
+      "max_frictionless_side_to_axial_ratio": 0.1690308509457033,
+      "minimum_abs_dx_dtheta_mm_per_rad": 10.530792031316281
+    },
+    "30_150": {
+      "net_travel_mm": 27.712812921102042,
+      "slide_pin_u_mm": [
+        6.143593539448979,
+        33.85640646055102
+      ],
+      "max_frictionless_side_to_axial_ratio": 0.1690308509457033,
+      "minimum_abs_dx_dtheta_mm_per_rad": 7.999999999999999
+    },
+    "54_126": {
+      "net_travel_mm": 18.809128073359137,
+      "slide_pin_u_mm": [
+        10.340112894680992,
+        29.14924096804013
+      ],
+      "max_frictionless_side_to_axial_ratio": 0.1690308509457033,
+      "minimum_abs_dx_dtheta_mm_per_rad": 11.97036812048999
+    }
+  },
+  "24mm_core_hard_limits_at_carriage_centre_u_mm": [
+    8.0,
+    32.0
+  ],
+  "limitations": [
+    "The output annulus/Q pin must still be coupled to the nonrotating carriage without crossing a guide, model and measure before driving.",
+    "No off-axis mechanism is included in the stationary motor package, no measured Geekservo angles, force, or powered release.",
+    "Nominal Jacobian is for rigid pin geometry only. Controller must remain before both hard stops and outside all pinch/singular zones."
+  ]
+}
