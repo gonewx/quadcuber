@@ -2,6 +2,7 @@
 import argparse
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import sys
 
@@ -53,9 +54,15 @@ def assess(parts, dy, dz, roll, source, sat):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     base = Path(__file__).resolve().parents[1]
-    p.add_argument("--stock", type=Path, default=base/"one")
-    p.add_argument("--b2", type=Path, default=base/"one"/"b2")
-    p.add_argument("--sweep", type=Path, default=base/"two")
+    stock = base if (base/"stock_head.py").is_file() else base/"one"
+    if "QC_STOCK_BASE" not in os.environ:
+        for parent in base.parents:
+            if (parent/"mechanical"/"candidate.py").is_file():
+                os.environ["QC_STOCK_BASE"]=str(parent)
+                break
+    p.add_argument("--stock", type=Path, default=stock)
+    p.add_argument("--b2", type=Path, default=stock/"b2")
+    p.add_argument("--sweep", type=Path, default=base/"checks" if (base/"checks"/"sweep_samples.py").is_file() else base/"two")
     a = p.parse_args()
     sys.path[:0] = [str(a.stock),str(a.b2),str(a.sweep)]
     import stock_head as h

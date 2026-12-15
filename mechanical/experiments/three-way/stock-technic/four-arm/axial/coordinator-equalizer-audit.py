@@ -8,12 +8,12 @@ from pathlib import Path
 import sys
 
 P=Path(__file__).resolve().parent
-sys.path.insert(0,str(P.parent/'two'))
-import sweep_assembly as S
+sys.path.insert(0,str(P.parent/'checks' if (P.parent/'checks'/'sweep_assembly.py').is_file() else P.parent/'two'))
 import numpy as np
 spec=importlib.util.spec_from_file_location('eq',P/'coordinator-equalizer.py')
 M=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(M)
+import sweep_assembly as S
 
 
 def bbox_hit(a,b):

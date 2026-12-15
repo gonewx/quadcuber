@@ -11,13 +11,19 @@ from hashlib import sha256
 import json
 from math import cos, sin, radians, degrees, sqrt
 from pathlib import Path
+import os
 import sys
 
 import numpy as np
 from scipy.optimize import brentq
 
 HERE=Path(__file__).resolve().parent
-STOCK=HERE.parent/'one'
+STOCK=HERE.parent if (HERE.parent/'stock_head.py').is_file() else HERE.parent/'one'
+if 'QC_STOCK_BASE' not in os.environ:
+    for parent in HERE.parents:
+        if (parent/'mechanical'/'candidate.py').is_file():
+            os.environ['QC_STOCK_BASE']=str(parent)
+            break
 sys.path[:0]=[str(STOCK/'b4'),str(STOCK/'b2'),str(STOCK)]
 import b5_head as B5
 
