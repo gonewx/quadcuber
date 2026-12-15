@@ -1,0 +1,1990 @@
+{
+  "no_release": true,
+  "branch_evidence_ref": "cdd8e07bb484081a500c3e7e0cf0a2cf76a1c676",
+  "old_frame_base": "dd9887f",
+  "scope": "OEM R3 local contrast: round snap-lock axle pin instead of a drifting 2L key.\n\nFixture U faces the cube. Per side: 32523 actual 8 mm web at U4..12,\n11478 actual thin keyed plate at U12..16, proposed keyed end U12..20.\nThe authentic 32316 fixed stator is at U-4..4. This is NOT a whole R3\nrebuild, robot clearance certificate or material / release test.\n",
+  "meshes": {
+    "3749.dat": {
+      "source": "https://library.ldraw.org/library/official/parts/3749.dat",
+      "sha256": "45cc85e7a28f7d0f9cd8be2aaeba090d91e7aa54649344f19c8fa5dc81684985"
+    },
+    "connect8.dat": {
+      "source": "https://library.ldraw.org/library/official/p/connect8.dat",
+      "sha256": "0bc309d24dbf2b1bda1a0dde6a065d230e81c7d1f012c622ac0fafecf7f98529"
+    },
+    "axleend20.dat": {
+      "source": "https://library.ldraw.org/library/official/p/axleend20.dat",
+      "sha256": "ab1e77729fa281549ece68f4ba918b7a673ab4b4678df930969ef1cd016f86c8"
+    },
+    "43093.dat": {
+      "source": "https://library.ldraw.org/library/official/parts/43093.dat",
+      "sha256": "6ff7c720e1492cf27e8a10a79ffb2eda93608ffea43dc3f40670f399141311b2"
+    },
+    "confric4.dat": {
+      "source": "https://library.ldraw.org/library/official/p/confric4.dat",
+      "sha256": "038addd6f853b704739ee4c9d9432a9557b02e2e6ab8ba874abb35bd9c90a56a"
+    },
+    "fric.dat": {
+      "source": "https://library.ldraw.org/library/official/p/fric.dat",
+      "sha256": "7d8e50de2144286e6028ea5c97d03b9c5ef50f8c3353527fc2f5d8d36ba4b85b"
+    }
+  },
+  "results": [
+    {
+      "part": "43093.dat",
+      "box_UVW_mm": {
+        "fixed_32316": [
+          [
+            -4.0,
+            -3.6,
+            -19.6
+          ],
+          [
+            4.0,
+            3.6,
+            19.6
+          ]
+        ],
+        "moving_32523": [
+          [
+            4.0,
+            -11.600000000000001,
+            12.4
+          ],
+          [
+            12.0,
+            11.600000000000001,
+            19.6
+          ]
+        ],
+        "keyed_11478": [
+          [
+            12.0,
+            -3.6,
+            -19.6
+          ],
+          [
+            16.0,
+            3.6,
+            19.6
+          ]
+        ],
+        "2L_R2": [
+          [
+            0.0,
+            -2.4000000000000004,
+            13.6
+          ],
+          [
+            16.0,
+            2.4000000000000004,
+            18.4
+          ]
+        ],
+        "2L_R3": [
+          [
+            4.0,
+            -2.4000000000000004,
+            13.6
+          ],
+          [
+            20.0,
+            2.4000000000000004,
+            18.4
+          ]
+        ],
+        "candidate": [
+          [
+            4.0,
+            -3.2,
+            12.8
+          ],
+          [
+            19.8,
+            3.2,
+            19.2
+          ]
+        ],
+        "R3_clutch_collar": [
+          [
+            16.0,
+            -3.6,
+            12.4
+          ],
+          [
+            20.0,
+            3.6,
+            19.6
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "label": "R2-original-2L-key-4mm-deeper-than-R3",
+          "stator_overlap": {
+            "witness_UVW_mm": [
+              3.2,
+              -0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 65,
+            "fixed_triangle": 1808
+          }
+        },
+        {
+          "label": "flush known nominal unsafe anti-walk R3",
+          "stator_overlap": null
+        },
+        {
+          "label": "nominal snap-pin staged alone",
+          "stator_overlap": null
+        }
+      ],
+      "tip_shank_collar_sections_mm": [
+        {
+          "u_sample_mm": 4.2,
+          "stock_hole_inner_radial_min_mm": 3.1385684306673474,
+          "stock_hole_inner_radial_max_mm": 3.2000760401027386,
+          "pin_outer_radial_max_mm": 2.600027103314885,
+          "pin_outer_minus_throat_max_mm": -0.5884673917216245,
+          "angles_with_radial_overlap": 0
+        },
+        {
+          "u_sample_mm": 8.1,
+          "stock_hole_inner_radial_min_mm": 2.3539263230005094,
+          "stock_hole_inner_radial_max_mm": 2.4000570300770527,
+          "pin_outer_radial_max_mm": 2.4000570300770527,
+          "pin_outer_minus_throat_max_mm": 2.6645352591003757e-15,
+          "angles_with_radial_overlap": 0
+        },
+        {
+          "u_sample_mm": 11.8,
+          "stock_hole_inner_radial_min_mm": 3.1385684306673474,
+          "stock_hole_inner_radial_max_mm": 3.2000760401027377,
+          "pin_outer_radial_max_mm": 3.2000760401027377,
+          "pin_outer_minus_throat_max_mm": 2.220446049250313e-15,
+          "angles_with_radial_overlap": 0
+        }
+      ],
+      "rigid_counterbore_form_barriers": {
+        "rear_prior_to_web_inner_recess_overlap_mm": 0.20004239374035926,
+        "front_collar_prior_to_web_inner_recess_overlap_mm": 0.8000190100256859
+      },
+      "probe": [
+        {
+          "translation_UVW_mm": [
+            -0.6,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              9.0,
+              -1.9236487178122696,
+              17.357963117812268
+            ],
+            "moving_triangle": 384,
+            "fixed_triangle": 228
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              2.24092,
+              15.2
+            ],
+            "moving_triangle": 643,
+            "fixed_triangle": 1422
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.6,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.4,
+              3.190057486281683,
+              16.05
+            ],
+            "moving_triangle": 56,
+            "fixed_triangle": 272
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              -0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 649,
+            "fixed_triangle": 481
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.6,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.4,
+              0.04999999999999993,
+              12.809942513718317
+            ],
+            "moving_triangle": 64,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              14.253109714285715
+            ],
+            "moving_triangle": 640,
+            "fixed_triangle": 166
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.4,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              9.2,
+              -1.9236487178122696,
+              17.357963117812268
+            ],
+            "moving_triangle": 384,
+            "fixed_triangle": 228
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              2.24092,
+              15.2
+            ],
+            "moving_triangle": 643,
+            "fixed_triangle": 1422
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.4,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.6,
+              3.190057486281683,
+              16.05
+            ],
+            "moving_triangle": 56,
+            "fixed_triangle": 272
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              -0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 649,
+            "fixed_triangle": 481
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.4,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.6,
+              0.0499999999999999,
+              12.809942513718317
+            ],
+            "moving_triangle": 64,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              14.294278857142858
+            ],
+            "moving_triangle": 640,
+            "fixed_triangle": 166
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.2,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              9.4,
+              -1.9236487178122696,
+              17.357963117812268
+            ],
+            "moving_triangle": 384,
+            "fixed_triangle": 228
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              2.24092,
+              15.2
+            ],
+            "moving_triangle": 643,
+            "fixed_triangle": 1422
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.2,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.8,
+              3.190057486281683,
+              16.05
+            ],
+            "moving_triangle": 56,
+            "fixed_triangle": 272
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              -0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 649,
+            "fixed_triangle": 481
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.2,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.8,
+              0.049999999999999975,
+              12.809942513718317
+            ],
+            "moving_triangle": 64,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              14.335448
+            ],
+            "moving_triangle": 640,
+            "fixed_triangle": 166
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.1,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              9.5,
+              -1.9236487178122696,
+              17.357963117812268
+            ],
+            "moving_triangle": 384,
+            "fixed_triangle": 228
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              2.24092,
+              15.2
+            ],
+            "moving_triangle": 643,
+            "fixed_triangle": 1422
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.1,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.9,
+              3.190057486281683,
+              16.05
+            ],
+            "moving_triangle": 56,
+            "fixed_triangle": 272
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              -0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 649,
+            "fixed_triangle": 481
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.1,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.9,
+              0.0499999999999999,
+              12.809942513718317
+            ],
+            "moving_triangle": 64,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              14.356032571428571
+            ],
+            "moving_triangle": 640,
+            "fixed_triangle": 166
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.01,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              9.59,
+              -1.9236487178122696,
+              17.357963117812268
+            ],
+            "moving_triangle": 384,
+            "fixed_triangle": 228
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              2.24092,
+              15.2
+            ],
+            "moving_triangle": 643,
+            "fixed_triangle": 1422
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.01,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.99,
+              3.190057486281683,
+              16.05
+            ],
+            "moving_triangle": 56,
+            "fixed_triangle": 273
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              -0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 649,
+            "fixed_triangle": 481
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.01,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.99,
+              0.04999999999999994,
+              12.809942513718317
+            ],
+            "moving_triangle": 64,
+            "fixed_triangle": 281
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              14.374558685714286
+            ],
+            "moving_triangle": 640,
+            "fixed_triangle": 166
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              9.6,
+              -1.9236487178122696,
+              17.357963117812268
+            ],
+            "moving_triangle": 384,
+            "fixed_triangle": 228
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              2.24092,
+              15.2
+            ],
+            "moving_triangle": 643,
+            "fixed_triangle": 1442
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              7.3999999999999995,
+              2.390057486281683,
+              16.05
+            ],
+            "moving_triangle": 120,
+            "fixed_triangle": 208
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              -0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 649,
+            "fixed_triangle": 481
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              7.3999999999999995,
+              0.05000000000000008,
+              13.609942513718316
+            ],
+            "moving_triangle": 128,
+            "fixed_triangle": 216
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              14.376617142857143
+            ],
+            "moving_triangle": 640,
+            "fixed_triangle": 166
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.01,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              4.81,
+              -0.9184675244725438,
+              18.217362480762056
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 233
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              0.015307999999999655,
+              19.196956
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 497
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.01,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 404
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 496
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.01,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 407
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 499
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              4.8999999999999995,
+              -0.9184675244725438,
+              18.217362480762056
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 233
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              0.15307999999999922,
+              19.16956
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 497
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.1,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 404
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 496
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.1,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 407
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 499
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.2,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              5.0,
+              -0.9184675244725438,
+              18.217362480762056
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 233
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              2.9564800000000004,
+              14.77536
+            ],
+            "moving_triangle": 56,
+            "fixed_triangle": 1427
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.2,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 404
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 496
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.2,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 407
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 499
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.4,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              5.2,
+              -0.9184675244725438,
+              18.217362480762056
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 233
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              0.61232,
+              19.07824
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 496
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.4,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 404
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 496
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.4,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 407
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 499
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              5.3999999999999995,
+              -0.9184675244725438,
+              18.217362480762056
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 233
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              0.9184799999999986,
+              19.01736
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 496
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.6,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 404
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.22464,
+              19.05648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 496
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.6,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 407
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              1.32464,
+              18.95648
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 499
+          }
+        }
+      ],
+      "note": "Rigid cross sections describe a physical shoulder in the round 32523 hole when concentric; insertion/extraction deflects split snap legs. Pullout and shaft clutch not measured. Upper web retention is not whole thin-yoke axial retention."
+    },
+    {
+      "part": "3749.dat",
+      "box_UVW_mm": {
+        "fixed_32316": [
+          [
+            -4.0,
+            -3.6,
+            -19.6
+          ],
+          [
+            4.0,
+            3.6,
+            19.6
+          ]
+        ],
+        "moving_32523": [
+          [
+            4.0,
+            -11.600000000000001,
+            12.4
+          ],
+          [
+            12.0,
+            11.600000000000001,
+            19.6
+          ]
+        ],
+        "keyed_11478": [
+          [
+            12.0,
+            -3.6,
+            -19.6
+          ],
+          [
+            16.0,
+            3.6,
+            19.6
+          ]
+        ],
+        "2L_R2": [
+          [
+            0.0,
+            -2.4000000000000004,
+            13.6
+          ],
+          [
+            16.0,
+            2.4000000000000004,
+            18.4
+          ]
+        ],
+        "2L_R3": [
+          [
+            4.0,
+            -2.4000000000000004,
+            13.6
+          ],
+          [
+            20.0,
+            2.4000000000000004,
+            18.4
+          ]
+        ],
+        "candidate": [
+          [
+            4.0,
+            -3.2,
+            12.8
+          ],
+          [
+            19.8,
+            3.2,
+            19.2
+          ]
+        ],
+        "R3_clutch_collar": [
+          [
+            16.0,
+            -3.6,
+            12.4
+          ],
+          [
+            20.0,
+            3.6,
+            19.6
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "label": "R2-original-2L-key-4mm-deeper-than-R3",
+          "stator_overlap": {
+            "witness_UVW_mm": [
+              3.2,
+              -0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 65,
+            "fixed_triangle": 1808
+          }
+        },
+        {
+          "label": "flush known nominal unsafe anti-walk R3",
+          "stator_overlap": null
+        },
+        {
+          "label": "nominal snap-pin staged alone",
+          "stator_overlap": null
+        }
+      ],
+      "tip_shank_collar_sections_mm": [
+        {
+          "u_sample_mm": 4.2,
+          "stock_hole_inner_radial_min_mm": 3.1385684306673474,
+          "stock_hole_inner_radial_max_mm": 3.2000760401027386,
+          "pin_outer_radial_max_mm": 2.600027103314885,
+          "pin_outer_minus_throat_max_mm": -0.5884673917216245,
+          "angles_with_radial_overlap": 0
+        },
+        {
+          "u_sample_mm": 8.1,
+          "stock_hole_inner_radial_min_mm": 2.3539263230005094,
+          "stock_hole_inner_radial_max_mm": 2.4000570300770527,
+          "pin_outer_radial_max_mm": 2.4000570300770527,
+          "pin_outer_minus_throat_max_mm": 2.6645352591003757e-15,
+          "angles_with_radial_overlap": 0
+        },
+        {
+          "u_sample_mm": 11.8,
+          "stock_hole_inner_radial_min_mm": 3.1385684306673474,
+          "stock_hole_inner_radial_max_mm": 3.2000760401027377,
+          "pin_outer_radial_max_mm": 3.2000760401027377,
+          "pin_outer_minus_throat_max_mm": 2.220446049250313e-15,
+          "angles_with_radial_overlap": 0
+        }
+      ],
+      "rigid_counterbore_form_barriers": {
+        "rear_prior_to_web_inner_recess_overlap_mm": 0.20004239374035926,
+        "front_collar_prior_to_web_inner_recess_overlap_mm": 0.8000190100256859
+      },
+      "probe": [
+        {
+          "translation_UVW_mm": [
+            -0.6,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": null,
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.6,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.2,
+              -1.22464,
+              13.143519999999999
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 245
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.6,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.4,
+              0.04999999999999993,
+              12.809942513718317
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              17.746890285714287
+            ],
+            "moving_triangle": 400,
+            "fixed_triangle": 159
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.4,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": null,
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.4,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.2,
+              -1.22464,
+              13.143519999999999
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 245
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.4,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.6,
+              0.0499999999999999,
+              12.809942513718317
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              17.705721142857143
+            ],
+            "moving_triangle": 400,
+            "fixed_triangle": 159
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.2,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": null,
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.2,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.2,
+              -1.22464,
+              13.143519999999999
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 245
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.2,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.8,
+              0.049999999999999975,
+              12.809942513718317
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              17.664552
+            ],
+            "moving_triangle": 400,
+            "fixed_triangle": 159
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.1,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": null,
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.1,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.2,
+              -1.22464,
+              13.143519999999999
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 245
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.1,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.9,
+              0.0499999999999999,
+              12.809942513718317
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              17.64396742857143
+            ],
+            "moving_triangle": 400,
+            "fixed_triangle": 159
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.01,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": null,
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.01,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.2,
+              -1.22464,
+              13.143519999999999
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 245
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            -0.01,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.99,
+              0.04999999999999994,
+              12.809942513718317
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 281
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              17.625441314285716
+            ],
+            "moving_triangle": 400,
+            "fixed_triangle": 159
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": null,
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.24092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              7.3999999999999995,
+              -2.390057486281683,
+              16.05
+            ],
+            "moving_triangle": 118,
+            "fixed_triangle": 227
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.7999999999999999,
+              18.34092
+            ],
+            "moving_triangle": 401,
+            "fixed_triangle": 479
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              7.3999999999999995,
+              0.05000000000000008,
+              13.609942513718316
+            ],
+            "moving_triangle": 112,
+            "fixed_triangle": 216
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              16.0,
+              0.8999999999999999,
+              17.623382857142857
+            ],
+            "moving_triangle": 400,
+            "fixed_triangle": 159
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.01,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              4.81,
+              0.9184675244725431,
+              13.782637519237943
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 217
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.01,
+              -0.7999999999999999,
+              12.959080219493075
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.01,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              -3.2,
+              16.1
+            ],
+            "moving_triangle": 54,
+            "fixed_triangle": 429
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.01,
+              -0.7999999999999999,
+              13.059080219493074
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.01,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.977337339952966,
+              0.050000000000000044,
+              12.809942513718317
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 281
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.01,
+              -0.8,
+              12.97896524692971
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              4.8999999999999995,
+              0.9184675244725431,
+              13.782637519237943
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 217
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.1,
+              -0.7999999999999999,
+              12.959080219493075
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.1,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              -3.2,
+              16.1
+            ],
+            "moving_triangle": 54,
+            "fixed_triangle": 429
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.1,
+              -0.7999999999999999,
+              13.059080219493074
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.1,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.299999999999999,
+              0.050000000000000044,
+              12.809942513718317
+            ],
+            "moving_triangle": 49,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.1,
+              -0.8,
+              12.97896524692971
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.2,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              5.0,
+              0.9184675244725431,
+              13.782637519237943
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 217
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.2,
+              -0.7999999999999999,
+              12.959080219493075
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.2,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              -3.2,
+              16.1
+            ],
+            "moving_triangle": 54,
+            "fixed_triangle": 429
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.2,
+              -0.7999999999999999,
+              13.059080219493074
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.2,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.399999999999999,
+              0.050000000000000044,
+              12.809942513718317
+            ],
+            "moving_triangle": 49,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.2,
+              -0.8,
+              12.97896524692971
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.4,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              5.2,
+              0.9184675244725431,
+              13.782637519237943
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 217
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.4,
+              -0.7999999999999999,
+              12.959080219493075
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.4,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              -3.2,
+              16.1
+            ],
+            "moving_triangle": 54,
+            "fixed_triangle": 429
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.4,
+              -0.7999999999999999,
+              13.059080219493074
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.4,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.6,
+              0.04999999999999982,
+              12.809942513718317
+            ],
+            "moving_triangle": 49,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.4,
+              -0.8,
+              12.97896524692971
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.6,
+            0.0,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              5.3999999999999995,
+              0.9184675244725431,
+              13.782637519237943
+            ],
+            "moving_triangle": 192,
+            "fixed_triangle": 217
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.6,
+              -0.7999999999999999,
+              12.959080219493075
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.6,
+            0.0,
+            0.1
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              12.0,
+              -3.2,
+              16.1
+            ],
+            "moving_triangle": 54,
+            "fixed_triangle": 429
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.6,
+              -0.7999999999999999,
+              13.059080219493074
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        },
+        {
+          "translation_UVW_mm": [
+            0.6,
+            0.1,
+            0.0
+          ],
+          "old_32316": null,
+          "moving_web_interface": {
+            "witness_UVW_mm": [
+              11.799999999999999,
+              0.050000000000000044,
+              12.809942513718317
+            ],
+            "moving_triangle": 49,
+            "fixed_triangle": 280
+          },
+          "thin_cross_interface": {
+            "witness_UVW_mm": [
+              12.6,
+              -0.8,
+              12.97896524692971
+            ],
+            "moving_triangle": 48,
+            "fixed_triangle": 1474
+          }
+        }
+      ],
+      "note": "Rigid cross sections describe a physical shoulder in the round 32523 hole when concentric; insertion/extraction deflects split snap legs. Pullout and shaft clutch not measured. Upper web retention is not whole thin-yoke axial retention."
+    }
+  ]
+}
