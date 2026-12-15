@@ -1,0 +1,29 @@
+{
+  "physicalAcceptance": false,
+  "automaticPoweredRelease": false,
+  "candidate_positive_Z_clearance_shift_mm": 48,
+  "roll_is_parked_and_clamp_open_during_stowed_yaw": true,
+  "native_yaw_poses_0_to_360_by_2deg": 181,
+  "native_nonmating_first_hits": {},
+  "pairs_entering_AABB": 0,
+  "signed_AABB_box_separation_mm": 15.999999999999993,
+  "min_cradle_Z_from_cube_center_mm": 52.0,
+  "continuous_axis_Z_margin_for_centered_nominal_56_yaw_cube_only_mm": 12.402020253553339,
+  "independent_analytic_stock_sweep": {
+    "continuous_native_yaw_all_stock_aabb_minimum_separating_axis_mm": 15.999999999999993,
+    "global_min_fixture_machine_witness_ids": [
+      "N4-front-three-layer-tongue-48-1",
+      "motor-table"
+    ],
+    "fixture_items": 65,
+    "machine_items": 600,
+    "rotating_branches": [
+      "input_drive",
+      "table"
+    ],
+    "proof": "Rigid native triangles remain in continuous Y-rotation cylinder (radius at most maximum XZ vertex norm by convexity). Compare its conservative coordinate box to each independent fixture mesh coordinate box. All other initial boxes are stationary for this specific action; subtract numeric allowance before using positive separation.",
+    "numerical_allowance_mm": 1e-07,
+    "continuous_positive_stowed_stock_geometry": true
+  },
+  "note": "Positive cube margin assumes centered cube with yaw only. Continuous stock bound applies only once the detached fixture is at its exact +48 mm stowed location and right released clamp and parked roll geometry. No such continuous bound is claimed for hand insertion, roll during use or loaded safety."
+}
