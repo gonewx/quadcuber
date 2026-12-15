@@ -1,0 +1,57 @@
+{
+  "replacement_local_link_check": {
+    "sample_count": 1083,
+    "crank_step_deg": 0.25,
+    "jaw_samples_mm": [
+      0,
+      8,
+      16
+    ],
+    "expected_nominal_pin_surface_witnesses": {
+      "input-link-64 + input-pin-64": {
+        "crank_input_deg": 0.0,
+        "jaw_mm": 0,
+        "witness_mm": [
+          66.3702,
+          -50.0419,
+          -2.4103
+        ]
+      },
+      "follower-link-72 + adaptor-X-axle--16": {
+        "crank_input_deg": 0.25,
+        "jaw_mm": 0,
+        "witness_mm": [
+          82.2,
+          -34.1044,
+          -16.4327
+        ]
+      }
+    },
+    "moving_strict_crossings_mm": {}
+  },
+  "removed_original_fixed_wing_and_legacy_pin_positions": [
+    "follower-pin-72",
+    "follower-bush-72",
+    "coupler-post-64--16",
+    "coupler-post-64-0",
+    "coupler-tie-64--48",
+    "coupler-tie-64--32",
+    "coupler-tie-64-24",
+    "coupler-tie-64-32",
+    "coupler-upper-64--48",
+    "coupler-upper-64--32",
+    "carrier-side-64-40",
+    "carrier-side-64-48",
+    "coupler-pin-64--48-0",
+    "coupler-pin-64--32--16",
+    "coupler-pin-64-40--48",
+    "coupler-pin-64-48--48",
+    "carrier-bridge-32-40",
+    "carrier-bridge-32-48",
+    "adaptor-X-inner8--16"
+  ],
+  "right_offset_adapter_continuous_yaw_cup_X_gap_mm": 15.77877,
+  "right_offset_adapter_continuous_motor_case_X_gap_mm": 9.39971,
+  "scope": "Right new guide rectangle and coaxial P/Q in old nominal four-bar plane. No left mirror, keyed torque hub, P/Q full machine phase or hardware proof.",
+  "physicalAcceptance": false
+}

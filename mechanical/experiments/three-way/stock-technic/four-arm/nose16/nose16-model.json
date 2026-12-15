@@ -1,0 +1,111 @@
+{
+  "run_status": "OEM CAD as-is verification pending; not an assembled robot",
+  "release": false,
+  "constrained_motion": {
+    "slide_mm": [
+      0.0,
+      16.0
+    ],
+    "turn_input": "independent 20T→12T",
+    "manual_dock_only_at_s_mm": 16.0,
+    "physical_body_linkage": "Fixed X rails + moving 32316 stator. Input key rotates phi but stays fixed in X. Long 55013 both slides s and rotates phi, driven output key block offers the actual W-axis connection for axial and roll torque.",
+    "pad_evidence": "Not present: bare original 6536 keyed output port only. Off-axis spring compression pilot can load output axle via rear bracket; does not prove actual independent right/left cube-pad precompression. No 56mm cube torque, servo gear or automated nose installed."
+  },
+  "keyed_transfer": {
+    "spindle_axial_bounds_mm": [
+      [
+        -31.0,
+        32.8
+      ],
+      [
+        -15.0,
+        48.8
+      ]
+    ],
+    "input_12t_axial_mm": [
+      -12.0,
+      -4.0
+    ],
+    "full_key_engagement_depth_at_retract_deploy_mm": [
+      8.0,
+      8.0
+    ],
+    "gear_axial_stations_mm": [
+      -16.0,
+      0.0
+    ],
+    "front_gear_bearing": "real 32316 front center bridge on two 12L guides; captive between rear spacers and real 8mm stop inserts",
+    "gear_pitch_centre_distance_mm": 16.0,
+    "output_hub_axial_at_extended_mm": [
+      40.0,
+      48.0
+    ],
+    "fork_mount_true_axis_y_mm": 8.0
+  },
+  "lock_details": {
+    "movable_eyes_x_mm": [
+      8.0,
+      24.0
+    ],
+    "stationary_lock_x_aliases_mm": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56
+    ],
+    "fixed_selected_dock_x_mm": 24.0,
+    "axes": "Two Y snap pins W±16 at Y−20 at extension, positively block s under ideal intact pin shear while allowing independent spin.",
+    "caveat": "Fixed rail has many grid holes; fixture-only assemble label both x24 holes. Other positions are not authorized. Safety performance and lip engagement are not proven."
+  },
+  "axle_preload_path": "For outward load on W output eye, hard key block face→real 32123a compression face→travelling 32316 square rear face→two genuine 32523 vertical compression ribs→original lower moving 32316 (hard registered pair)→6536 hard seats→two Y dock pins through the true round seats→fixed lower beam pair→stator bridges. Axis reverse-service take-up rear collar is friction fit, not a certified shutter.",
+  "parts": {
+    "32524.dat": 8,
+    "32278.dat": 4,
+    "3708.dat": 4,
+    "3713.dat": 17,
+    "32123a.dat": 19,
+    "32316.dat": 7,
+    "32523.dat": 6,
+    "2780.dat": 28,
+    "32073.dat": 3,
+    "3705.dat": 2,
+    "32270.dat": 1,
+    "32269.dat": 1,
+    "41677.dat": 1,
+    "32062.dat": 1,
+    "55013.dat": 1,
+    "6536.dat": 1,
+    "15100.dat": 6
+  },
+  "geometry_only_release": false,
+  "sources": {
+    "32269": {
+      "archive": "32269.zip",
+      "sha256": "41372529073fbab9eb2443bafec0f2c6483d2491d2f6c91edcd8ae2caaa884d9",
+      "url": "https://library.ldraw.org/library/official/parts/32269.zip"
+    },
+    "32270": {
+      "archive": "32270.zip",
+      "sha256": "eb66012fe72bcb63d4eb10889ff42b2786c0a69fc105a60bd64443783f17b6ad",
+      "url": "https://library.ldraw.org/library/official/parts/32270.zip"
+    },
+    "55013": {
+      "archive": "55013.zip",
+      "sha256": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+      "url": "https://library.ldraw.org/library/official/parts/55013.zip"
+    },
+    "64781": {
+      "archive": "64781.zip",
+      "sha256": "26dd0f05a5b9a4336833ec6796740137a5e3095da12435e9722889c7abec0ff7",
+      "url": "https://library.ldraw.org/library/official/parts/64781.zip"
+    },
+    "94925": {
+      "archive": "94925.zip",
+      "sha256": "6ef499040006252e8bfdf2359143be3d9a44d7d2d0e833803abb2eecef544e70",
+      "url": "https://library.ldraw.org/library/official/parts/94925.zip"
+    }
+  }
+}
