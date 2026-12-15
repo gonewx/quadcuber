@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuadCuber｜原厂夹头候选</title>
+<style>
+body{margin:auto;padding:18px;background:#101923;color:#edf6ff;font:15px system-ui;max-width:1200px}h1{margin:0 0 5px;font-size:27px}p{line-height:1.52}section{border:1px solid #566879;border-radius:14px;margin:14px 0;background:#172635;padding:10px}button{color:#edf6ff;background:#243d55;border:1px solid #839ab0;border-radius:8px;padding:8px 11px;cursor:pointer;margin:3px}button[aria-pressed=true]{background:#ffbf65;color:#201410;border-color:#ffbf65}#views{display:grid;grid-template-columns:1fr 1fr;gap:10px}.shot{height:clamp(280px,47vw,510px);position:relative;overflow:hidden}.tag{position:absolute;z-index:1;top:7px;left:12px;pointer-events:none;background:#102031dc;padding:5px 8px;border-radius:7px}canvas{display:block;touch-action:none}p#status{margin:5px 0 0}.warn{color:#ffdb98}@media(max-width:650px){#views{grid-template-columns:1fr}.shot{height:280px}}
+</style>
+<h1>原厂 Technic 四臂夹头 · 双候选</h1>
+<p class="warn">数字样机，均未放行。单臂及魔方空间示意；不代表完整装配、力学或整机解方。</p>
+<section><div id="modes" aria-label="姿态"></div><button id="focus" aria-pressed="false">只看夹端</button><button id="home">视角复位</button><p id="status" role="status"></p><small>拖动环绕 · 滚轮缩放 · 两侧相机同步。转头姿态对应夹住自身目标面，方体只作参考尺。</small></section>
+<div id="views"></div>
+<details><summary>原厂零件的 LDraw 网格署名与 Three.js 许可</summary><pre style="white-space:pre-wrap">@NOTICES@</pre></details>
+<script>@RUNTIME@</script>
+<script>
+const PACK=@DATA@;
+const labels=['合拢 0°','张开 25%','张开 50%','张开 75%','全张开','滚转 30°','滚转 45°','滚转 60°','滚转 90°','滚转 180°'];
+const names={'A-wheel':'A · 10197 ＋ 59895 原厂轮胎（已淘汰）','B-dogbone':'B · 45590 双孔柔性件（未验证防脱）'};
+const pal={0:0x172431,1:0x1c72d0,4:0xd9504c,14:0xffc753,15:0xf2f3ff,71:0xb0c6d4,72:0x627885};
+const geom={}, materials={}, views=[], shots=document.querySelector('#views'), status=document.querySelector('#status');
+let mode=0, focus=false, orbit=[1.05,.48,360], anchor=null;
+for(const [id,vertices] of Object.entries(PACK.mesh)){
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));g.computeVertexNormals();geom[id]=g;
+}
+for(const [id,frames] of Object.entries(PACK.variants)){
+ const shot=document.createElement('section');shot.className='shot';shot.id=id;
+ const tag=document.createElement('b');tag.textContent=names[id]||id;tag.className='tag';shot.append(tag);shots.append(shot);
+ const r=new THREE.WebGLRenderer({antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,1.5));shot.append(r.domElement);
+ const s=new THREE.Scene(),j=new THREE.Group(), cube=new THREE.Group();
+ s.background=new THREE.Color(0x192c3e);
+ s.add(j,cube,new THREE.HemisphereLight(0xdcefff,0x323549,2.45));const light=new THREE.DirectionalLight(0xffffff,2.25);light.position.set(100,140,40);s.add(light);
+ const g=new THREE.BoxGeometry(56,56,56), edge=new THREE.LineBasicMaterial({color:0x91b9ce});
+ cube.add(new THREE.LineSegments(new THREE.EdgesGeometry(g),edge));
+ const inner=[-56/6,56/6],half=28;
+ for(let a=0;a<3;a++)for(const fixed of [-28,28])for(let b=0;b<3;b++)if(b!==a){
+   const c=3-a-b;for(const d of inner){const m=[0,0,0],n=[0,0,0];m[a]=n[a]=fixed;m[b]=n[b]=d;m[c]=-half;n[c]=half;cube.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(...m),new THREE.Vector3(...n)]),edge));}}
+ const k=new THREE.PerspectiveCamera(41,1,.5,2000);
+ r.domElement.addEventListener('pointerdown',e=>{anchor=[e.clientX,e.clientY];r.domElement.setPointerCapture(e.pointerId)});
+ r.domElement.addEventListener('pointermove',e=>{if(anchor){orbit[0]-=(e.clientX-anchor[0])*.009;orbit[1]=Math.max(-1.38,Math.min(1.38,orbit[1]+(e.clientY-anchor[1])*.009));anchor=[e.clientX,e.clientY];render();}});
+ for(const event of ['pointerup','pointercancel'])r.domElement.addEventListener(event,()=>anchor=null);
+ r.domElement.addEventListener('wheel',e=>{e.preventDefault();orbit[2]=Math.max(75,Math.min(820,orbit[2]*Math.exp(e.deltaY*.001)));render();},{passive:false});
+ views.push({id,frames,shot,r,s,j,k,cube});
+}
+function render(){
+ const [az,el,d]=orbit,t=new THREE.Vector3(focus?-31:-60,0,0);
+ for(const v of views){
+  const w=v.shot.clientWidth,h=v.shot.clientHeight;if(!w||!h)continue;
+  v.k.aspect=w/h;v.k.updateProjectionMatrix();v.r.setSize(w,h,false);v.r.domElement.style.width=w+'px';v.r.domElement.style.height=h+'px';
+  v.k.position.set(t.x+d*Math.cos(az)*Math.cos(el),d*Math.sin(el),d*Math.sin(az)*Math.cos(el));v.k.lookAt(t);v.r.render(v.s,v.k);
+ }
+ document.body.dataset.orbit=orbit.map(x=>x.toFixed(2)).join(',');
+}
+function scene(){
+ for(const v of views){v.j.clear();
+  const parts=v.frames[mode].filter(x=>!focus||x.tip);
+  for(const x of parts){
+   const c=pal[x.c]??0xbfc1cf;
+   materials[c]??=new THREE.MeshStandardMaterial({color:c,roughness:.69,side:THREE.DoubleSide});
+   const item=new THREE.Mesh(geom[x.n],materials[c]);const [a,b,c0,d,e,f,g,h,i]=x.r;const [p,q,r]=x.p;
+   item.matrixAutoUpdate=false;item.matrix.set(a,b,c0,p,d,e,f,q,g,h,i,r,0,0,0,1);v.j.add(item);
+  }
+  v.cube.rotation.x=mode>=5?[30,45,60,90,180][mode-5]*Math.PI/180:0;
+  v.shot.dataset.instances=v.j.children.length;
+ }
+ for(const [i,b] of [...document.querySelector('#modes').children].entries())b.setAttribute('aria-pressed',i===mode);
+ status.textContent=labels[mode]+' · '+(focus?'仅夹端':'左臂完整安装参考')+' · 未实物验证';
+ document.body.dataset.mode=String(mode);render();
+}
+for(const [i,label] of labels.entries()){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{mode=i;scene()};document.querySelector('#modes').append(b);}
+document.querySelector('#focus').onclick=e=>{focus=!focus;e.target.setAttribute('aria-pressed',focus);orbit[2]=focus?135:360;scene()};
+document.querySelector('#home').onclick=()=>{orbit=[1.05,.48,focus?135:360];render()};
+window.addEventListener('resize',render);scene();
+</script>

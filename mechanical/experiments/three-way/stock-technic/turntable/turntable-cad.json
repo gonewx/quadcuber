@@ -1,0 +1,567 @@
+{
+  "base": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "published_part_instances": 205,
+  "scope": "RHS native LDraw strict crossing witnesses exclude triangle edges and coplanar contacts. Known swept pairs sampled at 0.1 degree. Internal-statik and EV3 fixed checks are selective, not exhaustive; neither assembly nor physical acceptance.",
+  "old_five_again_at_input_90_cup_90": {
+    "old-stop-left/bottom-lip--32": [
+      -30.6223,
+      -20.674,
+      10.8542
+    ],
+    "old-stop-right/bottom-lip-32": [
+      33.3777,
+      -20.674,
+      10.8542
+    ],
+    "old-front-rod/motor-table": [
+      42.6223,
+      -67.326,
+      37.3777
+    ],
+    "old-pad-axle-left/bottom-lip--32": [
+      -35.0,
+      -20.0,
+      5.6
+    ],
+    "old-pad-axle-right/bottom-lip-32": [
+      35.0,
+      -20.0,
+      5.6
+    ]
+  },
+  "repaired_selected_pairs_over_flip": {
+    "jaw-stop-left/bottom-lip--32": {
+      "min_mm": 0.4,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    },
+    "jaw-stop-right/bottom-lip-32": {
+      "min_mm": 0.4,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    },
+    "jaw-rod-front-right/motor-table": {
+      "min_mm": 18.4,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    },
+    "jaw-rod-right-0/motor-table": {
+      "min_mm": 0.4,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    },
+    "jaw-pad-axle-left--8/bottom-lip--32": {
+      "min_mm": 20.0,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    },
+    "jaw-pad-axle-left-8/bottom-lip--32": {
+      "min_mm": 4.0,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    },
+    "jaw-pad-axle-right--8/bottom-lip-32": {
+      "min_mm": 20.0,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    },
+    "jaw-pad-axle-right-8/bottom-lip-32": {
+      "min_mm": 4.0,
+      "min_crank_deg": 90.0,
+      "axis_at_min": "y",
+      "overlap_samples": 0
+    }
+  },
+  "same_jaw_internal_home_nominal_closed": {
+    "jaw-pad-axle-left--8/jaw-stop-left": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -34.2,
+        7.2,
+        -8.9445
+      ],
+      "axis_AABB_gap_mm": [
+        -3.0,
+        -6.4,
+        -19.6
+      ]
+    },
+    "jaw-wheel-left--8/jaw-stop-left": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -31.6166,
+        6.911,
+        -10.3238
+      ],
+      "axis_AABB_gap_mm": [
+        -6.2,
+        -9.6,
+        -15.6
+      ]
+    },
+    "jaw-tire-left--8/jaw-stop-left": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -29.8998,
+        10.1949,
+        -9.0939
+      ],
+      "axis_AABB_gap_mm": [
+        -7.6,
+        -11.0,
+        -14.6
+      ]
+    },
+    "jaw-pad-axle-left--8/jaw-finger-left--8": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -36.4,
+        8.8,
+        -7.465
+      ],
+      "axis_AABB_gap_mm": [
+        -1.0,
+        -6.0,
+        -12.0
+      ]
+    },
+    "jaw-wheel-left--8/jaw-finger-left--8": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -37.5,
+        5.424,
+        -11.6879
+      ],
+      "axis_AABB_gap_mm": [
+        -4.2,
+        -9.2,
+        -8.0
+      ]
+    },
+    "jaw-tire-left--8/jaw-finger-left--8": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -39.1689,
+        10.2347,
+        -8.375
+      ],
+      "axis_AABB_gap_mm": [
+        -5.6,
+        -10.6,
+        -7.0
+      ]
+    },
+    "jaw-pad-axle-left-8/jaw-stop-left": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -34.2,
+        7.2,
+        7.0555
+      ],
+      "axis_AABB_gap_mm": [
+        -3.0,
+        -6.4,
+        -19.6
+      ]
+    },
+    "jaw-wheel-left-8/jaw-stop-left": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -31.6166,
+        6.911,
+        5.6762
+      ],
+      "axis_AABB_gap_mm": [
+        -6.2,
+        -9.6,
+        -15.6
+      ]
+    },
+    "jaw-tire-left-8/jaw-stop-left": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -29.8998,
+        10.1949,
+        6.9061
+      ],
+      "axis_AABB_gap_mm": [
+        -7.6,
+        -11.0,
+        -14.6
+      ]
+    },
+    "jaw-pad-axle-left-8/jaw-finger-left-8": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -36.4,
+        8.8,
+        8.535
+      ],
+      "axis_AABB_gap_mm": [
+        -1.0,
+        -6.0,
+        -12.0
+      ]
+    },
+    "jaw-wheel-left-8/jaw-finger-left-8": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -37.5,
+        5.424,
+        4.3121
+      ],
+      "axis_AABB_gap_mm": [
+        -4.2,
+        -9.2,
+        -8.0
+      ]
+    },
+    "jaw-tire-left-8/jaw-finger-left-8": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        -39.1689,
+        10.2347,
+        7.625
+      ],
+      "axis_AABB_gap_mm": [
+        -5.6,
+        -10.6,
+        -7.0
+      ]
+    },
+    "jaw-pad-axle-right--8/jaw-stop-right": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        34.2,
+        8.8,
+        -8.9445
+      ],
+      "axis_AABB_gap_mm": [
+        -3.0,
+        -6.4,
+        -19.6
+      ]
+    },
+    "jaw-wheel-right--8/jaw-stop-right": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        35.6,
+        4.5193,
+        -4.0
+      ],
+      "axis_AABB_gap_mm": [
+        -6.2,
+        -9.6,
+        -15.6
+      ]
+    },
+    "jaw-tire-right--8/jaw-stop-right": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        29.8665,
+        9.9119,
+        -9.044
+      ],
+      "axis_AABB_gap_mm": [
+        -7.6,
+        -11.0,
+        -14.6
+      ]
+    },
+    "jaw-pad-axle-right--8/jaw-finger-right--8": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        36.5591,
+        7.2,
+        -8.1715
+      ],
+      "axis_AABB_gap_mm": [
+        -1.0,
+        -6.0,
+        -12.0
+      ]
+    },
+    "jaw-wheel-right--8/jaw-finger-right--8": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        38.2078,
+        6.4454,
+        -5.212
+      ],
+      "axis_AABB_gap_mm": [
+        -4.2,
+        -9.2,
+        -8.0
+      ]
+    },
+    "jaw-tire-right--8/jaw-finger-right--8": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        36.4,
+        12.5216,
+        -8.375
+      ],
+      "axis_AABB_gap_mm": [
+        -5.6,
+        -10.6,
+        -7.0
+      ]
+    },
+    "jaw-pad-axle-right-8/jaw-stop-right": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        34.2,
+        8.8,
+        7.0555
+      ],
+      "axis_AABB_gap_mm": [
+        -3.0,
+        -6.4,
+        -19.6
+      ]
+    },
+    "jaw-wheel-right-8/jaw-stop-right": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        35.6,
+        4.5193,
+        12.0
+      ],
+      "axis_AABB_gap_mm": [
+        -6.2,
+        -9.6,
+        -15.6
+      ]
+    },
+    "jaw-tire-right-8/jaw-stop-right": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        29.8665,
+        9.9119,
+        6.956
+      ],
+      "axis_AABB_gap_mm": [
+        -7.6,
+        -11.0,
+        -14.6
+      ]
+    },
+    "jaw-pad-axle-right-8/jaw-finger-right-8": {
+      "stock_ids": [
+        "32062",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        36.5591,
+        7.2,
+        7.8285
+      ],
+      "axis_AABB_gap_mm": [
+        -1.0,
+        -6.0,
+        -12.0
+      ]
+    },
+    "jaw-wheel-right-8/jaw-finger-right-8": {
+      "stock_ids": [
+        "42610",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        38.2078,
+        6.4454,
+        10.788
+      ],
+      "axis_AABB_gap_mm": [
+        -4.2,
+        -9.2,
+        -8.0
+      ]
+    },
+    "jaw-tire-right-8/jaw-finger-right-8": {
+      "stock_ids": [
+        "50945",
+        "32316"
+      ],
+      "strict_cross_mm": [
+        36.4,
+        12.5216,
+        7.625
+      ],
+      "axis_AABB_gap_mm": [
+        -5.6,
+        -10.6,
+        -7.0
+      ]
+    }
+  },
+  "raised_stop_y24_screen_only": {
+    "left": {
+      "temporary_y_shift_mm": 16,
+      "home_intersection_screen": {
+        "jaw-finger-left--8": null,
+        "jaw-pad-axle-left--8": null,
+        "jaw-wheel-left--8": null,
+        "jaw-tire-left--8": null,
+        "jaw-finger-left-8": null,
+        "jaw-pad-axle-left-8": null,
+        "jaw-wheel-left-8": null,
+        "jaw-tire-left-8": null
+      },
+      "mounted_and_supported": false,
+      "unchanged_rim_finger_crossings": [
+        "jaw-wheel-left--8/jaw-finger-left--8",
+        "jaw-wheel-left-8/jaw-finger-left-8"
+      ]
+    },
+    "right": {
+      "temporary_y_shift_mm": 16,
+      "home_intersection_screen": {
+        "jaw-finger-right--8": null,
+        "jaw-pad-axle-right--8": null,
+        "jaw-wheel-right--8": null,
+        "jaw-tire-right--8": null,
+        "jaw-finger-right-8": null,
+        "jaw-pad-axle-right-8": null,
+        "jaw-wheel-right-8": null,
+        "jaw-tire-right-8": null
+      },
+      "mounted_and_supported": false,
+      "unchanged_rim_finger_crossings": [
+        "jaw-wheel-right--8/jaw-finger-right--8",
+        "jaw-wheel-right-8/jaw-finger-right-8"
+      ]
+    }
+  },
+  "ev3_fixed_pairs_home_strict_native": {
+    "motor-table": [
+      {
+        "pair": "motor-table/ring-bearer--8--56",
+        "stock_id": "32525",
+        "strict_cross_mm": [
+          42.9102,
+          -58.0,
+          -10.8614
+        ]
+      },
+      {
+        "pair": "motor-table/ring-bearer-8--56",
+        "stock_id": "32525",
+        "strict_cross_mm": [
+          27.959,
+          -59.6,
+          4.2642
+        ]
+      },
+      {
+        "pair": "motor-table/cross-bed-1--64-0",
+        "stock_id": "32525",
+        "strict_cross_mm": [
+          45.5679,
+          -60.8,
+          -0.4872
+        ]
+      },
+      {
+        "pair": "motor-table/cross-bed-1--80-48",
+        "stock_id": "32525",
+        "strict_cross_mm": [
+          28.4993,
+          -82.0,
+          48.4993
+        ]
+      },
+      {
+        "pair": "motor-table/cross-bed-1--64-48",
+        "stock_id": "32525",
+        "strict_cross_mm": [
+          22.0,
+          -60.8,
+          45.6
+        ]
+      },
+      {
+        "pair": "motor-table/cross-pin-8-48",
+        "stock_id": "6558",
+        "strict_cross_mm": [
+          10.0871,
+          -82.0,
+          46.8868
+        ]
+      }
+    ],
+    "motor-rocker": []
+  },
+  "physical_acceptance": false,
+  "assembly_acceptance": false
+}

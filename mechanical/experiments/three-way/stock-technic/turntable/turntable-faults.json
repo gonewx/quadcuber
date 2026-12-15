@@ -1,0 +1,107 @@
+{
+  "scope": "Frozen existing two-phase real cube solver + mechanism adapter, nominal feedback only; not hardware sensing.",
+  "rows": [
+    {
+      "caseType": "no_current_layer_support",
+      "fault": "grip",
+      "done": true,
+      "failed": true,
+      "completed": 0,
+      "solved": false,
+      "stickerUnchanged": true,
+      "events": 2,
+      "terminal": {
+        "event": "blocked",
+        "reason": "upper_two_layers_not_supported",
+        "stateChanged": false
+      },
+      "n_layer_candidates": 0,
+      "physicalAcceptance": false
+    },
+    {
+      "caseType": "incomplete_rotation",
+      "fault": "incomplete",
+      "done": true,
+      "failed": true,
+      "completed": 0,
+      "solved": false,
+      "stickerUnchanged": true,
+      "events": 5,
+      "terminal": {
+        "event": "blocked",
+        "reason": "turn_stopped_short_requires_rescan",
+        "stateChanged": false
+      },
+      "n_layer_candidates": 1,
+      "physicalAcceptance": false
+    },
+    {
+      "caseType": "cube_not_confirmed_seated",
+      "fault": "seat",
+      "done": true,
+      "failed": true,
+      "completed": 0,
+      "solved": false,
+      "stickerUnchanged": true,
+      "events": 1,
+      "terminal": {
+        "event": "blocked",
+        "reason": "cube_not_confirmed_seated",
+        "stateChanged": false
+      },
+      "n_layer_candidates": 0,
+      "physicalAcceptance": false
+    },
+    {
+      "caseType": "wrong_nominal_clearance",
+      "fault": "collision",
+      "done": true,
+      "failed": true,
+      "completed": 0,
+      "solved": false,
+      "stickerUnchanged": true,
+      "events": 1,
+      "terminal": {
+        "event": "blocked",
+        "reason": "mechanical_clearance_not_confirmed",
+        "stateChanged": false
+      },
+      "n_layer_candidates": 0,
+      "physicalAcceptance": false
+    },
+    {
+      "caseType": "latch_not_confirmed",
+      "fault": "latch",
+      "done": true,
+      "failed": true,
+      "completed": 0,
+      "solved": false,
+      "stickerUnchanged": true,
+      "events": 2,
+      "terminal": {
+        "event": "blocked",
+        "reason": "upper_two_layers_not_supported",
+        "stateChanged": false
+      },
+      "n_layer_candidates": 0,
+      "physicalAcceptance": false
+    },
+    {
+      "caseType": "nominal_only",
+      "fault": null,
+      "done": true,
+      "failed": false,
+      "completed": 12,
+      "solved": true,
+      "stickerUnchanged": false,
+      "events": 257,
+      "terminal": {
+        "event": "home",
+        "reason": null,
+        "stateChanged": false
+      },
+      "n_layer_candidates": 12,
+      "physicalAcceptance": false
+    }
+  ]
+}
