@@ -71,8 +71,13 @@ def cases():
     return [measure(y) for y in (-1.,-.5,0.,.5,1.)]
 
 
-def rows(dy):
-    v=measure(dy); x=v['carrier_x_mm']; phi=v['rocker_yaw_degrees']
+def rows(dy, bench_guides=False, actuator=False, open_deg=None):
+    if open_deg is None:
+        v=measure(dy)
+    else:
+        x,p=solve(open_deg,open_deg)
+        v=dict(carrier_x_mm=x,rocker_yaw_degrees=p,beta_degrees=[open_deg,open_deg])
+    x=v['carrier_x_mm']; phi=v['rocker_yaw_degrees']
     rows=[]
     def push(label,part,pos,rot,color):
         rows.append(dict(label=label,part=part,p=np.array(pos),r=np.array(rot),color=color))
@@ -98,7 +103,30 @@ def rows(dy):
         for end in (z/2.-10.,z/2.+10.):
             push(side+' output half-bush','32123a.dat',[q[0],q[1],end],M.BUSH_Z,71)
         push(side+' root-joint pin (attach to same original jaw joint)','3673.dat',p-[0,0,4*sy],M.ALONG_Z,0)
+    if bench_guides:
+        # Two isolated stock bearing seats. One round hole each for the input
+        # axle; outside holes share two stationary keyed braces and spacers.
+        for ax in (-112.,-88.):
+            push('bench stationary 5L guide','32316.dat',[ax,0.,8.],M.orient('+z','+x','+y'),71)
+        for yy in (-16.,16.):
+            push('bench external 6L guide brace','3706.dat',[-100.,yy,8.],M.ALONG_X,0)
+            for ax in (-104.,-96.):
+                push('bench 8mm span bush','3713.dat',[ax,yy,8.],M.BUSH_X,71)
+            for ax in (-118.,-82.):
+                push('bench external brace collar','32123a.dat',[ax,yy,8.],M.BUSH_X,71)
+    if actuator:
+        # Raster-shift the known actuator link stack. The side mount has its
+        # actual existing Geekservo envelope, not validated vendor clearance.
+        # The nominal centre is positioned by the original opposed collars.
+        s=(x-drive_home_x())/.4
+        for i,p in enumerate(C.module(s,0),1):
+            if i in {59,60,61,62,72,73,74} or 87<=i<=96:
+                push(f'provisional existing actuator/coupling {i}',p.name,p.pos*.4+[8.,0.,8.],p.rot,p.color)
     return rows
+
+
+def drive_home_x():
+    return measure(0.)['carrier_x_mm']-.2
 
 
 def mpd(seq,path):
@@ -130,14 +158,22 @@ def main():
     x=cases()
     for y,label in [(-.5,'left-offset'),(0.,'center'),(.5,'right-offset')]:
         mpd(rows(y),p/f'equalizer-{label}.mpd')
+        mpd(rows(y,True),p/f'equalizer-bench-{label}.mpd')
+    mpd(rows(0.,True,True),p/'equalizer-existing-servo-neutral.mpd')
+    mpd(rows(.5,True,True),p/'equalizer-existing-servo-offset.mpd')
+    mpd(rows(0.,True,True,25.),p/'equalizer-existing-servo-open.mpd')
     doc={"status":"HOLD_LOAD_AND_ROTATING_INTERFACE",
          "source_sha256":sha256((STOCK/'b4'/'b5_head.py').read_bytes()).hexdigest(),
          "actual_jaw_joint":"B5 original root X=-64 Y=±32 mm, output pin 16 mm behind each pivot",
          "equalizer":"Three circular holes in 32523 at 8 mm spacing. Same two stock 32316 links operate in their original W=±8 planes. Pivot is a single input along X, at W=+8 in this fixture.",
          "contact_target_mm_assumed":TARGET,"cases":x,
+         "existing_servo_fixture":{"drive_mount_translation_mm":[8.,0.,8.],
+             "authority":"Demo geometry for existing motor from repository. Pitch offset by one hole in each of X&W only for separate bench fixture. Actual torque, backlash, travel limits and frame grounding not measured.",
+             "geometric_end_angles_degrees":[degrees(M.servo_theta_for(.2/.4)[0]),
+                 degrees(M.servo_theta_for((solve(25,25)[0]-drive_home_x())/.4)[0])]},
          "physical_caveats":["No stiffness, friction, actuation, positive hold after power loss, or CAD full-head clearance is claimed.",
            "Offset provisional carrier allows this disconnected coupon only. Original machine push rod is centred at W=0; it cannot be reused in-place without a new carrier.",
-           "No bridge, spring or support stand is supplied. Do not use servo or turn a cube with the coupon alone."] }
+           "Bench files add a two-station hand-support guide (24 mm spacing) to the single actuator shaft. External spring/reaction and rotating drive are not supplied. Do not use servo or turn a cube with the coupon alone."] }
     (p/'equalizer-kinematics.json').write_text(json.dumps(doc,indent=2)+'\n')
     for one in x:
         print("Input",one["assumed_dy_mm"],"mm",one["carrier_x_mm"],one["rocker_yaw_degrees"],one["beta_degrees"])

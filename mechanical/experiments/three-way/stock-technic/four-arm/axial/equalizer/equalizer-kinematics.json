@@ -161,9 +161,21 @@
       }
     }
   ],
+  "existing_servo_fixture": {
+    "drive_mount_translation_mm": [
+      8.0,
+      0.0,
+      8.0
+    ],
+    "authority": "Demo geometry for existing motor from repository. Pitch offset by one hole in each of X&W only for separate bench fixture. Actual torque, backlash, travel limits and frame grounding not measured.",
+    "geometric_end_angles_degrees": [
+      145.5907361091964,
+      105.20871067861107
+    ]
+  },
   "physical_caveats": [
     "No stiffness, friction, actuation, positive hold after power loss, or CAD full-head clearance is claimed.",
     "Offset provisional carrier allows this disconnected coupon only. Original machine push rod is centred at W=0; it cannot be reused in-place without a new carrier.",
-    "No bridge, spring or support stand is supplied. Do not use servo or turn a cube with the coupon alone."
+    "Bench files add a two-station hand-support guide (24 mm spacing) to the single actuator shaft. External spring/reaction and rotating drive are not supplied. Do not use servo or turn a cube with the coupon alone."
   ]
 }
