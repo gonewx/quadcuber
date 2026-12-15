@@ -121,3 +121,6 @@
 ### 三案实机验收入口
 
 [三案实机验收矩阵](PHYSICAL_ACCEPTANCE_MATRIX.md)：分清数字几何、真实持力/失持保护和独立六面复原记录，不假设三案已通过。转台 [32209同姿侧入](turntable/correction/bottom-D-study/low-stop-precheck/PARKED-PATH-ADDENDUM.md)只有局部名义装配窗口，键面、实际相位和两个方向止退仍各自待证。
+
+- 四臂 [原厂32526后置摇臂负证](four-arm/recovery/tongue-jaws/STOCK-SPLIT-R-32526-ROCKER-HOLD.md)：定长几何能闭合，但是零位撞原 U48 轴与真横锁，远端未成座。保留原横锁及正边反力，不扩大成四翼可夹。
+- 转台 [独立 EV3 转子/7229 轴肩筛选](turntable/correction/bottom-D-study/low-stop-precheck/ROTOR-7229-NOGEAR-HOLD.md)：低位没有外架碰撞但圆袖包入十字孔，高位真撞承梁。更短原厂轴零键入或撞真毂；不再试换小止环，下一步换可装而有真实双挡的轴承/输出架构。
