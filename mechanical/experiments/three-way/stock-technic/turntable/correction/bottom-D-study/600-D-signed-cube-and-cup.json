@@ -1,0 +1,743 @@
+{
+  "stock_source_revision": "9b1bc6115f4940d5227bad8dd282f9b5c32c9e27",
+  "base_part_instances": 600,
+  "phase_and_basis_pointwise_array_comparisons": [
+    [
+      "seat-8",
+      -91.5,
+      7.105427357601002e-15
+    ],
+    [
+      "rotating-ring",
+      -91.5,
+      7.105427357601002e-15
+    ],
+    [
+      "bottom-lip-32",
+      -91.5,
+      1.4210854715202004e-14
+    ],
+    [
+      "pinion-20",
+      -91.5,
+      7.105427357601002e-15
+    ],
+    [
+      "seat-8",
+      -45.0,
+      7.105427357601002e-15
+    ],
+    [
+      "rotating-ring",
+      -45.0,
+      7.105427357601002e-15
+    ],
+    [
+      "bottom-lip-32",
+      -45.0,
+      1.0658141036401503e-14
+    ],
+    [
+      "pinion-20",
+      -45.0,
+      7.105427357601002e-15
+    ],
+    [
+      "seat-8",
+      0.0,
+      0.0
+    ],
+    [
+      "rotating-ring",
+      0.0,
+      0.0
+    ],
+    [
+      "bottom-lip-32",
+      0.0,
+      0.0
+    ],
+    [
+      "pinion-20",
+      0.0,
+      0.0
+    ],
+    [
+      "seat-8",
+      37.5,
+      3.552713678800501e-15
+    ],
+    [
+      "rotating-ring",
+      37.5,
+      0.0
+    ],
+    [
+      "bottom-lip-32",
+      37.5,
+      7.105427357601002e-15
+    ],
+    [
+      "pinion-20",
+      37.5,
+      7.105427357601002e-15
+    ],
+    [
+      "seat-8",
+      98.0,
+      3.552713678800501e-15
+    ],
+    [
+      "rotating-ring",
+      98.0,
+      3.552713678800501e-15
+    ],
+    [
+      "bottom-lip-32",
+      98.0,
+      7.105427357601002e-15
+    ],
+    [
+      "pinion-20",
+      98.0,
+      7.105427357601002e-15
+    ],
+    [
+      "seat-8",
+      180.0,
+      1.7763568394002505e-15
+    ],
+    [
+      "rotating-ring",
+      180.0,
+      0.0
+    ],
+    [
+      "bottom-lip-32",
+      180.0,
+      7.105427357601002e-15
+    ],
+    [
+      "pinion-20",
+      180.0,
+      7.105427357601002e-15
+    ]
+  ],
+  "theoretic_bottom_seam_y_mm": -9.333333333333334,
+  "cube_side_mm": 56.0,
+  "bottom_layer_y_mm": [
+    -28.0,
+    -9.333333333333334
+  ],
+  "fixed_upper_two_y_mm": [
+    -9.333333333333334,
+    28.0
+  ],
+  "signed_view": "From below, viewed screen right+X, up+Z: clockwise +Y maps +X to \u2212Z; direct cup \u03b8 and nominal external pinion \u22123\u03b8.",
+  "point_at_90deg_cw_mm": [
+    0.0,
+    -28.0,
+    -28.0
+  ],
+  "point_at_90deg_ccw_mm": [
+    0.0,
+    -28.0,
+    28.0
+  ],
+  "physicalAcceptance": false,
+  "actuatorCommand": false,
+  "stickerCommit": 0,
+  "scope": "Signed D nominal rigid bodies only, with bottom turning coherently with cup, upper two ideal 56mm layers fixed by hypothesis. No contacts imply neither slip nor mechanical acceptance. Excludes only pinion from structural scan; gear gets separate phase audit and designated bearing interface is published apart.",
+  "cup_instances": 24,
+  "stationary_instances_no_pinion": 575,
+  "angle_step_deg": 0.5,
+  "angles_deg": [
+    -180.0,
+    180.0
+  ],
+  "sample_count": 721,
+  "first_strict_point_by_pair": {
+    "cup_vs_stationary_native_no_gear_pair": {
+      "bottom-lip-anchor--24--32 + motor-drive-axle": {
+        "angle_deg": -179.5,
+        "native_witness_mm": [
+          37.6327,
+          -43.2,
+          -0.1642
+        ]
+      },
+      "ring-bearer--8--40 + motor-drive-axle": {
+        "angle_deg": -177.5,
+        "native_witness_mm": [
+          40.1417,
+          -43.6,
+          2.3718
+        ]
+      },
+      "bottom-lip-anchor-24--32 + motor-drive-axle": {
+        "angle_deg": -61.5,
+        "native_witness_mm": [
+          40.0479,
+          -40.863,
+          2.3204
+        ]
+      },
+      "bottom-lip-anchor-24-32 + motor-drive-axle": {
+        "angle_deg": -8.5,
+        "native_witness_mm": [
+          39.8232,
+          -44.0,
+          2.3648
+        ]
+      },
+      "ring-bearer-8--40 + motor-drive-axle": {
+        "angle_deg": 2.5,
+        "native_witness_mm": [
+          40.1417,
+          -43.6,
+          2.3718
+        ]
+      },
+      "bottom-lip-anchor--24-32 + motor-drive-axle": {
+        "angle_deg": 118.5,
+        "native_witness_mm": [
+          40.0479,
+          -40.863,
+          2.3204
+        ]
+      }
+    },
+    "cup_vs_frozen_upper_stickers_body": {},
+    "cup_vs_same_yaw_bottom_cube_body": {},
+    "lower_cube_vs_stationary_native_no_gear_pair": {},
+    "explicit_turntable_ring_bearing_fit": {
+      "rotating-ring + fixed-ring": {
+        "angle_deg": -180.0,
+        "native_witness_mm": [
+          -12.0006,
+          -50.4615,
+          8.6232
+        ]
+      }
+    }
+  },
+  "jaw_q0_stationary_nominal_clamp_geometry": {
+    "0.0": {
+      "vertical-1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          27.95,
+          9.5,
+          12.25144547
+        ],
+        "bounds_mm": [
+          [
+            27.8,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            42.2,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 27.8,
+        "nominal_required_compression_along_X_mm": 0.1999999999999993,
+        "native_point_mm": [
+          27.8,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          -27.95,
+          9.5,
+          11.74855453
+        ],
+        "bounds_mm": [
+          [
+            -42.2,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            -27.8,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 27.8,
+        "nominal_required_compression_along_X_mm": 0.1999999999999993,
+        "native_point_mm": [
+          -27.8,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          -27.95,
+          9.5,
+          -12.25144547
+        ],
+        "bounds_mm": [
+          [
+            -42.2,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            -27.8,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 27.8,
+        "nominal_required_compression_along_X_mm": 0.1999999999999993,
+        "native_point_mm": [
+          -27.8,
+          9.0,
+          -12.0
+        ]
+      },
+      "vertical-1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          27.95,
+          9.5,
+          -11.74855453
+        ],
+        "bounds_mm": [
+          [
+            27.8,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            42.2,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 27.8,
+        "nominal_required_compression_along_X_mm": 0.1999999999999993,
+        "native_point_mm": [
+          27.8,
+          9.0,
+          -12.0
+        ]
+      }
+    },
+    "0.1": {
+      "vertical-1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          27.96666667,
+          9.16666667,
+          12.16763031
+        ],
+        "bounds_mm": [
+          [
+            27.900000000000002,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            42.300000000000004,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 27.900000000000002,
+        "nominal_required_compression_along_X_mm": 0.09999999999999787,
+        "native_point_mm": [
+          27.9,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          -27.96666667,
+          9.16666667,
+          11.83236969
+        ],
+        "bounds_mm": [
+          [
+            -42.300000000000004,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            -27.900000000000002,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 27.900000000000002,
+        "nominal_required_compression_along_X_mm": 0.09999999999999787,
+        "native_point_mm": [
+          -27.9,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          -27.96666667,
+          9.16666667,
+          -12.16763031
+        ],
+        "bounds_mm": [
+          [
+            -42.300000000000004,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            -27.900000000000002,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 27.900000000000002,
+        "nominal_required_compression_along_X_mm": 0.09999999999999787,
+        "native_point_mm": [
+          -27.9,
+          9.0,
+          -12.0
+        ]
+      },
+      "vertical-1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": [
+          27.96666667,
+          9.16666667,
+          -11.83236969
+        ],
+        "bounds_mm": [
+          [
+            27.900000000000002,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            42.300000000000004,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 27.900000000000002,
+        "nominal_required_compression_along_X_mm": 0.09999999999999787,
+        "native_point_mm": [
+          27.9,
+          9.0,
+          -12.0
+        ]
+      }
+    },
+    "0.2": {
+      "vertical-1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            28.000000000000004,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            42.400000000000006,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 28.000000000000004,
+        "nominal_required_compression_along_X_mm": -3.552713678800501e-15,
+        "native_point_mm": [
+          28.0,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            -42.400000000000006,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            -28.000000000000004,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 28.000000000000004,
+        "nominal_required_compression_along_X_mm": -3.552713678800501e-15,
+        "native_point_mm": [
+          -28.0,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            -42.400000000000006,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            -28.000000000000004,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 28.000000000000004,
+        "nominal_required_compression_along_X_mm": -3.552713678800501e-15,
+        "native_point_mm": [
+          -28.0,
+          9.0,
+          -12.0
+        ]
+      },
+      "vertical-1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            28.000000000000004,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            42.400000000000006,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 28.000000000000004,
+        "nominal_required_compression_along_X_mm": -3.552713678800501e-15,
+        "native_point_mm": [
+          28.0,
+          9.0,
+          -12.0
+        ]
+      }
+    },
+    "0.25": {
+      "vertical-1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            28.05,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            42.45,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 28.05,
+        "nominal_required_compression_along_X_mm": -0.05000000000000071,
+        "native_point_mm": [
+          28.05,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            -42.45,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            -28.05,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 28.05,
+        "nominal_required_compression_along_X_mm": -0.05000000000000071,
+        "native_point_mm": [
+          -28.05,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            -42.45,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            -28.05,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 28.05,
+        "nominal_required_compression_along_X_mm": -0.05000000000000071,
+        "native_point_mm": [
+          -28.05,
+          9.0,
+          -12.0
+        ]
+      },
+      "vertical-1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            28.05,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            42.45,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 28.05,
+        "nominal_required_compression_along_X_mm": -0.05000000000000071,
+        "native_point_mm": [
+          28.05,
+          9.0,
+          -12.0
+        ]
+      }
+    },
+    "12.0": {
+      "vertical-1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            39.8,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            54.2,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 39.8,
+        "nominal_required_compression_along_X_mm": -11.799999999999997,
+        "native_point_mm": [
+          39.8,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre-12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            -54.2,
+            5.799999999999999,
+            4.8
+          ],
+          [
+            -39.8,
+            10.200000000000001,
+            19.2
+          ]
+        ],
+        "innermost_signed_X_mm": 39.8,
+        "nominal_required_compression_along_X_mm": -11.799999999999997,
+        "native_point_mm": [
+          -39.8,
+          9.0,
+          12.0
+        ]
+      },
+      "vertical--1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            -54.2,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            -39.8,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 39.8,
+        "nominal_required_compression_along_X_mm": -11.799999999999997,
+        "native_point_mm": [
+          -39.8,
+          9.0,
+          -12.0
+        ]
+      },
+      "vertical-1-tyre--12": {
+        "part": "59895.dat",
+        "strict_cube_interior_point_world_mm": null,
+        "bounds_mm": [
+          [
+            39.8,
+            5.799999999999999,
+            -19.2
+          ],
+          [
+            54.2,
+            10.200000000000001,
+            -4.8
+          ]
+        ],
+        "innermost_signed_X_mm": 39.8,
+        "nominal_required_compression_along_X_mm": -11.799999999999997,
+        "native_point_mm": [
+          39.8,
+          9.0,
+          -12.0
+        ]
+      }
+    }
+  },
+  "y_plane_joint_statement": "With zero gap at the shared Y=\u221228/3 plane, ideal top/bottom layer slab interiors are disjoint at all Y-axis rotations. Actual seam play, closeforce, friction, cube elasticity and slip unmeasured.",
+  "native_cube_part_sources": {
+    "seat-8": {
+      "mesh": "32524.dat",
+      "hash": "d281dcd23cdd04e1c278c564e0cb6586a9c9e0d7e32bc41eca46db50988bffbe"
+    },
+    "vertical-1-tyre-12": {
+      "mesh": "59895.dat",
+      "hash": "f14e8b2b879ddfa4ad7862efabbe325797667aeae5d4a66f9b287553d809c264"
+    },
+    "bottom-lip-32": {
+      "mesh": "32524.dat",
+      "hash": "d281dcd23cdd04e1c278c564e0cb6586a9c9e0d7e32bc41eca46db50988bffbe"
+    }
+  }
+}
