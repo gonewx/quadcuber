@@ -72,3 +72,11 @@
 - **单手**：[424 原厂短轴](in-hand/five-x-heel-short-notes.md)排除432/476的实轴共占；仍不以几何轴肩宣称实际止退。不撤支柱，需证实可重复的进方停姿和真正托鞋承重。
 
 - 无齿相 490 件上方定位尺有禁用 32017，且原 MPD 未通过脱机自包含审计。保留为历史负证，不能当可搭；详见[更正](turntable/gearless/upper-input/README.md)。
+
+### 当前查看与台架顺序
+
+先看[三案离线 3D](native-viewer/README.md)。网页只切换已保存的原厂 CAD 姿态，下载后可离线旋转，并不插值为动作或解方证据。原禁用薄梁的 490 件版继续作废。
+
+- 四臂：[RK 新裸架](four-arm/recovery/RK-REPRODUCTION.md)更正旧 R2 前后端销对顶，仅覆盖名义空载手动循环；持方时的固定件与动夹口都必须扫过相邻层，全轮次不按裸架外推。[独立 R8 前端](four-arm/wing-r8/front-reviews/README.md)仍有实三角碰方和单向防脱门。
+- 转台：[572 件原厂随动支点](turntable/correction/551-combined-preload-and-seated-return.md)对自由端仅做到数字几何；牵引端弹性、半空失持时独立接方、实际舵机和三驱动实测仍是门。另有[纯离线的观测记录验证器](turntable/physical-witness/README.md)，没有任何控制输出，合成测试不是机器试验。
+- 仿生单手：[436 件平动托鞋双挡](in-hand/five-x-level-shoe-two-stops-notes.md)允许查看原厂小样的相邻位姿，中央支柱原位；回位预压、持续分载及实际握持仍未测，禁止据图撤柱／上电。
