@@ -20,3 +20,15 @@
 ## 本次已做纯逻辑复核
 
 `check-orientations.cjs` 不发硬件命令，只验证单向固定 90° 翻方与两向/半圈整方转动的 reachability。24 个合法方向 × 6 个目标面，共 144 对。把 180° 横转算一次命令时，0/1/2 次整方操作分别为 24/24/96 对；要是实际控制拆成两次 90°，不能照用该步数。它只证任意面可送到底，不验证齿轮、静止上两层、复原、夹力或无掉方。旧 600 解序记录仍只是数字记录。
+
+## 31313 原作者传动核查（先做 12/36 对照）
+
+原作者 [31313 家用套装装配 PDF](https://www.mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf)；官方文件 SHA-256 `eb6cee210e8502f32ab6805156ed49f6b2bf0026724f7561d303d221c40f0b6e`。PDF 页号比印刷页号大 1：
+
+| PDF 页 | 看到的零件、实际装入 | 不能外推 |
+|---|---|---|
+| [16](https://www.mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=16)、[18](https://www.mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=18)、[21](https://www.mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=21) | 大 EV3、两条独立 6L 轴和两颗原厂 12T（32270）。右侧 6L 接 EV3 输出，另一 12T 同平面、但不在主动轴上。 | 未证明另一颗 12T 的用途，不能称消隙、承重或第二级传动。 |
+| [44](https://www.mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=44)、[45](https://www.mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=45) | 原厂 36T（32498）的两个真圆孔经两只蓝销把扭矩传入杯；中央 55013 带肩长轴穿杯。CAD 中圆孔与另一对十字孔不同。 | 杯的反向止退、销的负载和刚度、实际相位不能从插图推出。 |
+| [59](https://www.mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=59) | 杯轴、灰色4716和半套出现在固定梁安装次序，仍看得到轴尾。 | 不能因灰件称谓认定它驱动、提供蜗杆自锁或让轴向双边正止退通过。 |
+
+优先新独立模块用**平行轴主动 12T → 36T，名义 3:1**。不拷贝已证伪的 600 件传动，也不延续新试稿 20/60 扩成两级。实际牙相、回隙、真圆孔的防拔、独立承盘的双向止退仍须各证。原作者[扫描说明](https://www.mindcuber.com/mindcub3r/mindcub3r.html#Scanning)称约 57 mm 最可靠，并非 56 mm 原样可用；本项目单独按 56 mm 另做底杯判据。原作者[转台对准](https://www.mindcuber.com/mindcub3r/mindcub3r.html#AlignTurntable)有两向齿隙中点检查，不能用增电机力代替间隙或止退。尚未给这条新模块出装配、通电或实机许可。
