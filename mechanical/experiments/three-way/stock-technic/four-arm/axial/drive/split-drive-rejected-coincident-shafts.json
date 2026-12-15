@@ -1,0 +1,4360 @@
+{
+  "status": "HOLD (offline, no force proof)",
+  "scope": "24 mm OEM axial hand-crank direct connection. Passive fixture only. HOLD.",
+  "hand_fixture": "Both 32523 upright pivot bearings need an externally fixed test stand located at the given half-grid datum; they are not anchored to the load machine in this output.",
+  "positive_stops": [
+    8.0,
+    32.0
+  ],
+  "yoke_centers_at_sector_ends": {
+    "45": 31.199189972848593,
+    "135": 8.571772974879075
+  },
+  "architecture": "Twin 32056 keyed cranks / 32524 lever links at W \u00b116; shared 3706 pivot via 15100 lower eye; twin 15100 forward ties join two 32316 crossbars; fixed round-guide pair, independent roll shaft.",
+  "results": [
+    {
+      "theta_deg": 45,
+      "stroke_mm": 23.199189972848593,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -22.302676729662384,
+            -11.231370666587068,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            23.578492343445816,
+            -5.675424276393257,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -22.302676729662384,
+            -11.231370666587068,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            23.578492343445816,
+            -5.675424276393257,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            28.876166991842148,
+            -1.9891995645593024,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            28.87616699185608,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            27.199189972848593,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            43.19918997284859,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            28.87616699183602,
+            -9.989199564560897,
+            -6.740121267267321
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            28.876166991849953,
+            -9.989199564557273,
+            9.259878732738104
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            33.52221295385081,
+            -6.740121267263288,
+            -1.9891995645582023
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            42.15560137836182,
+            -4.799920901191454,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            42.15560137836182,
+            -3.2000790988085455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            42.15560137836182,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            42.15560137836182,
+            -3.200079098808546,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            23.999189972848594,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -22.28629675830851,
+            -11.313682080425629,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            22.399189972848593,
+            -10.240000000000002,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            22.510329888019687,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -22.28629675830851,
+            -11.313682080425629,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            22.399189972848593,
+            -10.240000000000002,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            22.399189972848593,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 55,
+      "stroke_mm": 20.904828672582383,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -24.447973342392615,
+            -12.979818015109544,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            21.240762815466233,
+            -5.666800504312453,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -24.447973342392615,
+            -12.979818015109544,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            21.240762815466233,
+            -5.666800504312453,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            26.581805691575937,
+            -1.9891995645593024,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            26.58180569158987,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            24.904828672582383,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            40.90482867258238,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            26.58180569156981,
+            -9.989199564560897,
+            -6.740121267267321
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            26.581805691583742,
+            -9.989199564557273,
+            9.259878732738104
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            31.227851653584597,
+            -6.740121267263288,
+            -1.9891995645582023
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            39.86124007809561,
+            -4.799920901191454,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            39.86124007809561,
+            -3.2000790988085455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            39.86124007809561,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            39.86124007809561,
+            -3.200079098808546,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            21.704828672582384,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -24.56456737725171,
+            -12.393918342450773,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            20.104828672582382,
+            -10.240000000000002,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            20.215968587753476,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -24.56456737725171,
+            -12.393918342450773,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            20.104828672582382,
+            -10.240000000000002,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            20.104828672582382,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 65,
+      "stroke_mm": 18.31962530709801,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -26.870147419930735,
+            -14.339921538405855,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            18.621648830282684,
+            -5.660057377585272,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -26.870147419930735,
+            -14.339921538405855,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            18.621648830282684,
+            -5.660057377585272,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            23.996602326091562,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            23.996602326105496,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            22.31962530709801,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-7.9999999999999964",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            38.31962530709801,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            23.996602326084975,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            23.996602326098905,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            28.642648288100222,
+            -6.740121267263288,
+            -1.9891995645582026
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            37.27603671261124,
+            -4.799920901191454,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            37.27603671261124,
+            -3.2000790988085455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            37.27603671261124,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            37.27603671261124,
+            -3.200079098808546,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            19.119625307098012,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -26.93985038690966,
+            -13.989655372682613,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            17.51962530709801,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            17.630765222269105,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -26.93985038690966,
+            -13.989655372682613,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            17.51962530709801,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            17.51962530709801,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 75,
+      "stroke_mm": 15.558672772370151,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -29.495615538976907,
+            -15.27028929792541,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            15.837385299042166,
+            -5.65542198592873,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -29.495615538976907,
+            -15.27028929792541,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            15.837385299042166,
+            -5.65542198592873,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            21.235649791363706,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            21.23564979137764,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            19.55867277237015,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            35.55867277237015,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.000000000000014
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            7.999999999999993
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            21.23564979135712,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            21.23564979137105,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            25.881695753372366,
+            -6.740121267263288,
+            -1.9891995645582026
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            34.51508417788338,
+            -4.799920901191454,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            34.51508417788338,
+            -3.2000790988085455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            34.51508417788338,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            34.51508417788338,
+            -3.200079098808546,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            16.358672772370152,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -29.520099659396735,
+            -15.14725351692124,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            14.75867277237015,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            14.869812687541245,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -29.520099659396735,
+            -15.14725351692124,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            14.75867277237015,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            14.75867277237015,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 85,
+      "stroke_mm": 12.73338129136122,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -32.24460570380181,
+            -15.742644879194884,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            13.00021714061675,
+            -5.653060308624462,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -32.24460570380181,
+            -15.742644879194884,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            13.00021714061675,
+            -5.653060308624462,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            18.410358310354773,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            18.410358310368707,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            16.73338129136122,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            32.73338129136122,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            18.410358310348187,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            18.410358310362117,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            23.056404272363434,
+            -6.740121267263288,
+            -1.9891995645582026
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            31.68979269687445,
+            -4.799920901191455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            31.68979269687445,
+            -3.200079098808545,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            31.68979269687445,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            31.68979269687445,
+            -3.2000790988085455,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            13.53338129136122,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -32.22617106502809,
+            -15.835281254942199,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            11.933381291361219,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            12.044521206532313,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -32.22617106502809,
+            -15.835281254942199,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            11.933381291361219,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            11.933381291361219,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 90,
+      "stroke_mm": 11.328638264796929,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "common-rotating-hand-crank-shaft"
+          ],
+          "parts": [
+            "3708.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -33.67136173520307,
+            0.3586016844375388,
+            2.32863826479693
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -33.63939652602941,
+            -15.802027507389912,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            11.59397889933021,
+            -5.652762985176943,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -33.63939652602941,
+            -15.802027507389912,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            11.59397889933021,
+            -5.652762985176943,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            17.005615283790483,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            17.005615283804417,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            15.328638264796929,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            31.32863826479693,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            17.005615283783897,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            17.005615283797827,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            21.651661245799144,
+            -6.740121267263288,
+            -1.9891995645582026
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            30.28504967031016,
+            -4.799920901191455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            30.28504967031016,
+            -3.200079098808545,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            30.28504967031016,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            30.28504967031016,
+            -3.2000790988085455,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            12.12863826479693,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            10.528638264796928,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            10.639778179968022,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            10.528638264796928,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            10.528638264796928,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 95,
+      "stroke_mm": 9.944397523436159,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "common-rotating-hand-crank-shaft"
+          ],
+          "parts": [
+            "3708.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -33.60240987772641,
+            0.012109938323645287,
+            2.397590122273595
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -35.03358947172687,
+            -15.742644879194884,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            10.211233372691689,
+            -5.653060308624462,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -35.03358947172687,
+            -15.742644879194884,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            10.211233372691689,
+            -5.653060308624462,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            15.621374542429715,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            15.621374542443647,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            13.944397523436159,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            29.94439752343616,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.000000000000014
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            15.621374542423128,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            15.621374542437058,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            20.267420504438373,
+            -6.740121267263288,
+            -1.9891995645582026
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            28.900808928949388,
+            -4.799920901191455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            28.900808928949388,
+            -3.200079098808545,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            28.900808928949388,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            28.900808928949388,
+            -3.2000790988085455,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            10.74439752343616,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -35.106090149655856,
+            -16.499910474459526,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            9.144397523436158,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            9.255537438607252,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -35.106090149655856,
+            -16.499910474459526,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            9.144397523436158,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            9.144397523436158,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 105,
+      "stroke_mm": 7.276463329089488,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "common-rotating-hand-crank-shaft"
+          ],
+          "parts": [
+            "3708.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -35.2208556749662,
+            2.2449502793182745,
+            0.7791443250337975
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -37.77782498225757,
+            -15.27028929792542,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            7.555175855761503,
+            -5.65542198592873,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -37.77782498225757,
+            -15.27028929792542,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            7.555175855761503,
+            -5.65542198592873,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            12.953440348083046,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            12.953440348096976,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            11.276463329089488,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            27.276463329089488,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            12.953440348076457,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            12.953440348090389,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            17.599486310091702,
+            -6.740121267263288,
+            -1.9891995645582026
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            26.232874734602717,
+            -4.799920901191455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            26.232874734602717,
+            -3.200079098808545,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            26.232874734602717,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            26.232874734602717,
+            -3.2000790988085455,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            8.076463329089488,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -37.89302602758997,
+            -16.218236868613207,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            6.476463329089488,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            6.587603244260582,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -37.89302602758997,
+            -16.218236868613207,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            6.476463329089488,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            6.476463329089488,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 115,
+      "stroke_mm": 4.795840931395631,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "common-rotating-hand-crank-shaft"
+          ],
+          "parts": [
+            "3708.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -35.24135668651739,
+            2.249029980616961,
+            0.7586433134826086
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -40.393931795633115,
+            -14.339921538405871,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            5.0978644545802965,
+            -5.660057377585271,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -40.393931795633115,
+            -14.339921538405871,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            5.0978644545802965,
+            -5.660057377585271,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            10.472817950389189,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            10.472817950403119,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            8.795840931395631,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            24.79584093139563,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.000000000000014
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            7.999999999999993
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            10.4728179503826,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            10.472817950396532,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            15.118863912397845,
+            -6.740121267263288,
+            -1.9891995645582026
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            23.75225233690886,
+            -4.799920901191455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            23.75225233690886,
+            -3.200079098808545,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            23.75225233690886,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            23.75225233690886,
+            -3.2000790988085455,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            5.595840931395631,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -42.35419178460676,
+            -16.819792212340758,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            3.995840931395631,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            4.106980846566725,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -42.35419178460676,
+            -16.819792212340758,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            3.995840931395631,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            3.995840931395631,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 125,
+      "stroke_mm": 2.5503827093489093,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "common-rotating-hand-crank-shaft"
+          ],
+          "parts": [
+            "3708.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -35.25991419248472,
+            2.2527229243044595,
+            0.7400858075152803
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -42.80241930562609,
+            -12.97981801510954,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            2.886316852232746,
+            -5.666800504312451,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -42.80241930562609,
+            -12.97981801510954,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            2.886316852232746,
+            -5.666800504312451,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            8.227359728342467,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            8.227359728356397,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            6.550382709348909,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            22.55038270934891,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -11.999999999999979
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            8.227359728335879,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            8.22735972834981,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            12.873405690351582,
+            -6.740121267263467,
+            -1.9891995645583218
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            21.50679411486214,
+            -4.799920901191455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            21.50679411486214,
+            -3.200079098808545,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            21.50679411486214,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            21.50679411486214,
+            -3.2000790988085455,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            3.350382709348909,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -44.37722298161674,
+            -15.320951795774405,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            1.7503827093489095,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            1.8615226245200032,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -44.37722298161674,
+            -15.320951795774405,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            1.7503827093489095,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            1.7503827093489095,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    },
+    {
+      "theta_deg": 135,
+      "stroke_mm": 0.5717729748790745,
+      "noncontact_strict": [
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "common-rotating-hand-crank-shaft"
+          ],
+          "parts": [
+            "3708.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -35.276266339050586,
+            2.255977001471067,
+            0.7237336609494139
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -44.9300937276319,
+            -11.23137066658707,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            0.9510753454762717,
+            -5.675424276393253,
+            -12.8
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -44.9300937276319,
+            -11.23137066658707,
+            19.2
+          ],
+          "expectation": null
+        },
+        {
+          "pair": [
+            "twin-48mm-round-hole-link-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32524.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            0.9510753454762717,
+            -5.675424276393253,
+            19.2
+          ],
+          "expectation": null
+        }
+      ],
+      "intentional_strict_insertions": [
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler--1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            6.248749993872632,
+            -1.9891995645593026,
+            -6.740121267264935
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "forward-coupler-1-0.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            6.248749993886563,
+            -1.9891995645556788,
+            9.25987873274049
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            4.5717729748790745,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "thrust-face-collar-8.0",
+            "coaxial-sliding-key-12L"
+          ],
+          "parts": [
+            "3713.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            20.571772974879075,
+            -0.8,
+            -2.24
+          ],
+          "expectation": "original push collar press fit"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank--1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            -12.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "twin-hand-crank-1"
+          ],
+          "parts": [
+            "3708.dat",
+            "32056.dat"
+          ],
+          "point_mm": [
+            -33.6,
+            0.0,
+            8.0
+          ],
+          "expectation": "keyed crank or external collar"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler--1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            6.248749993866045,
+            -9.989199564561016,
+            -6.7401212672675
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "forward-coupler-1--8.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            6.248749993879976,
+            -9.989199564557392,
+            9.259878732737924
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "lower-output-crossbar",
+            "output-eye-W-fixed-to-lower-crossbar"
+          ],
+          "parts": [
+            "32316.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            10.894795955881747,
+            -6.740121267263467,
+            -1.9891995645583218
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1--8.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            19.528184380392304,
+            -4.799920901191455,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "forward-coupler-pin--1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            19.528184380392304,
+            -3.200079098808545,
+            -6.775257361386032
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1--8.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            19.528184380392304,
+            -4.799920901191454,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "forward-coupler-1-0.0",
+            "forward-coupler-pin-1"
+          ],
+          "parts": [
+            "15100.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            19.528184380392304,
+            -3.2000790988085455,
+            9.22474263861397
+          ],
+          "expectation": "stock snap seat"
+        },
+        {
+          "pair": [
+            "output-eye-W-fixed-to-lower-crossbar",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "15100.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            1.3717729748790743,
+            -5.759080219493075,
+            3.2
+          ],
+          "expectation": "round eye axle seat (verify molded fit at table)"
+        },
+        {
+          "pair": [
+            "twin-hand-crank--1",
+            "twin-crank-end-axle--1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -47.31368208042562,
+            -13.713703241691494,
+            -12.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            -0.22822702512092552,
+            -10.24,
+            -4.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar--1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            -0.11708710994983165,
+            -5.736980016868251,
+            -23.000000369431696
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "twin-hand-crank-1",
+            "twin-crank-end-axle-1"
+          ],
+          "parts": [
+            "32056.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -47.31368208042562,
+            -13.713703241691494,
+            8.0
+          ],
+          "expectation": "keyed crank-pin interface"
+        },
+        {
+          "pair": [
+            "output-axle-W-8mm-spacer-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "3713.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            -0.22822702512092552,
+            -10.24,
+            12.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        },
+        {
+          "pair": [
+            "output-axle-W-collar-1",
+            "shared-output-pivot-W"
+          ],
+          "parts": [
+            "32123a.dat",
+            "3706.dat"
+          ],
+          "point_mm": [
+            -0.2282270251209254,
+            -5.759080219493075,
+            20.0
+          ],
+          "expectation": "keyed output spacers / collars"
+        }
+      ]
+    }
+  ]
+}

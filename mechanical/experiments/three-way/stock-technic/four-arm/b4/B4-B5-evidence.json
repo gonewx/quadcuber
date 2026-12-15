@@ -1,0 +1,2420 @@
+{
+  "status": "CAD fit only. Both heads remain blocked from powered motion.",
+  "b4_geometry": {
+    "status": "nominal, not staffed for any powered motion",
+    "front_U_gt50_true_native_W_extrema_by_part_mm": [
+      [
+        "4L-cheek-P",
+        4.0,
+        8.0
+      ],
+      [
+        "4L-cheek-N",
+        -8.0,
+        -4.0
+      ],
+      [
+        "front-flush-through-W",
+        -8.0,
+        8.0
+      ],
+      [
+        "outer-seat",
+        -4.0,
+        4.0
+      ],
+      [
+        "positive-root-5713",
+        -4.0,
+        4.0
+      ],
+      [
+        "pressure-dogbone",
+        -3.600092317200001,
+        3.600092317200001
+      ]
+    ],
+    "front_U_gt50_max_envelope_W_mm": 16.0,
+    "nominal_stack_mm": [
+      44.0,
+      52.0
+    ],
+    "actual_face_points_in_common_vw_mm": {
+      "44.0": [
+        [
+          2.8,
+          0.0
+        ],
+        [
+          0.0,
+          2.8
+        ],
+        [
+          2.7,
+          0.3
+        ],
+        [
+          -2.8,
+          0.0
+        ]
+      ],
+      "52.0": [
+        [
+          2.8,
+          0.0
+        ],
+        [
+          0.0,
+          2.8
+        ],
+        [
+          2.7,
+          0.3
+        ],
+        [
+          -2.8,
+          0.0
+        ]
+      ]
+    },
+    "contact": [
+      {
+        "gap_mm": -0.30000000016802986,
+        "point_mm": [
+          -18.700197111178092,
+          -27.69999999983197,
+          -2.787959999991219e-05
+        ],
+        "side": -1
+      },
+      {
+        "gap_mm": -0.30000000016802986,
+        "point_mm": [
+          -18.700197111178092,
+          27.69999999983197,
+          2.787959999991219e-05
+        ],
+        "side": 1
+      }
+    ],
+    "closed_angle_deg": 9.346862242062343,
+    "root_geometry": "Original jaw and two U-spaced connections U16/U24; fork ear at U32 supports genuine W through-pin in 5713. The narrowed 32449 cheeks start U32 V+8; the U40 keyed seat coupled to 5713 gives a second non-collinear anti-pivot path. The U56 6536 seat directly captures the rubber eye against the rear U40 seat. No claim about real stiffness or practical insertion.",
+    "caveat": "32062 front W-axis is flush, engaging the actual keyholes in both thin cheeks. Axial U loads are carried in W cross-pin shear; along W the pin is friction held, not independently positively captive. If it backs out the front seat can fail. Production stop is not offered.",
+    "release": false
+  },
+  "b5_geometry": {
+    "variant": "B5-recessed-5713",
+    "release": false,
+    "front_module_radially_recessed_mm": 8.0,
+    "backbone_change": "32524→32316 5L only at original -121/-129 with unchanged articulation pose. Original W pivot U0 and fore-aft link center U−16 remain; U8/U16 are the new distal root mounts.",
+    "moving_tip_native_U_extrema": {
+      "positive-root-5713": [
+        20.4,
+        51.8
+      ],
+      "pressure-dogbone": [
+        36.0,
+        44.0
+      ],
+      "outer-seat": [
+        44.0,
+        52.0
+      ],
+      "inner-seat": [
+        28.0,
+        36.0
+      ]
+    },
+    "axis_to_short_backbone_gap_mm": 0.7999999999999972,
+    "all_front_native_W_envelope_mm": 16.0,
+    "closed_angle_deg": 11.332263465912547,
+    "closed_stroke_mm": 5.894847130875781,
+    "closed_contact": [
+      {
+        "gap_mm": -0.30000000002513616,
+        "point_mm": [
+          -26.42245162643861,
+          -27.699999999974864,
+          -2.787959999991219e-05
+        ],
+        "side": -1
+      },
+      {
+        "gap_mm": -0.30000000002513616,
+        "point_mm": [
+          -26.42245162643861,
+          27.699999999974864,
+          2.787959999991219e-05
+        ],
+        "side": 1
+      }
+    ],
+    "open_contact": [
+      {
+        "gap_mm": 8.701003425242796,
+        "point_mm": [
+          -26.4705088155539,
+          -36.701003425242796,
+          -2.787959999991219e-05
+        ],
+        "side": -1
+      },
+      {
+        "gap_mm": 8.701003425242796,
+        "point_mm": [
+          -26.4705088155539,
+          36.701003425242796,
+          2.787959999991219e-05
+        ],
+        "side": 1
+      }
+    ],
+    "axial_face_shared_points": {
+      "36.0": [
+        [
+          2.8,
+          0.0
+        ],
+        [
+          0.0,
+          2.8
+        ],
+        [
+          2.7,
+          0.3
+        ],
+        [
+          -2.8,
+          0.0
+        ]
+      ],
+      "44.0": [
+        [
+          2.8,
+          0.0
+        ],
+        [
+          0.0,
+          2.8
+        ],
+        [
+          2.7,
+          0.3
+        ],
+        [
+          -2.8,
+          0.0
+        ]
+      ]
+    },
+    "work_constraint": "No operational authorization. New W front 2L cross pin transfers U load but may creep along W; release must remain fenced. The 45590 rubber neck can twist. Do not reuse any older PWM or grip cue.",
+    "operating_edge": "Pad radial x projection shifts nearer the cube edge. Test actual block height, chamfer contact footprint, centering pressure and both axes under load before reconsidering."
+  },
+  "all_closed_adjacent": {
+    "scope": "four orthogonal pairs, roll zero and jaw closed, new stock tips versus any rotating instance of the orthogonal arm; strict crossings excluding CAD tangency",
+    "B4": [
+      {
+        "pair": "RF",
+        "mesh_crossings": [
+          {
+            "parts": [
+              "R-B4-lower-4L-cheek-N",
+              "F-B4-lower-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              7.926914501878735,
+              51.895248196147925,
+              7.926914501878735
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              112,
+              113
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-lower-4L-cheek-N",
+              "F-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              6.490583987239317,
+              49.57347631720101,
+              7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              60
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-lower-front-flush-through-W",
+              "F-B4-lower-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              7.961548501502914,
+              50.14212545698517,
+              6.704250844334102
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              73,
+              115
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-lower-front-flush-through-W",
+              "F-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              7.677077276094867,
+              49.30545782411667,
+              7.677077276094867
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              90,
+              59
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-4L-cheek-P",
+              "F-B4-upper-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              7.957910304342457,
+              -51.920094603424374,
+              7.957910304342457
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              110,
+              110
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-4L-cheek-P",
+              "F-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              6.490583987239317,
+              -49.57347631720101,
+              7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              92
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-front-flush-through-W",
+              "F-B4-upper-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              7.977114808131197,
+              -50.13956330165969,
+              7.960585786185762
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              40,
+              181
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-front-flush-through-W",
+              "F-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              7.972435044793248,
+              -50.1403335730442,
+              7.972435044793248
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              40,
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "pair": "RB",
+        "mesh_crossings": [
+          {
+            "parts": [
+              "R-B4-lower-4L-cheek-P",
+              "B-B4-lower-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              7.957910304342457,
+              51.920094603424374,
+              -7.957910304342457
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              110,
+              110
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-lower-4L-cheek-P",
+              "B-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              6.490583987239317,
+              49.57347631720101,
+              -7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              92
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-lower-front-flush-through-W",
+              "B-B4-lower-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              7.977114808131197,
+              50.13956330165969,
+              -7.960585786185762
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              40,
+              181
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-lower-front-flush-through-W",
+              "B-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              7.972435044793248,
+              50.1403335730442,
+              -7.972435044793248
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              40,
+              73
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-4L-cheek-N",
+              "B-B4-upper-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              7.926914501878735,
+              -51.895248196147925,
+              -7.926914501878735
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              112,
+              113
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-4L-cheek-N",
+              "B-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              6.490583987239317,
+              -49.57347631720101,
+              -7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              60
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-front-flush-through-W",
+              "B-B4-upper-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              7.961548501502914,
+              -50.14212545698517,
+              -6.704250844334102
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              73,
+              115
+            ]
+          },
+          {
+            "parts": [
+              "R-B4-upper-front-flush-through-W",
+              "B-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              7.677077276094867,
+              -49.30545782411667,
+              -7.677077276094867
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              90,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "pair": "LF",
+        "mesh_crossings": [
+          {
+            "parts": [
+              "L-B4-lower-4L-cheek-P",
+              "F-B4-lower-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              -7.957910304342457,
+              51.920094603424374,
+              7.957910304342457
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              110,
+              110
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-lower-4L-cheek-P",
+              "F-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -6.490583987239317,
+              49.57347631720101,
+              7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              92
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-lower-front-flush-through-W",
+              "F-B4-lower-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              -7.977114808131197,
+              50.13956330165969,
+              7.960585786185762
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              40,
+              181
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-lower-front-flush-through-W",
+              "F-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -7.972435044793248,
+              50.1403335730442,
+              7.972435044793248
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              40,
+              73
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-4L-cheek-N",
+              "F-B4-upper-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              -7.926914501878735,
+              -51.895248196147925,
+              7.926914501878735
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              112,
+              113
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-4L-cheek-N",
+              "F-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -6.490583987239317,
+              -49.57347631720101,
+              7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              60
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-front-flush-through-W",
+              "F-B4-upper-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              -7.961548501502914,
+              -50.14212545698517,
+              6.704250844334102
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              73,
+              115
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-front-flush-through-W",
+              "F-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -7.677077276094867,
+              -49.30545782411667,
+              7.677077276094867
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              90,
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "pair": "LB",
+        "mesh_crossings": [
+          {
+            "parts": [
+              "L-B4-lower-4L-cheek-N",
+              "B-B4-lower-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              -7.926914501878735,
+              51.895248196147925,
+              -7.926914501878735
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              112,
+              113
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-lower-4L-cheek-N",
+              "B-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -6.490583987239317,
+              49.57347631720101,
+              -7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              60
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-lower-front-flush-through-W",
+              "B-B4-lower-4L-cheek-P"
+            ],
+            "ldraw_world_mm": [
+              -7.961548501502914,
+              50.14212545698517,
+              -6.704250844334102
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              73,
+              115
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-lower-front-flush-through-W",
+              "B-B4-lower-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -7.677077276094867,
+              49.30545782411667,
+              -7.677077276094867
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              90,
+              59
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-4L-cheek-P",
+              "B-B4-upper-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              -7.957910304342457,
+              -51.920094603424374,
+              -7.957910304342457
+            ],
+            "part_args": [
+              "32449.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              110,
+              110
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-4L-cheek-P",
+              "B-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -6.490583987239317,
+              -49.57347631720101,
+              -7.7478818156812
+            ],
+            "part_args": [
+              "32449.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              114,
+              92
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-front-flush-through-W",
+              "B-B4-upper-4L-cheek-N"
+            ],
+            "ldraw_world_mm": [
+              -7.977114808131197,
+              -50.13956330165969,
+              -7.960585786185762
+            ],
+            "part_args": [
+              "32062.dat",
+              "32449.dat"
+            ],
+            "triangle_pair": [
+              40,
+              181
+            ]
+          },
+          {
+            "parts": [
+              "L-B4-upper-front-flush-through-W",
+              "B-B4-upper-front-flush-through-W"
+            ],
+            "ldraw_world_mm": [
+              -7.972435044793248,
+              -50.1403335730442,
+              -7.972435044793248
+            ],
+            "part_args": [
+              "32062.dat",
+              "32062.dat"
+            ],
+            "triangle_pair": [
+              40,
+              73
+            ]
+          }
+        ]
+      }
+    ],
+    "B5": [
+      {
+        "pair": "RF",
+        "mesh_crossings": []
+      },
+      {
+        "pair": "RB",
+        "mesh_crossings": []
+      },
+      {
+        "pair": "LF",
+        "mesh_crossings": []
+      },
+      {
+        "pair": "LB",
+        "mesh_crossings": []
+      }
+    ]
+  },
+  "B5_pressure_projection_sensitivity": {
+    "only": "Tangential X shifts and yaw about Y. No normal offset, deformation or measured cube chamfer. Hull is projected clipping evidence, not a real patch area. The optional 1 mm exclusion strip is not an OEM dimension.",
+    "cases": [
+      {
+        "cube_translation_local_X_mm": -1.0,
+        "cube_yaw_about_Y_deg": -2.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -25.516798174639753,
+          -23.910910026052033
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173647
+      },
+      {
+        "cube_translation_local_X_mm": -1.0,
+        "cube_yaw_about_Y_deg": -2.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -25.516798174639753,
+          -23.910910026052033
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173647
+      },
+      {
+        "cube_translation_local_X_mm": -1.0,
+        "cube_yaw_about_Y_deg": 0.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -25.482573237721514,
+          -23.925485758515137
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173647
+      },
+      {
+        "cube_translation_local_X_mm": -1.0,
+        "cube_yaw_about_Y_deg": 0.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -25.482573237721514,
+          -23.925485758515137
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173647
+      },
+      {
+        "cube_translation_local_X_mm": -1.0,
+        "cube_yaw_about_Y_deg": 2.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -25.516798174639753,
+          -23.91091197202005
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.3759942631736495
+      },
+      {
+        "cube_translation_local_X_mm": -1.0,
+        "cube_yaw_about_Y_deg": 2.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -25.516798174639753,
+          -23.91091197202005
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.3759942631736495
+      },
+      {
+        "cube_translation_local_X_mm": 0.0,
+        "cube_yaw_about_Y_deg": -2.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -26.516189001658848,
+          -24.910300853071128
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.3759942631736375
+      },
+      {
+        "cube_translation_local_X_mm": 0.0,
+        "cube_yaw_about_Y_deg": -2.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -26.516189001658848,
+          -24.910300853071128
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.3759942631736375
+      },
+      {
+        "cube_translation_local_X_mm": 0.0,
+        "cube_yaw_about_Y_deg": 0.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -26.482573237721514,
+          -24.925485758515137
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173647
+      },
+      {
+        "cube_translation_local_X_mm": 0.0,
+        "cube_yaw_about_Y_deg": 0.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -26.482573237721514,
+          -24.925485758515137
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173647
+      },
+      {
+        "cube_translation_local_X_mm": 0.0,
+        "cube_yaw_about_Y_deg": 2.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -26.516189001658848,
+          -24.910302799039144
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173641
+      },
+      {
+        "cube_translation_local_X_mm": 0.0,
+        "cube_yaw_about_Y_deg": 2.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -26.516189001658848,
+          -24.910302799039144
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173641
+      },
+      {
+        "cube_translation_local_X_mm": 1.0,
+        "cube_yaw_about_Y_deg": -2.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -27.515579828677946,
+          -25.909691680090223
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173651
+      },
+      {
+        "cube_translation_local_X_mm": 1.0,
+        "cube_yaw_about_Y_deg": -2.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -27.0,
+          -25.909691680090223
+        ],
+        "nominal_penetration_mm": 0.21863683092551867,
+        "projected_hull_mm2": 1.176705486045234
+      },
+      {
+        "cube_translation_local_X_mm": 1.0,
+        "cube_yaw_about_Y_deg": 0.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -27.482573237721514,
+          -25.925485758515137
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.375994263173647
+      },
+      {
+        "cube_translation_local_X_mm": 1.0,
+        "cube_yaw_about_Y_deg": 0.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -27.0,
+          -25.925485758515137
+        ],
+        "nominal_penetration_mm": 0.2153384251303052,
+        "projected_hull_mm2": 1.1401184787450522
+      },
+      {
+        "cube_translation_local_X_mm": 1.0,
+        "cube_yaw_about_Y_deg": 2.0,
+        "assumed_nominal_edge_exclusion_mm": 0.0,
+        "local_X_projection_mm": [
+          -27.515579828677946,
+          -25.90969362605824
+        ],
+        "nominal_penetration_mm": 0.30000000002512905,
+        "projected_hull_mm2": 2.3759942631736575
+      },
+      {
+        "cube_translation_local_X_mm": 1.0,
+        "cube_yaw_about_Y_deg": 2.0,
+        "assumed_nominal_edge_exclusion_mm": 1.0,
+        "local_X_projection_mm": [
+          -27.0,
+          -25.909693626058242
+        ],
+        "nominal_penetration_mm": 0.2186364407053638,
+        "projected_hull_mm2": 1.1767149216131436
+      }
+    ]
+  },
+  "local_B5_same_arm": {
+    "samples": 21,
+    "phase": "nominal jaw transition only, canonical L, fixed roll 0",
+    "type": "strict native surface crossing after AABB; excludes between nominal samples and nested solids",
+    "crossings": [
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.0,
+        "witness_mm": [
+          -61.646433684765846,
+          32.23333509932585,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.0,
+        "witness_mm": [
+          -79.92157876319702,
+          31.20959323612754,
+          1.5728795618731946
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.0,
+        "witness_mm": [
+          -61.78334915867812,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.0,
+        "witness_mm": [
+          -78.19950880820474,
+          -26.075926304679463,
+          -3.7965848287848294
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.05,
+        "witness_mm": [
+          -61.648727395924084,
+          32.24486128605067,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.05,
+        "witness_mm": [
+          -79.9011930052445,
+          31.05196718789974,
+          1.4924353200124267
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.05,
+        "witness_mm": [
+          -61.78201177902625,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.05,
+        "witness_mm": [
+          -78.15453175006407,
+          -25.92931508060429,
+          -3.786527223806687
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.1,
+        "witness_mm": [
+          -61.65107132049078,
+          32.25663980146118,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.1,
+        "witness_mm": [
+          -79.87873539608664,
+          30.891048853997063,
+          1.4102149522837646
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.1,
+        "witness_mm": [
+          -61.78037045067651,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.1,
+        "witness_mm": [
+          -78.10694018850468,
+          -25.779654567434342,
+          -3.776247355503889
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.15000000000000002,
+        "witness_mm": [
+          -61.65346481598613,
+          32.26866741701575,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.15000000000000002,
+        "witness_mm": [
+          -79.85410621036445,
+          30.726912989504807,
+          1.3262371030116835
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.15000000000000002,
+        "witness_mm": [
+          -61.77840282299269,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.15000000000000002,
+        "witness_mm": [
+          -78.05664017130445,
+          -25.627016918137954,
+          -3.7657474999410985
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.2,
+        "witness_mm": [
+          -61.65590719303468,
+          32.28094066851599,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.2,
+        "witness_mm": [
+          -79.82720580044777,
+          30.55963862701281,
+          1.240520854030133
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.2,
+        "witness_mm": [
+          -61.77608561348564,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.2,
+        "witness_mm": [
+          -78.00353798023484,
+          -25.471478488231057,
+          -3.7550299705398893
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.25,
+        "witness_mm": [
+          -61.65839770214748,
+          32.29345578968585,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.25,
+        "witness_mm": [
+          -79.79793482939665,
+          30.389309068226023,
+          1.1530856766051691
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.25,
+        "witness_mm": [
+          -61.77339455586058,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.25,
+        "witness_mm": [
+          -77.94754035885816,
+          -25.313119827599994,
+          -3.7440971047205984
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.30000000000000004,
+        "witness_mm": [
+          -61.66093551246152,
+          32.30620860533427,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.30000000000000004,
+        "witness_mm": [
+          -79.76619450659928,
+          30.21601186058935,
+          1.0639513808258245
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.30000000000000004,
+        "witness_mm": [
+          -61.770304342158596,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.30000000000000004,
+        "witness_mm": [
+          -77.88855474752631,
+          -25.152025654143664,
+          -3.732951246141968
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.35000000000000003,
+        "witness_mm": [
+          -61.663519676626734,
+          32.31919435490821,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.35000000000000003,
+        "witness_mm": [
+          -79.73188682495602,
+          30.039838758775172,
+          0.9731380626415866
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.35000000000000003,
+        "witness_mm": [
+          -61.76678855834403,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.35000000000000003,
+        "witness_mm": [
+          -77.82648952829099,
+          -24.98828480652939,
+          -3.7215947196478885
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.4,
+        "witness_mm": [
+          -61.66614907074736,
+          32.332407390690236,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.4,
+        "witness_mm": [
+          -79.69491479844301,
+          29.860885670980117,
+          0.8806660487499354
+        ],
+        "triangles": [
+          236,
+          78
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.4,
+        "witness_mm": [
+          -61.76281961262105,
+          -32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          29
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.4,
+        "witness_mm": [
+          -77.7612542858511,
+          -24.821990171148958,
+          -3.7100297933719255
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.45,
+        "witness_mm": [
+          -61.66882228689374,
+          32.345840637657,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.45,
+        "witness_mm": [
+          -79.65518269885865,
+          29.679252590079187,
+          0.7865558395378236
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.45,
+        "witness_mm": [
+          -63.427125119091514,
+          -34.28599789869921,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.45,
+        "witness_mm": [
+          -77.69276009804696,
+          -24.653238573508087,
+          -3.6982586167402633
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.5,
+        "witness_mm": [
+          -61.67153742920808,
+          32.35948456888481,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          22
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.5,
+        "witness_mm": [
+          -79.61259629053802,
+          29.495043509789017,
+          0.6908280502772035
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.5,
+        "witness_mm": [
+          -63.440779811492064,
+          -34.28871518248692,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.5,
+        "witness_mm": [
+          -77.62091988663543,
+          -24.482130612863546,
+          -3.6862831098277398
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.55,
+        "witness_mm": [
+          -61.67429169693693,
+          32.373325110235825,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          23
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.55,
+        "witness_mm": [
+          -79.56706306181411,
+          29.308366326096195,
+          0.5935033507933092
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.55,
+        "witness_mm": [
+          -63.454634857823606,
+          -34.291472336706896,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.55,
+        "witness_mm": [
+          -77.54564890307199,
+          -24.308770389621287,
+          -3.6741047456156952
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.6000000000000001,
+        "witness_mm": [
+          -61.67708044278671,
+          32.38733890847593,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          23
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.6000000000000001,
+        "witness_mm": [
+          -79.51849245200799,
+          29.11933272431143,
+          0.49460240381529497
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.6000000000000001,
+        "witness_mm": [
+          -63.468669244566335,
+          -34.2942651796687,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.6000000000000001,
+        "witness_mm": [
+          -77.46686555058052,
+          -24.13326499053869,
+          -3.6617240691779727
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.65,
+        "witness_mm": [
+          -61.67989473686111,
+          32.40148108975431,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          23
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.65,
+        "witness_mm": [
+          -79.46679607274322,
+          28.9280580522134,
+          0.39414580221016937
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.65,
+        "witness_mm": [
+          -63.482842901770944,
+          -34.29708573745241,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.65,
+        "witness_mm": [
+          -77.38449317029463,
+          -23.955723311849372,
+          -3.649139469159521
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.7000000000000001,
+        "witness_mm": [
+          -61.68271368347994,
+          32.41564665065294,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          23
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.7000000000000001,
+        "witness_mm": [
+          -79.41188792240862,
+          28.734661179846327,
+          0.2921540053142673
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.7000000000000001,
+        "witness_mm": [
+          -63.49706249775011,
+          -34.29991543705227,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.7000000000000001,
+        "witness_mm": [
+          -77.29846521804664,
+          -23.776252598395367,
+          -3.636343330744389
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.75,
+        "witness_mm": [
+          -61.68547094418328,
+          32.42950223207678,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          23
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.75,
+        "witness_mm": [
+          -79.35368459262801,
+          28.539264346632482,
+          0.18864727455661168
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.75,
+        "witness_mm": [
+          -63.5110323120573,
+          -34.302695430099405,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.75,
+        "witness_mm": [
+          -77.20874706523082,
+          -23.594943854637535,
+          -3.6233053713509906
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.8,
+        "witness_mm": [
+          -61.68776622807347,
+          32.44103632197726,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          23
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.8,
+        "witness_mm": [
+          -79.29210546564467,
+          28.34199299655256,
+          0.08364560857764758
+        ],
+        "triangles": [
+          236,
+          79
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.8,
+        "witness_mm": [
+          -63.522967121237826,
+          -34.30507045712633,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          25
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.8,
+        "witness_mm": [
+          -77.11552047501442,
+          -23.411748519946947,
+          -3.6098306081225457
+        ],
+        "triangles": [
+          204,
+          548
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.8500000000000001,
+        "witness_mm": [
+          -61.760122939908676,
+          32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          20
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.8500000000000001,
+        "witness_mm": [
+          -79.68605706689077,
+          28.050288354522003,
+          3.1772903311432996
+        ],
+        "triangles": [
+          236,
+          76
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.8500000000000001,
+        "witness_mm": [
+          -64.00325788611565,
+          -34.39935168066299,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          9
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.8500000000000001,
+        "witness_mm": [
+          -76.49940490782375,
+          -23.575865299561816,
+          -3.9968299507980447
+        ],
+        "triangles": [
+          204,
+          546
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.9,
+        "witness_mm": [
+          -61.76458431913652,
+          32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          20
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.9,
+        "witness_mm": [
+          -79.61563051853324,
+          27.84363152766155,
+          3.0652945774797127
+        ],
+        "triangles": [
+          236,
+          76
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.9,
+        "witness_mm": [
+          -64.01932431781164,
+          -34.39615446075548,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          9
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.9,
+        "witness_mm": [
+          -76.40321506133486,
+          -23.39647797105547,
+          -3.982830652889153
+        ],
+        "triangles": [
+          204,
+          546
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 0.9500000000000001,
+        "witness_mm": [
+          -61.76868751265104,
+          32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          20
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 0.9500000000000001,
+        "witness_mm": [
+          -79.54154298930547,
+          27.63543846918982,
+          2.9521113152098275
+        ],
+        "triangles": [
+          236,
+          76
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 0.9500000000000001,
+        "witness_mm": [
+          -64.03556061654565,
+          -34.39292343730741,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          9
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 0.9500000000000001,
+        "witness_mm": [
+          -76.30309123110996,
+          -23.2158433767412,
+          -3.9686829119426763
+        ],
+        "triangles": [
+          204,
+          546
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-122"
+        ],
+        "sample": 1.0,
+        "witness_mm": [
+          -61.77241282609435,
+          32.8,
+          -3.2
+        ],
+        "triangles": [
+          1044,
+          20
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-121",
+          "L-160"
+        ],
+        "sample": 1.0,
+        "witness_mm": [
+          -79.46372579134069,
+          27.425847479565796,
+          2.8377701483445126
+        ],
+        "triangles": [
+          236,
+          76
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-130"
+        ],
+        "sample": 1.0,
+        "witness_mm": [
+          -64.05196246276655,
+          -34.38965946990945,
+          -3.2
+        ],
+        "triangles": [
+          1048,
+          9
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-short-backbone-129",
+          "L-162"
+        ],
+        "sample": 1.0,
+        "witness_mm": [
+          -76.19897156594455,
+          -23.034092580795576,
+          -3.954390428216341
+        ],
+        "triangles": [
+          204,
+          546
+        ]
+      }
+    ],
+    "expected_back_pins": [],
+    "readiness": false
+  }
+}
