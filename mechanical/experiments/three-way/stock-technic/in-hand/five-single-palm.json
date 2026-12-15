@@ -1,0 +1,120 @@
+{
+  "source": "mechanical/experiments/three-way/in-hand/model.js",
+  "status": "HOLD_PHYSICAL",
+  "scope": "Digital endpoint inspection, not torque, tooth contact, mounting or physical validation; no layer is logically committed.",
+  "stockOnly": true,
+  "arm": "X/Z palm and central U socket",
+  "old": {
+    "gear": "3648b.dat",
+    "ring": "18938.dat",
+    "axialCenterDistanceMm": 40,
+    "idealExternalCenterDistanceMm": 42
+  },
+  "proposed": {
+    "gear": "32269.dat",
+    "ring": "18938.dat",
+    "fixedHalf": "18939.dat",
+    "idealExternalCenterDistanceMm": 40,
+    "pitchRatio": 3,
+    "ringAxis": {
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "centerMm": [
+        0,
+        48,
+        0
+      ]
+    },
+    "pinionAxis": {
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "centerMm": [
+        0,
+        48,
+        -40
+      ]
+    },
+    "localCandidatePinionNode": {
+      "id": "layer-pinion",
+      "parent": "upper",
+      "position": [
+        48,
+        0,
+        -40
+      ],
+      "quaternion": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "partId": "32269.dat",
+      "meshId": "32269.dat",
+      "color": 71,
+      "includeInBom": true
+    },
+    "localAxisProvenOnly": true,
+    "retainsCenterSupport": true,
+    "lowerSleevePositiveLockRequired": true,
+    "mediumEv3MountUnmodeled": true
+  },
+  "apertureNominal": {
+    "edgeMm": 56,
+    "apertureMm": 56.8,
+    "centredGapPerSideMm": 0.3999999999999986,
+    "cubeSweepRadiusMm": 39.59797974644666,
+    "freeAngleOneSideDeg": 0.8244714519011549
+  },
+  "gates": {
+    "U": {
+      "id": "STATION-EVIDENCE-MISSING",
+      "place": "上层正啮合及下两层反扭矩",
+      "reason": "下套筒和顶套筒只有名义几何，未验证满角输出、实物抗扭矩、角回差或真实齿轮/轴定位。不可提交一层。"
+    },
+    "R": {
+      "id": "HANDOFF-ENDSTOP-DRIVE-MISSING",
+      "place": "首个正交套爪亮相，尚不能接走中央柱",
+      "reason": "同掌分体中央柱＋下抱箍的名义接近不等同于可靠接管。端挡与轴承还没有闭合的被动锁止及实测承重，不能撤中央柱或翻整方。"
+    },
+    "logicAdvanced": false,
+    "stickerCommits": 0
+  },
+  "frames": [
+    {
+      "name": "start",
+      "ring_math_y_deg": 0,
+      "pinion_math_y_deg": 0,
+      "cube_state": "unchanged CAD ruler"
+    },
+    {
+      "name": "U reference",
+      "ring_math_y_deg": -90,
+      "pinion_math_y_deg": 270,
+      "cube_state": "unchanged CAD ruler"
+    },
+    {
+      "name": "return from U",
+      "ring_math_y_deg": 0,
+      "pinion_math_y_deg": 0,
+      "cube_state": "unchanged CAD ruler"
+    },
+    {
+      "name": "U' reference",
+      "ring_math_y_deg": 90,
+      "pinion_math_y_deg": -270,
+      "cube_state": "unchanged CAD ruler"
+    },
+    {
+      "name": "return from U prime",
+      "ring_math_y_deg": 0,
+      "pinion_math_y_deg": 0,
+      "cube_state": "unchanged CAD ruler"
+    }
+  ]
+}
