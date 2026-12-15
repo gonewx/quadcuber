@@ -1,0 +1,78 @@
+{
+  "status": "HOLD; J receives no modeled actuator; no reverse jaw load or fixture gravity authorization",
+  "note": "J is opened away from the spring shaft; combined positions are true rigid mesh only. A support latch that actually proves C is secured before enabling J opening is not installed.",
+  "poses": [
+    {
+      "name": "spring-released-J-closed-at-first-verified-shoulder",
+      "l": 60,
+      "keeper": 76,
+      "B": -5.5,
+      "J_verified_open": false,
+      "hard": []
+    },
+    {
+      "name": "spring-released-J-closed-forced-certificate",
+      "l": 60,
+      "keeper": 76,
+      "B": 5.5,
+      "J_verified_open": false,
+      "hard": [
+        {
+          "pair": [
+            "coupon-independent-AND-key",
+            "J-independent-frame-keeper-unmounted"
+          ],
+          "parts": [
+            "3705.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            -59.2,
+            -5.45,
+            64.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spring-released-J-open-both-proofs",
+      "l": 60,
+      "keeper": 76,
+      "B": 5.5,
+      "J_verified_open": true,
+      "hard": []
+    },
+    {
+      "name": "J-rearm-too-early-key-not-retracted",
+      "l": 60,
+      "keeper": 76,
+      "B": 5.5,
+      "J_verified_open": false,
+      "hard": [
+        {
+          "pair": [
+            "coupon-independent-AND-key",
+            "J-independent-frame-keeper-unmounted"
+          ],
+          "parts": [
+            "3705.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            -59.2,
+            -5.45,
+            64.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J-rearm-after-key-retraction",
+      "l": 60,
+      "keeper": 76,
+      "B": -5.5,
+      "J_verified_open": false,
+      "hard": []
+    }
+  ]
+}

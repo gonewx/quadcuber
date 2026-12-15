@@ -1,0 +1,274 @@
+{
+  "status": "HOLD: true local motion; physical front contact, stable reverse state and R24 escapement still unsolved",
+  "settled_output_actuator": "Existing axis not touched; precharged OEM spring eventually supplies 8mm only if local keeper receives its real physical release.",
+  "keeper_W_range_mm": [
+    60,
+    76
+  ],
+  "support_W_mm": [
+    84,
+    100
+  ],
+  "release_nominal_C_shoulder_keepout_W_gap_mm": 4,
+  "cap_outer_W_mm": 68,
+  "keeper_open_min_W_mm": 72,
+  "poses": [
+    {
+      "label": "charged",
+      "l": 52,
+      "k": 60,
+      "b": -5.5,
+      "hard": []
+    },
+    {
+      "label": "reject-early-spring-release",
+      "l": 52.85,
+      "k": 60,
+      "b": -5.5,
+      "hard": [
+        {
+          "pair": [
+            "C-driven-native-shoulder",
+            "C-keeper-guided"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -55.6,
+            -8.251445,
+            57.460067
+          ]
+        }
+      ]
+    },
+    {
+      "label": "reject-premature-selector",
+      "l": 52,
+      "k": 60,
+      "b": 5.5,
+      "hard": [
+        {
+          "pair": [
+            "C-driven-native-shoulder",
+            "coupon-independent-AND-key"
+          ],
+          "parts": [
+            "32523.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -59.2,
+            -4.55908,
+            56.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "on-release-hard-stop",
+      "l": 60,
+      "k": 76,
+      "b": 5.5,
+      "hard": []
+    },
+    {
+      "label": "reject-rearm-before-recharge",
+      "l": 60,
+      "k": 60,
+      "b": -5.5,
+      "hard": [
+        {
+          "pair": [
+            "L slider-tail-piston-axle",
+            "C-keeper-guided"
+          ],
+          "parts": [
+            "50451.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -51.2,
+            0.8,
+            56.0
+          ]
+        },
+        {
+          "pair": [
+            "C-driven-native-shoulder",
+            "C-keeper-guided"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -49.45444,
+            -4.459636,
+            56.8
+          ]
+        },
+        {
+          "pair": [
+            "C-driven-native-shoulder",
+            "C-keeper-slide-axis-0.0"
+          ],
+          "parts": [
+            "32523.dat",
+            "3707.dat"
+          ],
+          "point_mm": [
+            -52.8,
+            -10.24092,
+            63.2
+          ]
+        },
+        {
+          "pair": [
+            "C-second-eye-axle",
+            "C-keeper-guided"
+          ],
+          "parts": [
+            "4519.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -51.2,
+            7.2,
+            56.0
+          ]
+        }
+      ]
+    },
+    {
+      "label": "recharge-before-rearm",
+      "l": 52,
+      "k": 76,
+      "b": -5.5,
+      "hard": []
+    },
+    {
+      "label": "rearm-last",
+      "l": 52,
+      "k": 60,
+      "b": -5.5,
+      "hard": []
+    },
+    {
+      "label": "reject-keeper-overtravel",
+      "l": 52,
+      "k": 76.1,
+      "b": -5.5,
+      "hard": [
+        {
+          "pair": [
+            "C-keeper-guided",
+            "C-keeper-guide-needs-frame-84.0"
+          ],
+          "parts": [
+            "32316.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            -50.622303,
+            -8.673955,
+            80.1
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "l": 52,
+      "k": 60.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 62.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 64.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 66.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 68.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 70.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 72.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 74.0,
+      "hard": []
+    },
+    {
+      "l": 52,
+      "k": 76.0,
+      "hard": []
+    },
+    {
+      "l": 52.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 53.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 54.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 55.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 56.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 57.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 58.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 59.0,
+      "k": 76,
+      "hard": []
+    },
+    {
+      "l": 60.0,
+      "k": 76,
+      "hard": []
+    }
+  ]
+}
