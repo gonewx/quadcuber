@@ -139,3 +139,6 @@
 - 现机四臂 [可选、断电、原位对中记录](four-arm/recovery/original-jaw-alignment/ORIGINAL-JAW-ALIGNMENT-OPTIONAL-MEASUREMENT-ZH.md)与[空表](four-arm/recovery/original-jaw-alignment/original-jaw-alignment-blank.csv)：把实际层缝、整体硬叉包络和两个测站分开，不把CAD名义16 mm写成实物读数。只在用户主动选择时使用，不为取数拆件、买件、拨动或转到另一相位；未知项填NA。
 
 - **转台新方向**：[独立翻压转台的动作链与五个验证门](turntable/independent-dock/README.md)。参考作者实拍，先独立台面和单个真实底层，不给600叠件。纯方向枚举 24×6＝144 对，不是装配或实机结果；保留[外置双挡的真实装入负证](turntable/correction/bottom-D-study/architecture-compare/external-e1/)。
+
+- **四臂**：[原厂 30374 单轴向对中量规](four-arm/recovery/outboard-corridor/STOCK-SAME-AXIS-REAR-TRIGGER-R-HOLD.md)到原舌背前不触导圈，不能解开真锁。已复现原32449硬叉在同一偏心0.8 mm/滚偏1°工况干涉正在拧的相邻层；后端量规不改变近方包络。
+- **单掌**：[固定 U 工位的41677上挂／下挂反例](in-hand/two-phase-coupon/upper-station/UPPER-STATION-README.md)逐字离线重建。上挂不接管原40490，下挂会跨邻层；两枚中心的24朝向逻辑不等于真实读回。保留4中央柱，零层提交。

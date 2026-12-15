@@ -1,0 +1,585 @@
+{
+  "title": "One off-center but purely axial rear input probe, plus real old-layer sweep replay.",
+  "status": "HOLD",
+  "source_baseline": "cdd8e07bb484081a500c3e7e0cf0a2cf76a1c676",
+  "preserves_U56_crosslock_and_native_outboard_rods": true,
+  "nominal_axial_V8_W0_no_new_sideways_contact_no_side_fork_reversal": true,
+  "lower_guard_sufficient_for_precontact_true_neighbor_model_U_mm": 43.0228240151837,
+  "no_clamp_actuator_gear_brake_or_stator_guide_in_fixture": true,
+  "known_asset_2739a": {
+    "url": "https://sources.debian.org/data/main/l/ldraw-parts-free/2502%2Bdfsg-2/parts/2739a.dat",
+    "current_reference": "https://library.ldraw.org/parts/3063",
+    "sha256": "6c5fbb81f2d3f9ca9e30b92bc1d137266d1ec415f0966365f6fbbdeb6d0e8504",
+    "official_socket_centers_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        40.0
+      ]
+    ]
+  },
+  "shapes": [
+    {
+      "shoulder_points_forward_negative_U": true,
+      "nominal_true_shaft_home_center_UVW_mm": [
+        142.0,
+        8.0,
+        0.0
+      ],
+      "native_travel_limit_diagnostic_mm": 48.0,
+      "canonical_plunger_cross_section_unrotated_about_U": true,
+      "parked_rod_to_current_rotor_frame_AABB_U_gap_mm": 30.0,
+      "with_hard_U56_lock_remaining": true,
+      "shaft_all_hit_pairs": {
+        "eligible_native_part_pairs": 6,
+        "eligible_native_triangle_pairs": 4483,
+        "exact_surface_encounters_including_touch": [
+          {
+            "ids": [
+              "original24316-axial-trigger-gauge",
+              "rotor-guide-39793"
+            ],
+            "ldraw": [
+              "24316.dat",
+              "39793.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 3200,
+            "encountering_native_triangle_pairs": 2464,
+            "first_exact_encounter": {
+              "s_enter_mm": 37.99999999999998,
+              "s_exit_mm": 38.00000000000001,
+              "actual_mesh_triangles": [
+                139,
+                702
+              ]
+            }
+          },
+          {
+            "ids": [
+              "original24316-axial-trigger-gauge",
+              "separate-5L-long-tongue"
+            ],
+            "ldraw": [
+              "24316.dat",
+              "32316.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 750,
+            "encountering_native_triangle_pairs": 468,
+            "first_exact_encounter": {
+              "s_enter_mm": 46.4,
+              "s_exit_mm": 46.400000000000006,
+              "actual_mesh_triangles": [
+                123,
+                6
+              ]
+            }
+          },
+          {
+            "ids": [
+              "original24316-axial-trigger-gauge",
+              "actual-center-long-pin-6558-80"
+            ],
+            "ldraw": [
+              "24316.dat",
+              "6558.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 501,
+            "encountering_native_triangle_pairs": 216,
+            "first_exact_encounter": {
+              "s_enter_mm": 47.39997289668511,
+              "s_exit_mm": 47.39997289668512,
+              "actual_mesh_triangles": [
+                123,
+                231
+              ]
+            }
+          }
+        ]
+      },
+      "probe_samples_are_not_authorized_overtravel": [
+        {
+          "stroke_mm": 37.99,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 38.0,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 38.01,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 38.1,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 39.0,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              91.0,
+              8.0287025,
+              2.3942925
+            ],
+            "moving_triangle": 132,
+            "fixed_triangle": 716
+          },
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 40.0,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              90.80000000000001,
+              8.8,
+              -2.2409197805069248
+            ],
+            "moving_triangle": 72,
+            "fixed_triangle": 730
+          },
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 46.39,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              91.2,
+              8.8,
+              -2.24092
+            ],
+            "moving_triangle": 73,
+            "fixed_triangle": 626
+          },
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 46.4,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              91.2,
+              8.8,
+              -2.24092
+            ],
+            "moving_triangle": 73,
+            "fixed_triangle": 626
+          },
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 46.41,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              91.2,
+              8.8,
+              -2.24092
+            ],
+            "moving_triangle": 73,
+            "fixed_triangle": 626
+          },
+          "rod_in_long_tongue_strict": {
+            "witness_UVW_mm": [
+              83.59,
+              8.050289093298248,
+              0.0
+            ],
+            "moving_triangle": 120,
+            "fixed_triangle": 9
+          }
+        }
+      ]
+    },
+    {
+      "shoulder_points_forward_negative_U": false,
+      "nominal_true_shaft_home_center_UVW_mm": [
+        141.8,
+        8.0,
+        0.0
+      ],
+      "native_travel_limit_diagnostic_mm": 48.0,
+      "canonical_plunger_cross_section_unrotated_about_U": true,
+      "parked_rod_to_current_rotor_frame_AABB_U_gap_mm": 30.0,
+      "with_hard_U56_lock_remaining": true,
+      "shaft_all_hit_pairs": {
+        "eligible_native_part_pairs": 6,
+        "eligible_native_triangle_pairs": 1472,
+        "exact_surface_encounters_including_touch": [
+          {
+            "ids": [
+              "original24316-axial-trigger-gauge",
+              "rotor-guide-39793"
+            ],
+            "ldraw": [
+              "24316.dat",
+              "39793.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 488,
+            "encountering_native_triangle_pairs": 336,
+            "first_exact_encounter": {
+              "s_enter_mm": 39.59999957096493,
+              "s_exit_mm": 39.60000000000001,
+              "actual_mesh_triangles": [
+                5,
+                650
+              ]
+            }
+          },
+          {
+            "ids": [
+              "original24316-axial-trigger-gauge",
+              "separate-5L-long-tongue"
+            ],
+            "ldraw": [
+              "24316.dat",
+              "32316.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 560,
+            "encountering_native_triangle_pairs": 334,
+            "first_exact_encounter": {
+              "s_enter_mm": 46.4,
+              "s_exit_mm": 46.400000000000006,
+              "actual_mesh_triangles": [
+                25,
+                6
+              ]
+            }
+          },
+          {
+            "ids": [
+              "original24316-axial-trigger-gauge",
+              "actual-center-long-pin-6558-80"
+            ],
+            "ldraw": [
+              "24316.dat",
+              "6558.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 424,
+            "encountering_native_triangle_pairs": 222,
+            "first_exact_encounter": {
+              "s_enter_mm": 47.59999999999999,
+              "s_exit_mm": 47.64565999999999,
+              "actual_mesh_triangles": [
+                7,
+                118
+              ]
+            }
+          }
+        ]
+      },
+      "probe_samples_are_not_authorized_overtravel": [
+        {
+          "stroke_mm": 37.99,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 38.0,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 38.01,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 38.1,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 39.0,
+          "rod_in_preserved_39793_strict": null,
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 40.0,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              90.79999957099706,
+              10.240919802820027,
+              0.7999998877894282
+            ],
+            "moving_triangle": 0,
+            "fixed_triangle": 722
+          },
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 46.39,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              91.2,
+              8.8,
+              2.24092
+            ],
+            "moving_triangle": 73,
+            "fixed_triangle": 644
+          },
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 46.4,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              91.2,
+              8.8,
+              2.24092
+            ],
+            "moving_triangle": 73,
+            "fixed_triangle": 644
+          },
+          "rod_in_long_tongue_strict": null
+        },
+        {
+          "stroke_mm": 46.41,
+          "rod_in_preserved_39793_strict": {
+            "witness_UVW_mm": [
+              91.2,
+              8.8,
+              2.24092
+            ],
+            "moving_triangle": 73,
+            "fixed_triangle": 644
+          },
+          "rod_in_long_tongue_strict": {
+            "witness_UVW_mm": [
+              83.59,
+              8.050289093298248,
+              0.0
+            ],
+            "moving_triangle": 7,
+            "fixed_triangle": 9
+          }
+        }
+      ]
+    }
+  ],
+  "same_axis_true_30374_is_alignment_gauge_only": {
+    "note": "No retained pusher length support, back-driving latch, or compression/torque rating.",
+    "source": {
+      "reference": "https://library.ldraw.org/parts/4430",
+      "current_version_raw_source": "https://library.ldraw.org/library/official/parts/30374.dat",
+      "sha256": "db69ea3eecc2a6f2731aaad6ac8fb072c5ecbe136d1ea8a03de593014fe2e9c0"
+    },
+    "actual_home_axis_U_range_mm": [
+      130.0,
+      162.0
+    ],
+    "actual_gauge_radial_outer_mm": 1.6000403994899632,
+    "nearest_actual_mesh_clear_radius_before_target": [
+      {
+        "id": "rotor-guide-39793",
+        "minimum_radius_mm": 2.3539048433771033,
+        "triangle": 632,
+        "world_UVW_mm": [
+          91.2,
+          6.042919076685392,
+          -1.3079381756307238
+        ]
+      },
+      {
+        "id": "stator-frame-64179",
+        "minimum_radius_mm": 4.0,
+        "triangle": 1352,
+        "world_UVW_mm": [
+          108.0,
+          12.0,
+          0.0
+        ]
+      },
+      {
+        "id": "rotor-ear-three-body-pin--1-8",
+        "minimum_radius_mm": 4.019950248448356,
+        "triangle": 912,
+        "world_UVW_mm": [
+          85.4796,
+          8.4,
+          -4.0
+        ]
+      },
+      {
+        "id": "rotor-ear-three-body-pin-+1-8",
+        "minimum_radius_mm": 4.019950248448356,
+        "triangle": 912,
+        "world_UVW_mm": [
+          90.5204,
+          8.4,
+          4.0
+        ]
+      },
+      {
+        "id": "rotor-18938",
+        "minimum_radius_mm": 4.939286303731402,
+        "triangle": 641,
+        "world_UVW_mm": [
+          100.0,
+          12.92859579600578,
+          0.3247963513076579
+        ]
+      }
+    ],
+    "continuous_full_probe_goal_only": {
+      "eligible_native_part_pairs": 5,
+      "eligible_native_triangle_pairs": 128,
+      "exact_surface_encounters_including_touch": [
+        {
+          "ids": [
+            "30374-thin-pressure-axis-alignment-only",
+            "separate-5L-long-tongue"
+          ],
+          "ldraw": [
+            "30374.dat",
+            "32316.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 128,
+          "encountering_native_triangle_pairs": 50,
+          "first_exact_encounter": {
+            "s_enter_mm": 46.400000000000006,
+            "s_exit_mm": 46.5,
+            "actual_mesh_triangles": [
+              0,
+              6
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "hard_unchanged_U56_shuttle_remains_gated": [
+    {
+      "tongue_shift_mm": -0.25,
+      "native_strict_against_real_U56_lock": {
+        "witness_UVW_mm": [
+          57.99091978050692,
+          7.2,
+          -3.2
+        ],
+        "moving_triangle": 608,
+        "fixed_triangle": 19
+      }
+    },
+    {
+      "tongue_shift_mm": 0.25,
+      "native_strict_against_real_U56_lock": {
+        "witness_UVW_mm": [
+          55.31253439177935,
+          5.73680565603591,
+          -3.2
+        ],
+        "moving_triangle": 616,
+        "fixed_triangle": 30
+      }
+    }
+  ],
+  "old_original_16mm_whole_hard_fork_geometry_not_measured": {
+    "frozen_R_source_model_part_count": 167,
+    "rotates_if_R_axis_active_but_locked_during_this_neighbor_test": 73,
+    "fixed_to_old_world_fixture_count": 94,
+    "literal_measured_original_fork_width_claim": false,
+    "hypothesis_wide_original_contact_risk_not_changed_by_new_axial_trigger": true,
+    "scenarios": [
+      {
+        "assumed_cube_W_offset_mm": 0.0,
+        "assumed_holding_R_roll_error_deg": 0.0,
+        "hits": [
+          {
+            "neighbor_W_side": -1,
+            "native_actual_hits": []
+          },
+          {
+            "neighbor_W_side": 1,
+            "native_actual_hits": []
+          }
+        ]
+      },
+      {
+        "assumed_cube_W_offset_mm": 0.8,
+        "assumed_holding_R_roll_error_deg": 1.0,
+        "hits": [
+          {
+            "neighbor_W_side": -1,
+            "native_actual_hits": [
+              {
+                "id": "original-R-147",
+                "part": "32449.dat",
+                "material": "hard",
+                "assumption_only": false,
+                "radial_inside_envelope_mm": 1.0469380438181872,
+                "native_triangle": 108,
+                "point_UVW_mm": [
+                  22.49241207306381,
+                  -31.309331124974435,
+                  -9.347725031996754
+                ],
+                "world_with_matched_legacy_placement_UVW": [
+                  22.49241207306381,
+                  -31.309331124974435,
+                  -8.547725031996753
+                ],
+                "source_part_note": "\u538b\u5934\u652f\u627f\u8584\u6881",
+                "part_turns_when_own_R_axis_active_not_during_these_neighbor_cases": true,
+                "positive_turn_angle_and_inside_true_square_mm": [
+                  80.69321135912365,
+                  [
+                    -27.259703009733983,
+                    -27.25970300973398
+                  ],
+                  0.7402969902660175
+                ],
+                "negative_turn_angle_and_inside_true_square_mm": [
+                  -9.306788640876352,
+                  [
+                    27.259703009733975,
+                    -27.259703009733983
+                  ],
+                  0.7402969902660175
+                ]
+              }
+            ]
+          },
+          {
+            "neighbor_W_side": 1,
+            "native_actual_hits": []
+          }
+        ]
+      }
+    ]
+  }
+}
