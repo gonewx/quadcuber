@@ -1,0 +1,155 @@
+{
+  "status": "HOLD_PHYSICAL",
+  "method": "Rigid native triangles and SAT/clipping vs exact axial slab union; signed pad/cube pressure-face gap at final stationary pose. Interior sample is evidence against separation. No elastomer resistance or loaded hold.",
+  "variant_basis_sha256": {
+    "stock_head.py": "e972a679df6fb2752b1bb04120e426e01eb5b04f27726ed18616857705a97416",
+    "b2_head.py": "b4d6a6355a5fc6bcd2b5e0512caefce4def6e19e0d993f63d5515dd78bddc1a6"
+  },
+  "scope": "L drive axis, static zero roll nominal mount, 56-mm sharp cube. Does not check the proposed track, all four arms, torque, load, preload, or catch.",
+  "variants": {
+    "B": [
+      {
+        "assumed_dy_mm": 0.0,
+        "assumed_dz_mm": 0.0,
+        "assumed_roll_deg": 0.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B-dogbone-12": -0.3,
+          "L-B-dogbone-25": -0.3
+        }
+      },
+      {
+        "assumed_dy_mm": 0.5,
+        "assumed_dz_mm": 0.0,
+        "assumed_roll_deg": 0.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B-dogbone-12": 0.2,
+          "L-B-dogbone-25": -0.8
+        }
+      },
+      {
+        "assumed_dy_mm": -0.5,
+        "assumed_dz_mm": 0.0,
+        "assumed_roll_deg": 0.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B-dogbone-12": -0.8,
+          "L-B-dogbone-25": 0.2
+        }
+      },
+      {
+        "assumed_dy_mm": 0.0,
+        "assumed_dz_mm": 1.0,
+        "assumed_roll_deg": 2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B-dogbone-12": -0.316875,
+          "L-B-dogbone-25": -0.316875
+        }
+      },
+      {
+        "assumed_dy_mm": 0.0,
+        "assumed_dz_mm": -1.0,
+        "assumed_roll_deg": -2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B-dogbone-12": -0.316873,
+          "L-B-dogbone-25": -0.316873
+        }
+      },
+      {
+        "assumed_dy_mm": 0.5,
+        "assumed_dz_mm": 1.0,
+        "assumed_roll_deg": 2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B-dogbone-12": 0.183125,
+          "L-B-dogbone-25": -0.816875
+        }
+      },
+      {
+        "assumed_dy_mm": -0.5,
+        "assumed_dz_mm": -1.0,
+        "assumed_roll_deg": -2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B-dogbone-12": -0.816873,
+          "L-B-dogbone-25": 0.183127
+        }
+      }
+    ],
+    "B2": [
+      {
+        "assumed_dy_mm": 0.0,
+        "assumed_dz_mm": 0.0,
+        "assumed_roll_deg": 0.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B2-lower-pressure-dogbone": -0.3,
+          "L-B2-upper-pressure-dogbone": -0.3
+        }
+      },
+      {
+        "assumed_dy_mm": 0.5,
+        "assumed_dz_mm": 0.0,
+        "assumed_roll_deg": 0.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B2-lower-pressure-dogbone": 0.2,
+          "L-B2-upper-pressure-dogbone": -0.8
+        }
+      },
+      {
+        "assumed_dy_mm": -0.5,
+        "assumed_dz_mm": 0.0,
+        "assumed_roll_deg": 0.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B2-lower-pressure-dogbone": -0.8,
+          "L-B2-upper-pressure-dogbone": 0.2
+        }
+      },
+      {
+        "assumed_dy_mm": 0.0,
+        "assumed_dz_mm": 1.0,
+        "assumed_roll_deg": 2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B2-lower-pressure-dogbone": -0.316875,
+          "L-B2-upper-pressure-dogbone": -0.316875
+        }
+      },
+      {
+        "assumed_dy_mm": 0.0,
+        "assumed_dz_mm": -1.0,
+        "assumed_roll_deg": -2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B2-lower-pressure-dogbone": -0.316873,
+          "L-B2-upper-pressure-dogbone": -0.316873
+        }
+      },
+      {
+        "assumed_dy_mm": 0.5,
+        "assumed_dz_mm": 1.0,
+        "assumed_roll_deg": 2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B2-lower-pressure-dogbone": 0.183125,
+          "L-B2-upper-pressure-dogbone": -0.816875
+        }
+      },
+      {
+        "assumed_dy_mm": -0.5,
+        "assumed_dz_mm": -1.0,
+        "assumed_roll_deg": -2.0,
+        "hard_surface_union_witnesses": [],
+        "final_soft_pressure_face_signed_gap_mm": {
+          "L-B2-lower-pressure-dogbone": -0.816873,
+          "L-B2-upper-pressure-dogbone": 0.183127
+        }
+      }
+    ]
+  }
+}

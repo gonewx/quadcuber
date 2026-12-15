@@ -1,0 +1,74 @@
+{
+  "status": "ARCHITECTURE_SCREEN_ONLY",
+  "sources_sha256": {
+    "stock_head.py": "e972a679df6fb2752b1bb04120e426e01eb5b04f27726ed18616857705a97416",
+    "b2_head.py": "b4d6a6355a5fc6bcd2b5e0512caefce4def6e19e0d993f63d5515dd78bddc1a6"
+  },
+  "assumed_reserve_mm": 1.0,
+  "engineering_travel_target_mm": 32.0,
+  "stock_B": {
+    "vertical_feed_plane": {
+      "retraction_mm": 16.811095993400084,
+      "arm": "R",
+      "limiting_instance": "R-B-dogbone-26"
+    },
+    "single_horizontal_axis_cube_turn_plane": {
+      "retraction_mm": 28.409075739846745,
+      "arm": "R",
+      "limiting_instance": "R-B-dogbone-26"
+    },
+    "adjacent_full_spin_pair_boxes": {
+      "retraction_mm": 16.824494967214147,
+      "park_arm": "L",
+      "park_part": "L-B-dogbone-10",
+      "rotating_arm": "F",
+      "rotating_part": "F-B-dogbone-13"
+    }
+  },
+  "stock_B2": {
+    "vertical_feed_plane": {
+      "retraction_mm": 43.16008501880272,
+      "arm": "R",
+      "limiting_instance": "R-B2-upper-rear-facing-rigid-stop"
+    },
+    "single_horizontal_axis_cube_turn_plane": {
+      "retraction_mm": 54.75806476524938,
+      "arm": "R",
+      "limiting_instance": "R-B2-upper-rear-facing-rigid-stop"
+    },
+    "adjacent_full_spin_pair_boxes": {
+      "retraction_mm": 75.29636988766927,
+      "park_arm": "L",
+      "park_part": "L-B2-lower-rear-facing-rigid-stop",
+      "rotating_arm": "F",
+      "rotating_part": "F-B2-lower-rail-collar-72-P"
+    }
+  },
+  "illustrative_rack_kinematics": [
+    {
+      "teeth": 12,
+      "assumed_module_mm": 1.0,
+      "pitch_radius_mm": 6.0,
+      "ideal_travel_at_270_deg_mm": 28.274333882308138,
+      "ideal_travel_at_180_deg_mm": 18.84955592153876,
+      "ideal_degrees_for_engineering_target": 305.577490736439
+    },
+    {
+      "teeth": 16,
+      "assumed_module_mm": 1.0,
+      "pitch_radius_mm": 8.0,
+      "ideal_travel_at_270_deg_mm": 37.69911184307752,
+      "ideal_travel_at_180_deg_mm": 25.132741228718345,
+      "ideal_degrees_for_engineering_target": 229.1831180523293
+    },
+    {
+      "teeth": 20,
+      "assumed_module_mm": 1.0,
+      "pitch_radius_mm": 10.0,
+      "ideal_travel_at_270_deg_mm": 47.12388980384689,
+      "ideal_travel_at_180_deg_mm": 31.41592653589793,
+      "ideal_degrees_for_engineering_target": 183.34649444186346
+    }
+  ],
+  "scope": "Conservative axis-plane and per-part radial box release thresholds, 56 mm sharp ideal cube, rotating portions only. No actual rail, sliding spline, fixed frame, cabinet, tray, clip fit, forces, available servo travel, or loaded verification. Values are sufficient bounds under this limited geometry, not a physical machining requirement."
+}

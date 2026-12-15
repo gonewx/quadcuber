@@ -1,0 +1,234 @@
+{
+  "model": "B3-short-cross-pin",
+  "ready": false,
+  "fit_geometry_only": true,
+  "axial_intervals_mm": {
+    "rear_seat": [
+      36.0,
+      44.0
+    ],
+    "front_seat": [
+      52.0,
+      60.0
+    ],
+    "pad": [
+      44.0,
+      52.0
+    ],
+    "5713": [
+      28.4,
+      59.8
+    ]
+  },
+  "original_b21_rail_tip_u_mm": 75.6,
+  "b3_rail_tip_u_mm": 59.6,
+  "axial_pad_cage_nominal_gap_mm": 0.0,
+  "remaining_front_support_engagement_mm": 7.799999999999997,
+  "native_front_stop_join": {
+    "from_parts": [
+      "45590",
+      "6536"
+    ],
+    "plane_u_mm": 52.0,
+    "planar_face_area_mm2": [
+      60.79141152856441,
+      26.746617892282202
+    ],
+    "shared_points_vw_mm": [
+      [
+        2.8,
+        0.0
+      ],
+      [
+        2.7,
+        0.3
+      ],
+      [
+        0.0,
+        2.8
+      ],
+      [
+        -2.8,
+        0.0
+      ]
+    ]
+  },
+  "root_notes": "Keep 5713 W cross pin and V+8 two attachment stations U24/U32. B3 removes B2.1's two 32123a axial sleeves, replacing them with a directly contacted front 6536 body. Its central bore has real U-axis overlap, so slide the front block along U over the axle, never insert from W; install closure W axle and side rail last.",
+  "installation_fail_closed": "Axial capture faces are nominally coincident. Unforced physical seating and W cross-pin retention are unknown. No whole-rig, force, friction, pressure or durability passed by this file.",
+  "front_block_axial_ingress": {
+    "step_mm": 0.5,
+    "poses": 33,
+    "blocked_crossings": [],
+    "intended_axle_bore_surface_witnesses": [
+      {
+        "retracted_U_mm": 7.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          59.00023451669794,
+          0.7999061933208266,
+          -2.2408186675291555
+        ]
+      },
+      {
+        "retracted_U_mm": 6.5,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          59.00020522777195,
+          -0.6999589544456098,
+          -2.2607081680653236
+        ]
+      },
+      {
+        "retracted_U_mm": 6.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          59.000175909518816,
+          -0.5999648180962371,
+          -2.280607001198849
+        ]
+      },
+      {
+        "retracted_U_mm": 5.5,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          59.00014659126568,
+          -0.49997068174686415,
+          -2.300505834332374
+        ]
+      },
+      {
+        "retracted_U_mm": 5.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          59.000117001619,
+          0.39905091853599456,
+          -2.3205888672113373
+        ]
+      },
+      {
+        "retracted_U_mm": 4.5,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          58.53044,
+          0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 4.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          58.03044,
+          0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 3.5,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          57.53044,
+          0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 3.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          57.03044,
+          0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 2.5,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          56.53044,
+          0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 2.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          56.03044,
+          0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 1.5,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          55.53044,
+          0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 1.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          58.96956,
+          -0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 0.5,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          58.46956,
+          -0.15308,
+          -2.3695600420000003
+        ]
+      },
+      {
+        "retracted_U_mm": 0.0,
+        "body": "positive-root-5713",
+        "uv_w_mm": [
+          57.96956,
+          -0.15308,
+          -2.3695600420000003
+        ]
+      }
+    ],
+    "excluded_until_installed": [
+      "rail-collar-56-N",
+      "rail-collar-56-P",
+      "rail-cross-56",
+      "spacer8-56-N",
+      "spacer8-56-P"
+    ],
+    "caveat": "Expected mating shaft bore virtually crosses in LDraw tessellation; verify fit without forced bending on real pieces. Other strict crossings are disqualifying. Sampling is not continuous."
+  },
+  "same_arm_static_mesh": {
+    "samples": 21,
+    "phase": "nominal jaw transition only, canonical L, fixed roll 0",
+    "type": "strict native surface crossing after AABB; excludes between nominal samples and nested solids",
+    "crossings": [],
+    "expected_back_pins": [
+      [
+        "L-121",
+        "L-B3-lower-back-cross-16"
+      ],
+      [
+        "L-121",
+        "L-B3-lower-back-cross-24"
+      ],
+      [
+        "L-129",
+        "L-B3-upper-back-cross-16"
+      ],
+      [
+        "L-129",
+        "L-B3-upper-back-cross-24"
+      ]
+    ],
+    "readiness": false
+  },
+  "new_front_seat_true_min_normal_distance_to_nominal_cube_plane_mm_at_L_close": 8.893164108703047
+}

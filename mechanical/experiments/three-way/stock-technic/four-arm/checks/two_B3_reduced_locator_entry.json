@@ -1,0 +1,146 @@
+{
+  "variant": "B3-short-cage",
+  "forbidden_release": true,
+  "stock_pin_alignment": [
+    {
+      "pin": "x_locator_right_upper_pin",
+      "cone_axis_ldr": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pin_collar_at_native_mm": [
+        36.0,
+        24.0,
+        8.0
+      ],
+      "stock_hosts": [
+        {
+          "id": "x_locator_upper_bar",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              32.0,
+              24.0,
+              8.0
+            ]
+          ]
+        },
+        {
+          "id": "x_locator_post_8",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              40.0,
+              24.0,
+              8.0
+            ]
+          ]
+        }
+      ],
+      "two_round_hosts_match_holes": true
+    },
+    {
+      "pin": "x_locator_left_upper_pin",
+      "cone_axis_ldr": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pin_collar_at_native_mm": [
+        36.0,
+        24.0,
+        -8.0
+      ],
+      "stock_hosts": [
+        {
+          "id": "x_locator_upper_bar",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              32.0,
+              24.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "id": "x_locator_post_-8",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              40.0,
+              24.0,
+              -8.0
+            ]
+          ]
+        }
+      ],
+      "two_round_hosts_match_holes": true
+    }
+  ],
+  "removed_bridge_strength": [
+    "x_locator_bar_to_thinLs_pin",
+    "x_locator_left_lower_longpin",
+    "x_locator_middle_spacer",
+    "x_locator_native32140"
+  ],
+  "entry": {
+    "FB_native_deg": 50.0,
+    "RL_native_deg": 90.0,
+    "fixture": {
+      "F": {
+        "parts": [
+          "F-B3-lower-axial-block-56",
+          "x_locator_post_8"
+        ],
+        "ldraw": [
+          "6536.dat",
+          "32523.dat"
+        ],
+        "point_native_mm": [
+          41.766651593668385,
+          36.54917286659569,
+          8.750176820580439
+        ],
+        "triangles": [
+          0,
+          299
+        ]
+      }
+    },
+    "inter_head": [],
+    "vertical_translation": {
+      "first_blocked_segment": 1,
+      "witnesses": [
+        {
+          "part": "F-B3-upper-rail-collar-40-N",
+          "ldraw": "32123a.dat",
+          "material": "hard",
+          "point_native_ldraw_mm": [
+            -26.86423634371799,
+            -53.10496687878296,
+            27.872886309866963
+          ],
+          "triangle": 122,
+          "fraction": 0.339070724494981
+        },
+        {
+          "part": "B-B3-upper-rail-collar-40-N",
+          "ldraw": "32123a.dat",
+          "material": "hard",
+          "point_native_ldraw_mm": [
+            26.86423634371799,
+            -53.10496687878296,
+            -27.872886309866963
+          ],
+          "triangle": 122,
+          "fraction": 0.339070724494981
+        }
+      ]
+    },
+    "candidate_without_strict_hit": false
+  },
+  "checked_transition_chain": [],
+  "missing": "Empty tray under parked other modules must be checked separately. Geometry only; actual stiffness of the reduced locator and force transfer unverified."
+}
