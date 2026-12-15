@@ -42,3 +42,5 @@
 - [轴向退出台架](four-arm/axial/README.md)：推荐先验证 24 mm 档的空载手推，不能按旧失败齿条版上电。原厂真网格窄鼻若可单独滑动，静态竖装和整翻理论需求分别 16.811 mm 与 13.583 mm（各含 1 mm 余量，用于所测域）；被动接触误差与持方是另一关。
 - B5 把原指后收 8 mm，四头全闭初态通过局部静态复核；[装方与托盘证据](four-arm/checks/two_B5_reduced_locator_entry.json)和[释放回程](four-arm/checks/two_B5_legal_return_mesh.json)仍反证有碰撞。静态成功不意味着拧得动。
 - [转台固定胎局部结果](turntable/correction/clamp-cartridge.md)的连续翻方净距下界 0.623 mm；仍未接好完整对置驱动及实测定位。
+
+- 转台 434 件合机 CAD 与台架记录表见[当前候选](turntable/correction/rack-right-fixture.md#434-件合机样件的基座修正和复算)。[齿条新反例](turntable/correction/rack-inward-float-proof.json)：仅 0.05 mm 向内浮动与 −0.5° 相位组合就有硬碰；当前优先判断去除该敏感项的传动能否成立，不把合机网格当最终机型。
