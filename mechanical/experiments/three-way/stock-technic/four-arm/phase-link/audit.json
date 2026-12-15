@@ -1,0 +1,6290 @@
+{
+  "status": "HOLD: joined physical counterexample, no frame-keyed acquisition, no powered release",
+  "sources": {
+    "11478.zip": "8ff242d53408b47c24fe4e962567210e1c17fb210ab1a95472257bad0663cce8",
+    "32184.zip": "acd31ddf03cb192463226db60683fda491e82abe5e3a5bce00cf5c29ebd2db7b",
+    "5713.zip": "e60fb345a99aaadd6dc66cf778017a33429a1a4f4d0f9213acd4880f3b35117f"
+  },
+  "grounded_stations_mm": {
+    "reverser": [
+      0,
+      24,
+      -16
+    ],
+    "R4": [
+      -1.1191981515741674,
+      8.0,
+      -27.96020504371651
+    ]
+  },
+  "true_end_joint_gap_at_acquisition_mm": 72.7340683405998,
+  "phase_source_motion_mm": 2.691295220551808,
+  "phase_reverser_range_deg": [
+    0,
+    19.679175438107617
+  ],
+  "total_two_slot_free_length_mm": 16.5824,
+  "slots_are_frame_position_keys": false,
+  "force": {
+    "sample_names": [
+      "dB/dX",
+      "source_lateral_per_axial",
+      "return_lateral_per_axial",
+      "R24 torque Nmm/N",
+      "R32 torque Nmm/N"
+    ],
+    "sample_min": [
+      4.03221993958126,
+      0.0,
+      0.11234416149022766,
+      93.52333156834096,
+      135.17091544070553
+    ],
+    "sample_max": [
+      4.144473635758288,
+      0.011682196612129781,
+      0.12726177928178384,
+      95.22198288744423,
+      137.1057975319488
+    ],
+    "continuous_source_derivative_lower_mm_per_rad": 7.5012718956070366,
+    "continuous_phase_gain_upper": 4.579749299047413,
+    "torque_Nmm_per_N_bound_before_measured_eta": {
+      "24": 121.85624039946066,
+      "32": 179.85734171786822
+    },
+    "measured_minimum_force_margin_N": null
+  },
+  "budgets": [
+    {
+      "radius_mm": 24,
+      "a50_mm": 39.36761035719977,
+      "a130_mm": 8.513805092245882,
+      "raw_50_130_mm": 30.85380526495389,
+      "rear_error_mm": 0.5138050922458817,
+      "raw_sector_spare_mm": 0.3514289175192289,
+      "real_rear8_to_50_spare_mm": 0.8652340097651106,
+      "target_angles_deg": {
+        "rear_8": 131.68701515506993,
+        "front_32": 69.4164293146212,
+        "front_and_phase": 62.75029966944465,
+        "front_phase_and_clamp": 52.53300139206877
+      },
+      "derivative_abs_lower_50_130_mm_per_rad": 15.777444155431384,
+      "derivative_abs_upper_50_130_mm_per_rad": 26.607622479424087
+    },
+    {
+      "radius_mm": 32,
+      "a50_mm": 43.80818786387303,
+      "a130_mm": 2.669780843934511,
+      "raw_50_130_mm": 41.13840701993852,
+      "rear_error_mm": -5.330219156065489,
+      "raw_sector_spare_mm": 10.636030672503857,
+      "real_rear8_to_50_spare_mm": 5.305811516438368,
+      "target_angles_deg": {
+        "rear_8": 116.56505117707799,
+        "front_32": 71.43106670485078,
+        "front_and_phase": 66.80503491169787,
+        "front_phase_and_clamp": 60.08414934953532
+      },
+      "derivative_abs_lower_50_130_mm_per_rad": 17.2411105370546,
+      "derivative_abs_upper_50_130_mm_per_rad": 39.2723116427527
+    }
+  ],
+  "joined_c24_J0": [
+    {
+      "f": 0.0,
+      "theta24_deg": 69.4164293146212,
+      "phase": {
+        "A": [
+          0.0,
+          16.0,
+          -8.0
+        ],
+        "D": [
+          0.0,
+          16.0,
+          -24.0
+        ],
+        "S": [
+          40.0,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -31.7439767,
+          16.0,
+          -19.960205044
+        ],
+        "a": 32.0,
+        "B": -5.5000000000000036,
+        "t": 0.17273267816447338,
+        "p": 0.0,
+        "r": [
+          30.404602381,
+          16.0,
+          -33.460205044
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.463397
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.058535,
+            -3.6,
+            -19.648788
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -1.203848,
+            14.796152,
+            -4.639386
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -2.914976,
+            13.45444,
+            -20.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -8.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -24.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.025852,
+            14.62228,
+            -20.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.4
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            1.707688,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.544198,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.594627,
+            2.319392,
+            -15.594933
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "3707.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            33.828724,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            33.828636,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.310813,
+            -16.448516
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            34.772454,
+            3.6,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            33.828636,
+            3.6,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.598473,
+            1.900611,
+            2.5
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.571103,
+            2.314714,
+            0.428574
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            -19.160205
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            -20.988489
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.891343,
+            15.351443,
+            -11.6
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            1.786588,
+            16.0,
+            -20.874499
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            1.162515,
+            12.0,
+            -27.365797
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            20.0,
+            -26.964164
+          ]
+        },
+        {
+          "pair": [
+            "chain-input-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            11.2,
+            -10.2408
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.544198,
+            8.0,
+            -21.708295
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -24.0
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            28.0,
+            -26.2408
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            0.0,
+            16.0,
+            -18.4
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            12.0,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.24092,
+            0.8,
+            -12.8
+          ]
+        }
+      ],
+      "old_direct_stop_hits": []
+    },
+    {
+      "f": 0.125,
+      "theta24_deg": 68.58153910642054,
+      "phase": {
+        "A": [
+          0.343360898,
+          16.0,
+          -8.007371941
+        ],
+        "D": [
+          -0.343360898,
+          16.0,
+          -23.992628059
+        ],
+        "S": [
+          40.343360219,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -32.088274895,
+          16.0,
+          -19.960205044
+        ],
+        "a": 32.34336021908806,
+        "B": -4.1136486350133055,
+        "t": 0.12921600105693468,
+        "p": 0.04293330068407194,
+        "r": [
+          30.614024952,
+          16.0,
+          -32.083620064
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.418739
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.12885,
+            -3.6,
+            -19.226899
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -0.996659,
+            14.62228,
+            -4.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -3.206561,
+            13.45444,
+            -20.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.456639,
+            13.78264,
+            -8.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.143361,
+            13.78264,
+            -24.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.359579,
+            14.62228,
+            -20.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.399326
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            1.439695,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.888344,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.594627,
+            2.319392,
+            -15.594933
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "3707.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            34.377401,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            29.68807,
+            2.334549,
+            -15.671101
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.318392,
+            -16.410402
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            35.177401,
+            3.6,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            34.929899,
+            -3.32604,
+            -17.37772
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            21.625495,
+            -0.128214,
+            -2.374505
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.568215,
+            2.31414,
+            0.43146
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -29.712499,
+            -7.434679,
+            -19.838477
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            -22.544049
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.898558,
+            15.407578,
+            -11.602294
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            1.323415,
+            12.0,
+            -20.826899
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            1.13019,
+            12.0,
+            -27.20336
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.994024,
+            20.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-input-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -0.456639,
+            9.472143,
+            -10.159794
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.888344,
+            8.0,
+            -21.70108
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.743361,
+            8.8,
+            -23.992628
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.143361,
+            28.0,
+            -26.233428
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            16.0,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            12.0,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.24092,
+            0.8,
+            -12.8
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377682,
+            12.673952
+          ]
+        }
+      ]
+    },
+    {
+      "f": 0.25,
+      "theta24_deg": 67.74435898667184,
+      "phase": {
+        "A": [
+          0.686088988,
+          16.0,
+          -8.029474177
+        ],
+        "D": [
+          -0.686088988,
+          16.0,
+          -23.970525823
+        ],
+        "S": [
+          40.686078129,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -32.43380272,
+          16.0,
+          -19.960205044
+        ],
+        "a": 32.68607812867373,
+        "B": -2.7256447830134327,
+        "t": 0.08577789057067306,
+        "p": 0.08586660136814388,
+        "r": [
+          30.76314847,
+          16.0,
+          -30.701732697
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.386339
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.135064,
+            -3.6,
+            -19.189618
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.497588,
+            -4.77535
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -3.392884,
+            13.45444,
+            -20.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.113911,
+            13.78264,
+            -8.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.486089,
+            13.78264,
+            -24.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.697632,
+            14.62228,
+            -20.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.397557
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            1.148791,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.233816,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.594627,
+            2.319392,
+            -15.594933
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "3707.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.020475,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            30.020612,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.323908,
+            -16.382662
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            29.076745,
+            3.6,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            30.020612,
+            3.6,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            21.618542,
+            -0.093246,
+            -2.381458
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.565333,
+            2.313566,
+            0.43434
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -30.767163,
+            -7.2,
+            -19.160205
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            -22.074465
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.898957,
+            15.464963,
+            -11.609423
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            0.936453,
+            12.0,
+            -20.789618
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            0.829764,
+            12.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -2.351414,
+            20.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-input-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -0.113911,
+            12.0,
+            -8.829474
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.233816,
+            8.0,
+            -21.679524
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -3.086089,
+            8.8,
+            -23.970526
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.486089,
+            28.0,
+            -26.211326
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            16.0,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.24092,
+            0.8,
+            -12.8
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377713,
+            12.673976
+          ]
+        }
+      ]
+    },
+    {
+      "f": 0.375,
+      "theta24_deg": 66.90619336279188,
+      "phase": {
+        "A": [
+          1.027552625,
+          16.0,
+          -8.066265974
+        ],
+        "D": [
+          -1.027552625,
+          16.0,
+          -23.933734026
+        ],
+        "S": [
+          41.027497735,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -32.779892184,
+          16.0,
+          -19.960205044
+        ],
+        "a": 33.02749773549991,
+        "B": -1.3380243093439823,
+        "t": 0.04242587108362031,
+        "p": 0.1287999020522158,
+        "r": [
+          30.852006895,
+          16.0,
+          -29.317425677
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.366679
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.138766,
+            -3.6,
+            -19.167404
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            4.0,
+            15.691543,
+            -4.461337
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -3.470031,
+            13.45444,
+            -20.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            3.2,
+            13.772257,
+            -8.866266
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -3.2,
+            18.254097,
+            -24.733734
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -3.039288,
+            14.62228,
+            -20.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.395071
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            0.835365,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.579893,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.594627,
+            2.319392,
+            -15.594933
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "3707.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            29.628634,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            31.796415,
+            2.339794,
+            -15.697455
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.327265,
+            -16.365779
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            22.279901,
+            0.8,
+            13.7592
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.33469,
+            3.6,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            32.070429,
+            -3.495795,
+            -16.524038
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            21.611615,
+            -0.058412,
+            -2.388385
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.562462,
+            2.312995,
+            0.437209
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -30.767163,
+            -7.2,
+            -19.160205
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            -21.556607
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "15100.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.315079,
+            -0.918432,
+            -10.21729
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.884925,
+            15.524759,
+            -11.621778
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            0.640827,
+            12.0,
+            -20.767404
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            0.415087,
+            12.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -2.509716,
+            20.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-input-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -1.213247,
+            12.0,
+            -8.866266
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.579893,
+            8.0,
+            -21.64365
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -3.427553,
+            8.8,
+            -23.933734
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.827553,
+            28.0,
+            -26.174534
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            16.0,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-stator-round-receiver",
+            "latch-stator-key"
+          ],
+          "parts": [
+            "32184.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            32.8,
+            -5.75908,
+            13.625573
+          ]
+        },
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.24092,
+            0.8,
+            -12.8
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.37771,
+            12.673985
+          ]
+        }
+      ]
+    },
+    {
+      "f": 0.5,
+      "theta24_deg": 66.0684027776363,
+      "phase": {
+        "A": [
+          1.367122499,
+          16.0,
+          -8.117679525
+        ],
+        "D": [
+          -1.367122499,
+          16.0,
+          -23.882320475
+        ],
+        "S": [
+          41.366949392,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -33.125853747,
+          16.0,
+          -19.960205044
+        ],
+        "a": 33.36694939226734,
+        "B": 0.04683901791272049,
+        "t": -0.0008319495813758717,
+        "p": 0.17173320273628775,
+        "r": [
+          30.880790774,
+          16.0,
+          -27.93358266
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.360208
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.139965,
+            -3.6,
+            -19.160208
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            4.0,
+            15.447232,
+            -4.509918
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -3.431716,
+            13.45444,
+            -20.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            3.2,
+            13.782481,
+            -8.91768
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -3.2,
+            18.26432,
+            -24.68232
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -3.383817,
+            14.62228,
+            -20.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.392238
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            0.500003,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.925854,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            24.165542,
+            2.2408,
+            -15.2
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "3707.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.503771,
+            2.2408,
+            -15.2
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            30.466174,
+            0.8,
+            -13.7592
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.328373,
+            -16.360207
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            22.363599,
+            2.2408,
+            15.2
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            22.325946,
+            0.8,
+            13.7592
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            29.366949,
+            3.6,
+            -10.24457
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            29.724814,
+            -1.37772,
+            -11.32604
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            21.604728,
+            -0.023778,
+            -2.395272
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.559607,
+            2.312428,
+            0.440061
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -30.77543,
+            -7.2,
+            -19.711076
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            -20.33308
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "15100.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            31.276083,
+            -1.697088,
+            -9.697112
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "15100.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            31.276921,
+            -1.697088,
+            -9.697112
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.848816,
+            15.588131,
+            -11.639786
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            0.40787,
+            16.0,
+            -20.750219
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -0.026068,
+            12.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -2.680373,
+            20.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-input-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -0.873678,
+            11.2,
+            -8.91768
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -1.925854,
+            8.0,
+            -21.593508
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -3.767122,
+            12.0,
+            -23.88232
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.367122,
+            28.0,
+            -26.28232
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            16.0,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-stator-round-receiver",
+            "latch-stator-key"
+          ],
+          "parts": [
+            "32184.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            32.8,
+            -5.75908,
+            13.625573
+          ]
+        },
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.24092,
+            0.8,
+            -12.8
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377706,
+            12.673994
+          ]
+        }
+      ]
+    },
+    {
+      "f": 0.625,
+      "theta24_deg": 65.23240632227768,
+      "phase": {
+        "A": [
+          1.704172785,
+          16.0,
+          -8.183620076
+        ],
+        "D": [
+          -1.704172785,
+          16.0,
+          -23.816379924
+        ],
+        "S": [
+          41.703751329,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -33.470978027,
+          16.0,
+          -19.960205044
+        ],
+        "a": 33.70375132888004,
+        "B": 1.4262420487384304,
+        "t": -0.043986784599136616,
+        "p": 0.2146665034203597,
+        "r": [
+          30.849849444,
+          16.0,
+          -26.553081798
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.367331
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.270979,
+            -3.6,
+            -18.374126
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            1.244179,
+            14.62228,
+            -4.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -3.268987,
+            13.45444,
+            -20.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            4.0,
+            12.467582,
+            -7.660139
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            12.540607,
+            -23.292899
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -3.730482,
+            14.62228,
+            -20.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.389421
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            0.143485,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.270979,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            24.783923,
+            0.8,
+            -13.7592
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "3707.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.411902,
+            0.8,
+            -13.7592
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.327148,
+            -16.366364
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            21.496633,
+            2.4,
+            16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            22.417852,
+            2.2408,
+            15.2
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            29.703751,
+            3.6,
+            -8.361207
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            29.703751,
+            3.6,
+            -11.095076
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.308436,
+            -0.460468,
+            -2.308436
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.556774,
+            2.311865,
+            0.442891
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -31.2,
+            -7.2,
+            -19.311853
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.707572,
+            -7.459436,
+            -16.867696
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "15100.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            31.457873,
+            -2.217312,
+            -7.08156
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "15100.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            30.698583,
+            -1.697088,
+            -9.697112
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.783016,
+            15.656235,
+            -11.663942
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            0.064313,
+            16.0,
+            -20.680601
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -0.319198,
+            12.0,
+            -27.072696
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -2.869303,
+            20.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-input-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -0.536627,
+            12.0,
+            -8.98362
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.270979,
+            8.0,
+            -21.529174
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -4.104173,
+            12.0,
+            -23.81638
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.704173,
+            28.0,
+            -26.21638
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            16.0,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-stator-round-receiver",
+            "latch-stator-key"
+          ],
+          "parts": [
+            "32184.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            32.8,
+            -5.75908,
+            13.625573
+          ]
+        },
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.24092,
+            0.8,
+            -12.8
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377702,
+            12.674003
+          ]
+        }
+      ]
+    },
+    {
+      "f": 0.75,
+      "theta24_deg": 64.39968399805483,
+      "phase": {
+        "A": [
+          2.038082307,
+          16.0,
+          -8.263966099
+        ],
+        "D": [
+          -2.038082307,
+          16.0,
+          -23.736033901
+        ],
+        "S": [
+          42.037211321,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -33.814537686,
+          16.0,
+          -19.960205044
+        ],
+        "a": 34.03721132102846,
+        "B": 2.7971644707664005,
+        "t": -0.08702905107634998,
+        "p": 0.2575998041044316,
+        "r": [
+          30.759693426,
+          16.0,
+          -25.178789614
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.388413
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -19.190482
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            1.966126,
+            14.62228,
+            -4.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -0.879298,
+            16.0,
+            -20.4
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            4.0,
+            12.50659,
+            -7.463966
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            12.61157,
+            -22.936034
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            14.419443,
+            -19.190482
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.386969
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -0.233213,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.614552,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.323517,
+            -16.384628
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -1.580557,
+            -19.190482
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            21.972678,
+            2.4,
+            16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            21.97283,
+            2.4,
+            16.0
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.037211,
+            3.6,
+            -6.739668
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            30.037211,
+            3.6,
+            -10.502036
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.314937,
+            -0.427773,
+            -2.314937
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.55397,
+            2.311307,
+            0.445694
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -31.759668,
+            -5.647826,
+            -19.160205
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.717812,
+            -7.407979,
+            -23.042482
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "15100.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            31.086593,
+            -2.152445,
+            -6.984467
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "15100.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            31.078925,
+            -2.154439,
+            -6.987452
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.680012,
+            15.730212,
+            -11.694826
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.277532,
+            16.0,
+            -20.595792
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -0.319198,
+            12.0,
+            -26.823047
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.072146,
+            20.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.614552,
+            8.0,
+            -21.450751
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -4.438082,
+            12.0,
+            -23.736034
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.238082,
+            8.0,
+            -25.583863
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-stator-round-receiver",
+            "latch-stator-key"
+          ],
+          "parts": [
+            "32184.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            32.8,
+            -5.75908,
+            13.625573
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377699,
+            12.674012
+          ]
+        }
+      ]
+    },
+    {
+      "f": 0.875,
+      "theta24_deg": 63.571778974021775,
+      "phase": {
+        "A": [
+          2.368235673,
+          16.0,
+          -8.358569519
+        ],
+        "D": [
+          -2.368235673,
+          16.0,
+          -23.641430481
+        ],
+        "S": [
+          42.366628489,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -34.155789515,
+          16.0,
+          -19.960205044
+        ],
+        "a": 34.36662848926919,
+        "B": 4.156284788405021,
+        "t": -0.1299482271993773,
+        "p": 0.3005331047885036,
+        "r": [
+          30.610997173,
+          16.0,
+          -23.813555235
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.423761
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -19.227656
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            4.0,
+            13.48921,
+            -4.743797
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -0.914992,
+            16.0,
+            -20.4
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            4.0,
+            12.487779,
+            -7.55857
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            12.630382,
+            -22.84143
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            14.475067,
+            -19.227656
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.385213
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -0.628926,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.955861,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.317412,
+            -16.41533
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -1.524933,
+            -19.227656
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            21.631077,
+            2.4,
+            16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            21.728117,
+            2.2408,
+            16.8
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.366628,
+            3.6,
+            -5.160395
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            30.366628,
+            3.6,
+            -9.583254
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.32136,
+            -0.395473,
+            -2.32136
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.5512,
+            2.310756,
+            0.448462
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -31.765911,
+            -5.646584,
+            -19.909342
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.717812,
+            -7.407979,
+            -23.042482
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "15100.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            33.152435,
+            -0.918432,
+            -5.78271
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "15100.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            31.703208,
+            -1.697088,
+            -6.302888
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.532463,
+            15.811172,
+            -11.733127
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.61704,
+            16.0,
+            -20.495962
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -0.319198,
+            12.0,
+            -26.558714
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -2.668037,
+            20.0,
+            -27.160205
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -2.955861,
+            8.0,
+            -21.358368
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -4.768236,
+            12.0,
+            -23.64143
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.568236,
+            8.0,
+            -25.649564
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-stator-round-receiver",
+            "latch-stator-key"
+          ],
+          "parts": [
+            "32184.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            32.8,
+            -5.75908,
+            13.625573
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377695,
+            12.67402
+          ]
+        }
+      ]
+    },
+    {
+      "f": 1.0,
+      "theta24_deg": 62.75029966944465,
+      "phase": {
+        "A": [
+          2.694024416,
+          16.0,
+          -8.467255981
+        ],
+        "D": [
+          -2.694024416,
+          16.0,
+          -23.532744019
+        ],
+        "S": [
+          42.691295221,
+          16.0,
+          -8.0
+        ],
+        "T": [
+          -34.4939767,
+          16.0,
+          -19.960205044
+        ],
+        "a": 34.69129522055181,
+        "B": 5.500000000000021,
+        "t": -0.17273267816447405,
+        "p": 0.3434664054725755,
+        "r": [
+          30.404602381,
+          16.0,
+          -22.460205044
+        ]
+      },
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -16.473628
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32524.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -3.6,
+            -19.279255
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32524.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.071725,
+            -3.6,
+            -25.569652
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            4.0,
+            13.517875,
+            -4.851754
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-return-link32"
+          ],
+          "parts": [
+            "32278.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -0.931446,
+            16.0,
+            -20.4
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-input-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            4.0,
+            12.466166,
+            -7.667256
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-output-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            12.651994,
+            -22.732744
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "chain-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "3705.dat"
+          ],
+          "point_mm": [
+            -0.8,
+            13.78264,
+            -16.91848
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32278.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            14.552275,
+            -19.279255
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-0.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32278.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -3.377161,
+            14.62228,
+            -28.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-top-tie-48.0",
+            "chain-source-link40"
+          ],
+          "parts": [
+            "32278.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            44.0,
+            13.45444,
+            -4.384466
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "3707.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -1.042312,
+            2.2408,
+            -16.8
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "3707.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -3.294198,
+            0.8,
+            -18.2408
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L--16.0",
+            "latch-jaw-round-receiver"
+          ],
+          "parts": [
+            "3707.dat",
+            "43857.dat"
+          ],
+          "point_mm": [
+            13.357161,
+            2.4,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input32"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -8.0,
+            -2.308778,
+            -16.458747
+          ]
+        },
+        {
+          "pair": [
+            "linear-guide-physical-end-collar--16.0--6.0",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -4.0,
+            -1.447725,
+            -19.279255
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3707.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            22.171276,
+            2.4,
+            16.0
+          ]
+        },
+        {
+          "pair": [
+            "fixed-linear-guide-8L-16.0",
+            "latch-jaw-pin"
+          ],
+          "parts": [
+            "3707.dat",
+            "2780.dat"
+          ],
+          "point_mm": [
+            25.828636,
+            2.4,
+            16.0
+          ]
+        },
+        {
+          "pair": [
+            "pivot-mount-tie-axle--1--12.0",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "3705.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            0.8,
+            -29.7592
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "32316.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.691295,
+            3.6,
+            -3.599701
+          ]
+        },
+        {
+          "pair": [
+            "moving-round-through-hole-crossbar",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            30.691295,
+            3.6,
+            -8.45643
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3713.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            26.32769,
+            -0.36364,
+            -2.32769
+          ]
+        },
+        {
+          "pair": [
+            "thrust-face-collar--8.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "3713.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            30.691295,
+            0.0,
+            -3.160236
+          ]
+        },
+        {
+          "pair": [
+            "coaxial-sliding-key-12L",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "3708.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.548469,
+            2.310213,
+            0.45119
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "chain-target-pin"
+          ],
+          "parts": [
+            "3708.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -34.2408,
+            -7.2,
+            -17.610587
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "R4-lower-eye-unmounted"
+          ],
+          "parts": [
+            "3708.dat",
+            "15100.dat"
+          ],
+          "point_mm": [
+            -29.717812,
+            -7.407979,
+            -23.042482
+          ]
+        },
+        {
+          "pair": [
+            "common-rotating-hand-crank-shaft",
+            "latch-stator-upstream-wall"
+          ],
+          "parts": [
+            "3708.dat",
+            "32524.dat"
+          ],
+          "point_mm": [
+            -29.6,
+            -8.0,
+            12.4
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-eye-spacer"
+          ],
+          "parts": [
+            "15100.dat",
+            "18654.dat"
+          ],
+          "point_mm": [
+            31.491295,
+            -1.245425,
+            -9.998844
+          ]
+        },
+        {
+          "pair": [
+            "forward-coupler--1-0.0",
+            "latch-stator-pin"
+          ],
+          "parts": [
+            "15100.dat",
+            "6558.dat"
+          ],
+          "point_mm": [
+            33.484156,
+            -2.217312,
+            -7.08156
+          ]
+        },
+        {
+          "pair": [
+            "chain-source-link40",
+            "R4-output32"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            27.333274,
+            15.900188,
+            -11.779661
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "32316.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -0.953592,
+            16.0,
+            -20.381308
+          ]
+        },
+        {
+          "pair": [
+            "chain-return-link32",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32316.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -0.319198,
+            12.0,
+            -26.193303
+          ]
+        },
+        {
+          "pair": [
+            "chain-reverser32523",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "32523.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.919198,
+            20.0,
+            -26.978623
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-input-into-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -3.294198,
+            8.0,
+            -21.252179
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -5.094024,
+            12.0,
+            -23.532744
+          ]
+        },
+        {
+          "pair": [
+            "chain-output-pin",
+            "R4-unmounted-ground-pin"
+          ],
+          "parts": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "point_mm": [
+            -1.894024,
+            8.0,
+            -25.714395
+          ]
+        },
+        {
+          "pair": [
+            "chain-unmounted-ground-pin",
+            "R4-arm"
+          ],
+          "parts": [
+            "3705.dat",
+            "32526.dat"
+          ],
+          "point_mm": [
+            -2.4,
+            8.8,
+            -16.0
+          ]
+        },
+        {
+          "pair": [
+            "latch-stator-round-receiver",
+            "latch-stator-key"
+          ],
+          "parts": [
+            "32184.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            32.8,
+            -5.75908,
+            19.2
+          ]
+        }
+      ],
+      "old_direct_stop_hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377691,
+            12.674029
+          ]
+        }
+      ]
+    }
+  ],
+  "r32_native_mesh_samples": [
+    {
+      "theta": 50.0,
+      "requested_A": 43.80818786387303,
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-48.0--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            47.808188,
+            1.37772,
+            -4.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-48.0-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            44.608188,
+            -1.37772,
+            4.67396
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            40.8,
+            -1.377766,
+            -19.326009
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            40.8,
+            -1.377766,
+            19.326009
+          ]
+        }
+      ]
+    },
+    {
+      "theta": 60.0,
+      "requested_A": 38.549006578822556,
+      "hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            39.2,
+            -1.377766,
+            -19.326009
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377705,
+            12.673996
+          ]
+        }
+      ]
+    },
+    {
+      "theta": 65.0,
+      "requested_A": 35.729324279116796,
+      "hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            39.2,
+            -1.377766,
+            -19.326009
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            39.2,
+            -1.377766,
+            19.326009
+          ]
+        }
+      ]
+    },
+    {
+      "theta": 70.0,
+      "requested_A": 32.836152393507604,
+      "hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.377712,
+            12.67398
+          ]
+        }
+      ]
+    },
+    {
+      "theta": 71.18106670485078,
+      "requested_A": 32.146239283711175,
+      "hits": [
+        {
+          "pair": [
+            "8mm-stop-insert--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.605068,
+            -19.174101
+          ]
+        },
+        {
+          "pair": [
+            "8mm-stop-insert-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32523.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            36.0,
+            -1.37771,
+            12.673958
+          ]
+        }
+      ]
+    },
+    {
+      "theta": 71.43106670485078,
+      "requested_A": 31.999999999999996,
+      "hits": []
+    },
+    {
+      "theta": 75.0,
+      "requested_A": 29.90789343138514,
+      "hits": []
+    },
+    {
+      "theta": 85.0,
+      "requested_A": 24.086685710779705,
+      "hits": []
+    },
+    {
+      "theta": 95.0,
+      "requested_A": 18.50871817492958,
+      "hits": []
+    },
+    {
+      "theta": 105.0,
+      "requested_A": 13.343474544823813,
+      "hits": []
+    },
+    {
+      "theta": 115.0,
+      "requested_A": 8.681755527712035,
+      "hits": []
+    },
+    {
+      "theta": 116.56505117707799,
+      "requested_A": 8.0,
+      "hits": []
+    },
+    {
+      "theta": 125.0,
+      "requested_A": 4.5464855836898295,
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            0.546486,
+            1.37772,
+            -4.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            3.746486,
+            -1.37772,
+            4.67396
+          ]
+        }
+      ]
+    },
+    {
+      "theta": 130.0,
+      "requested_A": 2.669780843934511,
+      "hits": [
+        {
+          "pair": [
+            "fixed-guide-0.0--1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            -1.330219,
+            1.37772,
+            -4.67396
+          ]
+        },
+        {
+          "pair": [
+            "fixed-guide-0.0-1",
+            "moving-round-through-hole-crossbar"
+          ],
+          "parts": [
+            "32524.dat",
+            "32316.dat"
+          ],
+          "point_mm": [
+            1.869781,
+            -1.37772,
+            4.67396
+          ]
+        }
+      ]
+    }
+  ],
+  "r32_inside_hard_stop_contact": null,
+  "r32_direct_overtravel_first_sample": {
+    "theta": 71.18106670485078,
+    "requested_A": 32.146239283711175,
+    "hits": [
+      {
+        "pair": [
+          "8mm-stop-insert--1",
+          "moving-round-through-hole-crossbar"
+        ],
+        "parts": [
+          "32523.dat",
+          "32316.dat"
+        ],
+        "point_mm": [
+          36.0,
+          -1.605068,
+          -19.174101
+        ]
+      },
+      {
+        "pair": [
+          "8mm-stop-insert-1",
+          "moving-round-through-hole-crossbar"
+        ],
+        "parts": [
+          "32523.dat",
+          "32316.dat"
+        ],
+        "point_mm": [
+          36.0,
+          -1.37771,
+          12.673958
+        ]
+      }
+    ]
+  },
+  "reverse_unopened_probe": [
+    {
+      "f": 1.0,
+      "B_mm": 5.500000000000021,
+      "J_unopened_mm": 0.05,
+      "hard": []
+    },
+    {
+      "f": 1.0,
+      "B_mm": 5.500000000000021,
+      "J_unopened_mm": 3.811081126882854,
+      "hard": []
+    },
+    {
+      "f": 0.5,
+      "B_mm": 0.04683901791272049,
+      "J_unopened_mm": 0.05,
+      "hard": [
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.2,
+            2.230977,
+            -12.8
+          ]
+        }
+      ]
+    },
+    {
+      "f": 0.5,
+      "B_mm": 0.04683901791272049,
+      "J_unopened_mm": 3.811081126882854,
+      "hard": [
+        {
+          "pair": [
+            "latch-jaw-round-receiver",
+            "latch-jaw-key"
+          ],
+          "parts": [
+            "43857.dat",
+            "5713.dat"
+          ],
+          "point_mm": [
+            23.2,
+            -1.061508,
+            -12.0
+          ]
+        }
+      ]
+    }
+  ]
+}
