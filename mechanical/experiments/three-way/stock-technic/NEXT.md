@@ -126,3 +126,6 @@
 - 转台 [独立 EV3 转子/7229 轴肩筛选](turntable/correction/bottom-D-study/low-stop-precheck/ROTOR-7229-NOGEAR-HOLD.md)：低位没有外架碰撞但圆袖包入十字孔，高位真撞承梁。更短原厂轴零键入或撞真毂；不再试换小止环，下一步换可装而有真实双挡的轴承/输出架构。
 
 - 单手 [双独立轮槽与轴座拒绝](in-hand/two-phase-coupon/dual-seat/DUAL-42610-README.md)：名义肩及轮槽有局部双挡，轴座自身仍可外退，带偏时部分初始姿就硬撞；不算实物概率。保留中央托柱，[最少实物量测计划](in-hand/two-phase-coupon/dual-seat/BENCH-MINIMUM-MEASUREMENTS.md)先零点与无载止挡，再讨论分载。现不要求用户拆件或带方。
+
+- 四臂 [双侧外走廊真件对照](four-arm/recovery/outboard-corridor/STOCK-SPLIT-OUTBOARD-CORRIDORS-R-HOLD.md)：实际拉杆在假设正交邻扫内留出几何余量，但合装后旧叉一退出即碰新负侧拉杆，独立长舌又碰导圈。独立退叉旧结论不变；不能把两组各过的子系统合称全机过。
+- 转台 [降20 轴盒](turntable/correction/bottom-D-study/drop20-cassette/CASSETTE-DROP20-HOLD.md)与[保高中心通道](turntable/correction/bottom-D-study/center-drive-datum/CENTER-DRIVE-LIMITS.md)：原机床、EV3、承杯三处均制约直接降位；单环通孔不是整机贯通。应比较可独立回框的新台面驱动子模块，不能仅挪轮轴、删旧承力或假定接孔。
