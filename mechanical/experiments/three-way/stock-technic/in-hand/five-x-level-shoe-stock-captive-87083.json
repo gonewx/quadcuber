@@ -1,0 +1,864 @@
+{
+  "status": "HOLD_NO_ASSEMBLY_SEQUENCE",
+  "layer_commits": 0,
+  "stand_motion_mm": 0,
+  "allow_power": false,
+  "remaining": [
+    "Off-frame build plus in-place native assembly without opening the center stand",
+    "Independent retention force on secondary stock axle",
+    "Measured band motion/preload",
+    "Full cyclic sweep and failsafe auto release"
+  ],
+  "method": "Native triangle crossings on selected poses. Same-bore fit exceptions named individually. Hard shoulder test uses its true flange triangles only.",
+  "sides": {
+    "x-p": {
+      "new_fixed_candidate_parts": 7,
+      "same_cup": "Original 3708 support and original fixed band support; secondary retention reliability unknown",
+      "total_if_both_sides_replaced": 470,
+      "named_same_bore_matches": [
+        {
+          "a": "x-p-level-87083-integral-pulley-stop",
+          "b": "x-p-level-fixed-band-second-half-key",
+          "parts": [
+            "87083.dat",
+            "41677.dat"
+          ],
+          "point_mm": [
+            88.0,
+            -32.1059603,
+            10.3789404
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-p-level-87083-integral-pulley-stop",
+          "b": "x-p-level-fixed-band-pulley-keeper-90",
+          "parts": [
+            "87083.dat",
+            "32123a.dat"
+          ],
+          "point_mm": [
+            92.0,
+            -34.241,
+            8.8
+          ],
+          "a_interface": "body",
+          "b_interface": "explicit contact classification still required"
+        },
+        {
+          "a": "x-p-level-87083-integral-pulley-stop",
+          "b": "x-p-level-fixed-stock-groove-wheel",
+          "parts": [
+            "87083.dat",
+            "3713.dat"
+          ],
+          "point_mm": [
+            92.0,
+            -34.241,
+            8.8
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-p-level-41677-stop-wall-to-original-crossshaft",
+          "b": "x-p-level-single-fixed-crossshaft",
+          "parts": [
+            "41677.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            79.0,
+            -39.2,
+            13.7594771
+          ],
+          "a_interface": "body",
+          "b_interface": "explicit contact classification still required"
+        },
+        {
+          "a": "x-p-level-secondary-4519-at-z16",
+          "b": "x-p-level-inner-41677-stop-wall",
+          "parts": [
+            "4519.dat",
+            "41677.dat"
+          ],
+          "point_mm": [
+            83.0,
+            -34.347,
+            15.7333333
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-p-level-secondary-4519-at-z16",
+          "b": "x-p-level-41677-stop-wall-to-original-crossshaft",
+          "parts": [
+            "4519.dat",
+            "41677.dat"
+          ],
+          "point_mm": [
+            79.0,
+            -32.8,
+            13.759
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-p-level-3708-inward-collar-relocated-x73",
+          "b": "x-p-level-single-fixed-crossshaft",
+          "parts": [
+            "32123a.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            71.5141612,
+            -42.2405229,
+            16.8
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "explicit contact classification still required"
+        },
+        {
+          "a": "x-p-level-secondary-inward-collar",
+          "b": "x-p-level-secondary-4519-at-z16",
+          "parts": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            71.5141612,
+            -34.2405229,
+            16.8
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-p-level-secondary-outward-collar",
+          "b": "x-p-level-secondary-4519-at-z16",
+          "parts": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            83.5141612,
+            -34.2405229,
+            16.8
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        }
+      ],
+      "unexplained_static_native_contacts": [],
+      "static_model_only_not_real_install": true,
+      "molded_shoulder_axial_span_mm": [
+        83.2,
+        84.0
+      ],
+      "stationary_retainer_wall_nominal_x_mm": [
+        83,
+        84
+      ],
+      "head_movement_with_both_walls_fixed": [
+        {
+          "signed_axial_shift_mm": -0.3,
+          "shoulder_only": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-level-inner-41677-stop-wall",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                82.9,
+                -33.930449,
+                8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": -0.21,
+          "shoulder_only": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-level-inner-41677-stop-wall",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                82.99,
+                -33.930449,
+                8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": -0.2,
+          "shoulder_only": []
+        },
+        {
+          "signed_axial_shift_mm": -0.19,
+          "shoulder_only": []
+        },
+        {
+          "signed_axial_shift_mm": 0,
+          "shoulder_only": []
+        },
+        {
+          "signed_axial_shift_mm": 0.01,
+          "shoulder_only": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-level-fixed-band-second-half-key",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                84.01,
+                -35.0406531,
+                8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": 0.02,
+          "shoulder_only": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-level-fixed-band-second-half-key",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                84.02,
+                -35.0406531,
+                8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": 0.1,
+          "shoulder_only": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-level-fixed-band-second-half-key",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                84.1,
+                -35.0406531,
+                8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        }
+      ],
+      "can_assume_secondary_keeper_friction": false,
+      "old_low_budget_service_stages_blocked_with_new_shaft_present": [
+        {
+          "old_detached_wheel_outboard_mm": 8,
+          "old_detached_wheel_centre_mm": [
+            104.0,
+            -33.1564675,
+            6.8992909
+          ],
+          "strict_obstruction_by_already_installed_87083": {
+            "a": "x-p-level-fixed-stock-groove-wheel",
+            "b": "x-p-level-87083-integral-pulley-stop",
+            "parts": [
+              "3713.dat",
+              "87083.dat"
+            ],
+            "point_mm": [
+              100.0,
+              -29.6882182,
+              7.556135
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        },
+        {
+          "old_detached_wheel_outboard_mm": 4,
+          "old_detached_wheel_centre_mm": [
+            100.0,
+            -33.1564675,
+            6.8992909
+          ],
+          "strict_obstruction_by_already_installed_87083": {
+            "a": "x-p-level-fixed-stock-groove-wheel",
+            "b": "x-p-level-87083-integral-pulley-stop",
+            "parts": [
+              "3713.dat",
+              "87083.dat"
+            ],
+            "point_mm": [
+              96.0,
+              -29.6882182,
+              7.556135
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        },
+        {
+          "old_detached_wheel_outboard_mm": 0,
+          "old_detached_wheel_centre_mm": [
+            96.0,
+            -33.1564675,
+            6.8992909
+          ],
+          "strict_obstruction_by_already_installed_87083": {
+            "a": "x-p-level-fixed-stock-groove-wheel",
+            "b": "x-p-level-87083-integral-pulley-stop",
+            "parts": [
+              "3713.dat",
+              "87083.dat"
+            ],
+            "point_mm": [
+              92.0,
+              -29.6882182,
+              7.556135
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        }
+      ],
+      "stock_87083_straight_inboard_installation_failures": [
+        {
+          "approach_from_inside_mm": -32,
+          "strict_against_original_unremoved_parts": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-level-real-flat-shoe-1",
+              "parts": [
+                "87083.dat",
+                "32316.dat"
+              ],
+              "point_mm": [
+                51.2,
+                -33.5716777,
+                9.5716777
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "approach_from_inside_mm": -28,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -24,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -20,
+          "strict_against_original_unremoved_parts": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-turntable-ring",
+              "parts": [
+                "87083.dat",
+                "18938.dat"
+              ],
+              "point_mm": [
+                64.0,
+                -29.2037327,
+                9.4642534
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "approach_from_inside_mm": -16,
+          "strict_against_original_unremoved_parts": [
+            {
+              "a": "x-p-level-87083-integral-pulley-stop",
+              "b": "x-p-turntable-ring",
+              "parts": [
+                "87083.dat",
+                "18938.dat"
+              ],
+              "point_mm": [
+                67.2,
+                -29.2818781,
+                6.4186977
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "approach_from_inside_mm": -12,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -8,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -4,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": 0,
+          "strict_against_original_unremoved_parts": []
+        }
+      ]
+    },
+    "x-n": {
+      "new_fixed_candidate_parts": 7,
+      "same_cup": "Original 3708 support and original fixed band support; secondary retention reliability unknown",
+      "total_if_both_sides_replaced": 470,
+      "named_same_bore_matches": [
+        {
+          "a": "x-n-level-87083-integral-pulley-stop",
+          "b": "x-n-level-fixed-band-second-half-key",
+          "parts": [
+            "87083.dat",
+            "41677.dat"
+          ],
+          "point_mm": [
+            -88.0,
+            -32.1059603,
+            -10.3789404
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-n-level-87083-integral-pulley-stop",
+          "b": "x-n-level-fixed-band-pulley-keeper-90",
+          "parts": [
+            "87083.dat",
+            "32123a.dat"
+          ],
+          "point_mm": [
+            -92.0,
+            -34.241,
+            -8.8
+          ],
+          "a_interface": "body",
+          "b_interface": "explicit contact classification still required"
+        },
+        {
+          "a": "x-n-level-87083-integral-pulley-stop",
+          "b": "x-n-level-fixed-stock-groove-wheel",
+          "parts": [
+            "87083.dat",
+            "3713.dat"
+          ],
+          "point_mm": [
+            -92.0,
+            -34.241,
+            -8.8
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-n-level-41677-stop-wall-to-original-crossshaft",
+          "b": "x-n-level-single-fixed-crossshaft",
+          "parts": [
+            "41677.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -79.0,
+            -39.2,
+            -13.7594771
+          ],
+          "a_interface": "body",
+          "b_interface": "explicit contact classification still required"
+        },
+        {
+          "a": "x-n-level-secondary-4519-at-z16",
+          "b": "x-n-level-inner-41677-stop-wall",
+          "parts": [
+            "4519.dat",
+            "41677.dat"
+          ],
+          "point_mm": [
+            -83.0,
+            -34.347,
+            -15.7333333
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-n-level-secondary-4519-at-z16",
+          "b": "x-n-level-41677-stop-wall-to-original-crossshaft",
+          "parts": [
+            "4519.dat",
+            "41677.dat"
+          ],
+          "point_mm": [
+            -79.0,
+            -32.8,
+            -13.759
+          ],
+          "a_interface": "body",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-n-level-3708-inward-collar-relocated-x73",
+          "b": "x-n-level-single-fixed-crossshaft",
+          "parts": [
+            "32123a.dat",
+            "3708.dat"
+          ],
+          "point_mm": [
+            -71.5141612,
+            -42.2405229,
+            -16.8
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "explicit contact classification still required"
+        },
+        {
+          "a": "x-n-level-secondary-inward-collar",
+          "b": "x-n-level-secondary-4519-at-z16",
+          "parts": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -71.5141612,
+            -34.2405229,
+            -16.8
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        },
+        {
+          "a": "x-n-level-secondary-outward-collar",
+          "b": "x-n-level-secondary-4519-at-z16",
+          "parts": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "point_mm": [
+            -83.5141612,
+            -34.2405229,
+            -16.8
+          ],
+          "a_interface": "explicit contact classification still required",
+          "b_interface": "body"
+        }
+      ],
+      "unexplained_static_native_contacts": [],
+      "static_model_only_not_real_install": true,
+      "molded_shoulder_axial_span_mm": [
+        -84.0,
+        -83.2
+      ],
+      "stationary_retainer_wall_nominal_x_mm": [
+        -84,
+        -83
+      ],
+      "head_movement_with_both_walls_fixed": [
+        {
+          "signed_axial_shift_mm": -0.3,
+          "shoulder_only": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-level-inner-41677-stop-wall",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                -82.9,
+                -33.930449,
+                -8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": -0.21,
+          "shoulder_only": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-level-inner-41677-stop-wall",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                -82.99,
+                -33.930449,
+                -8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": -0.2,
+          "shoulder_only": []
+        },
+        {
+          "signed_axial_shift_mm": -0.19,
+          "shoulder_only": []
+        },
+        {
+          "signed_axial_shift_mm": 0,
+          "shoulder_only": []
+        },
+        {
+          "signed_axial_shift_mm": 0.01,
+          "shoulder_only": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-level-fixed-band-second-half-key",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                -84.01,
+                -35.0406531,
+                -8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": 0.02,
+          "shoulder_only": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-level-fixed-band-second-half-key",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                -84.02,
+                -35.0406531,
+                -8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "signed_axial_shift_mm": 0.1,
+          "shoulder_only": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-level-fixed-band-second-half-key",
+              "parts": [
+                "87083.dat",
+                "41677.dat"
+              ],
+              "point_mm": [
+                -84.1,
+                -35.0406531,
+                -8.8
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        }
+      ],
+      "can_assume_secondary_keeper_friction": false,
+      "old_low_budget_service_stages_blocked_with_new_shaft_present": [
+        {
+          "old_detached_wheel_outboard_mm": 8,
+          "old_detached_wheel_centre_mm": [
+            -104.0,
+            -33.1564675,
+            -6.8992909
+          ],
+          "strict_obstruction_by_already_installed_87083": {
+            "a": "x-n-level-fixed-stock-groove-wheel",
+            "b": "x-n-level-87083-integral-pulley-stop",
+            "parts": [
+              "3713.dat",
+              "87083.dat"
+            ],
+            "point_mm": [
+              -100.0,
+              -29.6882182,
+              -7.556135
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        },
+        {
+          "old_detached_wheel_outboard_mm": 4,
+          "old_detached_wheel_centre_mm": [
+            -100.0,
+            -33.1564675,
+            -6.8992909
+          ],
+          "strict_obstruction_by_already_installed_87083": {
+            "a": "x-n-level-fixed-stock-groove-wheel",
+            "b": "x-n-level-87083-integral-pulley-stop",
+            "parts": [
+              "3713.dat",
+              "87083.dat"
+            ],
+            "point_mm": [
+              -96.0,
+              -29.6882182,
+              -7.556135
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        },
+        {
+          "old_detached_wheel_outboard_mm": 0,
+          "old_detached_wheel_centre_mm": [
+            -96.0,
+            -33.1564675,
+            -6.8992909
+          ],
+          "strict_obstruction_by_already_installed_87083": {
+            "a": "x-n-level-fixed-stock-groove-wheel",
+            "b": "x-n-level-87083-integral-pulley-stop",
+            "parts": [
+              "3713.dat",
+              "87083.dat"
+            ],
+            "point_mm": [
+              -92.0,
+              -29.6882182,
+              -7.556135
+            ],
+            "a_interface": "body",
+            "b_interface": "body"
+          }
+        }
+      ],
+      "stock_87083_straight_inboard_installation_failures": [
+        {
+          "approach_from_inside_mm": -32,
+          "strict_against_original_unremoved_parts": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-level-real-flat-shoe-1",
+              "parts": [
+                "87083.dat",
+                "32316.dat"
+              ],
+              "point_mm": [
+                -51.2,
+                -33.5716777,
+                -9.5716777
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "approach_from_inside_mm": -28,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -24,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -20,
+          "strict_against_original_unremoved_parts": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-turntable-ring",
+              "parts": [
+                "87083.dat",
+                "18938.dat"
+              ],
+              "point_mm": [
+                -64.0,
+                -29.2037327,
+                -9.4642534
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "approach_from_inside_mm": -16,
+          "strict_against_original_unremoved_parts": [
+            {
+              "a": "x-n-level-87083-integral-pulley-stop",
+              "b": "x-n-turntable-ring",
+              "parts": [
+                "87083.dat",
+                "18938.dat"
+              ],
+              "point_mm": [
+                -67.2,
+                -29.2818781,
+                -6.4186977
+              ],
+              "a_interface": "body",
+              "b_interface": "body"
+            }
+          ]
+        },
+        {
+          "approach_from_inside_mm": -12,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -8,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": -4,
+          "strict_against_original_unremoved_parts": []
+        },
+        {
+          "approach_from_inside_mm": 0,
+          "strict_against_original_unremoved_parts": []
+        }
+      ]
+    }
+  },
+  "native_mesh_cache_sha256": "79df85b0ca7313323921f00cf1631c0aec7570af0ef730f4d7fb91a159258634"
+}

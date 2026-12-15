@@ -88,3 +88,7 @@
 - **单臂＋转台先做断电无方首验**：[600 件原厂结构／测量表](turntable/correction/600-oem-unpowered-fit-and-first-measurement.md)与[一页首验单](turntable/bench-first-check/600-断电首验单.pdf)。四个预压支点进同一模型；仍缺实物舵机/力、半空失持后独立接方及真机解方。另一条[无齿相五阶段已按正确坐标复跑](turntable/gearless/coordinate-revalidation/README.md)；旧434[固定架与折架反例](turntable/gearless/catch-refusals/README.md)不是600, 也不能拿任何一条当作接方通过。
 - **四臂 OUT8 只改善裸支承**：[原厂3D、BOM和拒绝记录](four-arm/recovery/out8/README.md)：静止裸架在指定偏差下的邻层几何余量下界 2.092 mm，未涵盖夹头。原 P2 后向夹不到；前向 P2 在真托盘/架测试19帧全有硬碰。下一版保留原脚与真反力路径、改窄夹口和桥孔，不把滑轴当固定销。
 - **单手**：仍须用真实原厂夹鞋解决装配、回位力和持续分载；不撤中央支撑。未作实机层转，也未完成任一整机实机解方。
+
+- **单掌 472 外侧装轴**：[夹鞋外门装配研究与原生 3D](in-hand/five-x-level-shoe-stock-outboard-notes.md)：解决了原轮在位阻挡固定轮支架的数字装配次序；门外轴套缺失仍可脱出。原中央支撑不撤、无实测持力，不是最终机型。
+- **转台 N4 对照**：[原厂前架和原杯首触证据](turntable/correction/600-independent-front-catch-study.md)：前架必须撤出才有完整转杯净空，名义直落由原杯先触或两端同时相切；独立后向接方仍未证明。不改600断电首验范围。
+- **四臂 R8 对照**：[窄轮和弹性回位拒绝记录](four-arm/wing-r8/narrow-contact/README.md)，与OUT8分开；显示的夹头样点不代表能避开邻层并可靠握紧。
