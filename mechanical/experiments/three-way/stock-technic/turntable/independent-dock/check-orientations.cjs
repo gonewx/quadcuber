@@ -4,6 +4,7 @@
 const assert = require("node:assert/strict");
 const FACES = { R:[1,0,0], L:[-1,0,0], B:[0,1,0], F:[0,-1,0], U:[0,0,1], D:[0,0,-1] };
 const names=Object.keys(FACES), HOME=names.map(k=>FACES[k]);
+const clean=(v)=>v.map(x=>x===0?0:x);
 const neg=([a,b,c])=>[-a,-b,-c], cross=([a,b,c],[d,e,f])=>[b*f-c*e,c*d-a*f,a*e-b*d];
 const key=(o)=>o.flat().join(","), bottom=(o)=>names[o.findIndex(v=>v[2]===-1)];
 const moves = {
@@ -26,8 +27,8 @@ assert.equal(all.length,24);
 const count={0:0,1:0,2:0}, examples={};
 for (const {o} of all) {
   const [r,l,b,f,u,d]=o;
-  assert.deepEqual(l,neg(r)); assert.deepEqual(f,neg(b)); assert.deepEqual(d,neg(u));
-  assert.deepEqual(cross(r,b),u);
+  assert.deepEqual(clean(l),clean(neg(r))); assert.deepEqual(clean(f),clean(neg(b))); assert.deepEqual(clean(d),clean(neg(u)));
+  assert.deepEqual(clean(cross(r,b)),clean(u));
   assert(moves.P(o[0]).every(Number.isInteger));
   assert.equal(key(step(step(o,"Y"),"Yi")),key(o));
   assert.equal(key(step(step(o,"Y"),"Y")),key(step(o,"Y2")));
