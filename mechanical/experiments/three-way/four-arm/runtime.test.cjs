@@ -1,0 +1,50 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+assert.ok(fs.existsSync(path.join(__dirname,'runtime.js')), 'Four-arm guarded runtime is not installed');
+const {engine,advance} = require('./runtime.js');
+const e=engine((drop,roll) => Object.fromEntries(Object.entries(roll).map(([a,x])=>[a+'_roll',x])));
+const layers=x => x.steps.filter(st=>st.completion).map(st=>st.completion.move);
+let state=e.initial(), seq=0, sawX=false, sawZ=false;
+const moves=['U','R',"F'",'D2','B','L','U2',"D'",'F2','B2',"L'",'R2',"U'",'B','D','U'];
+for(const m of moves){
+ const a=e.compile(state,m,seq++);
+ assert.ok(a.ok,a.error);
+ assert.deepEqual(layers(a),[m]);
+ const s=a.steps.find(x=>x.completion);
+ assert.equal(s.completion.type,'layer_turn_complete');
+ assert.equal(s.completion.seq,seq-1);
+ assert.equal(s.completion.scope,'digital');
+ assert.deepEqual(s.frames[0].cube.position,[0,140,0]);
+ const eLayer=a.events.find(x=>x.type==='layer_turn_complete');
+ const j=eLayer.driveJoint;
+ assert.equal(eLayer.frames.at(-1).pose[j.id]-eLayer.frames[0].pose[j.id],j.degreesPerQuarter*eLayer.signedQuarterTurns);
+ assert.notEqual(s.frames.at(-1).cube.turn?.degrees,0);
+ for(const p of a.steps.filter(p=>p.type==='whole-flip')){
+  assert.equal(p.completion,undefined);
+  sawX ||= p.command.axis==='x'; sawZ ||= p.command.axis==='z';
+ }
+ state=a.state;
+}
+assert.ok(sawX && sawZ,'exercise both physical opposite pairs');
+assert.equal(e.compile(state,'R3',seq).ok,false);
+assert.equal(e.compile(state,'R',seq+1).ok,false,'stale seq is not silently skipped');
+assert.throws(()=>advance(e.initial(),{type:'tray',drop:40.8}),/support|承重/i);
+assert.throws(()=>advance(e.initial(),{type:'turn-layer',arm:'R',q:1,move:'R',seq:0}),/support|托盘|姿态|未装方/i);
+const armF=e.compile(e.initial(),'F',0).steps.find(x=>x.completion);
+assert.equal(armF.command.arm,'B');
+assert.equal(armF.frames.at(-1).cube.turn.degrees,-90);
+const bad=structuredClone(armF.command);bad.q*=-1;
+assert.throws(()=>advance(armF.before,bad),/方向|sign/i);
+const poisoned=structuredClone(armF.before);poisoned.faceMap.F='R';
+assert.throws(()=>advance(poisoned,armF.command),/上下文/);
+const inclined=structuredClone(armF.before);inclined.orientation=[.05,0,0,Math.sqrt(1-.05*.05)];
+assert.throws(()=>advance(inclined,armF.command),/上下文/);
+const lost=structuredClone(armF.before);lost.arms.R.closed=false;
+assert.throws(()=>advance(lost,armF.command),/反扭矩|支撑/);
+const u=e.unload(state);
+assert.equal(u.state.loaded,false);
+assert.equal(u.state.drop,0);
+assert.deepEqual(layers(u),[]);
+console.log('Four-arm integration: all six faces, both flip axes, F/B sign, unload, sequence/rejection gates passed');

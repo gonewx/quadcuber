@@ -1,0 +1,190 @@
+{
+  "model_scope": "Native geometry nominal, not hardware; the complete face-turn and whole-cube swept contacts are not certified.",
+  "four_mount_posts": [
+    {
+      "part": "mount post N-72",
+      "host_holes_mm": {
+        "R5 frame B4": [
+          [
+            72.0,
+            112.0,
+            -32.0
+          ]
+        ],
+        "R5 frame B51": [
+          [
+            72.0,
+            128.0,
+            -32.0
+          ]
+        ]
+      }
+    },
+    {
+      "part": "mount post N-96",
+      "host_holes_mm": {
+        "R5 frame B4": [
+          [
+            96.0,
+            112.0,
+            -32.0
+          ]
+        ],
+        "R5 frame B51": [
+          [
+            96.0,
+            128.0,
+            -32.0
+          ]
+        ],
+        "R5 frame B63": [
+          [
+            96.0,
+            120.0,
+            -32.0
+          ]
+        ]
+      }
+    },
+    {
+      "part": "mount post P-72",
+      "host_holes_mm": {
+        "R5 frame B32": [
+          [
+            72.0,
+            112.0,
+            48.0
+          ]
+        ],
+        "R5 frame B56": [
+          [
+            72.0,
+            128.0,
+            48.0
+          ]
+        ]
+      }
+    },
+    {
+      "part": "mount post P-96",
+      "host_holes_mm": {
+        "R5 frame B32": [
+          [
+            96.0,
+            112.0,
+            48.0
+          ]
+        ],
+        "R5 frame B56": [
+          [
+            96.0,
+            128.0,
+            48.0
+          ]
+        ],
+        "R5 frame B78": [
+          [
+            96.0,
+            120.0,
+            48.0
+          ]
+        ]
+      }
+    }
+  ],
+  "coaxial_pivot_axles": 2,
+  "indexed_upper_travel": {
+    "R_working_key": {
+      "through": {
+        "R_inner9L": [
+          [
+            72.0,
+            56.0,
+            0.0
+          ]
+        ],
+        "R_rear_nativeL": [
+          [
+            72.0,
+            56.0,
+            8.0
+          ]
+        ]
+      },
+      "withdraw_mm": 24,
+      "insertion": "physical alignment required, never drive into a side-loaded hole"
+    },
+    "L_working_key": {
+      "through": {
+        "L_inner9L": [
+          [
+            -72.0,
+            56.0,
+            0.0
+          ]
+        ],
+        "L_rear_nativeL": [
+          [
+            -72.0,
+            56.0,
+            -8.0
+          ]
+        ]
+      },
+      "withdraw_mm": 24,
+      "insertion": "physical alignment required, never drive into a side-loaded hole"
+    }
+  },
+  "lower_rail_stops": {
+    "R": {
+      "contact_xz_mm": [
+        80,
+        -8
+      ],
+      "stationary_y_down_mm": 108.4,
+      "stroke_mm": 40.8
+    },
+    "L": {
+      "contact_xz_mm": [
+        -80,
+        8
+      ],
+      "stationary_y_down_mm": 108.4,
+      "stroke_mm": 40.8
+    }
+  },
+  "roller_trace": {
+    "R": {
+      "stroke_positions": 205,
+      "contact_flange_z_mm": -4.5,
+      "min_mm": -1.4210854715202004e-14,
+      "max_mm": 0.0
+    },
+    "L": {
+      "stroke_positions": 205,
+      "contact_flange_z_mm": 4.5,
+      "min_mm": -1.4210854715202004e-14,
+      "max_mm": 0.0
+    }
+  },
+  "cleared_obstruction_subset": {
+    "tray_samples": 205,
+    "jaw_open_samples": 101,
+    "mode": "same upper-tray F/B collision zone, actuator versus any-roll head bound",
+    "excluded_axis_checked_frame_fits": [
+      "mount post N-72/R5 frame B4",
+      "mount post N-72/R5 frame B51",
+      "mount post N-96/R5 frame B4",
+      "mount post N-96/R5 frame B51",
+      "mount post N-96/R5 frame B63",
+      "mount post P-72/R5 frame B32",
+      "mount post P-72/R5 frame B56",
+      "mount post P-96/R5 frame B32",
+      "mount post P-96/R5 frame B56",
+      "mount post P-96/R5 frame B78"
+    ],
+    "new_non_host_broadphase_overlaps": {},
+    "separation_mm": 4.471135612419836
+  },
+  "physical_pass": false
+}

@@ -1,0 +1,426 @@
+{
+  "format": "same pose format as three-way viewer",
+  "evidence": "CAD inspection only; no mechanical completion",
+  "actions": [
+    {
+      "id": "palm-seat",
+      "label": "掌托就位 · 固定下两层",
+      "frames": [
+        {
+          "tMs": 0,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "中央四柱承重，其他套筒退出。",
+          "warning": "零件布局图。并未测到实体抗扭矩。",
+          "mode": "palm"
+        },
+        {
+          "tMs": 700,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": 0,
+            "upper-slide": 0,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "上套筒接近，仅能套住顶层的名义位置。",
+          "warning": "下套筒和顶套筒只有名义几何，未验证满角输出、实物抗扭矩、角回差或真实齿轮/轴定位。不可提交一层。",
+          "mode": "contact-candidate"
+        },
+        {
+          "tMs": 1200,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "重新退到可支承的起始姿态。",
+          "warning": "没有执行面转。",
+          "mode": "blocked"
+        }
+      ]
+    },
+    {
+      "id": "x-handoff",
+      "label": "X 交接 · 只检查接近",
+      "frames": [
+        {
+          "tMs": 0,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": 0,
+            "upper-slide": 0,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "中央四柱和上下套口均在工作区。",
+          "warning": "不能先撤中掌。",
+          "mode": "palm"
+        },
+        {
+          "tMs": 800,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "上、下套口联动退开，中央四柱仍承担重力。",
+          "warning": "套口联动与中柱不共滑。",
+          "mode": "palm"
+        },
+        {
+          "tMs": 1600,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 0,
+            "x-n-slide": 0,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "X套口到中层：中柱仍承重。",
+          "warning": "同掌分体中央柱＋下抱箍的名义接近不等同于可靠接管。端挡与轴承还没有闭合的被动锁止及实测承重，不能撤中央柱或翻整方。",
+          "mode": "contact-candidate"
+        }
+      ]
+    },
+    {
+      "id": "x-empty",
+      "label": "X 空载翻转环行程（单件检查）",
+      "frames": [
+        {
+          "tMs": 0,
+          "pose": {
+            "center-palm-slide": -24,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 0,
+            "x-n-slide": 0,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "空载关节示意。画面魔方只是量规。",
+          "warning": "不表示任何已验证的夹持或连续无碰撞。",
+          "mode": "inspection"
+        },
+        {
+          "tMs": 1400,
+          "pose": {
+            "center-palm-slide": -24,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 0,
+            "x-n-slide": 0,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 90,
+            "x-passive": -90,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "主动/随动轮的理论空载姿态。",
+          "warning": "先实测从动回驱阻力及轴向窜量。",
+          "mode": "inspection"
+        }
+      ]
+    },
+    {
+      "id": "z-handoff",
+      "label": "Z 交接 · 只检查接近",
+      "frames": [
+        {
+          "tMs": 0,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": 0,
+            "upper-slide": 0,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "中央四柱和上下套口均在工作区。",
+          "warning": "不能先撤中掌。",
+          "mode": "palm"
+        },
+        {
+          "tMs": 800,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "上、下套口联动退开，中央四柱仍承担重力。",
+          "warning": "套口联动与中柱不共滑。",
+          "mode": "palm"
+        },
+        {
+          "tMs": 1600,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 0,
+            "z-n-slide": 0,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "Z套口到中层：中柱仍承重。",
+          "warning": "同掌分体中央柱＋下抱箍的名义接近不等同于可靠接管。端挡与轴承还没有闭合的被动锁止及实测承重，不能撤中央柱或翻整方。",
+          "mode": "contact-candidate"
+        }
+      ]
+    },
+    {
+      "id": "z-empty",
+      "label": "Z 空载翻转环行程（单件检查）",
+      "frames": [
+        {
+          "tMs": 0,
+          "pose": {
+            "center-palm-slide": -24,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 0,
+            "z-n-slide": 0,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "空载关节示意。画面魔方只是量规。",
+          "warning": "不表示任何已验证的夹持或连续无碰撞。",
+          "mode": "inspection"
+        },
+        {
+          "tMs": 1400,
+          "pose": {
+            "center-palm-slide": -24,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 0,
+            "z-n-slide": 0,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 90,
+            "z-passive": -90
+          },
+          "contact": "主动/随动轮的理论空载姿态。",
+          "warning": "先实测从动回驱阻力及轴向窜量。",
+          "mode": "inspection"
+        }
+      ]
+    },
+    {
+      "id": "layer-empty",
+      "label": "顶套筒 · 空载角度检查",
+      "frames": [
+        {
+          "tMs": 0,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "顶层套筒退开；下掌保持。",
+          "warning": "机构的空载参考，不显示层转。",
+          "mode": "inspection"
+        },
+        {
+          "tMs": 1400,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 90,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "上齿圈拟达到90°。",
+          "warning": "齿轮接合、轴承及真实编码器不能由本动作证明。",
+          "mode": "inspection"
+        }
+      ]
+    }
+  ],
+  "solverApproachAndStop": [
+    {
+      "type": "approach",
+      "seq": 0,
+      "actionId": "verification",
+      "move": "R",
+      "contact": "仅显示名义接近：中央四柱持续支承，未完成下一承载确认。",
+      "frames": [
+        {
+          "tMs": 0,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "中央四柱持续承重。",
+          "warning": "空载几何显示，不发驱动命令。",
+          "mode": "palm"
+        },
+        {
+          "tMs": 600,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 48,
+            "z-n-slide": 48,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "中央四柱留在上位，上下套打开。",
+          "warning": "不能降中掌；规定两个套口行程相反。",
+          "mode": "palm"
+        },
+        {
+          "tMs": 1200,
+          "pose": {
+            "center-palm-slide": 0,
+            "lower-slide": -64,
+            "upper-slide": 64,
+            "layer-roll": 0,
+            "x-p-slide": 48,
+            "x-n-slide": 48,
+            "z-p-slide": 0,
+            "z-n-slide": 0,
+            "x-roll": 0,
+            "x-passive": 0,
+            "z-roll": 0,
+            "z-passive": 0
+          },
+          "contact": "仅显示名义接近：中央四柱持续支承，未完成下一承载确认。",
+          "warning": "同掌分体中央柱＋下抱箍的名义接近不等同于可靠接管。端挡与轴承还没有闭合的被动锁止及实测承重，不能撤中央柱或翻整方。",
+          "mode": "contact-candidate"
+        }
+      ]
+    },
+    {
+      "type": "blocked",
+      "seq": 0,
+      "actionId": "verification",
+      "move": "R",
+      "reason": "同掌分体中央柱＋下抱箍的名义接近不等同于可靠接管。端挡与轴承还没有闭合的被动锁止及实测承重，不能撤中央柱或翻整方。",
+      "blocker": {
+        "id": "HANDOFF-ENDSTOP-DRIVE-MISSING",
+        "place": "首个正交套爪亮相，尚不能接走中央柱",
+        "reason": "同掌分体中央柱＋下抱箍的名义接近不等同于可靠接管。端挡与轴承还没有闭合的被动锁止及实测承重，不能撤中央柱或翻整方。"
+      },
+      "contact": "仅显示名义接近：中央四柱持续支承，未完成下一承载确认。"
+    }
+  ]
+}

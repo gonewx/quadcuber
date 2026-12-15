@@ -30,7 +30,7 @@ for drop in np.linspace(0,TRAVEL,205):
     key=f'{p.note}/{q.note or q.name}';counts[key]+=1;worst[key]=max(worst.get(key,0.),float(d))
 upper=max(float(np.hypot(C.world(p)[...,1],C.world(p)[...,2]).max()) for s in np.linspace(0,M.OPEN_S,101) for p in C.module(float(s),0) if p.head)
 low=min(lows)
-scene=json.loads((DIR/'viewer-proposal.js').read_text().removeprefix('QUADCUBER_3D.register(').rstrip().removesuffix(');'))
+text=(DIR/'viewer-proposal.js').read_text(); scene,_=json.JSONDecoder().raw_decode(text.split('const scene=',1)[1])
 ids={n['id'] for n in scene['nodes']};js={j['id'] for j in scene['joints']}
 assert len(ids)==len(scene['nodes']);assert all(n.get('parent') is None or n['parent'] in ids for n in scene['nodes'])
 for a in scene['actions']:

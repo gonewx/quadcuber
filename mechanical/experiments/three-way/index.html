@@ -4,26 +4,46 @@
 <title>QuadCuber · 三案机构实验</title>
 <style>
 :root{color-scheme:dark;--ink:#e7edf7;--muted:#a8b7cd;--panel:#162235;--line:#354660;--accent:#73d8d0;--amber:#ffc383;background:#0d1421;color:var(--ink);font:16px/1.5 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1500px;padding:clamp(13px,3vw,42px);margin:auto}.kicker{color:var(--accent);font-size:.78rem;letter-spacing:.14em;margin:0}h1{font-size:clamp(1.65rem,4vw,3.3rem);letter-spacing:-.04em;margin:.05em 0}h2{font-size:1.15rem;margin:0 0 .45em}.intro,.muted{color:var(--muted)}.intro{margin:.3em 0 1.15em}button,select{font:inherit;padding:.48em .8em;border:1px solid var(--line);border-radius:.55em;background:#1b2a41;color:var(--ink);cursor:pointer}button:hover:not(:disabled){border-color:var(--accent)}button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#102629;font-weight:700}button:disabled{opacity:.48;cursor:not-allowed}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}#schemes,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}#schemes{margin-bottom:.75rem}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,330px);gap:.75rem}.stage,.side{border:1px solid var(--line);border-radius:1rem;background:var(--panel);min-width:0}.stage{display:grid;min-height:400px;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}#stage{position:relative;min-height:clamp(360px,60vh,720px);height:100%;width:100%;touch-action:none;background:#0b1423}#stage canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}#stage-error{margin:1em;position:absolute;inset:0 auto auto 0;color:var(--amber);z-index:1}.viewbar{padding:.68rem .8rem;display:flex;align-items:center;justify-content:space-between;gap:.4rem;flex-wrap:wrap;font-size:.86rem}.side{padding:1rem;display:grid;align-content:start;gap:.72rem}.side p{margin:0;overflow-wrap:anywhere}.side select,.side input[type=range]{display:block;width:100%;margin-top:.25rem}.side input[type=range]{accent-color:var(--accent)}.facts{border-top:1px solid var(--line);padding-top:.6rem;display:grid;gap:.45rem}.warning{color:var(--amber);font-size:.87rem}.badge{color:var(--accent);font-weight:650}footer{color:var(--muted);font-size:.85rem;margin-top:1rem}@media(max-width:840px){.layout{grid-template-columns:1fr}#stage{min-height:clamp(320px,52vh,560px)}.stage{min-height:0}}
+#run-panel{display:grid;gap:.45rem;padding:.75rem;border:1px solid var(--line);background:#0d1828;border-radius:.7rem}#run-panel h3{margin:0;color:var(--ink);font-size:1rem}#run-panel textarea{display:block;width:100%;min-height:3.6em;margin:.2rem 0 0;padding:.4rem;background:#101b2c;border:1px solid var(--line);border-radius:.45rem;color:var(--ink);font:13px/1.4 monospace;overflow-wrap:anywhere;resize:vertical}#run-panel select{display:inline;width:auto;margin:0}#run-plan,#run-final{font:12px/1.5 monospace;overflow-wrap:anywhere}#run-log{max-height:8.5rem;overflow:auto;margin:.2rem 0 0;padding-left:1.4rem;font-size:.78rem;color:var(--muted)}#run-result[data-state=failed],#run-result[data-state=invalid]{color:var(--amber)}#run-result[data-state=solved]{color:var(--accent)}#run-panel [hidden],#compare-panel[hidden],#compare-legend[hidden]{display:none}#compare-legend{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;pointer-events:none;z-index:1}#compare-legend[data-stacked=true]{grid-template-columns:1fr;grid-template-rows:1fr 1fr}#compare-legend span{align-self:start;justify-self:start;margin:.6rem;padding:.25rem .45rem;border:1px solid var(--line);border-radius:.4rem;background:#0b1423de;font-size:.82rem}
 </style>
 <script defer src="viewer/runtime.js"></script>
 <script defer src="viewer/meshes.js"></script>
+<script defer src="core/vendor/cube.js"></script>
+<script defer src="core/vendor/solve.js"></script>
+<script defer src="core/cube3.js"></script>
 <script defer src="viewer/viewer.js"></script>
+<script defer src="four-arm/runtime.js"></script>
 <script defer src="four-arm/viewer-proposal.js"></script>
 <script defer src="in-hand/model.js"></script>
+<script defer src="turntable/mechanism.js"></script>
 <script defer src="turntable/scene.js"></script>
+<script defer src="viewer/run-ui.js"></script>
 <body><main>
 <p class="kicker">QUADCUBER / MECHANICAL LAB</p>
 <h1>三案机构实验</h1><p class="intro">在同一个 56 mm 魔方基准下，拖动模型，逐步比较夹持、翻面和转层。</p>
 <nav id="schemes" aria-label="实验方案"></nav>
 <div class="layout"><section class="stage" aria-label="可操作三维模型">
-<div id="stage" tabindex="0" aria-label="三维模型，方向键旋转，加减键缩放"><p id="stage-error" hidden></p></div>
+<div id="stage" tabindex="0" aria-label="三维模型，方向键旋转，加减键缩放"><p id="stage-error" hidden></p><div id="compare-legend" hidden><span id="compare-caption-old">旧版</span><span id="compare-caption-new">新版</span></div></div>
 <div class="viewbar"><span class="muted">拖动旋转 · 滚轮或双指缩放</span><div class="tools"><button id="zoom-out" aria-label="缩小">−</button><button id="zoom-in" aria-label="放大">＋</button><button id="reset-view">复位视角</button></div></div>
 </section><section class="side" aria-label="动作控制">
 <div><h2 id="scene-title">载入方案中</h2><p id="scene-status" class="badge"></p><p id="scene-note" class="muted" hidden></p></div>
-<label for="action">动作<select id="action"></select></label>
+<section id="run-panel" aria-label="3×3 整机求解与执行">
+<h3>3×3 整机求解</h3>
+<label for="run-input" class="muted">URFDLB · 每面从外侧看，逐行写 9 格<textarea id="run-input" rows="3" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="粘贴 54 格，或点击随机打乱"></textarea></label>
+<div class="tools"><button id="run-random" type="button">随机打乱</button><button id="run-solve" type="button">求解并准备动作</button></div>
+<div class="tools"><button id="run-play" type="button" disabled>执行</button><button id="run-step" type="button" disabled>单步</button><button id="run-reset" type="button">复位</button><label>速度 <select id="run-speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select></label></div>
+<p id="run-result" class="badge" aria-live="polite">等待输入。数字执行，不连接硬件。</p><p id="run-plan" class="muted"></p><p id="run-final" class="muted"></p>
+<details><summary>执行日志与接触证据</summary><ol id="run-log"></ol></details>
+</section>
+<label for="action">组件动作图解<select id="action"></select></label>
 <div class="tools"><button id="previous">上一步</button><button id="next">下一步</button><button id="play">播放</button></div>
 <label for="timeline">动作进度 <span id="step"></span><input id="timeline" type="range" min="0" max="0" value="0" step="1"></label>
 <div class="facts" id="current-state" aria-live="polite"><p id="mode"></p><p id="contact"></p><p id="warning" class="warning"></p></div>
+<section id="compare-panel" class="facts" hidden aria-label="四臂新旧对照">
+<h2>四臂新旧对照</h2><p class="muted">同一个相机与动作时间，支持并排或分别放大。灰：保留；橙红：旧版移除件；青绿：新版新增件。</p>
+<div class="tools"><button id="compare-pair" type="button" aria-pressed="false">同视角并排</button><button id="compare-old" type="button" aria-pressed="false">旧版</button><button id="compare-new" type="button" aria-pressed="false">新版</button><button id="compare-exit" type="button" disabled>退出对照</button></div>
+<p class="warning" id="compare-evidence"></p>
+</section>
 <p id="assets" class="muted"></p>
 </section></div>
 <footer>离线查看，不发送硬件指令。动画和 CAD 不能替代实物保持力、间隙、供电及联锁验收。</footer>

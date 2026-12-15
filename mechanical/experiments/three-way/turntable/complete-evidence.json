@@ -1,0 +1,992 @@
+{
+  "scope": "Native LDraw surface vertices and face centroids sampled against nominal 56-mm cube. Per-cube signed depths are witnesses, not whole-machine clearance. Drive-to-drive, fixture-to-fixture, skin force, wiring and tactile feedback remain unverified.",
+  "independent_lip_constraint": "In quarter-indexed flip pose, both lip inner faces lie beyond ±28.4 mm in the X non-rotating world coordinate; the ideal cube stays in X=[-28,28]. Analytic guaranteed 0.4 mm separation from those 2 lip parts, before tolerances.",
+  "min_nominal_floor_y_mm": -28.0,
+  "crank_sample_deg": 0.1,
+  "empty_table_sample_deg": 2,
+  "digital_numerical_acceptance": false,
+  "parts_and_layout_acceptance": false,
+  "physical_acceptance": false,
+  "previous_aabb_candidates_trace": {
+    "flip-reseat/roll-axle/motor-arm": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/yoke-back/motor-arm": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/yoke-side--48/tower--48": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/yoke-side-48/tower-48": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/yoke-side--48/tower-tie": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/yoke-side-48/tower-tie": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/pad-wheel--35-16/tower-tie": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/pad-wheel-35-16/tower-tie": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/pad-tire--35-16/tower-tie": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "flip-reseat/pad-tire-35-16/tower-tie": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "turn-bottom/roll-axle/motor-arm": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix.",
+    "turn-bottom/yoke-back/motor-arm": "Previous entities/path removed. No inference about their replacement components; check current AABB matrix."
+  },
+  "aabb_only_current_pairs_requires_narrow_phase": {
+    "turn_whole_x": {
+      "jaw-stop-left-16/bottom-lip--32": {
+        "overlap_mm": 7.2,
+        "tMs": 1100
+      },
+      "jaw-rod-right-24/motor-table": {
+        "overlap_mm": 7.2,
+        "tMs": 1100
+      },
+      "jaw-stop-right-16/bottom-lip-32": {
+        "overlap_mm": 7.2,
+        "tMs": 1100
+      },
+      "jaw-pad-axle-left-16/bottom-lip--32": {
+        "overlap_mm": 3.0,
+        "tMs": 1100
+      },
+      "jaw-pad-axle-right-16/bottom-lip-32": {
+        "overlap_mm": 3.0,
+        "tMs": 1100
+      }
+    },
+    "recover_rocker": {},
+    "lift_for_reindex": {},
+    "empty_cup_home": {},
+    "reseat": {},
+    "turn_layer": {},
+    "approach": {}
+  },
+  "results": {
+    "previous_lips_along_z_SOURCE_REJECTED": {
+      "poses": 901,
+      "closest_model_points": {
+        "bottom-lip-32/whole": {
+          "signed_depth_mm": 1.6519,
+          "tMs": 895,
+          "point_mm": [
+            -16.0,
+            -20.0,
+            28.4
+          ]
+        },
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.056,
+          "tMs": 82,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {
+        "bottom-lip-32/whole": {
+          "signed_depth_mm": 1.6519,
+          "tMs": 895,
+          "point_mm": [
+            -16.0,
+            -20.0,
+            28.4
+          ]
+        }
+      }
+    },
+    "chosen_lips_along_x": {
+      "poses": 901,
+      "closest_model_points": {
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 900,
+          "point_mm": null
+        },
+        "bottom-lip-32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 900,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "chosen_cup_and_anchors": {
+      "poses": 901,
+      "closest_model_points": {
+        "seat--24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            27.6
+          ]
+        },
+        "seat--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            19.6
+          ]
+        },
+        "seat--8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            11.6
+          ]
+        },
+        "seat-0/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            3.6
+          ]
+        },
+        "seat-8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 900,
+          "point_mm": [
+            20.2532,
+            -28.0,
+            -11.0728
+          ]
+        },
+        "seat-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 900,
+          "point_mm": [
+            20.2532,
+            -28.0,
+            -19.0728
+          ]
+        },
+        "seat-24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 900,
+          "point_mm": [
+            20.2532,
+            -28.0,
+            -27.0728
+          ]
+        },
+        "ring-bearer--8--40/whole": {
+          "signed_depth_mm": -0.0791,
+          "tMs": 715,
+          "point_mm": null
+        },
+        "ring-bearer-8--40/whole": {
+          "signed_depth_mm": -0.0791,
+          "tMs": 715,
+          "point_mm": null
+        },
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 900,
+          "point_mm": null
+        },
+        "bottom-lip-32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 900,
+          "point_mm": null
+        },
+        "seat-angle--24--16/whole": {
+          "signed_depth_mm": -4.0,
+          "tMs": 0,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "mid_lift_20_empty_cup_full_revolution": {
+      "poses": 181,
+      "closest_model_points": {
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -5.6451,
+          "tMs": 218,
+          "point_mm": null
+        },
+        "bottom-lip-32/whole": {
+          "signed_depth_mm": -5.6451,
+          "tMs": 322,
+          "point_mm": null
+        },
+        "seat--24/whole": {
+          "signed_depth_mm": -13.9931,
+          "tMs": 136,
+          "point_mm": null
+        },
+        "seat-24/whole": {
+          "signed_depth_mm": -13.9931,
+          "tMs": 316,
+          "point_mm": null
+        },
+        "seat--16/whole": {
+          "signed_depth_mm": -14.3028,
+          "tMs": 32,
+          "point_mm": null
+        },
+        "seat-16/whole": {
+          "signed_depth_mm": -14.3028,
+          "tMs": 212,
+          "point_mm": null
+        },
+        "seat--8/whole": {
+          "signed_depth_mm": -14.513,
+          "tMs": 162,
+          "point_mm": null
+        },
+        "seat-8/whole": {
+          "signed_depth_mm": -14.513,
+          "tMs": 342,
+          "point_mm": null
+        },
+        "seat-0/whole": {
+          "signed_depth_mm": -14.5903,
+          "tMs": 0,
+          "point_mm": null
+        },
+        "seat-angle--24--16/whole": {
+          "signed_depth_mm": -18.2956,
+          "tMs": 122,
+          "point_mm": null
+        },
+        "seat-angle--24-16/whole": {
+          "signed_depth_mm": -18.2956,
+          "tMs": 58,
+          "point_mm": null
+        },
+        "seat-angle-24--16/whole": {
+          "signed_depth_mm": -18.2956,
+          "tMs": 238,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "turn_whole_x": {
+      "poses": 42,
+      "closest_model_points": {
+        "seat--24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            27.6
+          ]
+        },
+        "seat--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            19.6
+          ]
+        },
+        "seat--8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            11.6
+          ]
+        },
+        "seat-0/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 1100,
+          "point_mm": [
+            26.5456,
+            -28.0,
+            -2.5456
+          ]
+        },
+        "seat-8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 1100,
+          "point_mm": [
+            25.2246,
+            -28.0,
+            -10.9565
+          ]
+        },
+        "seat-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 1100,
+          "point_mm": [
+            22.3408,
+            -28.0,
+            -19.5087
+          ]
+        },
+        "seat-24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 1100,
+          "point_mm": [
+            26.2627,
+            -28.0,
+            -26.2627
+          ]
+        },
+        "jaw-tire-left--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-left-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "jaw-tire-right--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-right-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 1100,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "recover_rocker": {
+      "poses": 42,
+      "closest_model_points": {
+        "seat--24/whole": {
+          "signed_depth_mm": -0.0,
+          "tMs": 0,
+          "point_mm": [
+            -11.2,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat--16/whole": {
+          "signed_depth_mm": -0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            19.6
+          ]
+        },
+        "seat--8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            3.6,
+            -28.0,
+            8.0
+          ]
+        },
+        "seat-0/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            3.6
+          ]
+        },
+        "seat-8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 750,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -4.4
+          ]
+        },
+        "seat-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 750,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -12.4
+          ]
+        },
+        "seat-24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 750,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -20.4
+          ]
+        },
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 750,
+          "point_mm": null
+        },
+        "bottom-lip-32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 750,
+          "point_mm": null
+        },
+        "seat-angle--24--16/whole": {
+          "signed_depth_mm": -4.0,
+          "tMs": 0,
+          "point_mm": null
+        },
+        "seat-angle--24-16/whole": {
+          "signed_depth_mm": -4.0,
+          "tMs": 0,
+          "point_mm": null
+        },
+        "seat-angle-24--16/whole": {
+          "signed_depth_mm": -4.0,
+          "tMs": 750,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "lift_for_reindex": {
+      "poses": 18,
+      "closest_model_points": {
+        "seat--24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -27.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -19.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat--8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -11.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat-0/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -3.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat-8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -4.4
+          ]
+        },
+        "seat-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -12.4
+          ]
+        },
+        "seat-24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -20.4
+          ]
+        },
+        "jaw-tire-left--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-left-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "jaw-tire-right--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-right-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.1179,
+          "tMs": 167,
+          "point_mm": [
+            24.0,
+            -20.0,
+            -28.4
+          ]
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "empty_cup_home": {
+      "poses": 63,
+      "closest_model_points": {
+        "jaw-tire-left--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            25.1197,
+            -12.8795
+          ]
+        },
+        "jaw-tire-left-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            23.1961,
+            19.0626
+          ]
+        },
+        "jaw-tire-right--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            25.1197,
+            -12.8795
+          ]
+        },
+        "jaw-tire-right-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            23.1961,
+            19.0626
+          ]
+        },
+        "jaw-stop-left--16/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 520,
+          "point_mm": null
+        },
+        "jaw-stop-left-16/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 520,
+          "point_mm": null
+        },
+        "jaw-stop-right--16/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 520,
+          "point_mm": null
+        },
+        "jaw-stop-right-16/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 520,
+          "point_mm": null
+        },
+        "jaw-wheel-left--16/whole": {
+          "signed_depth_mm": -1.4,
+          "tMs": 520,
+          "point_mm": null
+        },
+        "jaw-wheel-left-16/whole": {
+          "signed_depth_mm": -1.4,
+          "tMs": 520,
+          "point_mm": null
+        },
+        "jaw-wheel-right--16/whole": {
+          "signed_depth_mm": -1.4,
+          "tMs": 520,
+          "point_mm": null
+        },
+        "jaw-wheel-right-16/whole": {
+          "signed_depth_mm": -1.4,
+          "tMs": 520,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "reseat": {
+      "poses": 18,
+      "closest_model_points": {
+        "seat--24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 360,
+          "point_mm": [
+            -27.6,
+            -28.0,
+            -20.4
+          ]
+        },
+        "seat--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 360,
+          "point_mm": [
+            -19.6,
+            -28.0,
+            -20.4
+          ]
+        },
+        "seat--8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 360,
+          "point_mm": [
+            -11.6,
+            -28.0,
+            -20.4
+          ]
+        },
+        "seat-0/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 360,
+          "point_mm": [
+            -3.6,
+            -28.0,
+            -20.4
+          ]
+        },
+        "seat-8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 360,
+          "point_mm": [
+            4.4,
+            -28.0,
+            -20.4
+          ]
+        },
+        "seat-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 360,
+          "point_mm": [
+            12.4,
+            -28.0,
+            -20.4
+          ]
+        },
+        "seat-24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 360,
+          "point_mm": [
+            20.4,
+            -28.0,
+            -20.4
+          ]
+        },
+        "jaw-tire-left--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            25.1197,
+            -12.8795
+          ]
+        },
+        "jaw-tire-left-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            23.1961,
+            19.0626
+          ]
+        },
+        "jaw-tire-right--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            25.1197,
+            -12.8795
+          ]
+        },
+        "jaw-tire-right-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            23.1961,
+            19.0626
+          ]
+        },
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.1479,
+          "tMs": 231,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "turn_layer": {
+      "poses": 21,
+      "closest_model_points": {
+        "seat--24/moving": {
+          "signed_depth_mm": 0.0,
+          "tMs": 324,
+          "point_mm": [
+            -37.0442,
+            -28.0,
+            -4.2974
+          ]
+        },
+        "seat--16/moving": {
+          "signed_depth_mm": 0.0,
+          "tMs": 432,
+          "point_mm": [
+            -30.702,
+            -28.0,
+            -4.2322
+          ]
+        },
+        "seat--8/moving": {
+          "signed_depth_mm": 0.0,
+          "tMs": 540,
+          "point_mm": [
+            -27.4974,
+            -28.0,
+            -4.0562
+          ]
+        },
+        "seat-0/moving": {
+          "signed_depth_mm": 0.0,
+          "tMs": 684,
+          "point_mm": [
+            -26.0042,
+            -28.0,
+            -4.3163
+          ]
+        },
+        "seat-8/moving": {
+          "signed_depth_mm": 0.0,
+          "tMs": 720,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -4.4
+          ]
+        },
+        "seat-16/moving": {
+          "signed_depth_mm": 0.0,
+          "tMs": 720,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -12.4
+          ]
+        },
+        "seat-24/moving": {
+          "signed_depth_mm": 0.0,
+          "tMs": 720,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -20.4
+          ]
+        },
+        "jaw-tire-left--16/static": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-left-16/static": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "jaw-tire-right--16/static": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-right-16/static": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "bottom-lip--32/moving": {
+          "signed_depth_mm": -0.4,
+          "tMs": 720,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    },
+    "approach": {
+      "poses": 15,
+      "closest_model_points": {
+        "seat--24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -27.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -19.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat--8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -11.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat-0/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 0,
+          "point_mm": [
+            -3.6,
+            -28.0,
+            24.0
+          ]
+        },
+        "seat-8/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 230,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -4.4
+          ]
+        },
+        "seat-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 230,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -12.4
+          ]
+        },
+        "seat-24/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 230,
+          "point_mm": [
+            24.0,
+            -28.0,
+            -20.4
+          ]
+        },
+        "jaw-tire-left--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 230,
+          "point_mm": [
+            -28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-left-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 230,
+          "point_mm": [
+            -28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "jaw-tire-right--16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 230,
+          "point_mm": [
+            28.0,
+            8.0,
+            -13.3753
+          ]
+        },
+        "jaw-tire-right-16/whole": {
+          "signed_depth_mm": 0.0,
+          "tMs": 230,
+          "point_mm": [
+            28.0,
+            8.0,
+            18.6247
+          ]
+        },
+        "bottom-lip--32/whole": {
+          "signed_depth_mm": -0.4,
+          "tMs": 230,
+          "point_mm": null
+        }
+      },
+      "strict_inside_witnesses": {}
+    }
+  }
+}
