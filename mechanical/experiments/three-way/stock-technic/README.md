@@ -36,3 +36,9 @@
 - 四臂：短 B 通过短 X 定位梁的[装卸路径初筛](four-arm/checks/two_B_short_locator_readiness.json)，未解决机械防脱；B2.1 与[缩短的 B3](four-arm/b2/b3-assembly.md)并非可替换整机，独立扫描发现完全夹持时相邻 B3 的 5L 梁硬交。架构备选是只沿轴退让窄鼻，保留现有两个执行器；[偏心条件下的夹持负例](four-arm/axial/coordinator-axial-contact.json)要求独立被动顺从或机械找正。
 - 转台：[落低 EV3 的局部原厂底座](turntable/correction/README.md)已回接两个原厂安装位，三维验证检查的是支架/壳体，不代表夹头已装妥。
 - 单手：[短托鞋、外置轴承和 2L 原厂连桥](in-hand/five-x-coupling-notes.md)已检查指定原生接口，先在中央不撤的实验验证两侧分载。中 EV3 固定、传力链受载以及 X/Z 组合仍开放。
+
+### 最新阶段仍未放行
+
+- [轴向退出台架](four-arm/axial/README.md)：推荐先验证 24 mm 档的空载手推，不能按旧失败齿条版上电。原厂真网格窄鼻若可单独滑动，静态竖装和整翻理论需求分别 16.811 mm 与 13.583 mm（各含 1 mm 余量，用于所测域）；被动接触误差与持方是另一关。
+- B5 把原指后收 8 mm，四头全闭初态通过局部静态复核；[装方与托盘证据](four-arm/checks/two_B5_reduced_locator_entry.json)和[释放回程](four-arm/checks/two_B5_legal_return_mesh.json)仍反证有碰撞。静态成功不意味着拧得动。
+- [转台固定胎局部结果](turntable/correction/clamp-cartridge.md)的连续翻方净距下界 0.623 mm；仍未接好完整对置驱动及实测定位。
