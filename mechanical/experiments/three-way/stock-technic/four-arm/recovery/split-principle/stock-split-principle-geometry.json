@@ -1,0 +1,553 @@
+{
+  "scope": "Small OEM geometry probes for separating clamp force from cube-face rotation.",
+  "stock_cad_reference": "cdd8e07bb484081a500c3e7e0cf0a2cf76a1c676",
+  "no_power_no_holder_approval": true,
+  "coordinates": {
+    "U": "outboard along local stationary R axis from 56mm cube center",
+    "V": "native downward tangential axis",
+    "W": "orthogonal tangential axis",
+    "rho": "sqrt(V^2 + W^2), excluding outboard axial coordinate",
+    "applied_motion": "ONLY orthogonal outer slice, full ideal quarter-turn surface union; fixed holder frame or all-phase center-radius test",
+    "not_applied": "own co-rotating layer, inter-arm collisions, target hold force, or official tolerance"
+  },
+  "dimensional_gate": {
+    "cube_half_mm": 28.0,
+    "orthogonal_quarter_layer_circle_radius_mm": 39.59797974644666,
+    "proposed_repeatability_errors_not_factory_tolerance": {
+      "bounded_X_Y_Z_translation_per_axis_mm": 1.0,
+      "bounded_total_orientation_deg": 2.0
+    },
+    "upper_displacement_delta_mm": 3.424844268737039,
+    "far_axis_sufficient_U_min_mm": 43.0228240151837,
+    "near_all_phase_sufficient_radius_mm": 5.908489064596295,
+    "near_equivalent_diameter_mm": 11.81697812919259,
+    "note": "These two independently sufficient envelopes may be combined as an OR, not universal necessary cross-section limits. A parked holder can use exact side-band clipping."
+  },
+  "whole_ring_pair": {
+    "native_halves": {
+      "18938": {
+        "true_full_geometry_U_extent_mm": [
+          -12.0,
+          4.0
+        ],
+        "maximum_radial_vertex_norm_mm": 30.701379574165966,
+        "maximum_radial_vertex_UVW_mm": [
+          -2.000184,
+          25.037145622280004,
+          17.76840023316
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 12.0,
+        "minimum_distance_witness_triangle": 290,
+        "minimum_distance_witness_UVW_mm": [
+          -4.800000000000001,
+          0.0,
+          12.0
+        ]
+      },
+      "18939": {
+        "true_full_geometry_U_extent_mm": [
+          -2.0,
+          12.0
+        ],
+        "maximum_radial_vertex_norm_mm": 26.801653352891556,
+        "maximum_radial_vertex_UVW_mm": [
+          2.8000000000000003,
+          16.3158594816,
+          21.263145388799998
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 12.0,
+        "minimum_distance_witness_triangle": 418,
+        "minimum_distance_witness_UVW_mm": [
+          4.800000000000001,
+          0.0,
+          12.0
+        ]
+      }
+    },
+    "first_axis_datum_mm": 56.0,
+    "frontmost_ring_U_mm": 44.0,
+    "sufficient_axial_ring_body_clearance_lower_mm": 0.9771759848162986,
+    "two_complete_bearings": [
+      {
+        "axis_separation_mm": 16.0,
+        "relation_axis_bound_gap_mm": -8.0,
+        "part_pair_strict_triangle_witnesses": [
+          {
+            "real_pair": [
+              "18939.dat",
+              "18938.dat"
+            ],
+            "witness_UVW_mm": [
+              67.59924444444444,
+              9.674977777777777,
+              13.600000000000001
+            ],
+            "moving_triangle": 388,
+            "fixed_triangle": 464
+          }
+        ]
+      },
+      {
+        "axis_separation_mm": 24.0,
+        "relation_axis_bound_gap_mm": 0.0,
+        "part_pair_strict_triangle_witnesses": []
+      },
+      {
+        "axis_separation_mm": 32.0,
+        "relation_axis_bound_gap_mm": 8.0,
+        "part_pair_strict_triangle_witnesses": []
+      }
+    ]
+  },
+  "wheel_changed_axis": {
+    "concentric_unchanged_OEM_groove_and_rim_assumed_nominal": true,
+    "original_parts_face_normal_U": true,
+    "analytic_hard_nearest_U_mm": 26.2,
+    "soft_nearest_U_mm": 28.0,
+    "hard_stands_proud_before_soft_mm": 1.8,
+    "geometry": {
+      "42610": {
+        "true_full_geometry_U_extent_mm": [
+          26.2,
+          34.2
+        ],
+        "maximum_radial_vertex_norm_mm": 5.600141398214872,
+        "maximum_radial_vertex_UVW_mm": [
+          31.4,
+          2.14312,
+          -5.173840000000001
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 2.3539048433771037,
+        "minimum_distance_witness_triangle": 132,
+        "minimum_distance_witness_UVW_mm": [
+          27.0,
+          1.9570809233146078,
+          -1.3079381756307251
+        ]
+      },
+      "59895": {
+        "true_full_geometry_U_extent_mm": [
+          28.0,
+          32.4
+        ],
+        "maximum_radial_vertex_norm_mm": 7.200181797704834,
+        "maximum_radial_vertex_UVW_mm": [
+          31.2,
+          6.6520800000000015,
+          -2.75544
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 3.138539791169472,
+        "minimum_distance_witness_triangle": 35,
+        "minimum_distance_witness_UVW_mm": [
+          30.599999999999998,
+          2.6094412310861435,
+          -1.7439175675076342
+        ]
+      }
+    },
+    "actual_frontmost_native_vertices": {
+      "42610": {
+        "actual_native_triangle": 0,
+        "vertex": 0,
+        "world_nearest_UVW_mm": [
+          26.2,
+          0.0,
+          -3.6
+        ]
+      },
+      "59895": {
+        "actual_native_triangle": 704,
+        "vertex": 0,
+        "world_nearest_UVW_mm": [
+          28.0,
+          6.0,
+          0.0
+        ]
+      }
+    },
+    "original_radial_tread_as_held_after_flip_is_not_a_valid_axial_pad": true
+  },
+  "push_roots": {
+    "native_hollow_bearings_and_rods": {
+      "18654": {
+        "true_full_geometry_U_extent_mm": [
+          -4.0,
+          4.0
+        ],
+        "maximum_radial_vertex_norm_mm": 3.600090898852417,
+        "maximum_radial_vertex_UVW_mm": [
+          4.0,
+          1.37772,
+          3.3260400000000008
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 2.3539048433771037,
+        "minimum_distance_witness_triangle": 100,
+        "minimum_distance_witness_UVW_mm": [
+          3.2,
+          1.9570809233146078,
+          1.3079381756307251
+        ]
+      },
+      "62462": {
+        "true_full_geometry_U_extent_mm": [
+          -8.0,
+          8.0
+        ],
+        "maximum_radial_vertex_norm_mm": 4.000100998724908,
+        "maximum_radial_vertex_UVW_mm": [
+          0.8,
+          3.6956000000000007,
+          1.5308000000000002
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 2.353877110968882,
+        "minimum_distance_witness_triangle": 162,
+        "minimum_distance_witness_UVW_mm": [
+          0.8,
+          1.307806810616737,
+          1.9571353554743443
+        ]
+      },
+      "3705": {
+        "true_full_geometry_U_extent_mm": [
+          -16.0,
+          16.0
+        ],
+        "maximum_radial_vertex_norm_mm": 2.4000000000000004,
+        "maximum_radial_vertex_UVW_mm": [
+          16.0,
+          2.4000000000000004,
+          0.0
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 0.0,
+        "minimum_distance_witness_triangle": 33,
+        "minimum_distance_witness_UVW_mm": [
+          16.0,
+          0.0,
+          0.0
+        ]
+      },
+      "32062": {
+        "true_full_geometry_U_extent_mm": [
+          -8.0,
+          8.0
+        ],
+        "maximum_radial_vertex_norm_mm": 2.4000000000000004,
+        "maximum_radial_vertex_UVW_mm": [
+          -3.2,
+          -2.4000000000000004,
+          0.0
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 0.0,
+        "minimum_distance_witness_triangle": 97,
+        "minimum_distance_witness_UVW_mm": [
+          -8.0,
+          0.0,
+          0.0
+        ]
+      },
+      "55013": {
+        "true_full_geometry_U_extent_mm": [
+          -31.8,
+          32.0
+        ],
+        "maximum_radial_vertex_norm_mm": 3.2000807989799265,
+        "maximum_radial_vertex_UVW_mm": [
+          31.200000000000003,
+          2.9564800000000004,
+          1.22464
+        ],
+        "minimum_native_surface_distance_to_whole_axis_mm": 0.0,
+        "minimum_distance_witness_triangle": 7,
+        "minimum_distance_witness_UVW_mm": [
+          -31.8,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "true_cross_3705_through_18654_static_clock_probe": [
+      {
+        "relative_angle_deg": 0.0,
+        "actual_hard_triangle_witness": null
+      },
+      {
+        "relative_angle_deg": 45.0,
+        "actual_hard_triangle_witness": {
+          "witness_UVW_mm": [
+            3.2,
+            1.7684648377409278,
+            -1.590166303675476
+          ],
+          "moving_triangle": 22,
+          "fixed_triangle": 2
+        }
+      },
+      {
+        "relative_angle_deg": 90.0,
+        "actual_hard_triangle_witness": null
+      }
+    ],
+    "true_55013_with_stop_through_same_bearing": [
+      {
+        "U_axle_shift_mm": -32.0,
+        "actual_hard_triangle_witness": {
+          "witness_UVW_mm": [
+            -3.20000000000001,
+            0.7999999999999999,
+            2.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 184
+        }
+      },
+      {
+        "U_axle_shift_mm": -31.0,
+        "actual_hard_triangle_witness": {
+          "witness_UVW_mm": [
+            -3.1999999999999957,
+            0.7999999999999999,
+            2.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 184
+        }
+      },
+      {
+        "U_axle_shift_mm": -30.0,
+        "actual_hard_triangle_witness": {
+          "witness_UVW_mm": [
+            -3.1999999999999957,
+            0.7999999999999999,
+            2.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 184
+        }
+      }
+    ],
+    "plain_stock_bar_gauge_only": {
+      "part": "30374 official bare bar primitive radius4LDU, length80LDU (.4mm each)",
+      "reference": "https://library.ldraw.org/parts/4430",
+      "diameter_mm": 3.2,
+      "length_mm": 32.0,
+      "two_actual_18654_guide_centers_U_mm": [
+        36.0,
+        52.0
+      ],
+      "two_guide_U_spans_mm": [
+        [
+          32.0,
+          40.0
+        ],
+        [
+          48.0,
+          56.0
+        ]
+      ],
+      "rod_leading_U_range_mm": [
+        28.0,
+        32.0
+      ],
+      "trailing_U_range_mm": [
+        60.0,
+        64.0
+      ],
+      "purely_geometric_fits_both_guides_entire_4mm_stroke": true,
+      "radial_min_native_bore_allowance_mm": 0.7539048433771036,
+      "not_a_clamp_actuator_key_axial_retainer_or_proven_compression_load_member": true
+    },
+    "real_previous_front_P2_holding_radius_comparison": [
+      {
+        "id": "R-P2-N-6536-real-hinge-host",
+        "part_id": "6536.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 26.47564918939666,
+        "triangle": 805,
+        "witness_UVW_mm": [
+          40.0,
+          -23.6,
+          -12.0
+        ]
+      },
+      {
+        "id": "R-P2-N-2780-OEM-W-hinge-pin",
+        "part_id": "2780.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 25.58834113366903,
+        "triangle": 1001,
+        "witness_UVW_mm": [
+          40.00021988,
+          -22.60007084,
+          -12.0
+        ]
+      },
+      {
+        "id": "R-P2-N-5713-manual-jaw-stem",
+        "part_id": "5713.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 44.578836405870106,
+        "triangle": 396,
+        "witness_UVW_mm": [
+          27.342901313655076,
+          -44.578836405870106,
+          0.0
+        ]
+      },
+      {
+        "id": "R-P2-N-45590-original-pressure-dogbone",
+        "part_id": "45590.dat",
+        "material": "rubber",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 42.15339304057894,
+        "triangle": 331,
+        "witness_UVW_mm": [
+          30.58576389278454,
+          -42.153393040569725,
+          -2.787959999991219e-05
+        ]
+      },
+      {
+        "id": "R-P2-N-32123a-inner-diagnostic-clutch",
+        "part_id": "32123a.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 35.34135886463763,
+        "triangle": 201,
+        "witness_UVW_mm": [
+          34.78054522134691,
+          -35.34135886463763,
+          0.0
+        ]
+      },
+      {
+        "id": "R-P2-N-32123a-outer-diagnostic-clutch",
+        "part_id": "32123a.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 45.55933751771258,
+        "triangle": 201,
+        "witness_UVW_mm": [
+          28.488255316605986,
+          -45.55933751771258,
+          0.0
+        ]
+      },
+      {
+        "id": "R-P2-P-6536-real-hinge-host",
+        "part_id": "6536.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 26.47564918939666,
+        "triangle": 805,
+        "witness_UVW_mm": [
+          40.0,
+          23.6,
+          12.0
+        ]
+      },
+      {
+        "id": "R-P2-P-2780-OEM-W-hinge-pin",
+        "part_id": "2780.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 25.58834113366903,
+        "triangle": 233,
+        "witness_UVW_mm": [
+          39.99978012,
+          22.60007084,
+          12.0
+        ]
+      },
+      {
+        "id": "R-P2-P-5713-manual-jaw-stem",
+        "part_id": "5713.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 44.578836405870106,
+        "triangle": 387,
+        "witness_UVW_mm": [
+          27.342901313655076,
+          44.578836405870106,
+          0.0
+        ]
+      },
+      {
+        "id": "R-P2-P-45590-original-pressure-dogbone",
+        "part_id": "45590.dat",
+        "material": "rubber",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 42.15339304057894,
+        "triangle": 331,
+        "witness_UVW_mm": [
+          30.58576389278454,
+          42.153393040569725,
+          2.787959999991219e-05
+        ]
+      },
+      {
+        "id": "R-P2-P-32123a-inner-diagnostic-clutch",
+        "part_id": "32123a.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 35.34135886463763,
+        "triangle": 201,
+        "witness_UVW_mm": [
+          34.78054522134691,
+          35.34135886463763,
+          0.0
+        ]
+      },
+      {
+        "id": "R-P2-P-32123a-outer-diagnostic-clutch",
+        "part_id": "32123a.dat",
+        "material": "hard",
+        "near_axial_zone_U_bound_mm": 43.0228240151837,
+        "outer_radial_near_zone_mm": 45.55933751771258,
+        "triangle": 201,
+        "witness_UVW_mm": [
+          28.488255316605986,
+          45.55933751771258,
+          0.0
+        ]
+      }
+    ],
+    "contact_planes_do_not_define_force": [
+      {
+        "id": "R-P2-N-45590-original-pressure-dogbone",
+        "hard_not_asserted": false,
+        "y_face_mm": -28.0,
+        "world_X_range_mm": [
+          21.450398999679994,
+          22.858995308824532
+        ],
+        "world_Z_range_mm": [
+          -2.6425056341285873,
+          2.642499969683448
+        ],
+        "X_center_layer_margin_mm": -13.525661975491198,
+        "Z_center_layer_margin_mm": 6.690827699204746,
+        "not_force_or_preload_measurement": true
+      },
+      {
+        "id": "R-P2-P-45590-original-pressure-dogbone",
+        "hard_not_asserted": false,
+        "y_face_mm": 28.0,
+        "world_X_range_mm": [
+          21.450398999679994,
+          22.858995308824532
+        ],
+        "world_Z_range_mm": [
+          -2.642499969683448,
+          2.6425056341285873
+        ],
+        "X_center_layer_margin_mm": -13.525661975491198,
+        "Z_center_layer_margin_mm": 6.690827699204746,
+        "not_force_or_preload_measurement": true
+      }
+    ],
+    "end_face_axially_centered_radius_force_trade": "If support is inside the universal center corridor, friction torque is at most sum(mu_i*N_i*r_i), not gripper capacity evidence."
+  }
+}
