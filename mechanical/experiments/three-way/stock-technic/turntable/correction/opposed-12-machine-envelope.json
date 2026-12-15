@@ -1,0 +1,79 @@
+{
+  "test": {
+    "turn clockwise": {
+      "samples": 361,
+      "worst_AABB_mm": 20.0,
+      "nearest": {
+        "pair": [
+          "vertical-1-axle--12",
+          "bottom-lip--32"
+        ],
+        "sample": 0
+      },
+      "nonmating_strict_crossings": {}
+    },
+    "turn counterclockwise": {
+      "samples": 361,
+      "worst_AABB_mm": 20.0,
+      "nearest": {
+        "pair": [
+          "vertical-1-axle--12",
+          "bottom-lip--32"
+        ],
+        "sample": 0
+      },
+      "nonmating_strict_crossings": {}
+    },
+    "hold and flip": {
+      "samples": 451,
+      "worst_AABB_mm": 0.8,
+      "nearest": {
+        "pair": [
+          "vertical-1-tyre-12",
+          "bottom-lip-32"
+        ],
+        "sample": 450
+      },
+      "nonmating_strict_crossings": {}
+    },
+    "reseated release": {
+      "samples": 97,
+      "worst_AABB_mm": 0.8,
+      "nearest": {
+        "pair": [
+          "vertical-1-tyre-12",
+          "bottom-lip-32"
+        ],
+        "sample": 0
+      },
+      "nonmating_strict_crossings": {}
+    },
+    "open recover": {
+      "samples": 451,
+      "worst_AABB_mm": 4.2,
+      "nearest": {
+        "pair": [
+          "vertical-1-tyre-12",
+          "bottom-lip-32"
+        ],
+        "sample": 449
+      },
+      "nonmating_strict_crossings": {}
+    },
+    "reindex full yaw": {
+      "samples": 361,
+      "worst_AABB_mm": 35.464538,
+      "nearest": {
+        "pair": [
+          "vertical--1-axle-12",
+          "bottom-lip-32"
+        ],
+        "sample": 0
+      },
+      "nonmating_strict_crossings": {}
+    }
+  },
+  "limit": "Right and left original 12-mm fixtures in old 56-mm cup sequence coordinates, no mechanical pretension, input mounting, OEM coupled case or actual force. Strict crossings are sampled, not manufactured clearances.",
+  "inboard_retention_release": false,
+  "physicalAcceptance": false
+}
