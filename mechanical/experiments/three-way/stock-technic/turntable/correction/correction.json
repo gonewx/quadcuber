@@ -1,0 +1,5183 @@
+{
+  "source_sha": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "status": "partial native digital correction; manufacture, loaded and manual release not proven",
+  "physicalAcceptance": false,
+  "axes": "RH_Y_UP all lengths mm",
+  "removed_instances_replaced_by_cradle": [
+    "cross-bed-1--80-0",
+    "cross-bed-1--64-0",
+    "cross-bed--1--64-0",
+    "cross-pin--72-0",
+    "cross-pin--8-0",
+    "cross-pin-8-0",
+    "cross-pin-72-0",
+    "cross-bed-1--80-48",
+    "cross-bed-1--64-48",
+    "cross-bed--1--64-48",
+    "cross-pin--72-48",
+    "cross-pin--8-48",
+    "cross-pin-8-48",
+    "cross-pin-72-48",
+    "foot--72-32",
+    "foot-72-32"
+  ],
+  "motor_load_paths": [
+    {
+      "lug_center_mm": [
+        16,
+        -80,
+        16
+      ],
+      "rigid_spacing_mm": 16,
+      "axis": "Y",
+      "stock_rows": [
+        "fix-motor-pin-16",
+        "fix-arm-16",
+        "fix-arm-spine-pin-16"
+      ],
+      "bridge_to_original": "fix-motor-spine → left factory-founded foundation at two 48 mm-separated rows"
+    },
+    {
+      "lug_center_mm": [
+        16,
+        -80,
+        32
+      ],
+      "rigid_spacing_mm": 16,
+      "axis": "Y",
+      "stock_rows": [
+        "fix-motor-pin-32",
+        "fix-arm-32",
+        "fix-arm-spine-pin-32"
+      ],
+      "bridge_to_original": "fix-motor-spine → left factory-founded foundation at two 48 mm-separated rows"
+    }
+  ],
+  "not_claimed": [
+    "other EV3 rocker and its drive coupling",
+    "original deck and old moving jaw clearance",
+    "foot loaded coplanarity, power or physical grip"
+  ],
+  "parts": [
+    {
+      "id": "frame",
+      "parent": null,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "table",
+      "parent": "frame",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "input_drive",
+      "parent": "frame",
+      "position": [
+        40,
+        -48,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "fixed-ring",
+      "parent": "frame",
+      "position": [
+        0,
+        -48,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "18939",
+      "meshId": "18939.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "rotating-ring",
+      "parent": "table",
+      "position": [
+        0,
+        -48,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "18938",
+      "meshId": "18938.dat",
+      "color": 71,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-bearer--8--56",
+      "parent": "frame",
+      "position": [
+        0,
+        -56,
+        -8
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin--16--56--8",
+      "parent": "frame",
+      "position": [
+        -16,
+        -56,
+        -4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin-16--56--8",
+      "parent": "frame",
+      "position": [
+        16,
+        -56,
+        -4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-bearer--8--40",
+      "parent": "table",
+      "position": [
+        0,
+        -40,
+        -8
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 7,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin--16--40--8",
+      "parent": "table",
+      "position": [
+        -16,
+        -40,
+        -4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin-16--40--8",
+      "parent": "table",
+      "position": [
+        16,
+        -40,
+        -4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-bearer-8--56",
+      "parent": "frame",
+      "position": [
+        0,
+        -56,
+        8
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin--16--56-8",
+      "parent": "frame",
+      "position": [
+        -16,
+        -56,
+        4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin-16--56-8",
+      "parent": "frame",
+      "position": [
+        16,
+        -56,
+        4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-bearer-8--40",
+      "parent": "table",
+      "position": [
+        0,
+        -40,
+        8
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 7,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin--16--40-8",
+      "parent": "table",
+      "position": [
+        -16,
+        -40,
+        4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "ring-pin-16--40-8",
+      "parent": "table",
+      "position": [
+        16,
+        -40,
+        4.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "seat--24",
+      "parent": "table",
+      "position": [
+        -24,
+        -32,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "seat--16",
+      "parent": "table",
+      "position": [
+        -16,
+        -32,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "seat--8",
+      "parent": "table",
+      "position": [
+        -8,
+        -32,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-0",
+      "parent": "table",
+      "position": [
+        0,
+        -32,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-8",
+      "parent": "table",
+      "position": [
+        8,
+        -32,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-16",
+      "parent": "table",
+      "position": [
+        16,
+        -32,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-24",
+      "parent": "table",
+      "position": [
+        24,
+        -32,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-angle--24--16",
+      "parent": "table",
+      "position": [
+        -24,
+        -36,
+        -16
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6536",
+      "meshId": "6536.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-angle--24-16",
+      "parent": "table",
+      "position": [
+        -24,
+        -36,
+        16
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6536",
+      "meshId": "6536.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-angle-24--16",
+      "parent": "table",
+      "position": [
+        24,
+        -36,
+        -16
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6536",
+      "meshId": "6536.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "seat-angle-24-16",
+      "parent": "table",
+      "position": [
+        24,
+        -36,
+        16
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6536",
+      "meshId": "6536.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "bottom-lip--32",
+      "parent": "table",
+      "position": [
+        0,
+        -24,
+        -32
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "bottom-lip-anchor--24--32",
+      "parent": "table",
+      "position": [
+        -24,
+        -40,
+        -32
+      ],
+      "quaternion": [
+        0.0,
+        1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "partId": "32526",
+      "meshId": "32526.dat",
+      "color": 14,
+      "includeInBom": true,
+      "note": "Proposed connection: check pin axes and cup against gear stack physically."
+    },
+    {
+      "id": "bottom-lip-anchor-24--32",
+      "parent": "table",
+      "position": [
+        24,
+        -40,
+        -32
+      ],
+      "quaternion": [
+        0.0,
+        1.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "partId": "32526",
+      "meshId": "32526.dat",
+      "color": 14,
+      "includeInBom": true,
+      "note": "Proposed connection: check pin axes and cup against gear stack physically."
+    },
+    {
+      "id": "bottom-lip-32",
+      "parent": "table",
+      "position": [
+        0,
+        -24,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "bottom-lip-anchor--24-32",
+      "parent": "table",
+      "position": [
+        -24,
+        -40,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "partId": "32526",
+      "meshId": "32526.dat",
+      "color": 14,
+      "includeInBom": true,
+      "note": "Proposed connection: check pin axes and cup against gear stack physically."
+    },
+    {
+      "id": "bottom-lip-anchor-24-32",
+      "parent": "table",
+      "position": [
+        24,
+        -40,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "partId": "32526",
+      "meshId": "32526.dat",
+      "color": 14,
+      "includeInBom": true,
+      "note": "Proposed connection: check pin axes and cup against gear stack physically."
+    },
+    {
+      "id": "pinion-20",
+      "parent": "input_drive",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32269",
+      "meshId": "32269.dat",
+      "color": 72,
+      "includeInBom": true,
+      "geometryEvidence": "LDraw official 32269 with all recursive files, CC BY 4.0",
+      "note": "Official Technic 20T: 40 mm theoretical center distance. Real LDraw gear; contact pattern under load unverified."
+    },
+    {
+      "id": "motor-drive-axle",
+      "parent": "frame",
+      "position": [
+        40,
+        -64,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "3706",
+      "meshId": "3706.dat",
+      "color": 0,
+      "includeInBom": true,
+      "note": "6L; 20T/60T centers remain 40 mm. Shaft support, gear torque and lash require physical test."
+    },
+    {
+      "id": "motor-table",
+      "parent": "frame",
+      "position": [
+        40,
+        -80,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "95658",
+      "meshId": "95658.dat",
+      "color": 15,
+      "includeInBom": true,
+      "note": "Lowered along unchanged output axis; mounting lugs + original-stock pin reacted through 2 arms."
+    },
+    {
+      "id": "foundation--72--88",
+      "parent": "frame",
+      "position": [
+        -72,
+        -72,
+        -88
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foundation-low--72--88",
+      "parent": "frame",
+      "position": [
+        -72,
+        -88,
+        -88
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foundation--72-16",
+      "parent": "frame",
+      "position": [
+        -72,
+        -72,
+        16
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foundation-low--72-16",
+      "parent": "frame",
+      "position": [
+        -72,
+        -88,
+        16
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foundation-72--88",
+      "parent": "frame",
+      "position": [
+        72,
+        -72,
+        -88
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foundation-low-72--88",
+      "parent": "frame",
+      "position": [
+        72,
+        -88,
+        -88
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foundation-72-16",
+      "parent": "frame",
+      "position": [
+        72,
+        -72,
+        16
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foundation-low-72-16",
+      "parent": "frame",
+      "position": [
+        72,
+        -88,
+        16
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed--1--80--120",
+      "parent": "frame",
+      "position": [
+        -40,
+        -80,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed--1--64--120",
+      "parent": "frame",
+      "position": [
+        -40,
+        -64,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed-1--80--120",
+      "parent": "frame",
+      "position": [
+        40,
+        -80,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed-1--64--120",
+      "parent": "frame",
+      "position": [
+        40,
+        -64,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin--72--120",
+      "parent": "frame",
+      "position": [
+        -72,
+        -76,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin--8--120",
+      "parent": "frame",
+      "position": [
+        -8,
+        -76,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin-8--120",
+      "parent": "frame",
+      "position": [
+        8,
+        -76,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin-72--120",
+      "parent": "frame",
+      "position": [
+        72,
+        -76,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed--1--80--48",
+      "parent": "frame",
+      "position": [
+        -40,
+        -80,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed--1--64--48",
+      "parent": "frame",
+      "position": [
+        -40,
+        -64,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed-1--80--48",
+      "parent": "frame",
+      "position": [
+        40,
+        -80,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed-1--64--48",
+      "parent": "frame",
+      "position": [
+        40,
+        -64,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin--72--48",
+      "parent": "frame",
+      "position": [
+        -72,
+        -76,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin--8--48",
+      "parent": "frame",
+      "position": [
+        -8,
+        -76,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin-8--48",
+      "parent": "frame",
+      "position": [
+        8,
+        -76,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-pin-72--48",
+      "parent": "frame",
+      "position": [
+        72,
+        -76,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed--1--80-0",
+      "parent": "frame",
+      "position": [
+        -40,
+        -80,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "cross-bed--1--80-48",
+      "parent": "frame",
+      "position": [
+        -40,
+        -80,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-rear-frame--56--16",
+      "parent": "frame",
+      "position": [
+        -56,
+        -16,
+        -96
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "64179",
+      "meshId": "64179.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-rear-frame--56--48",
+      "parent": "frame",
+      "position": [
+        -56,
+        -48,
+        -96
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "64179",
+      "meshId": "64179.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-y-brace--56--96",
+      "parent": "frame",
+      "position": [
+        -56,
+        -40,
+        -96
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin--56--56--96",
+      "parent": "frame",
+      "position": [
+        -60.0,
+        -56,
+        -96
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin--56--32--96",
+      "parent": "frame",
+      "position": [
+        -60.0,
+        -32,
+        -96
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin--56--16--96",
+      "parent": "frame",
+      "position": [
+        -60.0,
+        -16,
+        -96
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-y-brace--56--48",
+      "parent": "frame",
+      "position": [
+        -56,
+        -40,
+        -48
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin--56--56--48",
+      "parent": "frame",
+      "position": [
+        -60.0,
+        -56,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin--56--32--48",
+      "parent": "frame",
+      "position": [
+        -60.0,
+        -32,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin--56--16--48",
+      "parent": "frame",
+      "position": [
+        -60.0,
+        -16,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-rear-frame-56--16",
+      "parent": "frame",
+      "position": [
+        56,
+        -16,
+        -96
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "64179",
+      "meshId": "64179.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-rear-frame-56--48",
+      "parent": "frame",
+      "position": [
+        56,
+        -48,
+        -96
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "64179",
+      "meshId": "64179.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-y-brace-56--96",
+      "parent": "frame",
+      "position": [
+        56,
+        -40,
+        -96
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin-56--56--96",
+      "parent": "frame",
+      "position": [
+        60.0,
+        -56,
+        -96
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin-56--32--96",
+      "parent": "frame",
+      "position": [
+        60.0,
+        -32,
+        -96
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin-56--16--96",
+      "parent": "frame",
+      "position": [
+        60.0,
+        -16,
+        -96
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "outer-y-brace-56--48",
+      "parent": "frame",
+      "position": [
+        56,
+        -40,
+        -48
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin-56--56--48",
+      "parent": "frame",
+      "position": [
+        60.0,
+        -56,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin-56--32--48",
+      "parent": "frame",
+      "position": [
+        60.0,
+        -32,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "tower-side-pin-56--16--48",
+      "parent": "frame",
+      "position": [
+        60.0,
+        -16,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "back-cross-rig--32--56",
+      "parent": "frame",
+      "position": [
+        -32,
+        -56,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "back-cross-rig-32--56",
+      "parent": "frame",
+      "position": [
+        32,
+        -56,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "back-cross-rig--32--24",
+      "parent": "frame",
+      "position": [
+        -32,
+        -24,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "back-cross-rig-32--24",
+      "parent": "frame",
+      "position": [
+        32,
+        -24,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "back-cross-rig--32-8",
+      "parent": "frame",
+      "position": [
+        -32,
+        8,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "back-cross-rig-32-8",
+      "parent": "frame",
+      "position": [
+        32,
+        8,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "foot--72--112",
+      "parent": "frame",
+      "position": [
+        -72,
+        -96,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "foot-72--112",
+      "parent": "frame",
+      "position": [
+        72,
+        -96,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "crank-root",
+      "parent": "frame",
+      "position": [
+        0,
+        -48,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "follower-root",
+      "parent": "frame",
+      "position": [
+        0,
+        -32,
+        -96
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "input-cross-shaft",
+      "parent": "crank-root",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "50450",
+      "meshId": "50450.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "follower-cross-shaft",
+      "parent": "follower-root",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "50450",
+      "meshId": "50450.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "input-link--64",
+      "parent": "crank-root",
+      "position": [
+        -64,
+        0,
+        24
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "input-pin--64",
+      "parent": "crank-root",
+      "position": [
+        -64,
+        0,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "input-bush--64",
+      "parent": "crank-root",
+      "position": [
+        -72.0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "3713",
+      "meshId": "3713.dat",
+      "color": 71,
+      "includeInBom": true
+    },
+    {
+      "id": "input-link-64",
+      "parent": "crank-root",
+      "position": [
+        64,
+        0,
+        24
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32524",
+      "meshId": "32524.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "input-pin-64",
+      "parent": "crank-root",
+      "position": [
+        64,
+        0,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "input-bush-64",
+      "parent": "crank-root",
+      "position": [
+        72.0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "3713",
+      "meshId": "3713.dat",
+      "color": 71,
+      "includeInBom": true
+    },
+    {
+      "id": "follower-link--72",
+      "parent": "follower-root",
+      "position": [
+        -72,
+        0,
+        40
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "follower-pin--72",
+      "parent": "follower-root",
+      "position": [
+        -72,
+        0,
+        80
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "follower-bush--72",
+      "parent": "follower-root",
+      "position": [
+        -80.0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "3713",
+      "meshId": "3713.dat",
+      "color": 71,
+      "includeInBom": true
+    },
+    {
+      "id": "follower-link-72",
+      "parent": "follower-root",
+      "position": [
+        72,
+        0,
+        40
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 14,
+      "includeInBom": true
+    },
+    {
+      "id": "follower-pin-72",
+      "parent": "follower-root",
+      "position": [
+        72,
+        0,
+        80
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "follower-bush-72",
+      "parent": "follower-root",
+      "position": [
+        80.0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "3713",
+      "meshId": "3713.dat",
+      "color": 71,
+      "includeInBom": true
+    },
+    {
+      "id": "motor-rocker",
+      "parent": "frame",
+      "position": [
+        112,
+        -48,
+        -48
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "partId": "95658",
+      "meshId": "95658.dat",
+      "color": 15,
+      "includeInBom": true,
+      "note": "2nd EV3 large motor, coupled to A input axle at common support axis; shaft/coupler fit needs physical check."
+    },
+    {
+      "id": "center-y",
+      "parent": "frame",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "center-z",
+      "parent": "center-y",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "coupler",
+      "parent": "center-z",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "coupler-post--64--16",
+      "parent": "coupler",
+      "position": [
+        -64,
+        -8,
+        -16
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-post--64-0",
+      "parent": "coupler",
+      "position": [
+        -64,
+        -8,
+        0
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie--64--48",
+      "parent": "coupler",
+      "position": [
+        -64,
+        -48,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie--64--32",
+      "parent": "coupler",
+      "position": [
+        -64,
+        -32,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie--64-24",
+      "parent": "coupler",
+      "position": [
+        -64,
+        24,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie--64-32",
+      "parent": "coupler",
+      "position": [
+        -64,
+        32,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-upper--64--48",
+      "parent": "coupler",
+      "position": [
+        -64,
+        24,
+        -48
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-upper--64--32",
+      "parent": "coupler",
+      "position": [
+        -64,
+        24,
+        -32
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-side--64-40",
+      "parent": "coupler",
+      "position": [
+        -64,
+        40,
+        -40
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-side--64-48",
+      "parent": "coupler",
+      "position": [
+        -64,
+        48,
+        -40
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin--64--48-0",
+      "parent": "coupler",
+      "position": [
+        -68.0,
+        -48,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin--64--32--16",
+      "parent": "coupler",
+      "position": [
+        -68.0,
+        -32,
+        -16
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin--64-40--48",
+      "parent": "coupler",
+      "position": [
+        -68.0,
+        40,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin--64-48--48",
+      "parent": "coupler",
+      "position": [
+        -68.0,
+        48,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-post-64--16",
+      "parent": "coupler",
+      "position": [
+        64,
+        -8,
+        -16
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-post-64-0",
+      "parent": "coupler",
+      "position": [
+        64,
+        -8,
+        0
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie-64--48",
+      "parent": "coupler",
+      "position": [
+        64,
+        -48,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie-64--32",
+      "parent": "coupler",
+      "position": [
+        64,
+        -32,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie-64-24",
+      "parent": "coupler",
+      "position": [
+        64,
+        24,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-tie-64-32",
+      "parent": "coupler",
+      "position": [
+        64,
+        32,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-upper-64--48",
+      "parent": "coupler",
+      "position": [
+        64,
+        24,
+        -48
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-upper-64--32",
+      "parent": "coupler",
+      "position": [
+        64,
+        24,
+        -32
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-side-64-40",
+      "parent": "coupler",
+      "position": [
+        64,
+        40,
+        -40
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-side-64-48",
+      "parent": "coupler",
+      "position": [
+        64,
+        48,
+        -40
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin-64--48-0",
+      "parent": "coupler",
+      "position": [
+        68.0,
+        -48,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin-64--32--16",
+      "parent": "coupler",
+      "position": [
+        68.0,
+        -32,
+        -16
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin-64-40--48",
+      "parent": "coupler",
+      "position": [
+        68.0,
+        40,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "coupler-pin-64-48--48",
+      "parent": "coupler",
+      "position": [
+        68.0,
+        48,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-bridge--32-40",
+      "parent": "coupler",
+      "position": [
+        -32,
+        40,
+        -64
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-bridge--32-48",
+      "parent": "coupler",
+      "position": [
+        -32,
+        48,
+        -64
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-bridge-32-40",
+      "parent": "coupler",
+      "position": [
+        32,
+        40,
+        -64
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "carrier-bridge-32-48",
+      "parent": "coupler",
+      "position": [
+        32,
+        48,
+        -64
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-pinion",
+      "parent": "coupler",
+      "position": [
+        0,
+        48,
+        -52
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "jaw-12t",
+      "parent": "jaw-pinion",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32270",
+      "meshId": "32270.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-servo",
+      "parent": "coupler",
+      "position": [
+        0,
+        48,
+        -76
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "geekservo",
+      "meshId": "geekservo.dat",
+      "color": 15,
+      "includeInBom": true,
+      "note": "Existing grey Geekservo, separate from the two EV3 motors; schematic servo horn/spline."
+    },
+    {
+      "id": "jaw-left",
+      "parent": "coupler",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "jaw-rack-left",
+      "parent": "jaw-left",
+      "position": [
+        0,
+        54,
+        -52
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17
+      ],
+      "partId": "87761",
+      "meshId": "87761.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-left--48",
+      "parent": "jaw-left",
+      "position": [
+        -44,
+        40,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-left--24",
+      "parent": "jaw-left",
+      "position": [
+        -44,
+        40,
+        -24
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-left-0",
+      "parent": "jaw-left",
+      "position": [
+        -44,
+        40,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-front-left",
+      "parent": "jaw-left",
+      "position": [
+        -44,
+        40,
+        14
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-stop-left",
+      "parent": "jaw-left",
+      "position": [
+        -32,
+        8,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 14,
+      "includeInBom": true,
+      "note": "One centered 5L hard stop, ends at z=±19.6. It avoids the cup lip at y=-20 after 90° roll. Verify real load and tolerances."
+    },
+    {
+      "id": "jaw-finger-left--8",
+      "parent": "jaw-left",
+      "position": [
+        -40,
+        24,
+        -8
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-wheel-left--8",
+      "parent": "jaw-left",
+      "position": [
+        -35,
+        8,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "42610",
+      "meshId": "42610.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-tire-left--8",
+      "parent": "jaw-left",
+      "position": [
+        -35,
+        8,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "50945",
+      "meshId": "50945_nominal.dat",
+      "color": 0,
+      "includeInBom": true,
+      "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
+    },
+    {
+      "id": "jaw-pad-axle-left--8",
+      "parent": "jaw-left",
+      "position": [
+        -35,
+        8,
+        -8
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32062",
+      "meshId": "32062.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-left-16--8",
+      "parent": "jaw-left",
+      "position": [
+        -40,
+        16,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-left-32--8",
+      "parent": "jaw-left",
+      "position": [
+        -40,
+        32,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-finger-left-8",
+      "parent": "jaw-left",
+      "position": [
+        -40,
+        24,
+        8
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-wheel-left-8",
+      "parent": "jaw-left",
+      "position": [
+        -35,
+        8,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "42610",
+      "meshId": "42610.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-tire-left-8",
+      "parent": "jaw-left",
+      "position": [
+        -35,
+        8,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "50945",
+      "meshId": "50945_nominal.dat",
+      "color": 0,
+      "includeInBom": true,
+      "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
+    },
+    {
+      "id": "jaw-pad-axle-left-8",
+      "parent": "jaw-left",
+      "position": [
+        -35,
+        8,
+        8
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32062",
+      "meshId": "32062.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-left-16-8",
+      "parent": "jaw-left",
+      "position": [
+        -40,
+        16,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-left-32-8",
+      "parent": "jaw-left",
+      "position": [
+        -40,
+        32,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-track-rear-left--48",
+      "parent": "jaw-left",
+      "position": [
+        -44,
+        40,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-track-rear-left--32",
+      "parent": "jaw-left",
+      "position": [
+        -44,
+        40,
+        -32
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-right",
+      "parent": "coupler",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "jaw-rack-right",
+      "parent": "jaw-right",
+      "position": [
+        0,
+        42,
+        -52
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "87761",
+      "meshId": "87761.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-right--48",
+      "parent": "jaw-right",
+      "position": [
+        44,
+        40,
+        -48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-right--24",
+      "parent": "jaw-right",
+      "position": [
+        44,
+        40,
+        -24
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-right-0",
+      "parent": "jaw-right",
+      "position": [
+        44,
+        40,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-rod-front-right",
+      "parent": "jaw-right",
+      "position": [
+        44,
+        40,
+        14
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-stop-right",
+      "parent": "jaw-right",
+      "position": [
+        32,
+        8,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 14,
+      "includeInBom": true,
+      "note": "One centered 5L hard stop, ends at z=±19.6. It avoids the cup lip at y=-20 after 90° roll. Verify real load and tolerances."
+    },
+    {
+      "id": "jaw-finger-right--8",
+      "parent": "jaw-right",
+      "position": [
+        40,
+        24,
+        -8
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-wheel-right--8",
+      "parent": "jaw-right",
+      "position": [
+        35,
+        8,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "42610",
+      "meshId": "42610.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-tire-right--8",
+      "parent": "jaw-right",
+      "position": [
+        35,
+        8,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "50945",
+      "meshId": "50945_nominal.dat",
+      "color": 0,
+      "includeInBom": true,
+      "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
+    },
+    {
+      "id": "jaw-pad-axle-right--8",
+      "parent": "jaw-right",
+      "position": [
+        35,
+        8,
+        -8
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32062",
+      "meshId": "32062.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-right-16--8",
+      "parent": "jaw-right",
+      "position": [
+        40,
+        16,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-right-32--8",
+      "parent": "jaw-right",
+      "position": [
+        40,
+        32,
+        -8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-finger-right-8",
+      "parent": "jaw-right",
+      "position": [
+        40,
+        24,
+        8
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 4,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-wheel-right-8",
+      "parent": "jaw-right",
+      "position": [
+        35,
+        8,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "42610",
+      "meshId": "42610.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-tire-right-8",
+      "parent": "jaw-right",
+      "position": [
+        35,
+        8,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "50945",
+      "meshId": "50945_nominal.dat",
+      "color": 0,
+      "includeInBom": true,
+      "geometryEvidence": "stock-part revised nominal rubber mesh, not force data"
+    },
+    {
+      "id": "jaw-pad-axle-right-8",
+      "parent": "jaw-right",
+      "position": [
+        35,
+        8,
+        8
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32062",
+      "meshId": "32062.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-right-16-8",
+      "parent": "jaw-right",
+      "position": [
+        40,
+        16,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-joint-right-32-8",
+      "parent": "jaw-right",
+      "position": [
+        40,
+        32,
+        8
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-track-rear-right--48",
+      "parent": "jaw-right",
+      "position": [
+        44,
+        40,
+        -48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "jaw-track-rear-right--32",
+      "parent": "jaw-right",
+      "position": [
+        44,
+        40,
+        -32
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "touch-clamp-left",
+      "parent": "coupler",
+      "position": [
+        -72,
+        56,
+        -76
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "95648",
+      "meshId": "95648.dat",
+      "color": 0,
+      "includeInBom": true,
+      "note": "Feedback fixture candidate. Independent left switch measures actuation limit only; does not measure clamping force."
+    },
+    {
+      "id": "touch-clamp-right",
+      "parent": "coupler",
+      "position": [
+        72,
+        56,
+        -76
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "95648",
+      "meshId": "95648.dat",
+      "color": 0,
+      "includeInBom": true,
+      "note": "Feedback fixture candidate. Servo/rack stop input, requires independently measured clamping and slack checks."
+    },
+    {
+      "id": "touch-cup-home",
+      "parent": "frame",
+      "position": [
+        0,
+        -64,
+        -96
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "95648",
+      "meshId": "95648.dat",
+      "color": 0,
+      "includeInBom": true,
+      "note": "Independent cup index mounting option. Seating/contact confirmation still requires bench qualification."
+    },
+    {
+      "id": "scan-mast--96--48",
+      "parent": "frame",
+      "position": [
+        -96,
+        -48,
+        -72
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-mast--96-48",
+      "parent": "frame",
+      "position": [
+        -96,
+        48,
+        -72
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-mast--80--48",
+      "parent": "frame",
+      "position": [
+        -80,
+        -48,
+        -72
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-mast--80-48",
+      "parent": "frame",
+      "position": [
+        -80,
+        48,
+        -72
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-outrigger-80",
+      "parent": "frame",
+      "position": [
+        -48,
+        80,
+        -72
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-track-80",
+      "parent": "frame",
+      "position": [
+        0,
+        80,
+        -32
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-outrigger-88",
+      "parent": "frame",
+      "position": [
+        -48,
+        88,
+        -72
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-track-88",
+      "parent": "frame",
+      "position": [
+        0,
+        88,
+        -32
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 71,
+      "includeInBom": true,
+      "optional": true
+    },
+    {
+      "id": "scan-colour",
+      "parent": "frame",
+      "position": [
+        0,
+        88,
+        -8
+      ],
+      "quaternion": [
+        -0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "95650",
+      "meshId": "95650.dat",
+      "color": 15,
+      "includeInBom": true,
+      "optional": true,
+      "note": "Optional geometric scan window. Check focal range, calibrated samples and unobstructed optical cone; this is not an automated scanning cycle."
+    },
+    {
+      "id": "fix-arm-16",
+      "parent": "frame",
+      "position": [
+        0,
+        -72,
+        16
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-motor-pin-16",
+      "parent": "frame",
+      "position": [
+        16,
+        -76,
+        16
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-arm-spine-pin-16",
+      "parent": "frame",
+      "position": [
+        -16,
+        -68,
+        16
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-arm-32",
+      "parent": "frame",
+      "position": [
+        0,
+        -72,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-motor-pin-32",
+      "parent": "frame",
+      "position": [
+        16,
+        -76,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-arm-spine-pin-32",
+      "parent": "frame",
+      "position": [
+        -16,
+        -68,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-motor-spine",
+      "parent": "frame",
+      "position": [
+        -16,
+        -64,
+        24
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32525",
+      "meshId": "32525.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-spine-spacer-0",
+      "parent": "frame",
+      "position": [
+        -16,
+        -72,
+        4
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "43857",
+      "meshId": "43857.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-spine-return-pin-0",
+      "parent": "frame",
+      "position": [
+        -16,
+        -72,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-left-existing-stack-pin-0",
+      "parent": "frame",
+      "position": [
+        -72,
+        -80,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-right-0",
+      "parent": "frame",
+      "position": [
+        24,
+        -112,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-left-0",
+      "parent": "frame",
+      "position": [
+        -48,
+        -104,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-lap--32-0",
+      "parent": "frame",
+      "position": [
+        -32,
+        -108,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-lap--24-0",
+      "parent": "frame",
+      "position": [
+        -24,
+        -108,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-low-spacer1--72-0",
+      "parent": "frame",
+      "position": [
+        -72,
+        -96,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-upper-column-pin--72-0",
+      "parent": "frame",
+      "position": [
+        -72,
+        -92,
+        -8
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-deep-column-pin--72-0",
+      "parent": "frame",
+      "position": [
+        -72,
+        -100,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-low-spacer1-72-0",
+      "parent": "frame",
+      "position": [
+        72,
+        -96,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-upper-column-pin-72-0",
+      "parent": "frame",
+      "position": [
+        72,
+        -92,
+        -8
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-low-spacer2-72-0",
+      "parent": "frame",
+      "position": [
+        72,
+        -104,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-deep-column-pin-72-0",
+      "parent": "frame",
+      "position": [
+        72,
+        -104,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-spine-spacer-48",
+      "parent": "frame",
+      "position": [
+        -16,
+        -72,
+        44
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "43857",
+      "meshId": "43857.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-spine-return-pin-48",
+      "parent": "frame",
+      "position": [
+        -16,
+        -72,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-left-existing-stack-pin-48",
+      "parent": "frame",
+      "position": [
+        -72,
+        -80,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-right-48",
+      "parent": "frame",
+      "position": [
+        24,
+        -112,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "32278",
+      "meshId": "32278.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-left-48",
+      "parent": "frame",
+      "position": [
+        -48,
+        -104,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "partId": "40490",
+      "meshId": "40490.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-lap--32-48",
+      "parent": "frame",
+      "position": [
+        -32,
+        -108,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-underpan-lap--24-48",
+      "parent": "frame",
+      "position": [
+        -24,
+        -108,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-low-spacer1--72-48",
+      "parent": "frame",
+      "position": [
+        -72,
+        -96,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-upper-column-pin--72-48",
+      "parent": "frame",
+      "position": [
+        -72,
+        -92,
+        56
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-deep-column-pin--72-48",
+      "parent": "frame",
+      "position": [
+        -72,
+        -100,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-low-spacer1-72-48",
+      "parent": "frame",
+      "position": [
+        72,
+        -96,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-upper-column-pin-72-48",
+      "parent": "frame",
+      "position": [
+        72,
+        -92,
+        56
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-low-spacer2-72-48",
+      "parent": "frame",
+      "position": [
+        72,
+        -104,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 72,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-deep-column-pin-72-48",
+      "parent": "frame",
+      "position": [
+        72,
+        -104,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-right-0",
+      "parent": "frame",
+      "position": [
+        80,
+        -120,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-right-pin-0",
+      "parent": "frame",
+      "position": [
+        80,
+        -116,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-left-shim-0",
+      "parent": "frame",
+      "position": [
+        -80,
+        -112,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-left-0",
+      "parent": "frame",
+      "position": [
+        -80,
+        -120,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-left-pin-0",
+      "parent": "frame",
+      "position": [
+        -80,
+        -112,
+        0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-right-48",
+      "parent": "frame",
+      "position": [
+        80,
+        -120,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-right-pin-48",
+      "parent": "frame",
+      "position": [
+        80,
+        -116,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-left-shim-48",
+      "parent": "frame",
+      "position": [
+        -80,
+        -112,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-left-48",
+      "parent": "frame",
+      "position": [
+        -80,
+        -120,
+        48
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32523",
+      "meshId": "32523.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-front-sole-left-pin-48",
+      "parent": "frame",
+      "position": [
+        -80,
+        -112,
+        48
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-foot--72--104",
+      "parent": "frame",
+      "position": [
+        -72,
+        -104,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-foot--72--112",
+      "parent": "frame",
+      "position": [
+        -72,
+        -112,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-foot--72--120",
+      "parent": "frame",
+      "position": [
+        -72,
+        -120,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-hanging-pin--72--128",
+      "parent": "frame",
+      "position": [
+        -72,
+        -100,
+        -128
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-hanging-pin--72--96",
+      "parent": "frame",
+      "position": [
+        -72,
+        -100,
+        -96
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-stack-pin--72--120",
+      "parent": "frame",
+      "position": [
+        -72,
+        -112,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-stack-pin--72--104",
+      "parent": "frame",
+      "position": [
+        -72,
+        -112,
+        -104
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-foot-72--104",
+      "parent": "frame",
+      "position": [
+        72,
+        -104,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-foot-72--112",
+      "parent": "frame",
+      "position": [
+        72,
+        -112,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-foot-72--120",
+      "parent": "frame",
+      "position": [
+        72,
+        -120,
+        -112
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "partId": "32316",
+      "meshId": "32316.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-hanging-pin-72--128",
+      "parent": "frame",
+      "position": [
+        72,
+        -100,
+        -128
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-hanging-pin-72--96",
+      "parent": "frame",
+      "position": [
+        72,
+        -100,
+        -96
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 0,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-stack-pin-72--120",
+      "parent": "frame",
+      "position": [
+        72,
+        -112,
+        -120
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    },
+    {
+      "id": "fix-rear-stack-pin-72--104",
+      "parent": "frame",
+      "position": [
+        72,
+        -112,
+        -104
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 1,
+      "includeInBom": true
+    }
+  ],
+  "case_audit": {
+    "native_id": "99550c01.dat",
+    "case_bounds_mm": [
+      [
+        -3.6,
+        -100.0,
+        -11.60029
+      ],
+      [
+        51.60029,
+        -60.0,
+        95.6
+      ]
+    ],
+    "motor_witness_fixed": {},
+    "restored_or_bypassed": {
+      "ring-bearer--8--56": {
+        "frozen_witness_mm": [
+          42.5456,
+          -58.5456,
+          -10.8882
+        ],
+        "replacement_present": true,
+        "case_aabb_gap_mm": 0.4
+      },
+      "ring-bearer-8--56": {
+        "frozen_witness_mm": [
+          43.326,
+          -57.3777,
+          11.0945
+        ],
+        "replacement_present": true,
+        "case_aabb_gap_mm": 0.4
+      },
+      "cross-bed-1--64-0": {
+        "frozen_witness_mm": [
+          30.3568,
+          -63.0357,
+          -3.6
+        ],
+        "replacement_present": false
+      },
+      "cross-bed-1--80-48": {
+        "frozen_witness_mm": [
+          11.2,
+          -82.88,
+          51.6
+        ],
+        "replacement_present": false
+      },
+      "cross-bed-1--64-48": {
+        "frozen_witness_mm": [
+          34.4,
+          -63.44,
+          44.4
+        ],
+        "replacement_present": false
+      },
+      "cross-pin-8-48": {
+        "frozen_witness_mm": [
+          10.5921,
+          -80.42,
+          46.2303
+        ],
+        "replacement_present": false
+      }
+    },
+    "expected_mount_pin_surfaces": {
+      "fix-motor-pin-16": [
+        13.5897,
+        -76.1701,
+        13.9581
+      ],
+      "fix-motor-pin-32": [
+        13.5897,
+        -76.1701,
+        29.9581
+      ]
+    },
+    "positive_AABB_gaps_mm": {
+      "ring-bearer--8--56": 0.4,
+      "ring-pin--16--56--8": 9.19979,
+      "ring-pin-16--56--8": 0.8796,
+      "ring-bearer-8--56": 0.4,
+      "ring-pin--16--56-8": 9.19979,
+      "ring-pin-16--56-8": 0.8796,
+      "foundation--72--88": 64.8,
+      "foundation-low--72--88": 64.8,
+      "foundation--72-16": 64.8,
+      "foundation-low--72-16": 64.8,
+      "foundation-72--88": 16.79971,
+      "foundation-low-72--88": 16.79971,
+      "foundation-72-16": 16.79971,
+      "foundation-low-72-16": 16.79971,
+      "cross-bed--1--80--120": 104.79971,
+      "cross-bed--1--64--120": 104.79971,
+      "cross-bed-1--80--120": 104.79971,
+      "cross-bed-1--64--120": 104.79971,
+      "cross-pin--72--120": 105.1995,
+      "cross-pin--8--120": 105.1995,
+      "cross-pin-8--120": 105.1995,
+      "cross-pin-72--120": 105.1995,
+      "cross-bed--1--80--48": 32.79971,
+      "cross-bed--1--64--48": 32.79971,
+      "cross-bed-1--80--48": 32.79971,
+      "cross-bed-1--64--48": 32.79971,
+      "cross-pin--72--48": 65.2796,
+      "cross-pin--8--48": 33.1995,
+      "cross-pin-8--48": 33.1995,
+      "cross-pin-72--48": 33.1995,
+      "outer-rear-frame--56--16": 56.39971,
+      "outer-rear-frame--56--48": 56.39971,
+      "outer-y-brace--56--96": 80.39971,
+      "tower-side-pin--56--56--96": 81.1995,
+      "tower-side-pin--56--32--96": 81.1995,
+      "tower-side-pin--56--16--96": 81.1995,
+      "outer-y-brace--56--48": 48.8,
+      "tower-side-pin--56--56--48": 48.4,
+      "tower-side-pin--56--32--48": 48.4,
+      "tower-side-pin--56--16--48": 48.4,
+      "outer-rear-frame-56--16": 56.39971,
+      "outer-rear-frame-56--48": 56.39971,
+      "outer-y-brace-56--96": 80.39971,
+      "tower-side-pin-56--56--96": 81.1995,
+      "tower-side-pin-56--32--96": 81.1995,
+      "tower-side-pin-56--16--96": 81.1995,
+      "outer-y-brace-56--48": 32.39971,
+      "tower-side-pin-56--56--48": 33.1995,
+      "tower-side-pin-56--32--48": 33.1995,
+      "tower-side-pin-56--16--48": 40.8796,
+      "back-cross-rig--32--56": 104.79971,
+      "back-cross-rig-32--56": 104.79971,
+      "back-cross-rig--32--24": 104.79971,
+      "back-cross-rig-32--24": 104.79971,
+      "back-cross-rig--32-8": 104.79971,
+      "back-cross-rig-32-8": 104.79971,
+      "foot--72--112": 72.79971,
+      "foot-72--112": 72.79971,
+      "motor-rocker": 40.39971,
+      "touch-cup-home": 56.79971,
+      "scan-mast--96--48": 88.8,
+      "scan-mast--96-48": 88.8,
+      "scan-mast--80--48": 72.8,
+      "scan-mast--80-48": 72.8,
+      "scan-outrigger-80": 136.0,
+      "scan-track-80": 136.0,
+      "scan-outrigger-88": 144.0,
+      "scan-track-88": 144.0,
+      "scan-colour": 136.4,
+      "fix-arm-spine-pin-16": 9.2796,
+      "fix-arm-spine-pin-32": 9.2796,
+      "fix-motor-spine": 8.8,
+      "fix-spine-spacer-0": 8.8,
+      "fix-spine-return-pin-0": 9.2796,
+      "fix-left-existing-stack-pin-0": 65.2796,
+      "fix-underpan-right-0": 8.0,
+      "fix-underpan-left-0": 8.8,
+      "fix-underpan-lap--32-0": 25.2796,
+      "fix-underpan-lap--24-0": 17.2796,
+      "fix-low-spacer1--72-0": 64.8,
+      "fix-upper-column-pin--72-0": 65.2796,
+      "fix-deep-column-pin--72-0": 65.2796,
+      "fix-low-spacer1-72-0": 16.79971,
+      "fix-upper-column-pin-72-0": 17.27931,
+      "fix-low-spacer2-72-0": 16.79971,
+      "fix-deep-column-pin-72-0": 17.27931,
+      "fix-spine-spacer-48": 8.8,
+      "fix-spine-return-pin-48": 9.2796,
+      "fix-left-existing-stack-pin-48": 65.2796,
+      "fix-underpan-right-48": 8.0,
+      "fix-underpan-left-48": 8.8,
+      "fix-underpan-lap--32-48": 25.2796,
+      "fix-underpan-lap--24-48": 17.2796,
+      "fix-low-spacer1--72-48": 64.8,
+      "fix-upper-column-pin--72-48": 65.2796,
+      "fix-deep-column-pin--72-48": 65.2796,
+      "fix-low-spacer1-72-48": 16.79971,
+      "fix-upper-column-pin-72-48": 17.27931,
+      "fix-low-spacer2-72-48": 16.79971,
+      "fix-deep-column-pin-72-48": 17.27931,
+      "fix-front-sole-right-0": 24.79971,
+      "fix-front-sole-right-pin-0": 25.27931,
+      "fix-front-sole-left-shim-0": 72.8,
+      "fix-front-sole-left-0": 72.8,
+      "fix-front-sole-left-pin-0": 73.2796,
+      "fix-front-sole-right-48": 24.79971,
+      "fix-front-sole-right-pin-48": 25.27931,
+      "fix-front-sole-left-shim-48": 72.8,
+      "fix-front-sole-left-48": 72.8,
+      "fix-front-sole-left-pin-48": 73.2796,
+      "fix-rear-foot--72--104": 80.79971,
+      "fix-rear-foot--72--112": 80.79971,
+      "fix-rear-foot--72--120": 80.79971,
+      "fix-rear-hanging-pin--72--128": 113.1995,
+      "fix-rear-hanging-pin--72--96": 81.1995,
+      "fix-rear-stack-pin--72--120": 105.1995,
+      "fix-rear-stack-pin--72--104": 89.1995,
+      "fix-rear-foot-72--104": 80.79971,
+      "fix-rear-foot-72--112": 80.79971,
+      "fix-rear-foot-72--120": 80.79971,
+      "fix-rear-hanging-pin-72--128": 113.1995,
+      "fix-rear-hanging-pin-72--96": 81.1995,
+      "fix-rear-stack-pin-72--120": 105.1995,
+      "fix-rear-stack-pin-72--104": 89.1995
+    },
+    "zero_or_negative_aabb_without_strict_crossing": {
+      "fixed-ring": -0.0,
+      "cross-bed--1--80-0": -7.2,
+      "cross-bed--1--80-48": -7.2,
+      "fix-arm-16": -16.0,
+      "fix-arm-32": -16.0
+    },
+    "new_structural_hard_crossings": {}
+  }
+}
