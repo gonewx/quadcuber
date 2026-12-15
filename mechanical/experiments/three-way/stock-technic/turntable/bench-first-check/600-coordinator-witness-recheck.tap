@@ -1,0 +1,49 @@
+README.md: OK
+test-physical-witness.cjs: OK
+turntable-physical-witness.cjs: OK
+checks.tap: OK
+verify-whole-transfer.cjs: OK
+test-whole-transfer.cjs: OK
+checks-both.tap: OK
+✔ plain observation records verify an independent legal full-face change but never release hardware (5.437773ms)
+✔ consecutive independent actual record structure may restore state, still not physical evidence (0.802786ms)
+✔ no measured config (0.25575ms)
+✔ shorted both sensors (0.188853ms)
+✔ fake preview (0.336405ms)
+✔ stuck on jaw at home (0.428379ms)
+✔ one jaw never contacts (0.449362ms)
+✔ shows unsupported turn (0.311792ms)
+✔ short rotate while encoder reporter wants commit (1.509231ms)
+✔ deliberate backwards trajectory (0.430021ms)
+✔ release before weight confirmation (0.305645ms)
+✔ cup shook at release (0.35562ms)
+✔ encoder reads full but cube is stuck (0.260129ms)
+✔ a stale timestamp (0.176202ms)
+✔ drop sensor sample (0.127488ms)
+✔ only position, no real cube scan (0.102155ms)
+✔ unsupported at release (0.33006ms)
+✔ unsafe extra motor frame (0.306827ms)
+✔ angle packet too stale while global frame advances (0.245352ms)
+✔ cup sample from a later instant (0.652402ms)
+✔ claimed closed but the first jaw did not reach force (0.244661ms)
+✔ too much force at stall while jaw reports good (0.739414ms)
+✔ left jaw falsely open while force high (0.170733ms)
+✔ right force absent cannot fall back to servo angle (0.198103ms)
+✔ cannot replay a previous scanner packet ID under new timestamps (0.382603ms)
+✔ valid observation record preserves all intrinsic facelets through each original rigid transfer (8.13054ms)
+✔ synthetic rotation (0.451161ms)
+✔ rotation caused actual color change (1.986641ms)
+✔ encoder could turn but camera saw unchanged centers (1.58728ms)
+✔ same image reused (0.457102ms)
+✔ one side grip is lost during carry (1.673179ms)
+✔ releasing before the new cup support (1.320357ms)
+✔ cup sensor shares channel with another support (0.337177ms)
+✔ dropped sensor packet (0.678091ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 181.280102
