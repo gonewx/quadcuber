@@ -108,3 +108,9 @@
 
 - [600 离线解方记录器](turntable/offline-trace/README.md)：对两组合法54格、各22层步有373/370段纯数字重放，非法状态拒绝。底层动作仍只有很少端点命中现有名义扫掠；下一步补双向和半圈的真实杯/方/上夹相对几何，不补假的夹力或物理状态。
 - [四臂夹压与回转分离](four-arm/recovery/split-principle/README.md)：双原厂环与直杆量规看到了空间；实际十字轴在45°阻住，原轮端面硬件先接触。只有独立保持与传力真的做出来，才可将夹头与旋转组合。
+
+### 真架构的当前阻断
+
+- **600 转台**：[底层 D 的齿轮与杯轴实形碰撞](turntable/correction/bottom-D-study/README.md)，及[原轴装配窗口与双向止退失败](turntable/correction/bottom-D-study/stock-assembly/README.md)。数学解方轨迹保留，但底层所需的物理动作不可用。原相位穿齿和杯脚碰驱动轴是两条独立问题，降轴名义可得到净空但未正止退。首验仍限断电无方。
+- **四臂**：[原厂横锁、假锁与两条退叉拒绝](four-arm/recovery/indexed-input-lock/README.md)。停站锁住的是滑舌，不是魔方。两股外置叉若能独立退出才可考虑推进，旧叉的停放余量不代表能从工作位走过去。
+- **单手**：[两相闭框与真假锁证据](in-hand/two-phase-coupon/TWO-PHASE-COUPON-README.md)；[原厂端位套筒](in-hand/two-phase-coupon/end-sleeve/STOCK-ENDPOINT-README.md)退后和指定旋转件分离，但接入受旧轴挡阻止。下一候选只在停站由固定侧托举原32140，不能以上一小桩证明支架或受力。中央托柱继续保留。
