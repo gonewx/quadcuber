@@ -1,0 +1,2730 @@
+{
+  "scope": "Stock head vs actual current low lever and unchanged tray/locator/old frame.\n\nEach motion uses one head with the other arms absent from this pair audit.\nThe motion list contains open-roll, close, drop/raise and parked-quarter grip.\nStrict mesh-crossing is recorded after broadphase; conservative bounds are not\na full assembly route, confirmation of grasp, or physical release.\n",
+  "method": "Every head part versus each fixture part, sample AABB separation lower bounds, strict surface crossings checked where positive broad overlap. Motion guard includes each moving body. Jaw motion derivative not certified; no null guard is cleared. Frame internal and head-to-head pairs are out of this specific audit.",
+  "cases": [
+    {
+      "phase": "upper_open_approach",
+      "variant": "B-dogbone",
+      "arm": "F",
+      "start": [
+        1.0,
+        50.0,
+        0.0
+      ],
+      "end": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "samples": 26,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 25010,
+      "unresolved_or_witnessed": 19,
+      "strict_crossing_witnesses": [
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_column_16_16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              19.106328542871818,
+              48.42302749914088,
+              19.200000000000003
+            ],
+            "triangles": [
+              45,
+              895
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_support15100_16_16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              17.669478460795272,
+              49.71555619894735,
+              17.684512532502186
+            ],
+            "triangles": [
+              45,
+              11
+            ],
+            "fraction": 0.56,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 21.999999999999996,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_column_pin_16_16_56"
+          ],
+          "sample_gap_lb_mm": -1.6573997623373913,
+          "witness": {
+            "point_mm": [
+              16.171662581051077,
+              53.63421643172787,
+              17.82227531356791
+            ],
+            "triangles": [
+              54,
+              930
+            ],
+            "fraction": 0.68,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 16.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "2780.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.72,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 14.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "seat_column_16_16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              19.465197947129834,
+              47.322092698641086,
+              19.928386723812824
+            ],
+            "triangles": [
+              208,
+              1097
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "seat_support15100_16_16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              18.238003926574738,
+              47.9464996831467,
+              20.0
+            ],
+            "triangles": [
+              208,
+              30
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "x_locator_upper_bar"
+          ],
+          "sample_gap_lb_mm": -4.005184628885905,
+          "witness": {
+            "point_mm": [
+              35.2,
+              26.709014967970393,
+              16.69556524392851
+            ],
+            "triangles": [
+              123,
+              1785
+            ],
+            "fraction": 0.0,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 50.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "32316.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "x_locator_middle_spacer"
+          ],
+          "sample_gap_lb_mm": -4.005184628885905,
+          "witness": {
+            "point_mm": [
+              36.0,
+              27.074609227984613,
+              17.232921931580915
+            ],
+            "triangles": [
+              154,
+              159
+            ],
+            "fraction": 0.0,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 50.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "18654.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "x_locator_bar_to_thinLs_pin"
+          ],
+          "sample_gap_lb_mm": -3.6053969488859057,
+          "witness": {
+            "point_mm": [
+              35.2,
+              26.709014967970393,
+              16.69556524392851
+            ],
+            "triangles": [
+              123,
+              46
+            ],
+            "fraction": 0.0,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 50.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "6558.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_column_16_16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              19.52386528585853,
+              47.61712542573008,
+              19.229485274252596
+            ],
+            "triangles": [
+              116,
+              1097
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_support15100_16_16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              18.19552922934948,
+              47.04899353646792,
+              18.50623458857333
+            ],
+            "triangles": [
+              114,
+              2
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_column_pin_16_16_56"
+          ],
+          "sample_gap_lb_mm": -2.751402837362704,
+          "witness": {
+            "point_mm": [
+              17.76067453032271,
+              54.39827623833794,
+              18.386579014834744
+            ],
+            "triangles": [
+              128,
+              926
+            ],
+            "fraction": 0.64,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 18.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "2780.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.72,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 14.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "x_locator_native32140"
+          ],
+          "sample_gap_lb_mm": -0.7516950421708444,
+          "witness": {
+            "point_mm": [
+              44.65633043810115,
+              34.8443758409496,
+              18.09843888005512
+            ],
+            "triangles": [
+              130,
+              663
+            ],
+            "fraction": 0.0,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 50.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32140.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_column_16_16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              19.52386528585853,
+              47.61712542573008,
+              19.229485274252596
+            ],
+            "triangles": [
+              116,
+              1097
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_support15100_16_16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              18.19552922934948,
+              47.04899353646792,
+              18.50623458857333
+            ],
+            "triangles": [
+              114,
+              2
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "seat_column_16_16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              19.465197947129834,
+              47.322092698641086,
+              19.928386723812824
+            ],
+            "triangles": [
+              208,
+              1097
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "seat_support15100_16_16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              18.238003926574738,
+              47.9464996831467,
+              20.0
+            ],
+            "triangles": [
+              208,
+              30
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_column_16_16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              19.106328542871818,
+              48.42302749914088,
+              19.200000000000003
+            ],
+            "triangles": [
+              45,
+              895
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_support15100_16_16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              17.669478460795272,
+              49.71555619894735,
+              17.684512532502186
+            ],
+            "triangles": [
+              45,
+              11
+            ],
+            "fraction": 0.56,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 21.999999999999996,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "x_locator_upper_bar"
+          ],
+          "sample_gap_lb_mm": -4.005184628885905,
+          "witness": {
+            "point_mm": [
+              35.2,
+              26.709014967970393,
+              16.69556524392851
+            ],
+            "triangles": [
+              123,
+              1785
+            ],
+            "fraction": 0.0,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 50.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "32316.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-12",
+            "x_locator_middle_spacer"
+          ],
+          "sample_gap_lb_mm": -4.005184628885905,
+          "witness": {
+            "point_mm": [
+              36.0,
+              27.074609227984613,
+              17.232921931580915
+            ],
+            "triangles": [
+              154,
+              159
+            ],
+            "fraction": 0.0,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 50.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "18654.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": -4.649430668172322,
+        "rubber": -4.405184628885904
+      }
+    },
+    {
+      "phase": "upper_grip",
+      "variant": "B-dogbone",
+      "arm": "F",
+      "start": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "end": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "samples": 19,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 0,
+      "unresolved_or_witnessed": 25029,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "F-B-dogbone-08",
+            "z_locator_positiveZ_L"
+          ],
+          "sample_gap_lb_mm": 0.40000000000000036,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-09",
+            "z_locator_positiveZ_L"
+          ],
+          "sample_gap_lb_mm": 0.40000000000000036,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32526.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.5889040065999147,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "14720.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "14720.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_deck_8"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32524.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-05",
+            "z_locator_positiveZ_L"
+          ],
+          "sample_gap_lb_mm": 0.8401473538420063,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32526.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_deck_8"
+          ],
+          "sample_gap_lb_mm": 0.9955321754415039,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32524.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "L_bridge_chord56"
+          ],
+          "sample_gap_lb_mm": 1.3760283685316814,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32525.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.4444444444444444,
+          "sample_pose": {
+            "open_frac": 0.5555555555555556,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 0.40000000000000036,
+        "rubber": 2.7480058518413184
+      }
+    },
+    {
+      "phase": "drop_or_retrieve_tray_closed_FB",
+      "variant": "B-dogbone",
+      "arm": "F",
+      "start": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "end": [
+        0.0,
+        0.0,
+        40.8
+      ],
+      "samples": 26,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 25023,
+      "unresolved_or_witnessed": 6,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "F-B-dogbone-08",
+            "z_locator_positiveZ_L"
+          ],
+          "sample_gap_lb_mm": 0.40000000000000036,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "4519.dat",
+            "32526.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-09",
+            "z_locator_positiveZ_L"
+          ],
+          "sample_gap_lb_mm": 0.40000000000000036,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32526.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.5889040065999147,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "14720.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-13",
+            "seat_deck_8"
+          ],
+          "sample_gap_lb_mm": 0.5889040065999147,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32524.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.04,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 1.632
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "14720.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "F-B-dogbone-11",
+            "seat_deck_8"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32524.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 0.40000000000000036,
+        "rubber": 3.1020778387014705
+      }
+    },
+    {
+      "phase": "upper_open_approach",
+      "variant": "B-dogbone",
+      "arm": "B",
+      "start": [
+        1.0,
+        50.0,
+        0.0
+      ],
+      "end": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "samples": 26,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 25020,
+      "unresolved_or_witnessed": 9,
+      "strict_crossing_witnesses": [
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_column_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              -19.106328542871818,
+              48.42302749914088,
+              -19.200000000000003
+            ],
+            "triangles": [
+              45,
+              1041
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_support15100_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              -17.669478460795272,
+              49.71555619894735,
+              -17.684512532502186
+            ],
+            "triangles": [
+              45,
+              11
+            ],
+            "fraction": 0.56,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 21.999999999999996,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_column_pin_-16_-16_56"
+          ],
+          "sample_gap_lb_mm": -1.6573997623373913,
+          "witness": {
+            "point_mm": [
+              -16.17166230355106,
+              53.63421656837195,
+              -17.822275339150174
+            ],
+            "triangles": [
+              54,
+              181
+            ],
+            "fraction": 0.68,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 16.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "2780.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.72,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 14.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-12",
+            "seat_column_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              -19.465197947129834,
+              47.322092698641086,
+              -19.928386723812824
+            ],
+            "triangles": [
+              208,
+              1110
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-12",
+            "seat_support15100_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              -18.238003926574738,
+              47.9464996831467,
+              -20.0
+            ],
+            "triangles": [
+              208,
+              30
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_column_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              -19.52386528585853,
+              47.61712542573008,
+              -19.229485274252596
+            ],
+            "triangles": [
+              116,
+              1110
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_support15100_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              -18.19552922934948,
+              47.04899353646792,
+              -18.50623458857333
+            ],
+            "triangles": [
+              114,
+              2
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_column_pin_-16_-16_56"
+          ],
+          "sample_gap_lb_mm": -2.751402837362704,
+          "witness": {
+            "point_mm": [
+              -17.760678896150758,
+              54.39827389581607,
+              -18.386578605064265
+            ],
+            "triangles": [
+              128,
+              185
+            ],
+            "fraction": 0.64,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 18.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "2780.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.72,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 14.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_column_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              -19.52386528585853,
+              47.61712542573008,
+              -19.229485274252596
+            ],
+            "triangles": [
+              116,
+              1110
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_support15100_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.649430668172322,
+          "witness": {
+            "point_mm": [
+              -18.19552922934948,
+              47.04899353646792,
+              -18.50623458857333
+            ],
+            "triangles": [
+              114,
+              2
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.6,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 20.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-12",
+            "seat_column_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              -19.465197947129834,
+              47.322092698641086,
+              -19.928386723812824
+            ],
+            "triangles": [
+              208,
+              1110
+            ],
+            "fraction": 0.48,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 26.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-12",
+            "seat_support15100_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.405184628885904,
+          "witness": {
+            "point_mm": [
+              -18.238003926574738,
+              47.9464996831467,
+              -20.0
+            ],
+            "triangles": [
+              208,
+              30
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "rubber",
+            "moving"
+          ],
+          "parts": [
+            "45590.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.969491360384226,
+          "sample_q": 0.48,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 26.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_column_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              -19.106328542871818,
+              48.42302749914088,
+              -19.200000000000003
+            ],
+            "triangles": [
+              45,
+              1041
+            ],
+            "fraction": 0.52,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 24.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32523.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_support15100_-16_-16"
+          ],
+          "sample_gap_lb_mm": -4.142288754083477,
+          "witness": {
+            "point_mm": [
+              -17.669478460795272,
+              49.71555619894735,
+              -17.684512532502186
+            ],
+            "triangles": [
+              45,
+              11
+            ],
+            "fraction": 0.56,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 21.999999999999996,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "15100.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.56,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 21.999999999999996,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_column_pin_-16_-16_56"
+          ],
+          "sample_gap_lb_mm": -2.751402837362704,
+          "witness": {
+            "point_mm": [
+              -17.760678896150758,
+              54.39827389581607,
+              -18.386578605064265
+            ],
+            "triangles": [
+              128,
+              185
+            ],
+            "fraction": 0.64,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 18.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "2780.dat"
+          ],
+          "guard_mm": 0.9989938462308291,
+          "sample_q": 0.72,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 14.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_column_pin_-16_-16_56"
+          ],
+          "sample_gap_lb_mm": -1.6573997623373913,
+          "witness": {
+            "point_mm": [
+              -16.17166230355106,
+              53.63421656837195,
+              -17.822275339150174
+            ],
+            "triangles": [
+              54,
+              181
+            ],
+            "fraction": 0.68,
+            "pose": {
+              "open_frac": 1.0,
+              "native_deg": 16.0,
+              "drop_mm": 0.0
+            }
+          },
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "2780.dat"
+          ],
+          "guard_mm": 0.9800124212483616,
+          "sample_q": 0.72,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 14.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": -4.649430668172322,
+        "rubber": -4.405184628885904
+      }
+    },
+    {
+      "phase": "upper_grip",
+      "variant": "B-dogbone",
+      "arm": "B",
+      "start": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "end": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "samples": 19,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 0,
+      "unresolved_or_witnessed": 25029,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.5889040065999147,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "14720.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "14720.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_deck_-8"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32524.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_deck_-8"
+          ],
+          "sample_gap_lb_mm": 0.9955321754415039,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32524.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 1.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "R_bridge_chord56"
+          ],
+          "sample_gap_lb_mm": 1.3760283685316814,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32525.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.4444444444444444,
+          "sample_pose": {
+            "open_frac": 0.5555555555555556,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "center_pin56"
+          ],
+          "sample_gap_lb_mm": 1.565815262108389,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "6558.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.38888888888888884,
+          "sample_pose": {
+            "open_frac": 0.6111111111111112,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "center_cross_pin-8_56"
+          ],
+          "sample_gap_lb_mm": 1.565815262108389,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "6558.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.38888888888888884,
+          "sample_pose": {
+            "open_frac": 0.6111111111111112,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "center_cross_pin8_56"
+          ],
+          "sample_gap_lb_mm": 1.565815262108389,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "6558.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.38888888888888884,
+          "sample_pose": {
+            "open_frac": 0.6111111111111112,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 0.5889040065999147,
+        "rubber": 2.7480058518413184
+      }
+    },
+    {
+      "phase": "drop_or_retrieve_tray_closed_FB",
+      "variant": "B-dogbone",
+      "arm": "B",
+      "start": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "end": [
+        0.0,
+        0.0,
+        40.8
+      ],
+      "samples": 26,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 25025,
+      "unresolved_or_witnessed": 4,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.5889040065999147,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "14720.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-13",
+            "seat_deck_-8"
+          ],
+          "sample_gap_lb_mm": 0.5889040065999147,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32123a.dat",
+            "32524.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.04,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 1.632
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_H"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "14720.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        },
+        {
+          "pair": [
+            "B-B-dogbone-11",
+            "seat_deck_-8"
+          ],
+          "sample_gap_lb_mm": 0.8023570478755992,
+          "witness": null,
+          "roles": [
+            "hard",
+            "moving"
+          ],
+          "parts": [
+            "32062.dat",
+            "32524.dat"
+          ],
+          "guard_mm": 0.816,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 0.0,
+            "native_deg": 0.0,
+            "drop_mm": 0.0
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 0.5889040065999147,
+        "rubber": 3.1020778387014705
+      }
+    },
+    {
+      "phase": "lower_open_to_contact_roll",
+      "variant": "B-dogbone",
+      "arm": "R",
+      "start": [
+        1.0,
+        50.0,
+        40.8
+      ],
+      "end": [
+        1.0,
+        90.0,
+        40.8
+      ],
+      "samples": 21,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 25027,
+      "unresolved_or_witnessed": 2,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "R-164",
+            "R_inner9L"
+          ],
+          "sample_gap_lb_mm": 0.8000000000000114,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "60483.dat",
+            "40490.dat"
+          ],
+          "guard_mm": 0.9043587926213562,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-125",
+            "R_inner9L"
+          ],
+          "sample_gap_lb_mm": 0.8000000000000114,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32123a.dat",
+            "40490.dat"
+          ],
+          "guard_mm": 0.8354462597335274,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 40.8
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 0.8000000000000114,
+        "rubber": 24.158335126183808
+      }
+    },
+    {
+      "phase": "lower_grip_after_turn",
+      "variant": "B-dogbone",
+      "arm": "R",
+      "start": [
+        1.0,
+        90.0,
+        40.8
+      ],
+      "end": [
+        0.0,
+        90.0,
+        40.8
+      ],
+      "samples": 19,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 0,
+      "unresolved_or_witnessed": 25029,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "R-110",
+            "R_inner9L"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32524.dat",
+            "40490.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-110",
+            "R_end48"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32524.dat",
+            "32523.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-111",
+            "R_inner9L"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "6558.dat",
+            "40490.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-114",
+            "R_inner9L"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "2780.dat",
+            "40490.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-114",
+            "R_end48"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "2780.dat",
+            "32523.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-111",
+            "R_end48"
+          ],
+          "sample_gap_lb_mm": 8.8796,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "6558.dat",
+            "32523.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-110",
+            "R_endpin72_48"
+          ],
+          "sample_gap_lb_mm": 8.879600000000003,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32524.dat",
+            "2780.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "R-111",
+            "R_endpin72_48"
+          ],
+          "sample_gap_lb_mm": 8.879600000000003,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "6558.dat",
+            "2780.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 8.400000000000006,
+        "rubber": 40.799907682800004
+      }
+    },
+    {
+      "phase": "lower_open_to_contact_roll",
+      "variant": "B-dogbone",
+      "arm": "L",
+      "start": [
+        1.0,
+        50.0,
+        40.8
+      ],
+      "end": [
+        1.0,
+        90.0,
+        40.8
+      ],
+      "samples": 21,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 25027,
+      "unresolved_or_witnessed": 2,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "L-164",
+            "L_inner9L"
+          ],
+          "sample_gap_lb_mm": 0.8000000000000114,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "60483.dat",
+            "40490.dat"
+          ],
+          "guard_mm": 0.9043587926213562,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-125",
+            "L_inner9L"
+          ],
+          "sample_gap_lb_mm": 0.8000000000000114,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32123a.dat",
+            "40490.dat"
+          ],
+          "guard_mm": 0.8354462597335274,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 50.0,
+            "drop_mm": 40.8
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 0.8000000000000114,
+        "rubber": 24.158335126183808
+      }
+    },
+    {
+      "phase": "lower_grip_after_turn",
+      "variant": "B-dogbone",
+      "arm": "L",
+      "start": [
+        1.0,
+        90.0,
+        40.8
+      ],
+      "end": [
+        0.0,
+        90.0,
+        40.8
+      ],
+      "samples": 19,
+      "unique_pairs": 25029,
+      "certified_continuous_separation": 0,
+      "unresolved_or_witnessed": 25029,
+      "strict_crossing_witnesses": [],
+      "most_relevant_unresolved": [
+        {
+          "pair": [
+            "L-110",
+            "L_inner9L"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32524.dat",
+            "40490.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-110",
+            "L_end48"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32524.dat",
+            "32523.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-111",
+            "L_inner9L"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "6558.dat",
+            "40490.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-114",
+            "L_inner9L"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "2780.dat",
+            "40490.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-114",
+            "L_end48"
+          ],
+          "sample_gap_lb_mm": 8.400000000000006,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "2780.dat",
+            "32523.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-111",
+            "L_end48"
+          ],
+          "sample_gap_lb_mm": 8.8796,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "6558.dat",
+            "32523.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-110",
+            "L_endpin72_48"
+          ],
+          "sample_gap_lb_mm": 8.879600000000003,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "32524.dat",
+            "2780.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        },
+        {
+          "pair": [
+            "L-111",
+            "L_endpin72_48"
+          ],
+          "sample_gap_lb_mm": 8.879600000000003,
+          "witness": null,
+          "roles": [
+            "hard",
+            "fixed"
+          ],
+          "parts": [
+            "6558.dat",
+            "2780.dat"
+          ],
+          "guard_mm": null,
+          "sample_q": 0.0,
+          "sample_pose": {
+            "open_frac": 1.0,
+            "native_deg": 90.0,
+            "drop_mm": 40.8
+          }
+        }
+      ],
+      "global_sample_AABB_gap_lower_bounds_mm": {
+        "hard": 8.400000000000006,
+        "rubber": 40.799907682800004
+      }
+    }
+  ]
+}
