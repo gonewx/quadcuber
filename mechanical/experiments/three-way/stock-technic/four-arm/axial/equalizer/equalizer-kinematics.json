@@ -1,0 +1,169 @@
+{
+  "status": "HOLD_LOAD_AND_ROTATING_INTERFACE",
+  "source_sha256": "2382798759f2127b173df5087481012f4887b31556a91210c682dc3709722a60",
+  "actual_jaw_joint": "B5 original root X=-64 Y=\u00b132 mm, output pin 16 mm behind each pivot",
+  "equalizer": "Three circular holes in 32523 at 8 mm spacing. Same two stock 32316 links operate in their original W=\u00b18 planes. Pivot is a single input along X, at W=+8 in this fixture.",
+  "contact_target_mm_assumed": 0.15,
+  "cases": [
+    {
+      "assumed_dy_mm": -1.0,
+      "beta_degrees": [
+        10.034446392225156,
+        13.082920136791778
+      ],
+      "carrier_x_mm": -55.364627038063944,
+      "rocker_yaw_degrees": 3.1688934118260024,
+      "pad_gaps_mm": [
+        -0.14999999999999858,
+        -0.14999999999999858
+      ],
+      "link_length_error_max_mm": 1.0658141036401503e-14,
+      "pins_xyz_mm": {
+        "upper": [
+          -55.80686248557375,
+          -7.987767385757161,
+          -8.0
+        ],
+        "carrier": [
+          -55.364627038063944,
+          0.0,
+          8.0
+        ],
+        "lower": [
+          -54.922391590554135,
+          7.987767385757161,
+          8.0
+        ]
+      }
+    },
+    {
+      "assumed_dy_mm": -0.5,
+      "beta_degrees": [
+        10.798314010051204,
+        12.322411102845553
+      ],
+      "carrier_x_mm": -55.35506785423302,
+      "rocker_yaw_degrees": 1.5825108833965111,
+      "pad_gaps_mm": [
+        -0.14999999999999858,
+        -0.15000000000000213
+      ],
+      "link_length_error_max_mm": 3.552713678800501e-15,
+      "pins_xyz_mm": {
+        "upper": [
+          -55.57599996438553,
+          -7.9969487307787315,
+          -8.0
+        ],
+        "carrier": [
+          -55.35506785423302,
+          0.0,
+          8.0
+        ],
+        "lower": [
+          -55.13413574408051,
+          7.9969487307787315,
+          8.0
+        ]
+      }
+    },
+    {
+      "assumed_dy_mm": 0.0,
+      "beta_degrees": [
+        11.560922017325916,
+        11.560922017325916
+      ],
+      "carrier_x_mm": -55.35189371939154,
+      "rocker_yaw_degrees": 0.0,
+      "pad_gaps_mm": [
+        -0.15000000000000213,
+        -0.15000000000000213
+      ],
+      "link_length_error_max_mm": 0.0,
+      "pins_xyz_mm": {
+        "upper": [
+          -55.35189371939154,
+          -8.0,
+          -8.0
+        ],
+        "carrier": [
+          -55.35189371939154,
+          0.0,
+          8.0
+        ],
+        "lower": [
+          -55.35189371939154,
+          8.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "assumed_dy_mm": 0.5,
+      "beta_degrees": [
+        12.322411102845553,
+        10.798314010051204
+      ],
+      "carrier_x_mm": -55.35506785423302,
+      "rocker_yaw_degrees": -1.5825108833965111,
+      "pad_gaps_mm": [
+        -0.15000000000000213,
+        -0.14999999999999858
+      ],
+      "link_length_error_max_mm": 3.552713678800501e-15,
+      "pins_xyz_mm": {
+        "upper": [
+          -55.13413574408051,
+          -7.9969487307787315,
+          -8.0
+        ],
+        "carrier": [
+          -55.35506785423302,
+          0.0,
+          8.0
+        ],
+        "lower": [
+          -55.57599996438553,
+          7.9969487307787315,
+          8.0
+        ]
+      }
+    },
+    {
+      "assumed_dy_mm": 1.0,
+      "beta_degrees": [
+        13.082920136791778,
+        10.034446392225156
+      ],
+      "carrier_x_mm": -55.36462703806394,
+      "rocker_yaw_degrees": -3.1688934118260024,
+      "pad_gaps_mm": [
+        -0.14999999999999858,
+        -0.14999999999999858
+      ],
+      "link_length_error_max_mm": 3.552713678800501e-15,
+      "pins_xyz_mm": {
+        "upper": [
+          -54.92239159055413,
+          -7.987767385757161,
+          -8.0
+        ],
+        "carrier": [
+          -55.36462703806394,
+          0.0,
+          8.0
+        ],
+        "lower": [
+          -55.806862485573745,
+          7.987767385757161,
+          8.0
+        ]
+      }
+    }
+  ],
+  "physical_caveats": [
+    "No stiffness, friction, actuation, positive hold after power loss, or CAD full-head clearance is claimed.",
+    "Offset provisional carrier allows this disconnected coupon only. Original machine push rod is centred at W=0; it cannot be reused in-place without a new carrier.",
+    "No bridge, spring or support stand is supplied. Do not use servo or turn a cube with the coupon alone."
+  ]
+}

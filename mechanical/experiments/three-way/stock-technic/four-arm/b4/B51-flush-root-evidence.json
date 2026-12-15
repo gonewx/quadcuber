@@ -1,0 +1,169 @@
+{
+  "id": "B51-flush-root",
+  "release": false,
+  "B5_model_frozen": true,
+  "single_arm_count": 207,
+  "rotating_count": 113,
+  "changed_front_to_back_axis_end_mm": [
+    16.0,
+    12.0
+  ],
+  "new_W_pin_retention": "Two outer cross-shaped mounting holes rely on fit along W. The 5713 can lose its geometric U stop if this root cross-pin leaves; no physical/go recommendation.",
+  "conservative_action_clearance_note": "Short sweep uses only closed held jaw pair at R-candidate roll vs F canonical vertical support.",
+  "targeted_roll_witnesses": [
+    {
+      "geometry": "B5 before",
+      "R_roll_deg": -40,
+      "F_support_vertical": true,
+      "cross_pairs": [
+        {
+          "ids": [
+            "R-B5-lower-4L-cheek-N",
+            "F-B5-lower-root-end-32-P"
+          ],
+          "witness": [
+            15.517310049106127,
+            35.9118034236315,
+            36.980077645464775
+          ]
+        }
+      ]
+    },
+    {
+      "geometry": "B5 before",
+      "R_roll_deg": 40,
+      "F_support_vertical": true,
+      "cross_pairs": [
+        {
+          "ids": [
+            "R-B5-upper-4L-cheek-P",
+            "F-B5-upper-root-end-32-N"
+          ],
+          "witness": [
+            15.517310049106127,
+            -35.9118034236315,
+            36.980077645464775
+          ]
+        }
+      ]
+    },
+    {
+      "geometry": "B5 before",
+      "R_roll_deg": 45,
+      "F_support_vertical": true,
+      "cross_pairs": [
+        {
+          "ids": [
+            "R-B5-upper-4L-cheek-P",
+            "F-B5-upper-root-end-32-N"
+          ],
+          "witness": [
+            15.550422543117685,
+            -33.455615153747225,
+            39.112469403239594
+          ]
+        },
+        {
+          "ids": [
+            "R-B5-upper-outer-seat",
+            "F-B5-upper-root-end-32-N"
+          ],
+          "witness": [
+            15.867676565356964,
+            -33.831901271481335,
+            38.35738467107524
+          ]
+        }
+      ]
+    },
+    {
+      "geometry": "B5 before",
+      "R_roll_deg": 90,
+      "F_support_vertical": true,
+      "cross_pairs": []
+    },
+    {
+      "geometry": "B5.1 flush",
+      "R_roll_deg": -40,
+      "F_support_vertical": true,
+      "cross_pairs": []
+    },
+    {
+      "geometry": "B5.1 flush",
+      "R_roll_deg": 40,
+      "F_support_vertical": true,
+      "cross_pairs": []
+    },
+    {
+      "geometry": "B5.1 flush",
+      "R_roll_deg": 45,
+      "F_support_vertical": true,
+      "cross_pairs": []
+    },
+    {
+      "geometry": "B5.1 flush",
+      "R_roll_deg": 90,
+      "F_support_vertical": true,
+      "cross_pairs": []
+    }
+  ],
+  "open_soft_comparison": [
+    {
+      "angle_deg": 25.0,
+      "roll_deg": 45,
+      "sampled_surface_cube_interior_depth_mm": 1.5294911844461083,
+      "witness": [
+        -26.47050881555389,
+        25.951508684485677,
+        25.95154811219411
+      ]
+    },
+    {
+      "angle_deg": 26.0,
+      "roll_deg": 45,
+      "sampled_surface_cube_interior_depth_mm": 1.4417314387201472,
+      "witness": [
+        -26.558268561279853,
+        26.414143158762702,
+        26.414182586471135
+      ]
+    },
+    {
+      "angle_deg": 27.0,
+      "roll_deg": 45,
+      "sampled_surface_cube_interior_depth_mm": 1.1243364187282907,
+      "witness": [
+        -26.65743342110825,
+        26.875624153563276,
+        26.87566358127171
+      ]
+    },
+    {
+      "angle_deg": 28.0,
+      "roll_deg": 45,
+      "sampled_surface_cube_interior_depth_mm": 0.664149474985642,
+      "witness": [
+        -26.767973188462136,
+        27.33581109730593,
+        27.335850525014358
+      ]
+    },
+    {
+      "angle_deg": 29.0,
+      "roll_deg": 45,
+      "sampled_surface_cube_interior_depth_mm": 0.20539675970192306,
+      "witness": [
+        -26.889854191857566,
+        27.794563812589644,
+        27.794603240298077
+      ]
+    },
+    {
+      "angle_deg": 30.0,
+      "roll_deg": 45,
+      "sampled_surface_cube_interior_depth_mm": 0.0,
+      "witness": null
+    }
+  ],
+  "open_soft_comparison_limit": "Only soft CAD surface inside rigid unswept 56 mm cube at roll45. Larger angle is geometric sensitivity only; 25° is the source motion limit. Do not override servo/hinge limits or treat a single no-hit as a safe return."
+}
