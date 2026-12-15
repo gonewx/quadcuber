@@ -69,7 +69,9 @@ def build(manifest,inputs,repo,out):
                 if frame.get('sha') and frame['sha']!=t['rawsha']:raise ValueError(f'{name}: frozen source hash changed')
                 blocks=[]
                 raw_blocks=t.pop('blocks')
-                frame['indexed']=ng.frame(raw_blocks,t['root'])
+                frame['indexed']=ng.frame(raw_blocks,t['root'],audit_overlay='auditTriangles' in frame)
+                if frame.get('auditTriangles',0)!=frame['indexed'].get('auditTriangles',0):
+                    raise ValueError(f'{name}: frozen audit surface size mismatch')
                 if frame['indexed']['instances'] != t['leaves']:raise ValueError(f'{name}: indexed part count mismatch')
                 for b in raw_blocks:
                     if b not in by:by[b]=len(pool);pool.append(b)

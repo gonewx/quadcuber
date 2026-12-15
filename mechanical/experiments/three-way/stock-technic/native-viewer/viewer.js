@@ -71,12 +71,16 @@
   const m=new THREE.MeshLambertMaterial({color,side:THREE.DoubleSide});
   materialCache.set(code,m);return m;
  }
+ const auditMaterial=new THREE.MeshBasicMaterial({color:0x477d9b,opacity:.23,transparent:true,side:THREE.DoubleSide,depthWrite:false});
  function makeIndexed(f){
   const g=new THREE.Group(),mat=new THREE.Matrix4();
   for(const [id,col,rows] of f.indexed.groups){
    const m=new THREE.InstancedMesh(geometry(id),material(col),rows.length);
    rows.forEach((p,i)=>{mat.set(p[0],p[1],p[2],p[9],p[3],p[4],p[5],p[10],p[6],p[7],p[8],p[11],0,0,0,1);m.setMatrixAt(i,mat);});
    m.instanceMatrix.needsUpdate=true;m.computeBoundingBox();m.computeBoundingSphere();g.add(m);
+  }
+  for(const [id] of f.indexed.audit??[]){
+   const m=new THREE.Mesh(geometry(id),auditMaterial);m.name='56 mm CAD reference surface (not a physical part)';m.renderOrder=2;g.add(m);
   }
   return g;
  }
@@ -101,7 +105,7 @@
    bound=bb.getBoundingSphere(new THREE.Sphere());bound.radius=Math.max(bound.radius,1);
    current=g;scene.add(g);fit(previousView?.dir??views.iso);
    if(previousView){const v=camera.position.clone().sub(controls.target).multiplyScalar(Math.max(.15,Math.min(4,previousView.zoom)));camera.position.copy(controls.target).add(v);controls.update();}
-   stage.dataset.ready='true';stage.dataset.vertices=String(vertices);stage.dataset.root=f.root;
+   stage.dataset.ready='true';stage.dataset.auditTriangles=String(f.indexed.auditTriangles??0);stage.dataset.vertices=String(vertices);stage.dataset.root=f.root;
    announce('本地模型已载入 · 拖动旋转，滚轮 / 双指缩放');
    paint();
   }catch(err){
@@ -117,10 +121,11 @@
   $('model-title').textContent=m.group.label+' · '+v.label;
   $('pose-line').textContent=f.label+(v.samples.length===1?' · 单一冻结姿态':' · 原生样点');
   $('version-note').textContent=v.note;$('version-note').classList.toggle('reject',Boolean(v.rejected));
-  const badge=$('status-badge');badge.textContent=v.rejected?'历史负例':'HOLD 未放行';badge.classList.toggle('reject',Boolean(v.rejected));
+  const badge=$('status-badge');badge.textContent=f.rejected?'CAD 拒绝 · HOLD':v.rotationRejected?'全转已拒 · HOLD':v.rejected?'历史负例':'HOLD 未放行';
+  badge.classList.toggle('reject',Boolean(f.rejected||v.rotationRejected||v.rejected));
   $('pose-counter').textContent=(k+1)+' / '+v.samples.length;$('prev').disabled=k===0;$('next').disabled=k===v.samples.length-1;
   $('sample-note').textContent=f.note;
-  $('model-stats').textContent=f.roots+' 个 MPD 顶级几何根 · '+f.leaves+' 个原生零件实例'+(v.account?' · '+v.account:'');
+  $('model-stats').textContent=f.roots+' 个 MPD 顶级几何根 · '+f.leaves+' 个原生零件实例'+(v.account?' · '+v.account:'')+(f.auditTriangles?' · 另有 56 mm 半透明理想方量具（不计入零件）':'');
   $('source-note').textContent=f.origin;$('source-hash').textContent='原输入文本 SHA-256：'+f.rawsha+(f.repairs?.length?' · 容器补记 '+f.repairs.join('、'):'');
   stage.dataset.family=m.group.id;stage.dataset.version=v.id;stage.dataset.sample=f.id;
   draw();

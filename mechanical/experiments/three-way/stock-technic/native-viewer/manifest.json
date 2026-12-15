@@ -65,6 +65,57 @@
               "origin": "stock-technic/four-arm/recovery/s1-g24-r2-bare-two-poses.mpd · 端位证据 db028ed"
             }
           ]
+        },
+        {
+          "id": "out8",
+          "label": "OUT8 · 外移支承与拒绝案例",
+          "note": "保持 HOLD，独立于原 G24 R2。四个原厂模型快照，不构成动作顺序：裸支承不是持方；前口碰撞、后口够不到。无电、不放方、不运行。",
+          "samples": [
+            {
+              "id": "bare",
+              "label": "外移 +8 mm · 四翼裸支承",
+              "file": "s1-g24-rk-out8-mounted-trials.mpd",
+              "sha": "100985f2edbd9639b7c57d7d5fb47779181d9bee6fe7cc80ca53d29df99fef65",
+              "leaves": 1021,
+              "note": "原厂43857连接两个相距8 mm的孔轴。裸架取证，不包含可持方的夹口；不能推断实物刚度、全机联动或承载。",
+              "origin": "762686e · stock-technic/four-arm/recovery/out8/ · s1-g24-rk-out8-mounted-trials.mpd",
+              "root": "out8-01-bare-stock-feet-plus-8mm.ldr"
+            },
+            {
+              "id": "forward-rejected",
+              "label": "拒绝 · 前向开口碰桥",
+              "file": "s1-g24-rk-out8-mounted-trials.mpd",
+              "sha": "100985f2edbd9639b7c57d7d5fb47779181d9bee6fe7cc80ca53d29df99fef65",
+              "leaves": 1033,
+              "note": "停止：本臂6536撞40490，世界CAD见证 [53.680, −19.600, −4.800] mm。画面是强制摆到的拒绝姿态，不表示能运动到这里；56 mm半透明方只标几何范围。",
+              "origin": "762686e · stock-technic/four-arm/recovery/out8/ · s1-g24-rk-out8-mounted-trials.mpd",
+              "root": "out8-02-forward-empty-open-cad-stop.ldr",
+              "rejected": true,
+              "auditTriangles": 12
+            },
+            {
+              "id": "rearward-rejected",
+              "label": "拒绝 · 后向全伸够不到",
+              "file": "s1-g24-rk-out8-mounted-trials.mpd",
+              "sha": "100985f2edbd9639b7c57d7d5fb47779181d9bee6fe7cc80ca53d29df99fef65",
+              "leaves": 1035,
+              "note": "停止：名义理论最小欠距1.523555 mm；即使向方偏1 mm仍欠0.523555 mm。56 mm半透明理想方只用于测距，未被夹住。",
+              "origin": "762686e · stock-technic/four-arm/recovery/out8/ · s1-g24-rk-out8-mounted-trials.mpd",
+              "root": "out8-03-rearward-fully-extended-cannot-touch.ldr",
+              "rejected": true,
+              "auditTriangles": 12
+            },
+            {
+              "id": "onefoot",
+              "label": "单脚计件 · 缩回检视",
+              "file": "s1-g24-rk-out8-mounted-trials.mpd",
+              "sha": "100985f2edbd9639b7c57d7d5fb47779181d9bee6fe7cc80ca53d29df99fef65",
+              "leaves": 1019,
+              "note": "单脚对照只用于零件计数；不是四翼完整支承、可返程证明或操作步骤。",
+              "origin": "762686e · stock-technic/four-arm/recovery/out8/ · s1-g24-rk-out8-mounted-trials.mpd",
+              "root": "out8-04-onefoot-part-count-retracted.ldr"
+            }
+          ]
         }
       ]
     },
@@ -119,6 +170,22 @@
               "origin": "e084542 · stock-technic/turntable/gearless/stock-cross-ended/ · 原厂交叉端校正版",
               "leaves": 494,
               "sha": "ac26518d0798b2ceecadb8a6a0b4d499b903a267a645a2b7ea345a4e656161ba"
+            }
+          ]
+        },
+        {
+          "id": "table600",
+          "label": "600 · 原厂四端首验",
+          "note": "保持 HOLD；两台EV3驱动已有CAD实体，真实Geekservo外壳、四耳、线束和输出轴未纳入。四端各自实读，32项空表；独立N−1实体接方未过。只供断电空机首验，不装方、不接动力。",
+          "samples": [
+            {
+              "id": "four-point-static",
+              "label": "600 四端 · 冻结单帧",
+              "file": "572-four-point-preload-trial.mpd",
+              "sha": "e771c0f548212072bf02c4d674050b4deaae2aefa871282992e9a0cc50dddee8",
+              "leaves": 600,
+              "note": "历史源文件名为572，实际600个原生实例。原件87761的四端各测保力与回位，正负Z实测不可替代。画面不是盘、夹指或接方动画。",
+              "origin": "2ab1e37 · stock-technic/turntable/correction/geekservo-fit/combined-preload/drive-end-n2/572-four-point-preload-trial.mpd"
             }
           ]
         }
@@ -179,6 +246,24 @@
               "sha": "13df094c7c45d3c57b32310e24f78264c2f9b44ae1af048f7438ff3eff9fc905"
             }
           ]
+        },
+        {
+          "id": "palm472",
+          "label": "472 · 外侧装轴＋可拆门",
+          "account": "机械审计472件（EV3壳/轴分别计）；渲染根471",
+          "note": "断电维修静态；全转已拒。CAD负向扫掠：到−25°，门外32123a碰右EV3原架104竖梁；到−60°，外门碰104横梁。单帧不是碰撞姿势；托柱保留，不装方、不接动力。",
+          "samples": [
+            {
+              "id": "low-stop",
+              "label": "−0.4 mm 低挡 · 断电维修静态",
+              "file": "five-x-level-shoe-stock-outboard-inspection.mpd",
+              "sha": "a6d1c48f4e273eed109c7f57319421d3135f63bf4588e37d19d999a000c2a3db",
+              "leaves": 471,
+              "note": "先卸随动42610才能复装固定轮座；外穿87083及偏置15462门。门外32123a缺失时没有备用硬挡，门退9 mm可脱离导轴。带轮在、胶带未画，外门承载/防脱未验。",
+              "origin": "f93fc76 · stock-technic/in-hand/five-x-level-shoe-stock-outboard-inspection.mpd"
+            }
+          ],
+          "rotationRejected": true
         }
       ]
     }

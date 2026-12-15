@@ -22,7 +22,7 @@ class NativeGeometry:
         self.geometry_by_hash={}
         self.shape_pool={}
         self.maps_by_id={}
-    def frame(self,blocks,root):
+    def frame(self,blocks,root,*,audit_overlay=False):
         db={b.splitlines()[0][7:].strip():tokens(b) for b in blocks}
         signature_ds={b.splitlines()[0][7:].strip():hashlib.sha256(b.encode()).hexdigest() for b in blocks}
         cache={}
@@ -77,4 +77,14 @@ class NativeGeometry:
                 t,m=placement(p)
                 walk(p[14],rot@t+pos,rot@m,inherited(p[1],parent))
         walk(root,ZERO,I,'7')
-        return {'instances':actual,'groups':[[idx,c,rows] for (idx,c),rows in buckets.items()]}
+        frame={'instances':actual,'groups':[[idx,c,rows] for (idx,c),rows in buckets.items()]}
+        if audit_overlay:
+            audit=defaultdict(list)
+            for typ in ('3','4'):
+                for p in db[root][typ]:
+                    v=np.asarray([float(n) for n in p[2:]],dtype=float).reshape(-1,3)
+                    audit[p[1]].append(v if len(v)==3 else v[[0,1,2,0,2,3],:])
+            if audit:
+                frame['audit']=[[geom(np.concatenate(v,axis=0),False),color] for color,v in audit.items()]
+                frame['auditTriangles']=sum(len(a)//3 for v in audit.values() for a in v)
+        return frame
