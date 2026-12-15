@@ -137,3 +137,5 @@
 - 转台 [外置独立轴盒与低位中心驱动比较](turntable/correction/bottom-D-study/architecture-compare/D-DRIVE-ARCHITECTURE-CHOICE.md)：三只原生齿轮名义齿带共高，但真实相位/啮合仍未验；X48内探4 mm的原厂轴挡撞杯。外置架优先研究，不是已选定可用方案，不否定需要新的承力与止退布局。
 
 - 现机四臂 [可选、断电、原位对中记录](four-arm/recovery/original-jaw-alignment/ORIGINAL-JAW-ALIGNMENT-OPTIONAL-MEASUREMENT-ZH.md)与[空表](four-arm/recovery/original-jaw-alignment/original-jaw-alignment-blank.csv)：把实际层缝、整体硬叉包络和两个测站分开，不把CAD名义16 mm写成实物读数。只在用户主动选择时使用，不为取数拆件、买件、拨动或转到另一相位；未知项填NA。
+
+- **转台新方向**：[独立翻压转台的动作链与五个验证门](turntable/independent-dock/README.md)。参考作者实拍，先独立台面和单个真实底层，不给600叠件。纯方向枚举 24×6＝144 对，不是装配或实机结果；保留[外置双挡的真实装入负证](turntable/correction/bottom-D-study/architecture-compare/external-e1/)。
