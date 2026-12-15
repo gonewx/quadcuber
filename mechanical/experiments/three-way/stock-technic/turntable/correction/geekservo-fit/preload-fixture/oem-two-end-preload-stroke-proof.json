@@ -1,0 +1,129 @@
+{
+  "physicalAcceptance": false,
+  "poweredRelease": false,
+  "checked_degrees_each_of_two_ends": [
+    -15,
+    15
+  ],
+  "step_deg": 0.5,
+  "checked_poses_each": 61,
+  "strict_native_rigid_collisions_including_wrong_sense": {
+    "bench-short-lever--29 / yoke-to-flex-3L-axle--29": {
+      "bench_degrees": 15.0,
+      "native_witness_xyz_mm": [
+        -21.1016,
+        45.6202,
+        -40.0
+      ]
+    },
+    "bench-short-lever-19 / yoke-to-flex-3L-axle-19": {
+      "bench_degrees": 15.0,
+      "native_witness_xyz_mm": [
+        26.8984,
+        45.6202,
+        -40.0
+      ]
+    }
+  },
+  "rigid_sweep_deliberately_excluded_any_deformed_elastomer": [
+    "oem-flex-45590--29",
+    "oem-flex-45590-19"
+  ],
+  "fixture_anchor_stroke": [
+    {
+      "hand_angle_from_reference_deg": -15,
+      "reference_lower_anchor_y_at_free_pose_mm": 37.929447639179834,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 10.074241013998122,
+      "relative_free_stock_nominal_length_mm": 2.0742410139981224,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": true
+    },
+    {
+      "hand_angle_from_reference_deg": -10,
+      "reference_lower_anchor_y_at_free_pose_mm": 38.61081457866456,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 9.389972010384504,
+      "relative_free_stock_nominal_length_mm": 1.3899720103845041,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": true
+    },
+    {
+      "hand_angle_from_reference_deg": -5,
+      "reference_lower_anchor_y_at_free_pose_mm": 39.302754058018735,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 8.69729921964036,
+      "relative_free_stock_nominal_length_mm": 0.6972992196403602,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": true
+    },
+    {
+      "hand_angle_from_reference_deg": -2.5,
+      "reference_lower_anchor_y_at_free_pose_mm": 39.65104490107731,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 8.348958571000649,
+      "relative_free_stock_nominal_length_mm": 0.3489585710006491,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": true
+    },
+    {
+      "hand_angle_from_reference_deg": 0,
+      "reference_lower_anchor_y_at_free_pose_mm": 40.0,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 8.0,
+      "relative_free_stock_nominal_length_mm": 0.0,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": false
+    },
+    {
+      "hand_angle_from_reference_deg": 2.5,
+      "reference_lower_anchor_y_at_free_pose_mm": 40.34895509892269,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 7.651048689869854,
+      "relative_free_stock_nominal_length_mm": -0.348951310130146,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": false
+    },
+    {
+      "hand_angle_from_reference_deg": 5,
+      "reference_lower_anchor_y_at_free_pose_mm": 40.697245941981265,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 7.302817509191663,
+      "relative_free_stock_nominal_length_mm": -0.6971824908083368,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": false
+    },
+    {
+      "hand_angle_from_reference_deg": 10,
+      "reference_lower_anchor_y_at_free_pose_mm": 41.38918542133544,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 6.61193170511238,
+      "relative_free_stock_nominal_length_mm": -1.3880682948876197,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": false
+    },
+    {
+      "hand_angle_from_reference_deg": 15,
+      "reference_lower_anchor_y_at_free_pose_mm": 42.070552360820166,
+      "unchanged_loaded_rack_seat_centreline_y_mm": 48.0,
+      "imposed_eye_length_if_axle_held_mm": 5.935710274421807,
+      "relative_free_stock_nominal_length_mm": -2.0642897255781927,
+      "spring_force_N": null,
+      "pulling_outward_only_if_actually_elastic_no_contact_loss": false
+    }
+  ],
+  "same_native_false_confirmation_near_zero_free_end_tilt": {
+    "driven_end_reported_inward_mm": 0,
+    "free_end_actual_inward_mm": 0.6,
+    "actual_native_strict_intersections_per_49": 11,
+    "first": {
+      "q_mm": 7.5,
+      "witness_mm": [
+        1.4935,
+        54.3965,
+        -51.7863
+      ]
+    }
+  },
+  "scope": "A test fixture for one rack; mirror fixture for upper rack with physical D/O direction independently verified. Force response, elastic reach, post-fit shaft axial retention and temperature unknown and therefore not permitted for machine use."
+}

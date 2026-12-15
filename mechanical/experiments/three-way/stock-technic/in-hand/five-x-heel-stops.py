@@ -11,6 +11,7 @@ def movable_face(o):
     return o['part'] in {'6536.dat','32316.dat'}
 
 def against(o,p):
+    if p['id'].endswith('-shallow-stop-step'):return True
     return not (o.get('turnBy')==p.get('turnBy') or p['part'] in {'2780.dat','6558.dat','3705.dat','3706.dat','3707.dat','3708.dat','32073.dat','87083.dat','18654.dat','32123a.dat','15100.dat'})
 
 def run(D,limit=15):

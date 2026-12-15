@@ -1,0 +1,175 @@
+{
+  "physicalAcceptance": false,
+  "poweredRelease": false,
+  "trial_isolation": "Test one rack end independently, then both ends, then mirror upper rack. No load-transfer claim.",
+  "strict_nonnative_pairing": {},
+  "native_fit_witnesses": {
+    "tested-raw-87761 + positively-snap-rack--29": [
+      -27.5329,
+      40.5095,
+      -53.8507
+    ],
+    "tested-raw-87761 + positively-snap-rack-19": [
+      17.5329,
+      40.5095,
+      -53.8507
+    ],
+    "base-45590-witness + bench-fixed-pivot--29": [
+      -30.3861,
+      38.0951,
+      -26.557
+    ],
+    "base-45590-witness + bench-fixed-pivot-19": [
+      17.6139,
+      38.0951,
+      -26.557
+    ],
+    "base-45590-witness + bench-turn-port-pin--1--20": [
+      -38.3861,
+      38.0951,
+      -29.443
+    ],
+    "base-45590-witness + bench-turn-port-pin-1--20": [
+      25.6139,
+      38.0951,
+      -29.443
+    ],
+    "crown-bench-40490 + crown-bench-3673--21": [
+      -19.0108,
+      30.7401,
+      -62.0599
+    ],
+    "crown-bench-40490 + crown-bench-3673--5": [
+      -3.0108,
+      30.7401,
+      -62.0599
+    ],
+    "crown-bench-40490 + crown-bench-3673-11": [
+      12.9892,
+      30.7401,
+      -62.0599
+    ],
+    "crown-bench-40490 + bench-turn-port-pin--1--68": [
+      -34.5897,
+      34.0419,
+      -63.3702
+    ],
+    "crown-bench-40490 + bench-turn-port-pin-1--68": [
+      24.5897,
+      29.9581,
+      -63.3702
+    ],
+    "positively-snap-rack--29 + rack-turned-through-6536--29": [
+      -28.2003,
+      50.2002,
+      -49.7591
+    ],
+    "bench-short-lever--29 + bench-fixed-pivot--29": [
+      -26.5897,
+      42.0419,
+      -32.6298
+    ],
+    "positively-snap-rack-19 + rack-turned-through-6536-19": [
+      19.7997,
+      50.2002,
+      -49.7591
+    ],
+    "bench-short-lever-19 + bench-fixed-pivot-19": [
+      21.4103,
+      42.0419,
+      -32.6298
+    ],
+    "bench-turn-port--1--68 + bench-turn-port-pin--1--68": [
+      -34.5897,
+      34.0419,
+      -64.6298
+    ],
+    "bench-turn-port--1--20 + bench-turn-port-pin--1--20": [
+      -34.5897,
+      42.0419,
+      -23.3702
+    ],
+    "bench-side-Y-axle--1--20 + bench-port-gap--1--20": [
+      -42.6637,
+      36.0,
+      -20.32
+    ],
+    "bench-turn-port-1--68 + bench-turn-port-pin-1--68": [
+      24.5897,
+      29.9581,
+      -64.6298
+    ],
+    "bench-turn-port-1--20 + bench-turn-port-pin-1--20": [
+      24.5897,
+      37.9581,
+      -23.3702
+    ],
+    "bench-side-Y-axle-1--20 + bench-port-gap-1--20": [
+      37.3363,
+      36.0,
+      -20.32
+    ]
+  },
+  "commandable_hand_fixture_geometry": [
+    {
+      "hand_fixture_degrees_candidate": 0.0,
+      "axis_separation_mm_if_rack_seated": 8.0,
+      "anchor_x_mm_from_pivot": 8.0,
+      "anchor_y_mm": 40.0,
+      "seated_nominal_axis_y": 39.2,
+      "actual_extension_mm": null,
+      "actual_outward_force_N": null,
+      "measured_pose_accepted": false
+    },
+    {
+      "hand_fixture_degrees_candidate": -2.5,
+      "axis_separation_mm_if_rack_seated": 8.348958571000649,
+      "anchor_x_mm_from_pivot": 7.992385772654862,
+      "anchor_y_mm": 39.65104490107731,
+      "seated_nominal_axis_y": 39.2,
+      "actual_extension_mm": null,
+      "actual_outward_force_N": null,
+      "measured_pose_accepted": false
+    },
+    {
+      "hand_fixture_degrees_candidate": -5.0,
+      "axis_separation_mm_if_rack_seated": 8.69729921964036,
+      "anchor_x_mm_from_pivot": 7.969557584733964,
+      "anchor_y_mm": 39.302754058018735,
+      "seated_nominal_axis_y": 39.2,
+      "actual_extension_mm": null,
+      "actual_outward_force_N": null,
+      "measured_pose_accepted": false
+    },
+    {
+      "hand_fixture_degrees_candidate": -10.0,
+      "axis_separation_mm_if_rack_seated": 9.389972010384504,
+      "anchor_x_mm_from_pivot": 7.878462024097664,
+      "anchor_y_mm": 38.61081457866456,
+      "seated_nominal_axis_y": 39.2,
+      "actual_extension_mm": null,
+      "actual_outward_force_N": null,
+      "measured_pose_accepted": false
+    },
+    {
+      "hand_fixture_degrees_candidate": -15.0,
+      "axis_separation_mm_if_rack_seated": 10.074241013998122,
+      "anchor_x_mm_from_pivot": 7.7274066103125465,
+      "anchor_y_mm": 37.929447639179834,
+      "seated_nominal_axis_y": 39.2,
+      "actual_extension_mm": null,
+      "actual_outward_force_N": null,
+      "measured_pose_accepted": false
+    }
+  ],
+  "parts_source": "Official LDraw local archived assets cdd8e07; arm and spring sizing is not real force.",
+  "mandatory_measurements": [
+    "fixture axis zero",
+    "actual 45590 variant/aging",
+    "both end outward force, deflection and hysteresis",
+    "real rack contact site/slop",
+    "same four channels under single-end failure",
+    "instrument calibrations"
+  ],
+  "rigid_45590_scope": "Only original undeformed shape at neutral is assembled. No guessed elastomer force or deformed mesh is drawn."
+}
