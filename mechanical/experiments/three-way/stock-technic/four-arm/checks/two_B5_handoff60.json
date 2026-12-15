@@ -1,0 +1,294 @@
+{
+  "scope": "Actual B5 diagonal 60-degree pickup/release named phase trials.\n\nThe rigid virtual pad engagement is a geometry witness, not measured grip.\nA holding pair does not automatically authorize the tray or its neighbor.\nEach phase is independent; a witnessed stop breaks the sequential trial.\n",
+  "nominal_first_contact": {
+    "angle_deg": 60.0,
+    "target_aperture_fraction": 0.5757067670822144,
+    "contact_witnesses": [
+      {
+        "id": "L-B5-lower-pressure-dogbone",
+        "triangle": 308,
+        "native_mm": [
+          -26.270276129106232,
+          17.581503737370216,
+          27.697323194596283
+        ],
+        "depth_mm": 0.302676805403717,
+        "nearest_outer_cube_plane": [
+          2,
+          1.0
+        ],
+        "own_axial_band": true
+      },
+      {
+        "id": "L-B5-upper-pressure-dogbone",
+        "triangle": 308,
+        "native_mm": [
+          -26.270276129106232,
+          -17.581503737370216,
+          -27.697323194596283
+        ],
+        "depth_mm": 0.302676805403717,
+        "nearest_outer_cube_plane": [
+          2,
+          -1.0
+        ],
+        "own_axial_band": true
+      }
+    ],
+    "limits": "0.30mm strict geometric engagement on both pads inside the unchamfered cube; not measured pressure or useful torque."
+  },
+  "attempts": [
+    {
+      "phase": "upper_LR_diagonal_pickup",
+      "samples_checked": 19,
+      "total_samples": 19,
+      "stop_witnesses": [],
+      "support": "tray",
+      "result": "discrete no forbidden contact; no pressure or continuous release proof"
+    },
+    {
+      "phase": "lower_tray_between_LR_loaded_and_FB_open",
+      "samples_checked": 28,
+      "total_samples": 28,
+      "stop_witnesses": [],
+      "support": "tray",
+      "result": "discrete no forbidden contact; no pressure or continuous release proof"
+    },
+    {
+      "phase": "lower_FB_diagonal_regrip_with_LR_holding",
+      "samples_checked": 19,
+      "total_samples": 19,
+      "stop_witnesses": [],
+      "support": "only nominal contact candidate",
+      "result": "discrete no forbidden contact; no pressure or continuous release proof"
+    },
+    {
+      "phase": "lower_LR_release_with_FB_diagonal_hold",
+      "samples_checked": 19,
+      "total_samples": 19,
+      "stop_witnesses": [],
+      "support": "only nominal contact candidate",
+      "result": "discrete no forbidden contact; no pressure or continuous release proof"
+    }
+  ],
+  "independent_alternatives": [
+    {
+      "phase": "lower_LR_return_to_standard0_while_FB_diagonal",
+      "samples_checked": 6,
+      "total_samples": 31,
+      "stop_witnesses": [
+        {
+          "arm": "L",
+          "opening_fraction": 1.0,
+          "native_roll_deg": 50.0,
+          "drop_mm": 40.8,
+          "head": null,
+          "fixture": null,
+          "cube": [
+            {
+              "id": "L-B5-lower-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                25.6605740138204,
+                27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            },
+            {
+              "id": "L-B5-upper-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                -25.6605740138204,
+                -27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            }
+          ]
+        },
+        {
+          "arm": "R",
+          "opening_fraction": 1.0,
+          "native_roll_deg": 50.0,
+          "drop_mm": 40.8,
+          "head": null,
+          "fixture": null,
+          "cube": [
+            {
+              "id": "L-B5-lower-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                25.6605740138204,
+                27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            },
+            {
+              "id": "L-B5-upper-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                -25.6605740138204,
+                -27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            }
+          ]
+        }
+      ],
+      "support": "only nominal contact candidate",
+      "result": "strict stop"
+    },
+    {
+      "phase": "lower_LR_return_to_standard90_while_FB_diagonal",
+      "samples_checked": 4,
+      "total_samples": 16,
+      "stop_witnesses": [
+        {
+          "arm": "L",
+          "opening_fraction": 1.0,
+          "native_roll_deg": 66.0,
+          "drop_mm": 40.8,
+          "head": {
+            "parts": [
+              "L-B5-lower-4L-cheek-P",
+              "F-106"
+            ],
+            "ldraw": [
+              "32449.dat",
+              "32526.dat"
+            ],
+            "point_native_mm": [
+              -24.03517919509029,
+              18.45489789631277,
+              60.89080817970304
+            ],
+            "triangles": [
+              108,
+              2161
+            ]
+          },
+          "fixture": null,
+          "cube": []
+        },
+        {
+          "arm": "R",
+          "opening_fraction": 1.0,
+          "native_roll_deg": 66.0,
+          "drop_mm": 40.8,
+          "head": {
+            "parts": [
+              "R-B5-lower-4L-cheek-P",
+              "B-106"
+            ],
+            "ldraw": [
+              "32449.dat",
+              "32526.dat"
+            ],
+            "point_native_mm": [
+              24.03517919509029,
+              18.45489789631277,
+              -60.89080817970304
+            ],
+            "triangles": [
+              108,
+              2161
+            ]
+          },
+          "fixture": null,
+          "cube": []
+        }
+      ],
+      "support": "only nominal contact candidate",
+      "result": "strict stop"
+    },
+    {
+      "phase": "lower_FB_return_to_standard0_while_LR_diagonal",
+      "samples_checked": 6,
+      "total_samples": 31,
+      "stop_witnesses": [
+        {
+          "arm": "F",
+          "opening_fraction": 1.0,
+          "native_roll_deg": 50.0,
+          "drop_mm": 40.8,
+          "head": null,
+          "fixture": null,
+          "cube": [
+            {
+              "id": "L-B5-lower-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                25.6605740138204,
+                27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            },
+            {
+              "id": "L-B5-upper-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                -25.6605740138204,
+                -27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            }
+          ]
+        },
+        {
+          "arm": "B",
+          "opening_fraction": 1.0,
+          "native_roll_deg": 50.0,
+          "drop_mm": 40.8,
+          "head": null,
+          "fixture": null,
+          "cube": [
+            {
+              "id": "L-B5-lower-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                25.6605740138204,
+                27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            },
+            {
+              "id": "L-B5-upper-pressure-dogbone",
+              "ldraw": "45590.dat",
+              "kind": "rubber",
+              "triangle": 346,
+              "point_native_mm": [
+                -25.81025989143192,
+                -25.6605740138204,
+                -27.657433058886312
+              ],
+              "sample_depth_mm": 0.342566941113688
+            }
+          ]
+        }
+      ],
+      "support": "only nominal contact candidate",
+      "result": "strict stop"
+    }
+  ],
+  "production_interlock": "Do not drop unsupported geometry or change the original controller. No real normal force, grip torque, N-1 hold, or safe homing proved."
+}

@@ -1,0 +1,139 @@
+{
+  "baseline_geometry_match_at_40p8": true,
+  "variant": "48.8 mm bilateral OEM 32140 stop",
+  "limits": "48.8 mm two-sided OEM hardstop candidate, no modification to source guides.\n\nReplace each 32523 horizontal 40.8-mm stop by one 32140 real L-arm,\ntwo existing inner guide holes on x=\u00b172 y104/112; stop toe at x=\u00b180\ny120. No change to the old branch or motion commands. Exact native parts\nand fit checks make this only a candidate; a real physical build is missing.\n",
+  "stations": [
+    {
+      "side": "R",
+      "stock_mating": [
+        {
+          "pin": "R_low48_pin72_104",
+          "pin_axis_mm": [
+            72.0,
+            104.0,
+            -4.0
+          ],
+          "hosts": {
+            "R_low48_L32140": [
+              [
+                72.0,
+                104.0,
+                -8.0
+              ]
+            ],
+            "R_inner9L": [
+              [
+                72.0,
+                104.0,
+                0.0
+              ]
+            ]
+          },
+          "two_real_round_primitive_holes": true
+        },
+        {
+          "pin": "R_low48_pin72_112",
+          "pin_axis_mm": [
+            72.0,
+            112.0,
+            -4.0
+          ],
+          "hosts": {
+            "R_low48_L32140": [
+              [
+                72.0,
+                112.0,
+                -8.0
+              ]
+            ],
+            "R_inner9L": [
+              [
+                72.0,
+                112.0,
+                0.0
+              ]
+            ]
+          },
+          "two_real_round_primitive_holes": true
+        }
+      ],
+      "foot_xy_native": [
+        80.0,
+        -8.0
+      ],
+      "fixed_stop_y_native": 116.4,
+      "nominal_test_y_hit_move_at_top": 67.60000000000001,
+      "paired_travel_mm": 48.8,
+      "strict_other_fixed_geometry": {
+        "L-body": null,
+        "pins": null
+      }
+    },
+    {
+      "side": "L",
+      "stock_mating": [
+        {
+          "pin": "L_low48_pin72_104",
+          "pin_axis_mm": [
+            -72.0,
+            104.0,
+            4.0
+          ],
+          "hosts": {
+            "L_low48_L32140": [
+              [
+                -72.0,
+                104.0,
+                8.0
+              ]
+            ],
+            "L_inner9L": [
+              [
+                -72.0,
+                104.0,
+                0.0
+              ]
+            ]
+          },
+          "two_real_round_primitive_holes": true
+        },
+        {
+          "pin": "L_low48_pin72_112",
+          "pin_axis_mm": [
+            -72.0,
+            112.0,
+            4.0
+          ],
+          "hosts": {
+            "L_low48_L32140": [
+              [
+                -72.0,
+                112.0,
+                8.0
+              ]
+            ],
+            "L_inner9L": [
+              [
+                -72.0,
+                112.0,
+                0.0
+              ]
+            ]
+          },
+          "two_real_round_primitive_holes": true
+        }
+      ],
+      "foot_xy_native": [
+        -80.0,
+        8.0
+      ],
+      "fixed_stop_y_native": 116.4,
+      "nominal_test_y_hit_move_at_top": 67.60000000000001,
+      "paired_travel_mm": 48.8,
+      "strict_other_fixed_geometry": {
+        "L-body": null,
+        "pins": null
+      }
+    }
+  ]
+}
