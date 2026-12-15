@@ -1,0 +1,1060 @@
+{
+  "status": "HOLD_NO_FINAL_HANDOFF_OR_PHYSICAL_VALIDATION",
+  "no_force_and_no_fabricated_mounts": true,
+  "stage_sequence": "Seat naked 41677 first, then real key+angle adapter, then rubber, then transverse axle. Each independent unpowered insertion; no future move approved.",
+  "actual_three_s_install_checks": [
+    {
+      "stage_s": 0.0,
+      "measure_beta_deg": 53.6572380065918,
+      "native_fixed_real_joints": [
+        {
+          "arm": "P",
+          "root_and_outer_41677_true_axle_primitives": [
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 0 1 0 0 0 10 0 0 0 1 axlehol4.dat",
+                "centre": [
+                  46.0,
+                  8.0,
+                  0.0
+                ],
+                "part": "41677-front-P"
+              }
+            ],
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 20 -1 0 0 0 10 0 0 0 -1 axlehol4.dat",
+                "centre": [
+                  46.0,
+                  8.0,
+                  8.0
+                ],
+                "part": "41677-front-P"
+              }
+            ]
+          ],
+          "stock_6536_true_key_axis": [
+            {
+              "local_native_primitive": "1 16 0 0 0 0 0 -1 0 1 0 1 0 0 bush0.dat",
+              "centre": [
+                52.0,
+                8.0,
+                8.0
+              ],
+              "part": "front-6536-P"
+            }
+          ],
+          "actual_6536_round_W_hole_centres": [
+            [
+              52.0,
+              16.0,
+              8.0
+            ],
+            [
+              52.0,
+              16.0,
+              8.0
+            ]
+          ],
+          "actual_45590_cross_W_anchor": [
+            {
+              "local_native_primitive": "1 16 0 0 -10 1 0 0 0 0 -1 0 20 0 axlehole.dat",
+              "centre": [
+                52.0,
+                16.0,
+                0.0
+              ],
+              "part": "actual-45590-contact-P"
+            }
+          ],
+          "measured_native_spans_mm": {
+            "twin_4519_U": [
+              24.0,
+              48.0
+            ],
+            "front_41677_U": [
+              44.0,
+              48.0
+            ],
+            "added_32062_U": [
+              40.0,
+              56.0
+            ],
+            "added_32062_W": [
+              -4.0,
+              12.0
+            ],
+            "rubber_45590_W": [
+              -4.0,
+              4.0
+            ],
+            "right_angle_block_W": [
+              4.0,
+              12.0
+            ]
+          },
+          "can_assemble_and_hold_rubber_angle": false,
+          "evidence_limit": "Real cross and round native bores. Through-round 6536 lets the rubber rotate; no connected closure, axial retention, or load claim."
+        },
+        {
+          "arm": "N",
+          "root_and_outer_41677_true_axle_primitives": [
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 0 1 0 0 0 10 0 0 0 1 axlehol4.dat",
+                "centre": [
+                  46.0,
+                  -8.0,
+                  0.0
+                ],
+                "part": "41677-front-N"
+              }
+            ],
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 20 -1 0 0 0 10 0 0 0 -1 axlehol4.dat",
+                "centre": [
+                  46.0,
+                  -8.0,
+                  -8.0
+                ],
+                "part": "41677-front-N"
+              }
+            ]
+          ],
+          "stock_6536_true_key_axis": [
+            {
+              "local_native_primitive": "1 16 0 0 0 0 0 -1 0 1 0 1 0 0 bush0.dat",
+              "centre": [
+                52.0,
+                -8.0,
+                -8.0
+              ],
+              "part": "front-6536-N"
+            }
+          ],
+          "actual_6536_round_W_hole_centres": [
+            [
+              52.0,
+              -16.0,
+              -8.0
+            ],
+            [
+              52.0,
+              -16.0,
+              -8.0
+            ]
+          ],
+          "actual_45590_cross_W_anchor": [
+            {
+              "local_native_primitive": "1 16 0 0 -10 1 0 0 0 0 -1 0 20 0 axlehole.dat",
+              "centre": [
+                52.0,
+                -16.0,
+                0.0
+              ],
+              "part": "actual-45590-contact-N"
+            }
+          ],
+          "measured_native_spans_mm": {
+            "twin_4519_U": [
+              24.0,
+              48.0
+            ],
+            "front_41677_U": [
+              44.0,
+              48.0
+            ],
+            "added_32062_U": [
+              40.0,
+              56.0
+            ],
+            "added_32062_W": [
+              -12.0,
+              4.0
+            ],
+            "rubber_45590_W": [
+              -4.0,
+              4.0
+            ],
+            "right_angle_block_W": [
+              -12.0,
+              -4.0
+            ]
+          },
+          "can_assemble_and_hold_rubber_angle": false,
+          "evidence_limit": "Real cross and round native bores. Through-round 6536 lets the rubber rotate; no connected closure, axial retention, or load claim."
+        }
+      ],
+      "checks": [
+        {
+          "stage": 0.0,
+          "step": 0,
+          "side": "P",
+          "pieces": [
+            "41677.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 0.0,
+          "step": 1,
+          "side": "P",
+          "pieces": [
+            "6536.dat",
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 8,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              3.5,
+              0.0,
+              0.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "front-6536-P",
+                "fixed-top-tie-48.0"
+              ],
+              "ldraw": [
+                "6536.dat",
+                "32525.dat"
+              ],
+              "point_native_mm": [
+                51.91418372154428,
+                16.07132864960575,
+                11.585816278455717
+              ],
+              "triangles": [
+                566,
+                1670
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 0.0,
+          "step": 2,
+          "side": "P",
+          "pieces": [
+            "45590.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 33,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              0.0,
+              0.0,
+              -16.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "actual-45590-contact-P",
+                "fixed-top-tie-48.0"
+              ],
+              "ldraw": [
+                "45590.dat",
+                "32525.dat"
+              ],
+              "point_native_mm": [
+                51.78415066519376,
+                14.299220005111964,
+                -18.638270533625995
+              ],
+              "triangles": [
+                66,
+                3073
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": true
+        },
+        {
+          "stage": 0.0,
+          "step": 3,
+          "side": "P",
+          "pieces": [
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 33,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              0.0,
+              0.0,
+              -16.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "rubber-eye-cross-2L-32062-P",
+                "fixed-top-tie-48.0"
+              ],
+              "ldraw": [
+                "32062.dat",
+                "32525.dat"
+              ],
+              "point_native_mm": [
+                51.2,
+                15.2,
+                -11.440919780506926
+              ],
+              "triangles": [
+                0,
+                2908
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": true
+        },
+        {
+          "stage": 0.0,
+          "step": 0,
+          "side": "N",
+          "pieces": [
+            "41677.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": true
+        },
+        {
+          "stage": 0.0,
+          "step": 1,
+          "side": "N",
+          "pieces": [
+            "6536.dat",
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 8,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              3.5,
+              0.0,
+              0.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "front-6536-N",
+                "dock-lower-fixed-bridge-48"
+              ],
+              "ldraw": [
+                "6536.dat",
+                "32525.dat"
+              ],
+              "point_native_mm": [
+                51.92836744308857,
+                -16.142657299211496,
+                -11.171632556911433
+              ],
+              "triangles": [
+                566,
+                2635
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": true
+        },
+        {
+          "stage": 0.0,
+          "step": 2,
+          "side": "N",
+          "pieces": [
+            "45590.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 33,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              0.0,
+              0.0,
+              16.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "actual-45590-contact-N",
+                "dock-lower-fixed-bridge-48"
+              ],
+              "ldraw": [
+                "45590.dat",
+                "32525.dat"
+              ],
+              "point_native_mm": [
+                51.86436256485197,
+                -17.452628519915535,
+                13.195887173605698
+              ],
+              "triangles": [
+                52,
+                1329
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": true
+        },
+        {
+          "stage": 0.0,
+          "step": 3,
+          "side": "N",
+          "pieces": [
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 33,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              0.0,
+              0.0,
+              16.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "rubber-eye-cross-2L-32062-N",
+                "dock-lower-fixed-bridge-48"
+              ],
+              "ldraw": [
+                "32062.dat",
+                "32525.dat"
+              ],
+              "point_native_mm": [
+                51.2,
+                -16.8,
+                12.559080219493076
+              ],
+              "triangles": [
+                0,
+                1600
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": true
+        }
+      ]
+    },
+    {
+      "stage_s": 8.0,
+      "measure_beta_deg": 53.6572380065918,
+      "native_fixed_real_joints": [
+        {
+          "arm": "P",
+          "root_and_outer_41677_true_axle_primitives": [
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 0 1 0 0 0 10 0 0 0 1 axlehol4.dat",
+                "centre": [
+                  54.0,
+                  8.0,
+                  0.0
+                ],
+                "part": "41677-front-P"
+              }
+            ],
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 20 -1 0 0 0 10 0 0 0 -1 axlehol4.dat",
+                "centre": [
+                  54.0,
+                  8.0,
+                  8.0
+                ],
+                "part": "41677-front-P"
+              }
+            ]
+          ],
+          "stock_6536_true_key_axis": [
+            {
+              "local_native_primitive": "1 16 0 0 0 0 0 -1 0 1 0 1 0 0 bush0.dat",
+              "centre": [
+                60.0,
+                8.0,
+                8.0
+              ],
+              "part": "front-6536-P"
+            }
+          ],
+          "actual_6536_round_W_hole_centres": [
+            [
+              60.0,
+              16.0,
+              8.0
+            ],
+            [
+              60.0,
+              16.0,
+              8.0
+            ]
+          ],
+          "actual_45590_cross_W_anchor": [
+            {
+              "local_native_primitive": "1 16 0 0 -10 1 0 0 0 0 -1 0 20 0 axlehole.dat",
+              "centre": [
+                60.0,
+                16.0,
+                0.0
+              ],
+              "part": "actual-45590-contact-P"
+            }
+          ],
+          "measured_native_spans_mm": {
+            "twin_4519_U": [
+              32.0,
+              56.0
+            ],
+            "front_41677_U": [
+              52.0,
+              56.0
+            ],
+            "added_32062_U": [
+              48.0,
+              64.0
+            ],
+            "added_32062_W": [
+              -4.0,
+              12.0
+            ],
+            "rubber_45590_W": [
+              -4.0,
+              4.0
+            ],
+            "right_angle_block_W": [
+              4.0,
+              12.0
+            ]
+          },
+          "can_assemble_and_hold_rubber_angle": false,
+          "evidence_limit": "Real cross and round native bores. Through-round 6536 lets the rubber rotate; no connected closure, axial retention, or load claim."
+        },
+        {
+          "arm": "N",
+          "root_and_outer_41677_true_axle_primitives": [
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 0 1 0 0 0 10 0 0 0 1 axlehol4.dat",
+                "centre": [
+                  54.0,
+                  -8.0,
+                  0.0
+                ],
+                "part": "41677-front-N"
+              }
+            ],
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 20 -1 0 0 0 10 0 0 0 -1 axlehol4.dat",
+                "centre": [
+                  54.0,
+                  -8.0,
+                  -8.0
+                ],
+                "part": "41677-front-N"
+              }
+            ]
+          ],
+          "stock_6536_true_key_axis": [
+            {
+              "local_native_primitive": "1 16 0 0 0 0 0 -1 0 1 0 1 0 0 bush0.dat",
+              "centre": [
+                60.0,
+                -8.0,
+                -8.0
+              ],
+              "part": "front-6536-N"
+            }
+          ],
+          "actual_6536_round_W_hole_centres": [
+            [
+              60.0,
+              -16.0,
+              -8.0
+            ],
+            [
+              60.0,
+              -16.0,
+              -8.0
+            ]
+          ],
+          "actual_45590_cross_W_anchor": [
+            {
+              "local_native_primitive": "1 16 0 0 -10 1 0 0 0 0 -1 0 20 0 axlehole.dat",
+              "centre": [
+                60.0,
+                -16.0,
+                0.0
+              ],
+              "part": "actual-45590-contact-N"
+            }
+          ],
+          "measured_native_spans_mm": {
+            "twin_4519_U": [
+              32.0,
+              56.0
+            ],
+            "front_41677_U": [
+              52.0,
+              56.0
+            ],
+            "added_32062_U": [
+              48.0,
+              64.0
+            ],
+            "added_32062_W": [
+              -12.0,
+              4.0
+            ],
+            "rubber_45590_W": [
+              -4.0,
+              4.0
+            ],
+            "right_angle_block_W": [
+              -12.0,
+              -4.0
+            ]
+          },
+          "can_assemble_and_hold_rubber_angle": false,
+          "evidence_limit": "Real cross and round native bores. Through-round 6536 lets the rubber rotate; no connected closure, axial retention, or load claim."
+        }
+      ],
+      "checks": [
+        {
+          "stage": 8.0,
+          "step": 0,
+          "side": "P",
+          "pieces": [
+            "41677.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 8.0,
+          "step": 1,
+          "side": "P",
+          "pieces": [
+            "6536.dat",
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 8.0,
+          "step": 2,
+          "side": "P",
+          "pieces": [
+            "45590.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 8.0,
+          "step": 3,
+          "side": "P",
+          "pieces": [
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 8.0,
+          "step": 0,
+          "side": "N",
+          "pieces": [
+            "41677.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 8.0,
+          "step": 1,
+          "side": "N",
+          "pieces": [
+            "6536.dat",
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 8.0,
+          "step": 2,
+          "side": "N",
+          "pieces": [
+            "45590.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 8,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              0.0,
+              0.0,
+              16.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "actual-45590-contact-N",
+                "dock-side-through-pin-front-P-upper"
+              ],
+              "ldraw": [
+                "45590.dat",
+                "3705.dat"
+              ],
+              "point_native_mm": [
+                57.78619962701657,
+                -15.2,
+                20.0
+              ],
+              "triangles": [
+                26,
+                21
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 8.0,
+          "step": 3,
+          "side": "N",
+          "pieces": [
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 8,
+          "first_block": {
+            "offset_local_uvw_mm": [
+              0.0,
+              0.0,
+              16.0
+            ],
+            "hard_witness": {
+              "parts": [
+                "rubber-eye-cross-2L-32062-N",
+                "dock-side-through-pin-front-P-upper"
+              ],
+              "ldraw": [
+                "32062.dat",
+                "3705.dat"
+              ],
+              "point_native_mm": [
+                58.327603456116414,
+                -16.363801728058206,
+                16.4
+              ],
+              "triangles": [
+                136,
+                30
+              ]
+            }
+          },
+          "final_fit_reported_even_if_previous_part_failed": true
+        }
+      ]
+    },
+    {
+      "stage_s": 16.0,
+      "measure_beta_deg": 53.6572380065918,
+      "native_fixed_real_joints": [
+        {
+          "arm": "P",
+          "root_and_outer_41677_true_axle_primitives": [
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 0 1 0 0 0 10 0 0 0 1 axlehol4.dat",
+                "centre": [
+                  62.0,
+                  8.0,
+                  0.0
+                ],
+                "part": "41677-front-P"
+              }
+            ],
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 20 -1 0 0 0 10 0 0 0 -1 axlehol4.dat",
+                "centre": [
+                  62.0,
+                  8.0,
+                  8.0
+                ],
+                "part": "41677-front-P"
+              }
+            ]
+          ],
+          "stock_6536_true_key_axis": [
+            {
+              "local_native_primitive": "1 16 0 0 0 0 0 -1 0 1 0 1 0 0 bush0.dat",
+              "centre": [
+                68.0,
+                8.0,
+                8.0
+              ],
+              "part": "front-6536-P"
+            }
+          ],
+          "actual_6536_round_W_hole_centres": [
+            [
+              68.0,
+              16.0,
+              8.0
+            ],
+            [
+              68.0,
+              16.0,
+              8.0
+            ]
+          ],
+          "actual_45590_cross_W_anchor": [
+            {
+              "local_native_primitive": "1 16 0 0 -10 1 0 0 0 0 -1 0 20 0 axlehole.dat",
+              "centre": [
+                68.0,
+                16.0,
+                0.0
+              ],
+              "part": "actual-45590-contact-P"
+            }
+          ],
+          "measured_native_spans_mm": {
+            "twin_4519_U": [
+              40.0,
+              64.0
+            ],
+            "front_41677_U": [
+              60.0,
+              64.0
+            ],
+            "added_32062_U": [
+              56.0,
+              72.0
+            ],
+            "added_32062_W": [
+              -4.0,
+              12.0
+            ],
+            "rubber_45590_W": [
+              -4.0,
+              4.0
+            ],
+            "right_angle_block_W": [
+              4.0,
+              12.0
+            ]
+          },
+          "can_assemble_and_hold_rubber_angle": false,
+          "evidence_limit": "Real cross and round native bores. Through-round 6536 lets the rubber rotate; no connected closure, axial retention, or load claim."
+        },
+        {
+          "arm": "N",
+          "root_and_outer_41677_true_axle_primitives": [
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 0 1 0 0 0 10 0 0 0 1 axlehol4.dat",
+                "centre": [
+                  62.0,
+                  -8.0,
+                  0.0
+                ],
+                "part": "41677-front-N"
+              }
+            ],
+            [
+              {
+                "local_native_primitive": "1 16 0 -5 20 -1 0 0 0 10 0 0 0 -1 axlehol4.dat",
+                "centre": [
+                  62.0,
+                  -8.0,
+                  -8.0
+                ],
+                "part": "41677-front-N"
+              }
+            ]
+          ],
+          "stock_6536_true_key_axis": [
+            {
+              "local_native_primitive": "1 16 0 0 0 0 0 -1 0 1 0 1 0 0 bush0.dat",
+              "centre": [
+                68.0,
+                -8.0,
+                -8.0
+              ],
+              "part": "front-6536-N"
+            }
+          ],
+          "actual_6536_round_W_hole_centres": [
+            [
+              68.0,
+              -16.0,
+              -8.0
+            ],
+            [
+              68.0,
+              -16.0,
+              -8.0
+            ]
+          ],
+          "actual_45590_cross_W_anchor": [
+            {
+              "local_native_primitive": "1 16 0 0 -10 1 0 0 0 0 -1 0 20 0 axlehole.dat",
+              "centre": [
+                68.0,
+                -16.0,
+                0.0
+              ],
+              "part": "actual-45590-contact-N"
+            }
+          ],
+          "measured_native_spans_mm": {
+            "twin_4519_U": [
+              40.0,
+              64.0
+            ],
+            "front_41677_U": [
+              60.0,
+              64.0
+            ],
+            "added_32062_U": [
+              56.0,
+              72.0
+            ],
+            "added_32062_W": [
+              -12.0,
+              4.0
+            ],
+            "rubber_45590_W": [
+              -4.0,
+              4.0
+            ],
+            "right_angle_block_W": [
+              -12.0,
+              -4.0
+            ]
+          },
+          "can_assemble_and_hold_rubber_angle": false,
+          "evidence_limit": "Real cross and round native bores. Through-round 6536 lets the rubber rotate; no connected closure, axial retention, or load claim."
+        }
+      ],
+      "checks": [
+        {
+          "stage": 16.0,
+          "step": 0,
+          "side": "P",
+          "pieces": [
+            "41677.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 16.0,
+          "step": 1,
+          "side": "P",
+          "pieces": [
+            "6536.dat",
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 16.0,
+          "step": 2,
+          "side": "P",
+          "pieces": [
+            "45590.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 16.0,
+          "step": 3,
+          "side": "P",
+          "pieces": [
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 16.0,
+          "step": 0,
+          "side": "N",
+          "pieces": [
+            "41677.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 16.0,
+          "step": 1,
+          "side": "N",
+          "pieces": [
+            "6536.dat",
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 16.0,
+          "step": 2,
+          "side": "N",
+          "pieces": [
+            "45590.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        },
+        {
+          "stage": 16.0,
+          "step": 3,
+          "side": "N",
+          "pieces": [
+            "32062.dat"
+          ],
+          "path_samples": 33,
+          "blocked_count": 0,
+          "first_block": null,
+          "final_fit_reported_even_if_previous_part_failed": false
+        }
+      ]
+    }
+  ],
+  "removal": "Same chosen insertion path in reverse only if exact parts/relative jig unchanged; no physical clips or preload force modeled."
+}
