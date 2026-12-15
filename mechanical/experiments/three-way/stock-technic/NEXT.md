@@ -36,3 +36,10 @@
 - [两段单输入原厂机构反例](four-arm/sequence/README.md)：有足够理论行程的长曲柄不能硬过定座；单一直槽允许提前关夹或未全开就退，准备用端位与开位独立锁，不能伪称已接同一舵机。
 - [转台对置 12 mm 夹头与杯/壳连续间隔](turntable/correction/opposed-12-machine-envelope.json)：六路径几何最紧是翻方 **0.623 mm**，下界覆盖样间，不包括部件真实制造偏差、舵机架、齿条浮动和持力。
 - [单掌贯穿轴 V4](in-hand/five-x-direct-v4-notes.md)已有原厂轴→杯芯→托鞋的明示孔连接和可离线打开的四步 MPD，仍不减中心托柱。原厂薄止件/短轴 A2 提升平面内容错，但竖向偏位必须证明真正分载，不能以弹簧几何代替承重。
+
+### 机体与传力最新检查点
+
+- [窄站原厂证据](four-arm/compact/models/S1-audit.json)：四个裸站在原输入轴位置避免早期宽轴导穿入。不能直接按原四翼底脚镜像安装；R 正脚避让原托盘手柄后，另三臂必须独立复核。若参考 X104 竖壳路线，[联合安装与方偏位反例](four-arm/axial/narrow-root/true-X104-coupled-feed-stress.json)说明两类误差单独通过仍不足。
+- [原厂横销双约束台架](four-arm/and-latch/README.md)出现真正硬挡、能避免已证伪的直槽时序，但横销尚未被固定止壁闭环捕获，且实际同一执行器没有驱动到位。
+- [转台原厂双侧 A/P/Q 与对置夹持 MPD](turntable/correction/dual-APQ-opposed-12.mpd)是实件模块，543 个开合/输入样点未见非配合严格交线。尚未装合完整舵机固定部和齿条抗浮，不能上电验证或宣称整机。
+- [单手水平容差 A2 与独立弹簧 C](in-hand/five-x-tolerant-notes.md)分别是几何容错与弹簧反力方向试样；[直接合装反例](in-hand/five-x-tolerant-c-integration.json)说明必须改支架/受力路径。保持托柱，使用[测力模板](in-hand/five-x-tolerant-force-template.csv)而非数值假定左右成功分载。
