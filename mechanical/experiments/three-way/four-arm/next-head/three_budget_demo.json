@@ -1,0 +1,1144 @@
+{
+  "id": "BRIDGE_FINGER_SYNTHETIC_NOT_HARDWARE",
+  "limits": {
+    "hardware_width_mm": 7,
+    "tread_width_mm": 5,
+    "load_factor": 1.5,
+    "hard_clearance_target_mm": 0.5,
+    "rubber_clearance_target_mm": 0.5,
+    "tip_displacement_budget_mm": 0.25,
+    "roll_budget_deg": 0.6,
+    "axial_play_budget_mm": 0.15
+  },
+  "cases": [
+    {
+      "id": "layer_driver_CW",
+      "motion": "turn_layer",
+      "direction": "CW",
+      "actuator_power": "on",
+      "min_contacts": 2,
+      "weight_along_slip_N": {
+        "range": [
+          1,
+          1
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "scene_torque_Nm": {
+        "range": [
+          0.13,
+          0.15
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "critical_hardware_width_mm": {
+        "range": [
+          6.7,
+          7
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "critical_tread_width_mm": {
+        "range": [
+          4.6,
+          5
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "loaded_hard_margin_mm": {
+        "range": [
+          1.1,
+          2.0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "loaded_tread_margin_mm": {
+        "range": [
+          1.0,
+          2.2
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        },
+        {
+          "id": "p2",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.5
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        }
+      ],
+      "flex": {
+        "side_force_N": {
+          "range": [
+            -3,
+            4
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "tip_stiffness_N_per_mm": {
+          "range": [
+            32,
+            40
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "free_shift_mm": {
+          "range": [
+            -0.06,
+            0.08
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "axial_play_mm": {
+          "range": [
+            -0.08,
+            0.1
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "direct_roll_deg": {
+          "range": [
+            -0.35,
+            0.46
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        }
+      }
+    },
+    {
+      "id": "anchor_reaction_CCW",
+      "motion": "counter_torque",
+      "direction": "CCW",
+      "actuator_power": "on",
+      "min_contacts": 2,
+      "weight_along_slip_N": {
+        "range": [
+          1.1,
+          1.2
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "scene_torque_Nm": {
+        "range": [
+          -0.17,
+          -0.13
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "critical_hardware_width_mm": {
+        "range": [
+          6.7,
+          7
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "critical_tread_width_mm": {
+        "range": [
+          4.6,
+          5
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "loaded_hard_margin_mm": {
+        "range": [
+          1.1,
+          2.0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "loaded_tread_margin_mm": {
+        "range": [
+          1.0,
+          2.2
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.65
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.65
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        },
+        {
+          "id": "p2",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.6
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.6
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        }
+      ],
+      "flex": {
+        "side_force_N": {
+          "range": [
+            -3,
+            4
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "tip_stiffness_N_per_mm": {
+          "range": [
+            32,
+            40
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "free_shift_mm": {
+          "range": [
+            -0.06,
+            0.08
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "axial_play_mm": {
+          "range": [
+            -0.08,
+            0.1
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "direct_roll_deg": {
+          "range": [
+            -0.35,
+            0.46
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        }
+      }
+    },
+    {
+      "id": "whole_flip_loaded",
+      "motion": "weight_transfer",
+      "direction": "+X",
+      "actuator_power": "on",
+      "min_contacts": 4,
+      "weight_along_slip_N": {
+        "range": [
+          1.6,
+          1.8
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "scene_torque_Nm": {
+        "range": [
+          0.06,
+          0.08
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "critical_hardware_width_mm": {
+        "range": [
+          6.7,
+          7
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "critical_tread_width_mm": {
+        "range": [
+          4.6,
+          5
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "loaded_hard_margin_mm": {
+        "range": [
+          1.1,
+          2.0
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "loaded_tread_margin_mm": {
+        "range": [
+          1.0,
+          2.2
+        ],
+        "evidence": "ASSUMED",
+        "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+      },
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        },
+        {
+          "id": "p2",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        },
+        {
+          "id": "p3",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        },
+        {
+          "id": "p4",
+          "in_contact": {
+            "state": "yes",
+            "evidence": "ASSUMED",
+            "ref": "示例假设都夹上了"
+          },
+          "weight_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "torque_share": {
+            "range": [
+              0,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "lever_m": {
+            "range": [
+              0.028,
+              0.028
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_weight": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "mu_along_tangent": {
+            "range": [
+              0.55,
+              0.7
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "normal_N": {
+            "range": [
+              9,
+              10
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": [
+              13,
+              14
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": [
+              10,
+              11
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_demand_N": {
+            "range": [
+              -0.8,
+              1.1
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "extraction_proof_N": {
+            "range": [
+              3.5,
+              4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_torque_Nm": {
+            "range": [
+              -0.11,
+              0.17
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          },
+          "root_reaction_proof_Nm": {
+            "range": [
+              0.34,
+              0.4
+            ],
+            "evidence": "ASSUMED",
+            "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+          }
+        }
+      ],
+      "flex": {
+        "side_force_N": {
+          "range": [
+            -3,
+            4
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "tip_stiffness_N_per_mm": {
+          "range": [
+            32,
+            40
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "free_shift_mm": {
+          "range": [
+            -0.06,
+            0.08
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "axial_play_mm": {
+          "range": [
+            -0.08,
+            0.1
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        },
+        "direct_roll_deg": {
+          "range": [
+            -0.35,
+            0.46
+          ],
+          "evidence": "ASSUMED",
+          "ref": "合成计算示例，仅录流程，不是实测/材料公差"
+        }
+      }
+    }
+  ]
+}

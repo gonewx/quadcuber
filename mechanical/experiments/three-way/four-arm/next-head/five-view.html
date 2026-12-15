@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuadCuber · 窄桥夹头对照</title>
+<style>
+:root{color-scheme:dark;background:#111724;color:#eef2fa;--panel:#1a2538;--line:#3a4d68;--mute:#becbde;--blue:#86c0ff;--pink:#e3c0ff;--warn:#ffd19a;font:15px/1.55 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1500px;margin:auto;padding:clamp(12px,2.75vw,33px)}h1{font-size:clamp(1.7rem,4vw,3.05rem);margin:.05em 0}h2{font-size:1.15rem;margin:0 0 .35em}p{margin:.42em 0}.kicker{color:var(--blue);font-weight:750;letter-spacing:.1em;font-size:.8em}.sub,.hint,footer{color:var(--mute)}.hold{color:var(--warn);background:#392b22;border:1px solid #755b43;border-radius:.6em;padding:.6em .75em}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,330px);gap:.75em;margin-top:.9em}.panel,.visual{border:1px solid var(--line);border-radius:.75em;background:var(--panel);min-width:0}.panel{padding:.85em}.visual{overflow:hidden}.stage{position:relative;height:clamp(360px,65vh,710px);background:#121b2b;touch-action:none}.stage canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}.stage canvas:active{cursor:grabbing}.panes{position:absolute;inset:0;z-index:1;display:grid;grid-template-columns:1fr 1fr;pointer-events:none}.panes span{display:block;max-width:calc(100% - 1.2em);width:max-content;padding:.3em .5em;margin:.55em;border-radius:.4em;background:#141c2eeb;border:1px solid var(--line);color:#e9eef7;align-self:start;line-height:1.3}.panes small{display:block;color:var(--mute);font-size:.76rem}.panes[data-vertical=true]{grid-template-columns:1fr;grid-template-rows:1fr 1fr}.notice{position:absolute;pointer-events:none;inset:24% 3% auto 52%;text-align:center;color:var(--warn);z-index:2}.notice[hidden]{display:none}.surface{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45em;padding:.6em .8em}.tools{display:flex;flex-wrap:wrap;gap:.4em;align-items:center}.panel label.control{display:block;margin:.46em 0;color:var(--mute)}button,select{font:inherit;color:inherit;background:#132035;border:1px solid var(--line);border-radius:.45em;min-width:0;padding:.32em .55em;cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}button:hover:not(:disabled){border-color:var(--blue)}select{max-width:100%}label.control>select,input[type=range]{display:block;width:100%;margin:.22em 0;accent-color:var(--blue)}:focus-visible{outline:2px solid var(--blue);outline-offset:3px}.facts{margin-top:.62em;border-top:1px solid var(--line);padding-top:.45em;color:var(--mute);overflow-wrap:anywhere}.hard{color:var(--blue)}.rubber{color:var(--pink)}.warn{color:var(--warn)}.score{margin:.9em 0}.score ul{margin:.35em 0;padding-left:1.25em}.score pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8em}.links a{color:var(--blue);margin-right:.65em}footer{margin-top:.95em}
+@media(max-width:830px){.grid{grid-template-columns:1fr}.stage{height:500px}.notice{inset:65% 8% auto 8%}}
+</style>
+<script><!--FIVE_RUNTIME--></script>
+</head><body><main>
+<p class="kicker">QUADCUBER / FOUR-ARM GRIP</p>
+<h1>窄桥夹头：旧版与候选</h1>
+<p class="sub">同一台相机、同一颗 56 mm 参考魔方。拖动查看硬件和软接触件。蓝是保留硬件，紫是软接触件；对照橙色标旧版撤掉的硬件，青色标新定制硬指。</p>
+<p class="hold" id="hold">HOLD：三维比对不是实物防夹偏验收。没有受载保持力、实际偏差及联锁验证，不放行带载。</p>
+<div class="grid">
+<section class="visual" aria-label="同视角两套实际三维网格">
+ <div class="stage" id="stage" tabindex="0" aria-label="并排三维，方向键环绕，加减键缩放">
+ <div class="panes" id="panes"><span>旧版原夹头<small id="old-meta"></small></span><span>窄桥候选<small id="new-meta"></small></span></div>
+ <p class="notice" id="new-empty" hidden>候选未提供本姿态的实体源网格，不用包络代替。</p>
+ <p class="notice" id="failure" hidden></p>
+ </div>
+ <div class="surface"><span class="hint">拖动环绕 · Shift＋拖动平移 · 滚轮或双指缩放</span><div class="tools"><button id="zoom-in">放大</button><button id="zoom-out">缩小</button><button id="reset-view">回到夹持区</button><button id="whole-view">查看连接根部</button></div></div>
+</section>
+<section class="panel" aria-label="模型姿态与验证控制">
+ <h2>按同一工况检查</h2>
+ <label class="control">候选 CAD 关键态 <select id="pose"></select></label>
+ <label class="control">夹头翻转参考 <output id="roll-read">0°</output><input id="roll" type="range" min="-180" max="180" step="1" value="0"></label>
+ <label class="control">相邻侧 <select id="side"><option value="1">实体 B（查看器 +Z）</option><option value="-1">实体 F（查看器 −Z）</option></select></label>
+ <label class="control">相邻层角度 <output id="angle-read">0°</output><input id="angle" type="range" min="-180" max="180" step="1" value="0"></label>
+ <div class="tools"><button id="reverse-step">−5°</button><button id="forward-step">+5°</button><button id="reset-pose">复位姿态</button></div>
+ <label class="control">焦点零件与尺寸 <select id="part"></select></label>
+ <p id="part-dims" class="facts"></p>
+ <label><input type="checkbox" id="seams" checked> 显示名义层缝</label><br><label><input type="checkbox" id="mark" checked> 标出替换件</label>
+ <p class="hint">翻转和层角只是几何检查，不发送任何命令，不改变魔方贴纸。空缺姿态不插值成“已验证动画”。轴对齐框尺寸不等于真实最小间隙。</p>
+</section></div>
+<section class="panel score">
+ <h2>证据等级</h2>
+ <ul><li><strong>冻结旧 CAD：</strong>旧硬叉名义 16 mm，56 mm 等分方一侧名义余量 1.333 mm；这是基准，不是可容许实测偏差。</li>
+ <li><strong>新候选 CAD：</strong><span id="new-scope">若无新真件即不显示，结构包装和夹持力不由本页证明。</span></li>
+ <li><strong>实物：</strong>未知。夹取接管、失一臂、夹错层、偏载和轮胎接触仍需分项验证，不能凭复原动画通过。</li></ul>
+ <section id="fault-card" hidden aria-label="合成数字故障证据">
+ <h2>异常断点，不执行转层</h2>
+ <p class="hint">协议测试采用合成夹具，不是本候选 CAD 的实物试验。只读取已有测试结果。</p>
+ <div class="tools"><button id="fault-loss" type="button">单一持方臂失持</button><button id="fault-layer" type="button">夹到邻层</button><button id="fault-uncertain" type="button">净空未知</button></div>
+ <p id="fault-result" class="warn" aria-live="polite"></p>
+ </section>
+ <details id="sweep-card" hidden><summary>R 臂整机抽样：两种定向偏载</summary><p id="sweep-datum"></p><ul id="sweep-list"></ul></details>
+ <details id="witness-section" hidden><summary>冷启动、故障门与真实数字见证</summary><pre id="witness-data"></pre></details>
+ <details><summary>LDraw 与 Three.js 资产来源</summary><pre><!--FIVE_LICENSE--></pre></details>
+</section>
+<footer>实验分支，不替换已发布的整机 3D、原夹头模型或固件。</footer>
+</main>
+<script type="application/json" id="model-data"><!--FIVE_DATA--></script>
+<script>
+(() => {
+'use strict';
+const $=id=>document.getElementById(id), stage=$('stage'), T=window.THREE;
+let src;
+try {src=JSON.parse($('model-data').textContent);}catch(_){ }
+if(!src||!T){$('failure').hidden=false;$('failure').textContent='这是预览源模板，请先用 five-build.py 生成自包含文件。';return;}
+if(src.faults?.rows?.length){
+ $('fault-card').hidden=false;
+ for(const [button,id] of [['fault-loss','single_hold_loss'],['fault-layer','wrong_layer'],['fault-uncertain','unknown_clearance']]){
+  $(button).onclick=()=>{
+   const r=src.faults.rows.find(item=>item.id===id);
+   if(!r)return;
+   const el=$('fault-result');el.dataset.fault=id;el.dataset.committed=String(r.completed);
+   el.textContent='锁停：'+r.reason+'。'+r.completed+' 层提交，贴纸'+(r.stickerInvariant?'不改':'未保持')+'；无自动移动或松夹。';
+  };
+ }
+}
+if(src.sweep?.rows?.length){
+ $('sweep-card').hidden=false;
+ $('sweep-datum').textContent='下面是整机相应部位的数字抽样，不是本页 L 臂视角的真实干涉位置。未见抽样碰撞不证明样间净空，数值是几何下界，不是测距。';
+ for(const r of src.sweep.rows.filter(x=>x.pressure.cross_bias_mm)){
+  const node=document.createElement('li'), p=r.pressure;
+  const hip=r.first_sample_witness_per_cube_pair.find(x=>x.kind==='hard');
+  const lb=r.sample_minimum_cube_lower_bounds.rigid?.lb_mm;
+  node.textContent=(r.variant==='original'?'旧':'新')+' R '+p.cross_bias_mm+' mm / '+p.roll_bias_deg+'°：'+
+   (hip?'严格硬件见证 '+hip.part+' ('+hip.ldraw+')':'无硬件样点见证；连续净空未证')+
+   (Number.isFinite(lb) ? '；样点下界 '+lb.toFixed(4)+' mm。':'。');
+  $('sweep-list').appendChild(node);
+ }
+}
+let renderer;
+try{renderer=new T.WebGLRenderer({antialias:true});}catch(_){$('failure').hidden=false;$('failure').textContent='当前浏览器没有 WebGL。可运行源模型 QA，或更换支持 WebGL 的浏览器。';return;}
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.setClearColor(0x101a2a);stage.appendChild(renderer.domElement);
+const camera=new T.PerspectiveCamera(40,1,.5,2000), V=(...a)=>new T.Vector3(...a), d2r=Math.PI/180;
+let target=V(),yaw=-.95,pitch=.32,dist=190,width=1,height=1,paint=0,current='hold';
+const mat={
+ hard:new T.MeshStandardMaterial({color:0x6d9bd3,roughness:.72,side:T.DoubleSide}),
+ rubber:new T.MeshStandardMaterial({color:0xa561d1,roughness:.87,side:T.DoubleSide}),
+ other:new T.MeshStandardMaterial({color:0xc3cbd8,roughness:.75,side:T.DoubleSide}),
+ selected:new T.MeshStandardMaterial({color:0xffe29a,roughness:.75,side:T.DoubleSide}),
+ removed:new T.MeshStandardMaterial({color:0xe78960,roughness:.75,side:T.DoubleSide}),
+ added:new T.MeshStandardMaterial({color:0x4ed2bc,roughness:.75,side:T.DoubleSide}),
+ cube:new T.MeshBasicMaterial({color:0x75a3cb,transparent:true,opacity:.12,depthWrite:false}),
+ cap:new T.MeshBasicMaterial({color:0xf49e5f,transparent:true,opacity:.38,depthWrite:false}),
+ edge:new T.LineBasicMaterial({color:0x80a8ce,transparent:true,opacity:.73}),
+ seam:new T.LineBasicMaterial({color:0xfac48b})
+};
+function rig(name){
+ const world=new T.Scene(),head=new T.Group(),reference=new T.Group(),seams=new T.Group(),lights=new T.HemisphereLight(0xf1f7ff,0x7183ab,2.17);
+ const key=new T.DirectionalLight(0xffffff,1.85);key.position.set(-70,100,120);
+ world.add(lights,key,head,reference,seams);
+ const capLayers=[];
+ for(let z=-1;z<=1;z++){
+  const g=new T.BoxGeometry(56,56,56/3);
+  const slab=new T.Group();slab.position.z=z*56/3;slab.add(new T.Mesh(g,mat.cube),new T.LineSegments(new T.EdgesGeometry(g),mat.edge));
+  reference.add(slab);capLayers.push(slab);
+ }
+ for(const z of [-56/6,56/6]){
+  const outline=new T.BufferGeometry().setFromPoints([V(-28,-28,z),V(28,-28,z),V(28,28,z),V(-28,28,z),V(-28,-28,z)]);
+  seams.add(new T.Line(outline,mat.seam));
+ }
+ return {world,head,reference,seams,capLayers,payload:src[name],parts:[],state:null};
+}
+const rigs={old:rig('old'),new:rig('new')};
+const partsByKey=new Map(), localGeometry=new Map();
+function pickMaterial(info,name){
+ if(info.changed&&$('mark').checked&&info.material!=='rubber')return name==='old'?mat.removed:mat.added;
+ return mat[info.material]??mat.other;
+}
+const activeKeys=new Set([...(src.old?.states??[]).map(s=>s.id),...(src.new?.states??[]).map(s=>s.id)]);
+for(const id of activeKeys){
+ const a=src.new?.states.find(s=>s.id===id)??src.old?.states.find(s=>s.id===id);
+ $('pose').appendChild(new Option(a.label,id));
+}
+if(!activeKeys.has(current))current=[...activeKeys][0];
+$('pose').value=current;
+function buf(b64){
+ const str=atob(b64), bytes=new Uint8Array(str.length);
+ for(let i=0;i<str.length;i++)bytes[i]=str.charCodeAt(i);
+ return new Float32Array(bytes.buffer);
+}
+function resize(){
+ const b=stage.getBoundingClientRect();width=b.width;height=b.height;renderer.setSize(width,height,false);draw();
+}
+function draw(){
+ if(paint)return;
+ paint=requestAnimationFrame(()=>{
+   paint=0;
+   camera.position.copy(target).add(V(dist*Math.cos(pitch)*Math.sin(yaw),dist*Math.sin(pitch),dist*Math.cos(pitch)*Math.cos(yaw)));
+   camera.lookAt(target);stage.dataset.camera=JSON.stringify(camera.position.toArray());
+   const vertical=width<610;$('panes').dataset.vertical=String(vertical);
+   const a=vertical?width:width/2,b=vertical?height/2:height;
+   camera.aspect=a/b;camera.updateProjectionMatrix();
+   renderer.setScissorTest(true);
+   let i=0;for(const [name,r] of Object.entries(rigs)){
+    const x=vertical?0:a*i,y=vertical?b*(1-i):0;
+    renderer.setViewport(x,y,a,b);renderer.setScissor(x,y,a,b);renderer.render(r.world,camera);i++;
+   }
+   renderer.setScissorTest(false);
+ });
+}
+function setup(id){
+ current=id;
+ partsByKey.clear();
+ $('part').replaceChildren(new Option('请选择一个零件',''));
+ for(const [name,r] of Object.entries(rigs)){
+   r.parts=[];r.head.clear();
+   r.state=r.payload?.states.find(s=>s.id===id);
+   for(const p of r.state?.parts??[]){
+    if(!localGeometry.has(p.mesh)){
+     const g=new T.BufferGeometry();
+     g.setAttribute('position',new T.BufferAttribute(buf(src.meshes[p.mesh]),3));g.computeVertexNormals();g.computeBoundingBox();
+     localGeometry.set(p.mesh,g);
+    }
+    const mesh=new T.Mesh(localGeometry.get(p.mesh),pickMaterial(p,name));
+    const [a,b,c]=p.rotation,[x,y,z]=p.origin;
+    mesh.matrixAutoUpdate=false;
+    mesh.matrix.set(a[0],a[1],a[2],x,b[0],b[1],b[2],y,c[0],c[1],c[2],z,0,0,0,1);
+    r.head.add(mesh);
+    const key=name+':'+p.id;
+    const item={info:p,mesh,r,name};partsByKey.set(key,item);r.parts.push(item);
+    $('part').appendChild(new Option((name==='old'?'旧 · ':'新 · ')+p.id+' '+p.label,key));
+   }
+   $(name+'-meta').textContent=r.state?r.parts.length+' 件真实网格 · '+r.state.label:'未提供此 CAD';
+   stage.dataset[name+'Count']=String(r.parts.length);
+ }
+ $('new-empty').hidden=!!rigs.new.state;
+ $('new-scope').textContent=src.new?.status??'尚无候选的真件网格；不以示意包络替代。';
+ if(Number.isFinite(src.new?.workingNoseMm))$('new-scope').textContent+='近方硬指名义 '+src.new.workingNoseMm+' mm，软靴接触宽 '+src.new.contactPadMm+' mm；不是全夹头宽。';
+ if(src.new?.witness){
+  $('witness-section').hidden=false;
+  $('witness-data').textContent=typeof src.new.witness==='string'?src.new.witness:JSON.stringify(src.new.witness,null,2);
+ }
+ update();
+ identify();
+}
+const axes={L:[-1,0,0],R:[1,0,0],F:[0,0,-1],B:[0,0,1]};
+function update(){
+ const roll=Number($('roll').value), angle=Number($('angle').value), side=Number($('side').value);
+ $('roll-read').textContent=roll+'°';$('angle-read').textContent=angle+'°';
+ for(const r of Object.values(rigs)){
+   const axis=V(...(axes[r.payload?.arm]??axes.L));
+   // Nominal display of quarter wrist rotation, no assessed collision/hold.
+   r.head.quaternion.setFromAxisAngle(axis,-roll*d2r);
+   r.seams.visible=$('seams').checked;
+   for(const [i,c] of r.capLayers.entries()){
+    const cap=(i-1===side);
+    c.rotation.z=cap?-side*angle*d2r:0;
+    c.children[0].material=cap?mat.cap:mat.cube;
+   }
+ }
+ stage.dataset.pose=current;stage.dataset.roll=String(roll);stage.dataset.angle=String(angle);
+ draw();
+}
+function identify(){
+ const key=$('part').value, item=partsByKey.get(key);
+ for(const [id,p] of partsByKey)p.mesh.material=(id===key?mat.selected:pickMaterial(p.info,p.name));
+ if(item){
+  const v=item.info.box[1].map((n,i)=>(n-item.info.box[0][i]).toFixed(2));
+  $('part-dims').textContent=item.info.id+' · '+item.info.label+'；本 CAD 姿态、未翻转的全件 XYZ 轴对齐包络 '+v.join(' × ')+' mm；源：'+item.info.source;
+ }else $('part-dims').textContent='任选一个实际网格，查看有来源的单件轴对齐尺寸。';
+ draw();
+}
+function focus(whole){
+ const arm=axes[src.old?.arm]??axes.L;
+ target=V(...arm).multiplyScalar(whole?72:27);
+ if(whole)target.y=4;
+ dist=whole?300:170;yaw=whole?(arm[0]<0?-.96:.96):(arm[0]<0?.97:-.97);pitch=whole?.30:.35;draw();
+}
+function zoom(f){dist=Math.max(41,Math.min(650,dist*f));draw();}
+function orbit(dx,dy){yaw-=dx;pitch=Math.max(-1.49,Math.min(1.49,pitch+dy));draw();}
+const pointers=new Map(), separation=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+stage.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;pointers.set(e.pointerId,[e.clientX,e.clientY]);stage.setPointerCapture(e.pointerId);});
+stage.addEventListener('pointermove',e=>{
+ const before=pointers.get(e.pointerId),next=[e.clientX,e.clientY];if(!before)return;pointers.set(e.pointerId,next);
+ if(pointers.size>1){const other=[...pointers].find(x=>x[0]!==e.pointerId)[1],d=separation(next,other);if(d>1)zoom(separation(before,other)/d);return;}
+ const dx=next[0]-before[0],dy=next[1]-before[1];
+ if(e.shiftKey)target.add(V(-dx*Math.cos(yaw),dy,dx*Math.sin(yaw)).multiplyScalar(dist*.0018));else orbit(dx*.008,dy*.008);
+ draw();
+});
+for(const ev of ['pointerup','pointercancel','lostpointercapture'])stage.addEventListener(ev,e=>pointers.delete(e.pointerId));
+stage.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(Math.max(-200,Math.min(200,e.deltaY))*.0021));},{passive:false});
+stage.addEventListener('keydown',e=>{
+ const command={ArrowLeft:()=>orbit(-.1,0),ArrowRight:()=>orbit(.1,0),ArrowUp:()=>orbit(0,-.1),ArrowDown:()=>orbit(0,.1),'+':()=>zoom(.83),'-':()=>zoom(1/.83),'0':()=>focus(false)}[e.key];
+ if(command){e.preventDefault();command();}
+});
+$('zoom-in').onclick=()=>zoom(.83);$('zoom-out').onclick=()=>zoom(1/.83);
+$('reset-view').onclick=()=>focus(false);$('whole-view').onclick=()=>focus(true);
+$('part').onchange=identify;$('mark').onchange=identify;$('pose').onchange=()=>setup($('pose').value);
+for(const id of ['roll','angle','seams','side'])$(id).oninput=update;
+for(const [id,inc] of [['reverse-step',-5],['forward-step',5]])$(id).onclick=()=>{
+ $('angle').value=Math.max(-180,Math.min(180,Number($('angle').value)+inc));update();
+};
+$('reset-pose').onclick=()=>{$('roll').value=$('angle').value=0;$('pose').value='hold';setup($('pose').value);focus(false);};
+new ResizeObserver(resize).observe(stage);resize();setup(current);focus(false);
+})();
+</script></body></html>
+

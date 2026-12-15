@@ -1,0 +1,288 @@
+{
+  "id": "BRIDGE_FINGER_SYNTHETIC_NOT_HARDWARE",
+  "status": "HOLD_BUDGET_OVERLOAD",
+  "physical_acceptance": false,
+  "force_direction_convention": "right-handed support X; signed load/torque intervals per motion; worst magnitude per contact; sharing upper bounds never assumed equal",
+  "limits": {
+    "hardware_width_mm": 7,
+    "tread_width_mm": 5,
+    "load_factor": 1.5,
+    "hard_clearance_target_mm": 0.5,
+    "rubber_clearance_target_mm": 0.5,
+    "tip_displacement_budget_mm": 0.25,
+    "roll_budget_deg": 0.6,
+    "axial_play_budget_mm": 0.15
+  },
+  "cases": [
+    {
+      "id": "layer_driver_CW",
+      "motion": "turn_layer",
+      "direction": "CW",
+      "actuator_power": "on",
+      "status": "HOLD_UNMEASURED_SCREEN",
+      "missing": [],
+      "evidence_tiers": [
+        "ASSUMED"
+      ],
+      "issues": [],
+      "flex": {
+        "relative_tip_displacement_mm": [
+          -0.15375,
+          0.205
+        ],
+        "unused_axial_play_record_mm": [
+          -0.08,
+          0.1
+        ],
+        "support_angular_deviation_deg": [
+          -0.35,
+          0.46
+        ],
+        "budget_mode": "signed_composition_without_RSS"
+      },
+      "weight_along_slip_N": [
+        1.0,
+        1.0
+      ],
+      "scene_torque_Nm": [
+        0.13,
+        0.15
+      ],
+      "critical_hardware_width_mm": [
+        6.7,
+        7.0
+      ],
+      "critical_tread_width_mm": [
+        4.6,
+        5.0
+      ],
+      "loaded_hard_margin_mm": [
+        1.1,
+        2.0
+      ],
+      "loaded_tread_margin_mm": [
+        1.0,
+        2.2
+      ],
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [],
+          "normal_needed_N": 8.6688312,
+          "weight_demand_N": 0.75,
+          "turn_tangent_demand_N": 4.0178571,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 4.7678571,
+          "traction_utilization_high": 0.9632035
+        },
+        {
+          "id": "p2",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [],
+          "normal_needed_N": 8.6688312,
+          "weight_demand_N": 0.75,
+          "turn_tangent_demand_N": 4.0178571,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 4.7678571,
+          "traction_utilization_high": 0.9632035
+        }
+      ]
+    },
+    {
+      "id": "anchor_reaction_CCW",
+      "motion": "counter_torque",
+      "direction": "CCW",
+      "actuator_power": "on",
+      "status": "HOLD_BUDGET_OVERLOAD",
+      "missing": [],
+      "evidence_tiers": [
+        "ASSUMED"
+      ],
+      "issues": [
+        "p1:preload_below_combined_friction_requirement",
+        "p2:preload_below_combined_friction_requirement"
+      ],
+      "flex": {
+        "relative_tip_displacement_mm": [
+          -0.15375,
+          0.205
+        ],
+        "unused_axial_play_record_mm": [
+          -0.08,
+          0.1
+        ],
+        "support_angular_deviation_deg": [
+          -0.35,
+          0.46
+        ],
+        "budget_mode": "signed_composition_without_RSS"
+      },
+      "weight_along_slip_N": [
+        1.1,
+        1.2
+      ],
+      "scene_torque_Nm": [
+        -0.17,
+        -0.13
+      ],
+      "critical_hardware_width_mm": [
+        6.7,
+        7.0
+      ],
+      "critical_tread_width_mm": [
+        4.6,
+        5.0
+      ],
+      "loaded_hard_margin_mm": [
+        1.1,
+        2.0
+      ],
+      "loaded_tread_margin_mm": [
+        1.0,
+        2.2
+      ],
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [
+            "preload_below_combined_friction_requirement"
+          ],
+          "normal_needed_N": 12.8902597,
+          "weight_demand_N": 1.17,
+          "turn_tangent_demand_N": 5.9196429,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 7.0896429,
+          "traction_utilization_high": 1.4322511
+        },
+        {
+          "id": "p2",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [
+            "preload_below_combined_friction_requirement"
+          ],
+          "normal_needed_N": 11.8987013,
+          "weight_demand_N": 1.08,
+          "turn_tangent_demand_N": 5.4642857,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 6.5442857,
+          "traction_utilization_high": 1.3220779
+        }
+      ]
+    },
+    {
+      "id": "whole_flip_loaded",
+      "motion": "weight_transfer",
+      "direction": "+X",
+      "actuator_power": "on",
+      "status": "HOLD_UNMEASURED_SCREEN",
+      "missing": [],
+      "evidence_tiers": [
+        "ASSUMED"
+      ],
+      "issues": [],
+      "flex": {
+        "relative_tip_displacement_mm": [
+          -0.15375,
+          0.205
+        ],
+        "unused_axial_play_record_mm": [
+          -0.08,
+          0.1
+        ],
+        "support_angular_deviation_deg": [
+          -0.35,
+          0.46
+        ],
+        "budget_mode": "signed_composition_without_RSS"
+      },
+      "weight_along_slip_N": [
+        1.6,
+        1.8
+      ],
+      "scene_torque_Nm": [
+        0.06,
+        0.08
+      ],
+      "critical_hardware_width_mm": [
+        6.7,
+        7.0
+      ],
+      "critical_tread_width_mm": [
+        4.6,
+        5.0
+      ],
+      "loaded_hard_margin_mm": [
+        1.1,
+        2.0
+      ],
+      "loaded_tread_margin_mm": [
+        1.0,
+        2.2
+      ],
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [],
+          "normal_needed_N": 5.0805195,
+          "weight_demand_N": 1.08,
+          "turn_tangent_demand_N": 1.7142857,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 2.7942857,
+          "traction_utilization_high": 0.5645022
+        },
+        {
+          "id": "p2",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [],
+          "normal_needed_N": 5.0805195,
+          "weight_demand_N": 1.08,
+          "turn_tangent_demand_N": 1.7142857,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 2.7942857,
+          "traction_utilization_high": 0.5645022
+        },
+        {
+          "id": "p3",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [],
+          "normal_needed_N": 5.0805195,
+          "weight_demand_N": 1.08,
+          "turn_tangent_demand_N": 1.7142857,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 2.7942857,
+          "traction_utilization_high": 0.5645022
+        },
+        {
+          "id": "p4",
+          "in_contact": "yes",
+          "missing": [],
+          "issues": [],
+          "normal_needed_N": 5.0805195,
+          "weight_demand_N": 1.08,
+          "turn_tangent_demand_N": 1.7142857,
+          "minimum_offered_N": 9.0,
+          "normal_safe_upper_N": 13.0,
+          "conservative_combined_shoe_force_N": 2.7942857,
+          "traction_utilization_high": 0.5645022
+        }
+      ]
+    }
+  ]
+}

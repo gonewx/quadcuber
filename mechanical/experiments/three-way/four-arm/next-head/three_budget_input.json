@@ -1,0 +1,727 @@
+{
+  "id": "REAL_BRIDGE_FIXTURE_MEASUREMENTS_MISSING",
+  "limits": {
+    "hardware_width_mm": 7,
+    "tread_width_mm": 5,
+    "load_factor": 1.5,
+    "hard_clearance_target_mm": 0.5,
+    "rubber_clearance_target_mm": 0.5,
+    "tip_displacement_budget_mm": 0.25,
+    "roll_budget_deg": 0.6,
+    "axial_play_budget_mm": 0.15
+  },
+  "cases": [
+    {
+      "id": "layer_driver_CW",
+      "motion": "turn_layer",
+      "direction": "CW",
+      "actuator_power": "on",
+      "min_contacts": 2,
+      "weight_along_slip_N": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "scene_torque_Nm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "critical_hardware_width_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "critical_tread_width_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "loaded_hard_margin_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "loaded_tread_margin_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        },
+        {
+          "id": "p2",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        }
+      ],
+      "flex": {
+        "direct_tip_displacement_mm": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        },
+        "axial_play_mm": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        },
+        "direct_roll_deg": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        }
+      }
+    },
+    {
+      "id": "anchor_reaction_CCW",
+      "motion": "counter_torque",
+      "direction": "CCW",
+      "actuator_power": "on",
+      "min_contacts": 2,
+      "weight_along_slip_N": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "scene_torque_Nm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "critical_hardware_width_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "critical_tread_width_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "loaded_hard_margin_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "loaded_tread_margin_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        },
+        {
+          "id": "p2",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        }
+      ],
+      "flex": {
+        "direct_tip_displacement_mm": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        },
+        "axial_play_mm": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        },
+        "direct_roll_deg": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        }
+      }
+    },
+    {
+      "id": "whole_flip_loaded",
+      "motion": "weight_transfer",
+      "direction": "+X",
+      "actuator_power": "on",
+      "min_contacts": 4,
+      "weight_along_slip_N": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "scene_torque_Nm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "critical_hardware_width_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "critical_tread_width_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "loaded_hard_margin_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "loaded_tread_margin_mm": {
+        "range": null,
+        "evidence": "MEASURED",
+        "ref": "待本方向本装配该负载实测"
+      },
+      "contacts": [
+        {
+          "id": "p1",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        },
+        {
+          "id": "p2",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        },
+        {
+          "id": "p3",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        },
+        {
+          "id": "p4",
+          "in_contact": {
+            "state": "unknown",
+            "evidence": "MEASURED",
+            "ref": "两面接触与防滑见证待测"
+          },
+          "weight_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "torque_share": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "lever_m": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_weight": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "mu_along_tangent": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "normal_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "max_normal_without_damage_or_envelope_loss_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "shoe_combined_lock_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_demand_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "extraction_proof_N": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_torque_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          },
+          "root_reaction_proof_Nm": {
+            "range": null,
+            "evidence": "MEASURED",
+            "ref": "待本方向本装配该负载实测"
+          }
+        }
+      ],
+      "flex": {
+        "direct_tip_displacement_mm": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        },
+        "axial_play_mm": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        },
+        "direct_roll_deg": {
+          "range": null,
+          "evidence": "MEASURED",
+          "ref": "待本方向本装配该负载实测"
+        }
+      }
+    }
+  ]
+}

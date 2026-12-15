@@ -1,0 +1,1817 @@
+{
+  "scope": "Original and bridge heads; exact continuous quarter/half neighbor layer union.\nRun in native LDraw coordinates, canonical held L occupies the opposite -X face.\nThe hard/soft CAD model is rigid in this geometry run. No actual fit limits.\n",
+  "method": "All placed triangles tested; stable stationary holder relative to exact 56mm square slab. Radius=28*sqrt(2), axial width from actual 56/3. Triangle-disc analytic extrema incl edge and face maxima; strict witness checked in an ideal cube-layer solid. Both signed quarter and both signed half turns share the union. Not all other stages, manufactured fit or structural/gripping proof.",
+  "assembly_evidence": "Same exported custom solid mesh and native stock as head_model.py; compared against archived original C.module() without substituting R6 wheel.",
+  "results": [
+    {
+      "variant": "original",
+      "scenario": "nominal",
+      "params": {
+        "z_offset_mm": 0.0,
+        "roll_deg": 0.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": 1.333333333333334,
+              "triangle": 116,
+              "limit_point_mm": [
+                -20.679007435953938,
+                33.52822045067637,
+                8.0
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.333333333333334,
+              "triangle": 320,
+              "limit_point_mm": [
+                -17.385160582964108,
+                35.130227940000005,
+                3.0
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-137",
+              "part": "32449.dat",
+              "margin_mm": 1.333333333333334,
+              "triangle": 116,
+              "limit_point_mm": [
+                -20.679007435953938,
+                33.52822045067637,
+                -8.0
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.333333333333334,
+              "triangle": 208,
+              "limit_point_mm": [
+                -26.239799331208275,
+                28.313245216264455,
+                -3.0
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "sample-half-mm-1deg",
+      "params": {
+        "z_offset_mm": 0.5,
+        "roll_deg": 1.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": 0.24208449319624847,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.624503453264534,
+                33.80280842335855,
+                9.091248840137085
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 5.212899421786601,
+              "triangle": 440,
+              "limit_point_mm": [
+                -17.505410540824858,
+                35.518454383562045,
+                4.1204339115467326
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-146",
+              "part": "32449.dat",
+              "margin_mm": 1.2420844931962485,
+              "triangle": 494,
+              "limit_point_mm": [
+                -20.624503453264534,
+                -33.80280842335855,
+                -8.091248840137085
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.2128994217866005,
+              "triangle": 248,
+              "limit_point_mm": [
+                -17.505410540824858,
+                -35.518454383562045,
+                -3.120433911546733
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "chosen-positive",
+      "params": {
+        "z_offset_mm": 1.0,
+        "roll_deg": 2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.602598779645152,
+                33.81616364292325,
+                10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.263929118662393,
+                  32.21256523382775,
+                  10.12976391965896
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813457,
+                  27.29289321881345,
+                  10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 78.42931595541468,
+                  "-90": -11.57068404458532,
+                  "+180": 78.42931595541468,
+                  "-180": -11.57068404458532
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865426
+              }
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 4.091454205561396,
+              "triangle": 440,
+              "limit_point_mm": [
+                -17.521743290662606,
+                35.51040005485886,
+                5.241879127771938
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": [
+            {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.602598779645152,
+                33.81616364292325,
+                10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.263929118662393,
+                  32.21256523382775,
+                  10.12976391965896
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813457,
+                  27.29289321881345,
+                  10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 78.42931595541468,
+                  "-90": -11.57068404458532,
+                  "+180": 78.42931595541468,
+                  "-180": -11.57068404458532
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865426
+              },
+              "material": "hard"
+            }
+          ]
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-146",
+              "part": "32449.dat",
+              "margin_mm": 1.1475705232730178,
+              "triangle": 494,
+              "limit_point_mm": [
+                -20.602598779645152,
+                -33.81616364292325,
+                -8.185762810060316
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.091454205561396,
+              "triangle": 248,
+              "limit_point_mm": [
+                -17.521743290662606,
+                -35.51040005485886,
+                -3.2418791277719374
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "chosen-negative",
+      "params": {
+        "z_offset_mm": -1.0,
+        "roll_deg": -2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-147",
+              "part": "32449.dat",
+              "margin_mm": 1.1475705232730178,
+              "triangle": 480,
+              "limit_point_mm": [
+                -20.602598779645152,
+                -33.81616364292325,
+                8.185762810060316
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.091454205561396,
+              "triangle": 320,
+              "limit_point_mm": [
+                -17.521743290662606,
+                -35.510400054858856,
+                3.2418791277719374
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-137",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 496,
+              "limit_point_mm": [
+                -20.602598779645152,
+                33.81616364292325,
+                -10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.26392911866239,
+                  32.21256523382775,
+                  -10.12976391965896
+                ],
+                "triangle_index": 498,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813457,
+                  27.292893218813447,
+                  -10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 78.42931595541468,
+                  "-90": -11.57068404458532,
+                  "+180": 78.42931595541468,
+                  "-180": -11.57068404458532
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865426
+              }
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 4.091454205561396,
+              "triangle": 256,
+              "limit_point_mm": [
+                -17.521743290662606,
+                35.510400054858856,
+                -5.241879127771938
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": [
+            {
+              "id": "L-137",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 496,
+              "limit_point_mm": [
+                -20.602598779645152,
+                33.81616364292325,
+                -10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.26392911866239,
+                  32.21256523382775,
+                  -10.12976391965896
+                ],
+                "triangle_index": 498,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813457,
+                  27.292893218813447,
+                  -10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 78.42931595541468,
+                  "-90": -11.57068404458532,
+                  "+180": 78.42931595541468,
+                  "-180": -11.57068404458532
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865426
+              },
+              "material": "hard"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "compounded-opposite-sign-positive",
+      "params": {
+        "z_offset_mm": 1.0,
+        "roll_deg": -2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-147",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 480,
+              "limit_point_mm": [
+                -20.602598779645152,
+                -33.81616364292325,
+                10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.26392911866239,
+                  -32.21256523382775,
+                  10.12976391965896
+                ],
+                "triangle_index": 482,
+                "cube_local_at_positive_angle_mm": [
+                  -27.29289321881345,
+                  -27.29289321881345,
+                  10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 11.570684044585335,
+                  "-90": -78.42931595541467,
+                  "+180": 11.570684044585335,
+                  "-180": -78.42931595541467
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865497
+              }
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 4.091454205561396,
+              "triangle": 320,
+              "limit_point_mm": [
+                -17.521743290662606,
+                -35.510400054858856,
+                5.241879127771938
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": [
+            {
+              "id": "L-147",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 480,
+              "limit_point_mm": [
+                -20.602598779645152,
+                -33.81616364292325,
+                10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.26392911866239,
+                  -32.21256523382775,
+                  10.12976391965896
+                ],
+                "triangle_index": 482,
+                "cube_local_at_positive_angle_mm": [
+                  -27.29289321881345,
+                  -27.29289321881345,
+                  10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 11.570684044585335,
+                  "-90": -78.42931595541467,
+                  "+180": 11.570684044585335,
+                  "-180": -78.42931595541467
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865497
+              },
+              "material": "hard"
+            }
+          ]
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-137",
+              "part": "32449.dat",
+              "margin_mm": 1.1475705232730178,
+              "triangle": 496,
+              "limit_point_mm": [
+                -20.602598779645152,
+                33.81616364292325,
+                -8.185762810060316
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.091454205561396,
+              "triangle": 256,
+              "limit_point_mm": [
+                -17.521743290662606,
+                35.510400054858856,
+                -3.2418791277719374
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "compounded-opposite-sign-negative",
+      "params": {
+        "z_offset_mm": -1.0,
+        "roll_deg": 2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": 1.1475705232730178,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.602598779645152,
+                33.81616364292325,
+                8.185762810060316
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.091454205561396,
+              "triangle": 440,
+              "limit_point_mm": [
+                -17.521743290662606,
+                35.51040005485886,
+                3.2418791277719374
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-146",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 494,
+              "limit_point_mm": [
+                -20.602598779645152,
+                -33.81616364292325,
+                -10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.263929118662393,
+                  -32.21256523382775,
+                  -10.12976391965896
+                ],
+                "triangle_index": 492,
+                "cube_local_at_positive_angle_mm": [
+                  -27.292893218813454,
+                  -27.29289321881345,
+                  -10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 11.570684044585335,
+                  "-90": -78.42931595541467,
+                  "+180": 11.570684044585335,
+                  "-180": -78.42931595541467
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865461
+              }
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 4.091454205561396,
+              "triangle": 248,
+              "limit_point_mm": [
+                -17.521743290662606,
+                -35.51040005485886,
+                -5.241879127771938
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": [
+            {
+              "id": "L-146",
+              "part": "32449.dat",
+              "margin_mm": -0.8524294767269822,
+              "triangle": 494,
+              "limit_point_mm": [
+                -20.602598779645152,
+                -33.81616364292325,
+                -10.185762810060316
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.263929118662393,
+                  -32.21256523382775,
+                  -10.12976391965896
+                ],
+                "triangle_index": 492,
+                "cube_local_at_positive_angle_mm": [
+                  -27.292893218813454,
+                  -27.29289321881345,
+                  -10.12976391965896
+                ],
+                "angles_for_travel": {
+                  "+90": 11.570684044585335,
+                  "-90": -78.42931595541467,
+                  "+180": 11.570684044585335,
+                  "-180": -78.42931595541467
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.7964305863256254,
+                "minimum_local_interior_depth_mm": 0.7071067811865461
+              },
+              "material": "hard"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "combination-with-sag",
+      "params": {
+        "z_offset_mm": 0.8,
+        "roll_deg": 2.0,
+        "y_offset_mm": -0.5,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -0.6713884405215325,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.53199654727075,
+                33.8590773321256,
+                10.004721773854866
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -20.803984062643217,
+                  32.51151007917648,
+                  9.957663688440004
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813447,
+                  27.292893218813457,
+                  9.957663688440004
+                ],
+                "angles_for_travel": {
+                  "+90": 77.61501411153672,
+                  "-90": -12.384985888463277,
+                  "+180": 77.61501411153672,
+                  "-180": -12.384985888463277
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.6243303551066699,
+                "minimum_local_interior_depth_mm": 0.6243303551066699
+              }
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 4.276052697932004,
+              "triangle": 440,
+              "limit_point_mm": [
+                -17.6407282606883,
+                35.45144152827291,
+                5.05728063540133
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": [
+            {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -0.6713884405215325,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.53199654727075,
+                33.8590773321256,
+                10.004721773854866
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -20.803984062643217,
+                  32.51151007917648,
+                  9.957663688440004
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813447,
+                  27.292893218813457,
+                  9.957663688440004
+                ],
+                "angles_for_travel": {
+                  "+90": 77.61501411153672,
+                  "-90": -12.384985888463277,
+                  "+180": 77.61501411153672,
+                  "-180": -12.384985888463277
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 0.6243303551066699,
+                "minimum_local_interior_depth_mm": 0.6243303551066699
+              },
+              "material": "hard"
+            },
+            {
+              "id": "L-143",
+              "part": "32062.dat",
+              "margin_mm": -0.6103805683565273,
+              "triangle": 46,
+              "limit_point_mm": [
+                -23.16930853464042,
+                32.11204045255671,
+                9.943713901689861
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -23.161402190611238,
+                  31.994372202239873,
+                  9.93960483584405
+                ],
+                "triangle_index": 46,
+                "cube_local_at_positive_angle_mm": [
+                  27.929289321881345,
+                  27.929289321881345,
+                  9.93960483584405
+                ],
+                "angles_for_travel": {
+                  "+90": 80.90157360390172,
+                  "-90": -9.098426396098276,
+                  "+180": 80.90157360390172,
+                  "-180": -9.098426396098276
+                },
+                "point_half_window_deg_about_diag": 0.1452442774732745,
+                "cross_layer_axis_mm": 0.6062715025107153,
+                "minimum_local_interior_depth_mm": 0.07071067811865461
+              },
+              "material": "hard"
+            }
+          ]
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-146",
+              "part": "32449.dat",
+              "margin_mm": 0.9665371557285614,
+              "triangle": 494,
+              "limit_point_mm": [
+                -20.67322956972932,
+                -33.773030352002316,
+                -8.366796177604773
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 5.906871006638465,
+              "triangle": 248,
+              "limit_point_mm": [
+                -17.402640170488432,
+                -35.568920634403604,
+                -3.4264623266948693
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "residual-stroke",
+      "params": {
+        "z_offset_mm": 1.0,
+        "roll_deg": 2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.4
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -0.8512554327482711,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.65768041015939,
+                33.78254342218355,
+                10.184588766081605
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -20.99328056797332,
+                  32.98384742942987,
+                  10.156697687424671
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.646446609406727,
+                  27.64644660940673,
+                  10.156697687424671
+                ],
+                "angles_for_travel": {
+                  "+90": 77.47559300005864,
+                  "-90": -12.524406999941363,
+                  "+180": 77.47559300005864,
+                  "-180": -12.524406999941363
+                },
+                "point_half_window_deg_about_diag": 0.7374870708150993,
+                "cross_layer_axis_mm": 0.8233643540913373,
+                "minimum_local_interior_depth_mm": 0.3535533905932695
+              }
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 4.0905348553922645,
+              "triangle": 440,
+              "limit_point_mm": [
+                -17.468286933812923,
+                35.536726799157805,
+                5.2427984779410695
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": [
+            {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -0.8512554327482711,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.65768041015939,
+                33.78254342218355,
+                10.184588766081605
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -20.99328056797332,
+                  32.98384742942987,
+                  10.156697687424671
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.646446609406727,
+                  27.64644660940673,
+                  10.156697687424671
+                ],
+                "angles_for_travel": {
+                  "+90": 77.47559300005864,
+                  "-90": -12.524406999941363,
+                  "+180": 77.47559300005864,
+                  "-180": -12.524406999941363
+                },
+                "point_half_window_deg_about_diag": 0.7374870708150993,
+                "cross_layer_axis_mm": 0.8233643540913373,
+                "minimum_local_interior_depth_mm": 0.3535533905932695
+              },
+              "material": "hard"
+            }
+          ]
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-146",
+              "part": "32449.dat",
+              "margin_mm": 1.148744567251729,
+              "triangle": 494,
+              "limit_point_mm": [
+                -20.65768041015939,
+                -33.78254342218355,
+                -8.184588766081605
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 6.0905348553922645,
+              "triangle": 248,
+              "limit_point_mm": [
+                -17.468286933812923,
+                -35.536726799157805,
+                -3.2427984779410695
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "original",
+      "scenario": "extra-displacement-sensitivity",
+      "params": {
+        "z_offset_mm": 1.5,
+        "roll_deg": 3.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 73,
+        "triangle_count": 97343
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -1.9506216239526548,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.57921201979588,
+                33.830401012170825,
+                11.283954957285989
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.111710363306226,
+                  32.31253202772842,
+                  11.20440681456876
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813447,
+                  27.292893218813454,
+                  11.20440681456876
+                ],
+                "angles_for_travel": {
+                  "+90": 78.15898777503361,
+                  "-90": -11.841012224966391,
+                  "+180": 78.15898777503361,
+                  "-180": -11.841012224966391
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 1.8710734812354257,
+                "minimum_local_interior_depth_mm": 0.7071067811865461
+              }
+            },
+            "rubber": {
+              "id": "L-145",
+              "part": "50945_nominal.dat",
+              "margin_mm": 2.9686847989415464,
+              "triangle": 440,
+              "limit_point_mm": [
+                -17.54066810213081,
+                35.50105579459421,
+                6.364648534391788
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": [
+            {
+              "id": "L-138",
+              "part": "32449.dat",
+              "margin_mm": -1.9506216239526548,
+              "triangle": 478,
+              "limit_point_mm": [
+                -20.57921201979588,
+                33.830401012170825,
+                11.283954957285989
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -21.111710363306226,
+                  32.31253202772842,
+                  11.20440681456876
+                ],
+                "triangle_index": 476,
+                "cube_local_at_positive_angle_mm": [
+                  27.292893218813447,
+                  27.292893218813454,
+                  11.20440681456876
+                ],
+                "angles_for_travel": {
+                  "+90": 78.15898777503361,
+                  "-90": -11.841012224966391,
+                  "+180": 78.15898777503361,
+                  "-180": -11.841012224966391
+                },
+                "point_half_window_deg_about_diag": 1.5043448792023995,
+                "cross_layer_axis_mm": 1.8710734812354257,
+                "minimum_local_interior_depth_mm": 0.7071067811865461
+              },
+              "material": "hard"
+            },
+            {
+              "id": "L-143",
+              "part": "32062.dat",
+              "margin_mm": -1.8613790917310542,
+              "triangle": 46,
+              "limit_point_mm": [
+                -23.147794686695995,
+                32.12755205649146,
+                11.194712425064388
+              ],
+              "strict_witness": {
+                "point_mm": [
+                  -23.14700415916995,
+                  32.11579578432458,
+                  11.194096304947475
+                ],
+                "triangle_index": 149,
+                "cube_local_at_positive_angle_mm": [
+                  27.992928932188146,
+                  27.992928932188132,
+                  11.194096304947475
+                ],
+                "angles_for_travel": {
+                  "+90": 80.78164293536868,
+                  "-90": -9.21835706463132,
+                  "+180": 80.78164293536868,
+                  "-180": -9.21835706463132
+                },
+                "point_half_window_deg_about_diag": 0.014474852930213444,
+                "cross_layer_axis_mm": 1.8607629716141414,
+                "minimum_local_interior_depth_mm": 0.007071067811853737
+              },
+              "material": "hard"
+            }
+          ]
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-146",
+              "part": "32449.dat",
+              "margin_mm": 1.0493783760473452,
+              "triangle": 494,
+              "limit_point_mm": [
+                -20.57921201979588,
+                -33.830401012170825,
+                -8.283954957285989
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-154",
+              "part": "50945_nominal.dat",
+              "margin_mm": 5.968684798941546,
+              "triangle": 248,
+              "limit_point_mm": [
+                -17.54066810213081,
+                -35.50105579459421,
+                -3.3646485343917876
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "nominal",
+      "params": {
+        "z_offset_mm": 0.0,
+        "roll_deg": 0.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.833333333333334,
+              "triangle": 1397,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.401117191044516,
+                3.5
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.833333333333334,
+              "triangle": 0,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.401117191044516,
+                2.5
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.833333333333334,
+              "triangle": 1541,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.401117191044516,
+                -3.5
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.833333333333334,
+              "triangle": 2,
+              "limit_point_mm": [
+                -26.878487048705743,
+                -27.699999999999996,
+                -2.5
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "sample-half-mm-1deg",
+      "params": {
+        "z_offset_mm": 0.5,
+        "roll_deg": 1.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 4.713915521515791,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.631808478094726,
+                35.45587863516835,
+                4.619417811817543
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 5.80314144207676,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                30.352855937551997,
+                3.5301918912565737
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.713915521515791,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.631808478094726,
+                -35.45587863516835,
+                -3.6194178118175433
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.80314144207676,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.352855937551997,
+                -2.5301918912565737
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "chosen-positive",
+      "params": {
+        "z_offset_mm": 1.0,
+        "roll_deg": 2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 3.5931406512866335,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.63683404038488,
+                35.45337903545896,
+                5.7401926820467
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 4.773872576624391,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                30.295348910106178,
+                4.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.5931406512866335,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.63683404038488,
+                -35.45337903545896,
+                -3.7401926820467004
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.773872576624391,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.295348910106178,
+                -2.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "chosen-negative",
+      "params": {
+        "z_offset_mm": -1.0,
+        "roll_deg": -2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.5931406512866335,
+              "triangle": 1397,
+              "limit_point_mm": [
+                -17.63683404038488,
+                -35.453379035458966,
+                3.7401926820467004
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.773872576624391,
+              "triangle": 0,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.295348910106178,
+                2.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 3.5931406512866335,
+              "triangle": 1397,
+              "limit_point_mm": [
+                -17.63683404038488,
+                35.453379035458966,
+                -5.7401926820467
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 4.773872576624391,
+              "triangle": 0,
+              "limit_point_mm": [
+                -17.2879116420254,
+                30.295348910106178,
+                -4.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "compounded-opposite-sign-positive",
+      "params": {
+        "z_offset_mm": 1.0,
+        "roll_deg": -2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 3.5931406512866335,
+              "triangle": 1397,
+              "limit_point_mm": [
+                -17.63683404038488,
+                -35.453379035458966,
+                5.7401926820467
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 4.773872576624391,
+              "triangle": 0,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.295348910106178,
+                4.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.5931406512866335,
+              "triangle": 1397,
+              "limit_point_mm": [
+                -17.63683404038488,
+                35.453379035458966,
+                -3.7401926820467004
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.773872576624391,
+              "triangle": 0,
+              "limit_point_mm": [
+                -17.2879116420254,
+                30.295348910106178,
+                -2.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "compounded-opposite-sign-negative",
+      "params": {
+        "z_offset_mm": -1.0,
+        "roll_deg": 2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.5931406512866335,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.63683404038488,
+                35.45337903545896,
+                3.7401926820467004
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.773872576624391,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                30.295348910106178,
+                2.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 3.5931406512866335,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.63683404038488,
+                -35.45337903545896,
+                -5.7401926820467
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 4.773872576624391,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.295348910106178,
+                -4.559460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "combination-with-sag",
+      "params": {
+        "z_offset_mm": 0.8,
+        "roll_deg": 2.0,
+        "y_offset_mm": -0.5,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 3.776245642153664,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.669342099295065,
+                35.43718879620785,
+                5.55708769117967
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 4.973872576624391,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                29.795348910106178,
+                4.359460756708943
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.410036917005842,
+              "triangle": 2766,
+              "limit_point_mm": [
+                -17.604323563649455,
+                -35.46953329078826,
+                -3.923296416327492
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.573872576624391,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.795348910106178,
+                -2.7594607567089433
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "residual-stroke",
+      "params": {
+        "z_offset_mm": 1.0,
+        "roll_deg": 2.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.4
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 3.593177459630633,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.638952728053045,
+                35.45232498239727,
+                5.740155873702701
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 4.762952560833218,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.278250562415572,
+                30.608057248155625,
+                4.5703807725001155
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.593177459630633,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.638952728053045,
+                -35.45232498239727,
+                -3.7401558737027014
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.762952560833218,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.278250562415572,
+                -30.608057248155625,
+                -2.570380772500115
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "scenario": "extra-displacement-sensitivity",
+      "params": {
+        "z_offset_mm": 1.5,
+        "roll_deg": 3.0,
+        "y_offset_mm": 0.0,
+        "pushrod_stroke_mm": 0.0
+      },
+      "scope": {
+        "arm": "canonical L held 0°",
+        "part_count": 57,
+        "triangle_count": 91647
+      },
+      "sides": {
+        "positive": {
+          "nearest": {
+            "hard": {
+              "id": "L-lower-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 2.4706467836669503,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.64256814995677,
+                35.450525935084954,
+                6.862686549666384
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-lower-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 3.7456879573997863,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                30.228613625904703,
+                5.587645375933548
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        },
+        "negative": {
+          "nearest": {
+            "hard": {
+              "id": "L-upper-finger",
+              "part": "nh-finger.dat",
+              "margin_mm": 5.47064678366695,
+              "triangle": 2087,
+              "limit_point_mm": [
+                -17.64256814995677,
+                -35.450525935084954,
+                -3.862686549666384
+              ],
+              "strict_witness": null
+            },
+            "rubber": {
+              "id": "L-upper-pad",
+              "part": "nh-pad.dat",
+              "margin_mm": 6.745687957399786,
+              "triangle": 295,
+              "limit_point_mm": [
+                -17.2879116420254,
+                -30.228613625904703,
+                -2.5876453759335476
+              ],
+              "strict_witness": null
+            }
+          },
+          "witnessed": []
+        }
+      }
+    }
+  ]
+}

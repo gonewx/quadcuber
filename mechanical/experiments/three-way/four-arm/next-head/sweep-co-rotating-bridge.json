@@ -1,0 +1,276 @@
+{
+  "scope": "Subdivision with exact relative-displacement guard for active head/own layer.\n\nThe rigid head roll and its cube layer use the same world axis and angle.\nAn assumed fixed shaft cross offset is the *only* varying quantity in the\nco-rotating frame. The attached roll-bias about the same axis commutes;\nthat bias remains in the mesh. Translation rotates at radius hypot(dz,dy).\n",
+  "limits": "Rotating head vs its own intended rotating slab, not remaining layers and not other arms/frame. Only non-intentional rubber target pairs tested. Actual loaded slip, changes of axis, backlash, elastic compression and mesh/assembled tolerance not bounded by this motion model.",
+  "results": [
+    {
+      "variant": "bridge",
+      "parameters": {
+        "dz_mm": 1.0,
+        "roll_deg": 2.0,
+        "dy_mm": 0.0
+      },
+      "step_deg": 1.0,
+      "sides": {
+        "hard": {
+          "+90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": 90.0,
+            "part": "R-lower-finger",
+            "cubie": [
+              1,
+              1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": -90.0,
+            "part": "R-upper-finger",
+            "cubie": [
+              1,
+              -1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "+180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": 90.0,
+            "part": "R-lower-finger",
+            "cubie": [
+              1,
+              1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": -90.0,
+            "part": "R-upper-finger",
+            "cubie": [
+              1,
+              -1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          }
+        },
+        "rubber": {
+          "+90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.7738725766243935,
+            "at_deg": 0.0,
+            "part": "R-lower-pad",
+            "cubie": [
+              1,
+              1,
+              -1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054901,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.7738725766243935,
+            "at_deg": 0.0,
+            "part": "R-lower-pad",
+            "cubie": [
+              1,
+              1,
+              -1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054901,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "+180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.773872576624388,
+            "at_deg": 180.0,
+            "part": "R-upper-pad",
+            "cubie": [
+              1,
+              -1,
+              1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054895,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.773872576624388,
+            "at_deg": -180.0,
+            "part": "R-upper-pad",
+            "cubie": [
+              1,
+              -1,
+              1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054895,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          }
+        }
+      }
+    },
+    {
+      "variant": "bridge",
+      "parameters": {
+        "dz_mm": -1.0,
+        "roll_deg": -2.0,
+        "dy_mm": 0.0
+      },
+      "step_deg": 1.0,
+      "sides": {
+        "hard": {
+          "+90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": 90.0,
+            "part": "R-upper-finger",
+            "cubie": [
+              1,
+              -1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": -90.0,
+            "part": "R-lower-finger",
+            "cubie": [
+              1,
+              1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "+180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": 90.0,
+            "part": "R-upper-finger",
+            "cubie": [
+              1,
+              -1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 0.5403459192923521,
+            "at_deg": -90.0,
+            "part": "R-lower-finger",
+            "cubie": [
+              1,
+              1,
+              0
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 0.5316193007228589,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          }
+        },
+        "rubber": {
+          "+90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.773872576624388,
+            "at_deg": 0.0,
+            "part": "R-lower-pad",
+            "cubie": [
+              1,
+              1,
+              1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054895,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-90": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.773872576624388,
+            "at_deg": 0.0,
+            "part": "R-lower-pad",
+            "cubie": [
+              1,
+              1,
+              1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054895,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "+180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.773872576624388,
+            "at_deg": 0.0,
+            "part": "R-lower-pad",
+            "cubie": [
+              1,
+              1,
+              1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054895,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          },
+          "-180": {
+            "classification": "continuous_relative_separation_certified",
+            "minimum_sample_lower_bound_mm": 4.773872576624388,
+            "at_deg": 0.0,
+            "part": "R-lower-pad",
+            "cubie": [
+              1,
+              1,
+              1
+            ],
+            "sample_motion_guard_mm": 0.008726618569493142,
+            "continuous_clearance_lower_bound_mm": 4.765145958054895,
+            "first_sampled_witness": null,
+            "witness_sample_pairs": 0
+          }
+        }
+      }
+    }
+  ]
+}
