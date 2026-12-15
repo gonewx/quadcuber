@@ -64,3 +64,9 @@
 - [单手 A2 可复算 3D](in-hand/five-x-tolerant-a.mpd)与[托柱和原厂回位带负例](in-hand/five-x-stand-belt-notes.md)已恢复。仍提交 0 个物理层转；先证明实际托鞋、预载与正锁，再考虑撤中柱。
 
 - 更正：单手 432 件无带铰鞋版的两根实轴确认存在正交共占，历史稿不能搭建，详见[原模型复核](in-hand/five-x-heel-unbanded-notes.md)。V5 A2 和中央托柱负例不受影响；改短轴另验。
+
+### 三案当前入口
+
+- **四臂**：[R8 四翼 912件静态与插入](four-arm/wing-r8/README.md)和[S1-G24 R2 四翼双向裸动作 1,888 样点](four-arm/recovery/S1-G24-R2.md)为两个独立设计，不能拼接结论。夹口偏心时的双侧接触、邻层、退位空回碰撞、正止退和同一舵机的机械顺序仍是关键。
+- **转台**：[473 件带回架的宽齿条](turntable/correction/wide-reaction.md)与[舵机原厂反力槽、量规和双视](turntable/correction/geekservo-fixture-and-preload.md)作为一条候选；不依赖齿相的[短轴双摇臂](turntable/gearless/grounded-short/README.md)作为另一条。后二者都尚未证明该用户手上舵机实体装配与带载，不能自动运行。
+- **单手**：[424 原厂短轴](in-hand/five-x-heel-short-notes.md)排除432/476的实轴共占；仍不以几何轴肩宣称实际止退。不撤支柱，需证实可重复的进方停姿和真正托鞋承重。
