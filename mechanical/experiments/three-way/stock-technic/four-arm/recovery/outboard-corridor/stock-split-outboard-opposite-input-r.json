@@ -1,0 +1,1581 @@
+{
+  "scope": "One mode: unchanged indexed fork, remove independent W key, attempt +V exit with real U56 lock.",
+  "status": "REJECT_FORK_EXIT_DESPITE_ACTUAL_KEY_EXTRACTION",
+  "reference_yoke_commit": "950f0c7",
+  "original_unmodified_fork_and_key_and_true_lock": true,
+  "native_tie_source": {
+    "url": "https://sources.debian.org/data/main/l/ldraw-parts-free/2502%2Bdfsg-2/parts/2739a.dat",
+    "current_reference": "https://library.ldraw.org/parts/3063",
+    "sha256": "6c5fbb81f2d3f9ca9e30b92bc1d137266d1ec415f0966365f6fbbdeb6d0e8504",
+    "official_socket_centers_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        40.0
+      ]
+    ]
+  },
+  "only_attempted_fork_motion": {
+    "world_axis": "V",
+    "sign": 1.0,
+    "length_mm": 64.0,
+    "index_angle_deg": 0.0
+  },
+  "no_other_new_fork_actuator_or_jaw_no_power": true,
+  "U56_crosslock_remains_assembled_between_every_action": true,
+  "key_actual_assigned_mating_holes": [
+    {
+      "id": "fork-6632-side--1",
+      "actual_center": [
+        64.0,
+        8.0,
+        -10.0
+      ],
+      "axis": "W",
+      "radial_section_mm": [
+        1.414213562373095,
+        4.733022639110235
+      ]
+    },
+    {
+      "id": "fork-6632-side-+1",
+      "actual_center": [
+        64.0,
+        8.0,
+        10.0
+      ],
+      "axis": "W",
+      "radial_section_mm": [
+        1.414213562373095,
+        4.733022639110235
+      ]
+    },
+    {
+      "id": "separate-5L-long-tongue",
+      "actual_center": [
+        64.0,
+        8.0,
+        0.0
+      ],
+      "axis": "W",
+      "radial_section_mm": [
+        2.353926323000507,
+        2.4000570300770536
+      ]
+    }
+  ],
+  "true_U56_still_checks_separate_5L_tongue_test_motion": [
+    {
+      "forbidden_U_mm": -0.25,
+      "strict": {
+        "witness_UVW_mm": [
+          57.99091978050692,
+          7.2,
+          -3.2
+        ],
+        "moving_triangle": 608,
+        "fixed_triangle": 19
+      },
+      "false_control_only": null
+    },
+    {
+      "forbidden_U_mm": 0.25,
+      "strict": {
+        "witness_UVW_mm": [
+          55.31253439177935,
+          5.73680565603591,
+          -3.2
+        ],
+        "moving_triangle": 616,
+        "fixed_triangle": 30
+      },
+      "false_control_only": null
+    }
+  ],
+  "do_not_pull_fork_plus_V_while_the_U64_key_is_installed": [
+    {
+      "ids": [
+        "fork-6632-side--1",
+        "fork-removable-input-cross-key"
+      ],
+      "ldraw": [
+        "6632.dat",
+        "3705.dat"
+      ],
+      "material": [
+        "hard",
+        "hard"
+      ],
+      "witness_world_mm": [
+        65.96239487279085,
+        7.2,
+        -12.0
+      ]
+    },
+    {
+      "ids": [
+        "fork-6632-side-+1",
+        "fork-removable-input-cross-key"
+      ],
+      "ldraw": [
+        "6632.dat",
+        "3705.dat"
+      ],
+      "material": [
+        "hard",
+        "hard"
+      ],
+      "witness_world_mm": [
+        65.96239487279085,
+        7.2,
+        8.0
+      ]
+    }
+  ],
+  "one_U64_key_two_physical_W_ends_before_same_fork_action": [
+    {
+      "signed_W_side": -1.0,
+      "actual_extraction": {
+        "axis": "W",
+        "signed_travel_mm": -40.0,
+        "all_nondesignated_pairs": 51,
+        "five_smallest_conservative_boxes": [
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "rotor-side-64179--1",
+            "minimum_distance_lower_bound_mm": 0.0,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                -28.0,
+                -28.0
+              ],
+              [
+                92.0,
+                28.0,
+                -20.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "fork-spacing-tube-V0",
+            "minimum_distance_lower_bound_mm": 1.5999999999999996,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.5999999999999996,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                60.0,
+                -4.0,
+                -8.0
+              ],
+              [
+                68.0,
+                4.0,
+                8.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "formal-endstop-18654--1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                4.4,
+                -35.6
+              ],
+              [
+                60.0,
+                11.6,
+                -28.4
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "removable-endstop-pin--1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                44.0,
+                4.8796,
+                -35.20021232
+              ],
+              [
+                60.0,
+                11.1204,
+                -28.79978768
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "new-stock-2739a-corridor-+1",
+            "minimum_distance_lower_bound_mm": 1.6402399999999986,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.6402399999999986,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                28.040239999999997,
+                12.040239999999999,
+                -2.4000000000000004
+              ],
+              [
+                67.95976,
+                43.95976000000001,
+                2.4000000000000004
+              ]
+            ]
+          }
+        ],
+        "eligible_native_part_pairs": 1,
+        "eligible_native_triangle_pairs": 0,
+        "exact_surface_encounters_including_touch": []
+      },
+      "insertion_reverse": {
+        "axis": "W",
+        "signed_travel_mm": 40.0,
+        "all_nondesignated_pairs": 51,
+        "five_smallest_conservative_boxes": [
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "rotor-side-64179--1",
+            "minimum_distance_lower_bound_mm": 0.0,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                -28.0,
+                -28.0
+              ],
+              [
+                92.0,
+                28.0,
+                -20.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "fork-spacing-tube-V0",
+            "minimum_distance_lower_bound_mm": 1.5999999999999996,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.5999999999999996,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                60.0,
+                -4.0,
+                -8.0
+              ],
+              [
+                68.0,
+                4.0,
+                8.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "formal-endstop-18654--1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                4.4,
+                -35.6
+              ],
+              [
+                60.0,
+                11.6,
+                -28.4
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "removable-endstop-pin--1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                44.0,
+                4.8796,
+                -35.20021232
+              ],
+              [
+                60.0,
+                11.1204,
+                -28.79978768
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "new-stock-2739a-corridor-+1",
+            "minimum_distance_lower_bound_mm": 1.6402399999999986,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.6402399999999986,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -56.0
+              ],
+              [
+                66.4,
+                10.4,
+                16.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                28.040239999999997,
+                12.040239999999999,
+                -2.4000000000000004
+              ],
+              [
+                67.95976,
+                43.95976000000001,
+                2.4000000000000004
+              ]
+            ]
+          }
+        ],
+        "eligible_native_part_pairs": 1,
+        "eligible_native_triangle_pairs": 0,
+        "exact_surface_encounters_including_touch": []
+      },
+      "key_free_from_all_three_bores_at_40mm": true,
+      "key_carried_away_by_hand_not_left_in_roll_envelope_if_geometry_clear": true
+    },
+    {
+      "signed_W_side": 1.0,
+      "actual_extraction": {
+        "axis": "W",
+        "signed_travel_mm": 40.0,
+        "all_nondesignated_pairs": 51,
+        "five_smallest_conservative_boxes": [
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "rotor-side-64179-+1",
+            "minimum_distance_lower_bound_mm": 0.0,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                -28.0,
+                20.0
+              ],
+              [
+                92.0,
+                28.0,
+                28.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "fork-spacing-tube-V0",
+            "minimum_distance_lower_bound_mm": 1.5999999999999996,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.5999999999999996,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                60.0,
+                -4.0,
+                -8.0
+              ],
+              [
+                68.0,
+                4.0,
+                8.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "formal-endstop-18654-+1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                4.4,
+                28.4
+              ],
+              [
+                60.0,
+                11.6,
+                35.6
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "removable-endstop-pin-+1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                44.0,
+                4.8796,
+                28.79978768
+              ],
+              [
+                60.0,
+                11.1204,
+                35.20021232
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "new-stock-2739a-corridor-+1",
+            "minimum_distance_lower_bound_mm": 1.6402399999999986,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.6402399999999986,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                28.040239999999997,
+                12.040239999999999,
+                -2.4000000000000004
+              ],
+              [
+                67.95976,
+                43.95976000000001,
+                2.4000000000000004
+              ]
+            ]
+          }
+        ],
+        "eligible_native_part_pairs": 1,
+        "eligible_native_triangle_pairs": 0,
+        "exact_surface_encounters_including_touch": []
+      },
+      "insertion_reverse": {
+        "axis": "W",
+        "signed_travel_mm": -40.0,
+        "all_nondesignated_pairs": 51,
+        "five_smallest_conservative_boxes": [
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "rotor-side-64179-+1",
+            "minimum_distance_lower_bound_mm": 0.0,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                -28.0,
+                20.0
+              ],
+              [
+                92.0,
+                28.0,
+                28.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "fork-spacing-tube-V0",
+            "minimum_distance_lower_bound_mm": 1.5999999999999996,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.5999999999999996,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                60.0,
+                -4.0,
+                -8.0
+              ],
+              [
+                68.0,
+                4.0,
+                8.0
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "formal-endstop-18654-+1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                52.0,
+                4.4,
+                28.4
+              ],
+              [
+                60.0,
+                11.6,
+                35.6
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "removable-endstop-pin-+1",
+            "minimum_distance_lower_bound_mm": 1.6000000000000014,
+            "coordinate_gap_U_V_W_mm": [
+              1.6000000000000014,
+              0.0,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                44.0,
+                4.8796,
+                28.79978768
+              ],
+              [
+                60.0,
+                11.1204,
+                35.20021232
+              ]
+            ]
+          },
+          {
+            "moving": "fork-removable-input-cross-key",
+            "stationary": "new-stock-2739a-corridor-+1",
+            "minimum_distance_lower_bound_mm": 1.6402399999999986,
+            "coordinate_gap_U_V_W_mm": [
+              0.0,
+              1.6402399999999986,
+              0.0
+            ],
+            "swept_moving_bounds_mm": [
+              [
+                61.6,
+                5.6,
+                -16.0
+              ],
+              [
+                66.4,
+                10.4,
+                56.0
+              ]
+            ],
+            "stationary_bounds_mm": [
+              [
+                28.040239999999997,
+                12.040239999999999,
+                -2.4000000000000004
+              ],
+              [
+                67.95976,
+                43.95976000000001,
+                2.4000000000000004
+              ]
+            ]
+          }
+        ],
+        "eligible_native_part_pairs": 1,
+        "eligible_native_triangle_pairs": 0,
+        "exact_surface_encounters_including_touch": []
+      },
+      "key_free_from_all_three_bores_at_40mm": true,
+      "key_carried_away_by_hand_not_left_in_roll_envelope_if_geometry_clear": true
+    }
+  ],
+  "choose_first_valid_signed_W_for_nominal_sequence": -1.0,
+  "same_original_fork_plus_V_after_key_removed_keep_U56_lock": {
+    "axis": "V",
+    "signed_travel_mm": 64.0,
+    "all_nondesignated_pairs": 368,
+    "five_smallest_conservative_boxes": [
+      {
+        "moving": "fork-6632-side-+1",
+        "stationary": "rear-longitudinal-ball-host-32523-+1",
+        "minimum_distance_lower_bound_mm": 0.0,
+        "coordinate_gap_U_V_W_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "swept_moving_bounds_mm": [
+          [
+            60.4,
+            -11.599999999999994,
+            8.0
+          ],
+          [
+            67.6,
+            75.6,
+            12.0
+          ]
+        ],
+        "stationary_bounds_mm": [
+          [
+            60.4,
+            12.4,
+            4.0
+          ],
+          [
+            83.6,
+            19.6,
+            12.0
+          ]
+        ]
+      },
+      {
+        "moving": "fork-6632-side-+1",
+        "stationary": "proposed-rear-ball-6628-+1",
+        "minimum_distance_lower_bound_mm": 0.0,
+        "coordinate_gap_U_V_W_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "swept_moving_bounds_mm": [
+          [
+            60.4,
+            -11.599999999999994,
+            8.0
+          ],
+          [
+            67.6,
+            75.6,
+            12.0
+          ]
+        ],
+        "stationary_bounds_mm": [
+          [
+            60.8,
+            12.8,
+            -3.2
+          ],
+          [
+            67.2,
+            19.2,
+            12.0
+          ]
+        ]
+      },
+      {
+        "moving": "fork-spacing-tube-V0",
+        "stationary": "separate-5L-long-tongue",
+        "minimum_distance_lower_bound_mm": 0.0,
+        "coordinate_gap_U_V_W_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "swept_moving_bounds_mm": [
+          [
+            60.0,
+            -4.0,
+            -8.0
+          ],
+          [
+            68.0,
+            68.0,
+            8.0
+          ]
+        ],
+        "stationary_bounds_mm": [
+          [
+            44.4,
+            4.4,
+            -4.0
+          ],
+          [
+            83.6,
+            11.6,
+            4.0
+          ]
+        ]
+      },
+      {
+        "moving": "fork-spacing-tube-V0",
+        "stationary": "rear-longitudinal-ball-host-32523-+1",
+        "minimum_distance_lower_bound_mm": 0.0,
+        "coordinate_gap_U_V_W_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "swept_moving_bounds_mm": [
+          [
+            60.0,
+            -4.0,
+            -8.0
+          ],
+          [
+            68.0,
+            68.0,
+            8.0
+          ]
+        ],
+        "stationary_bounds_mm": [
+          [
+            60.4,
+            12.4,
+            4.0
+          ],
+          [
+            83.6,
+            19.6,
+            12.0
+          ]
+        ]
+      },
+      {
+        "moving": "fork-spacing-tube-V0",
+        "stationary": "new-stock-2739a-corridor-+1",
+        "minimum_distance_lower_bound_mm": 0.0,
+        "coordinate_gap_U_V_W_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "swept_moving_bounds_mm": [
+          [
+            60.0,
+            -4.0,
+            -8.0
+          ],
+          [
+            68.0,
+            68.0,
+            8.0
+          ]
+        ],
+        "stationary_bounds_mm": [
+          [
+            28.040239999999997,
+            12.040239999999999,
+            -2.4000000000000004
+          ],
+          [
+            67.95976,
+            43.95976000000001,
+            2.4000000000000004
+          ]
+        ]
+      }
+    ],
+    "eligible_native_part_pairs": 20,
+    "eligible_native_triangle_pairs": 201277,
+    "exact_surface_encounters_including_touch": [
+      {
+        "ids": [
+          "fork-spacing-tube-V0",
+          "separate-5L-long-tongue"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "32316.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 8688,
+        "encountering_native_triangle_pairs": 6260,
+        "first_exact_encounter": {
+          "s_enter_mm": 0.4000000000000003,
+          "s_exit_mm": 0.40000000000000036,
+          "actual_mesh_triangles": [
+            14,
+            1326
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-6632-side-+1",
+          "rear-longitudinal-ball-host-32523-+1"
+        ],
+        "ldraw": [
+          "6632.dat",
+          "32523.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 22912,
+        "encountering_native_triangle_pairs": 18896,
+        "first_exact_encounter": {
+          "s_enter_mm": 0.7999999999999988,
+          "s_exit_mm": 0.7999999999999989,
+          "actual_mesh_triangles": [
+            9,
+            1128
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-V0",
+          "separate-5L-long-tongue"
+        ],
+        "ldraw": [
+          "6558.dat",
+          "32316.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 16138,
+        "encountering_native_triangle_pairs": 11656,
+        "first_exact_encounter": {
+          "s_enter_mm": 1.2795999999999967,
+          "s_exit_mm": 1.4435999999999982,
+          "actual_mesh_triangles": [
+            0,
+            17
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-6632-side-+1",
+          "proposed-rear-ball-6628-+1"
+        ],
+        "ldraw": [
+          "6632.dat",
+          "6628.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 25118,
+        "encountering_native_triangle_pairs": 19576,
+        "first_exact_encounter": {
+          "s_enter_mm": 1.9591401097465364,
+          "s_exit_mm": 2.1958957930493854,
+          "actual_mesh_triangles": [
+            9,
+            462
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-spacing-tube-V0",
+          "new-stock-2739a-corridor-+1"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "2739a.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 6199,
+        "encountering_native_triangle_pairs": 4462,
+        "first_exact_encounter": {
+          "s_enter_mm": 8.071021355236137,
+          "s_exit_mm": 8.397900765963454,
+          "actual_mesh_triangles": [
+            14,
+            3
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-spacing-tube-V0",
+          "rear-longitudinal-ball-host-32523-+1"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "32523.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 4438,
+        "encountering_native_triangle_pairs": 3209,
+        "first_exact_encounter": {
+          "s_enter_mm": 8.399999999999999,
+          "s_exit_mm": 8.4,
+          "actual_mesh_triangles": [
+            14,
+            1113
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-spacing-tube-Vneg8",
+          "separate-5L-long-tongue"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "32316.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 8688,
+        "encountering_native_triangle_pairs": 6260,
+        "first_exact_encounter": {
+          "s_enter_mm": 8.4,
+          "s_exit_mm": 8.704400000000001,
+          "actual_mesh_triangles": [
+            14,
+            16
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-spacing-tube-V0",
+          "proposed-rear-ball-6628-+1"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "6628.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 9632,
+        "encountering_native_triangle_pairs": 6804,
+        "first_exact_encounter": {
+          "s_enter_mm": 8.8,
+          "s_exit_mm": 10.4,
+          "actual_mesh_triangles": [
+            14,
+            198
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-V0",
+          "new-stock-2739a-corridor-+1"
+        ],
+        "ldraw": [
+          "6558.dat",
+          "2739a.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 8910,
+        "encountering_native_triangle_pairs": 5934,
+        "first_exact_encounter": {
+          "s_enter_mm": 9.671021355236132,
+          "s_exit_mm": 9.675765279999993,
+          "actual_mesh_triangles": [
+            1484,
+            117
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-V0",
+          "rear-longitudinal-ball-host-32523-+1"
+        ],
+        "ldraw": [
+          "6558.dat",
+          "32523.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 15430,
+        "encountering_native_triangle_pairs": 11223,
+        "first_exact_encounter": {
+          "s_enter_mm": 9.799929159999998,
+          "s_exit_mm": 9.799972896685116,
+          "actual_mesh_triangles": [
+            934,
+            1129
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-Vneg8",
+          "separate-5L-long-tongue"
+        ],
+        "ldraw": [
+          "3705.dat",
+          "32316.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 2096,
+        "encountering_native_triangle_pairs": 1688,
+        "first_exact_encounter": {
+          "s_enter_mm": 9.999999999999993,
+          "s_exit_mm": 10.099499999999995,
+          "actual_mesh_triangles": [
+            24,
+            17
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-V0",
+          "proposed-rear-ball-6628-+1"
+        ],
+        "ldraw": [
+          "6558.dat",
+          "6628.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 34384,
+        "encountering_native_triangle_pairs": 25142,
+        "first_exact_encounter": {
+          "s_enter_mm": 10.399999999999995,
+          "s_exit_mm": 10.519389704729548,
+          "actual_mesh_triangles": [
+            1518,
+            47
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-spacing-tube-Vneg8",
+          "new-stock-2739a-corridor-+1"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "2739a.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 6199,
+        "encountering_native_triangle_pairs": 4462,
+        "first_exact_encounter": {
+          "s_enter_mm": 16.071021355236137,
+          "s_exit_mm": 16.397900765963453,
+          "actual_mesh_triangles": [
+            14,
+            3
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-spacing-tube-Vneg8",
+          "rear-longitudinal-ball-host-32523-+1"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "32523.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 4438,
+        "encountering_native_triangle_pairs": 3209,
+        "first_exact_encounter": {
+          "s_enter_mm": 16.4,
+          "s_exit_mm": 16.89130864197531,
+          "actual_mesh_triangles": [
+            14,
+            450
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-spacing-tube-Vneg8",
+          "proposed-rear-ball-6628-+1"
+        ],
+        "ldraw": [
+          "62462.dat",
+          "6628.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 9632,
+        "encountering_native_triangle_pairs": 6804,
+        "first_exact_encounter": {
+          "s_enter_mm": 16.799999999999997,
+          "s_exit_mm": 17.0969756097561,
+          "actual_mesh_triangles": [
+            14,
+            289
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-Vneg8",
+          "new-stock-2739a-corridor-+1"
+        ],
+        "ldraw": [
+          "3705.dat",
+          "2739a.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 1296,
+        "encountering_native_triangle_pairs": 1072,
+        "first_exact_encounter": {
+          "s_enter_mm": 17.671021355236128,
+          "s_exit_mm": 17.722513264061,
+          "actual_mesh_triangles": [
+            9,
+            116
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-Vneg8",
+          "rear-longitudinal-ball-host-32523-+1"
+        ],
+        "ldraw": [
+          "3705.dat",
+          "32523.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 2032,
+        "encountering_native_triangle_pairs": 1616,
+        "first_exact_encounter": {
+          "s_enter_mm": 17.999999999999993,
+          "s_exit_mm": 18.432254655517806,
+          "actual_mesh_triangles": [
+            9,
+            450
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-bridge-Vneg8",
+          "proposed-rear-ball-6628-+1"
+        ],
+        "ldraw": [
+          "3705.dat",
+          "6628.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 5776,
+        "encountering_native_triangle_pairs": 4108,
+        "first_exact_encounter": {
+          "s_enter_mm": 18.399999999999995,
+          "s_exit_mm": 18.643519999999995,
+          "actual_mesh_triangles": [
+            9,
+            47
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-outer-bush-+1",
+          "rear-longitudinal-ball-host-32523-+1"
+        ],
+        "ldraw": [
+          "32123a.dat",
+          "32523.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 4658,
+        "encountering_native_triangle_pairs": 2635,
+        "first_exact_encounter": {
+          "s_enter_mm": 18.399999999999995,
+          "s_exit_mm": 22.399999999999995,
+          "actual_mesh_triangles": [
+            25,
+            1129
+          ]
+        }
+      },
+      {
+        "ids": [
+          "fork-outer-bush-+1",
+          "proposed-rear-ball-6628-+1"
+        ],
+        "ldraw": [
+          "32123a.dat",
+          "6628.dat"
+        ],
+        "material": [
+          "hard",
+          "hard"
+        ],
+        "swept_box_triangle_pairs": 4613,
+        "encountering_native_triangle_pairs": 3362,
+        "first_exact_encounter": {
+          "s_enter_mm": 19.479599999999994,
+          "s_exit_mm": 19.56289497892552,
+          "actual_mesh_triangles": [
+            200,
+            462
+          ]
+        }
+      }
+    ]
+  },
+  "plus_V_first_pose_is_real_contact_not_an_allowed_state": true,
+  "native_first_hit_strict_bracket": [
+    {
+      "attempted_plus_V_mm": 0.3900000000000003,
+      "strict": null
+    },
+    {
+      "attempted_plus_V_mm": 0.4000000000000003,
+      "strict": null
+    },
+    {
+      "attempted_plus_V_mm": 0.4100000000000003,
+      "strict": {
+        "witness_UVW_mm": [
+          64.05028909329829,
+          4.4,
+          0.8
+        ],
+        "moving_triangle": 14,
+        "fixed_triangle": 16
+      }
+    },
+    {
+      "attempted_plus_V_mm": 0.4500000000000003,
+      "strict": {
+        "witness_UVW_mm": [
+          64.25144546649146,
+          4.4,
+          0.8
+        ],
+        "moving_triangle": 14,
+        "fixed_triangle": 16
+      }
+    },
+    {
+      "attempted_plus_V_mm": 0.5000000000000003,
+      "strict": {
+        "witness_UVW_mm": [
+          64.50289093298291,
+          4.4,
+          0.8
+        ],
+        "moving_triangle": 14,
+        "fixed_triangle": 16
+      }
+    }
+  ]
+}
