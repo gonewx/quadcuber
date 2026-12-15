@@ -1,0 +1,227 @@
+{
+  "variant": "B5-retracted",
+  "forbidden_release": true,
+  "stock_pin_alignment": [
+    {
+      "pin": "x_locator_left_upper_pin",
+      "cone_axis_ldr": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pin_collar_at_native_mm": [
+        36.0,
+        24.0,
+        -8.0
+      ],
+      "stock_hosts": [
+        {
+          "id": "x_locator_upper_bar",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              32.0,
+              24.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "id": "x_locator_post_-8",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              40.0,
+              24.0,
+              -8.0
+            ]
+          ]
+        }
+      ],
+      "two_round_hosts_match_holes": true
+    },
+    {
+      "pin": "x_locator_right_upper_pin",
+      "cone_axis_ldr": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pin_collar_at_native_mm": [
+        36.0,
+        24.0,
+        8.0
+      ],
+      "stock_hosts": [
+        {
+          "id": "x_locator_upper_bar",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              32.0,
+              24.0,
+              8.0
+            ]
+          ]
+        },
+        {
+          "id": "x_locator_post_8",
+          "part": "32523.dat",
+          "hole_centres_native_mm": [
+            [
+              40.0,
+              24.0,
+              8.0
+            ]
+          ]
+        }
+      ],
+      "two_round_hosts_match_holes": true
+    }
+  ],
+  "removed_bridge_strength": [
+    "x_locator_bar_to_thinLs_pin",
+    "x_locator_left_lower_longpin",
+    "x_locator_middle_spacer",
+    "x_locator_native32140"
+  ],
+  "entry": {
+    "FB_native_deg": 50.0,
+    "RL_native_deg": 90.0,
+    "fixture": {},
+    "inter_head": [
+      {
+        "parts": [
+          "R-B5-upper-4L-cheek-P",
+          "F-100"
+        ],
+        "ldraw": [
+          "32449.dat",
+          "32523.dat"
+        ],
+        "point_native_mm": [
+          24.680279354190112,
+          3.999999999999996,
+          62.974908598829856
+        ],
+        "triangles": [
+          108,
+          589
+        ]
+      },
+      {
+        "parts": [
+          "R-B5-lower-4L-cheek-P",
+          "B-109"
+        ],
+        "ldraw": [
+          "32449.dat",
+          "32523.dat"
+        ],
+        "point_native_mm": [
+          24.680279354190112,
+          -3.999999999999996,
+          -62.974908598829856
+        ],
+        "triangles": [
+          108,
+          872
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-lower-4L-cheek-P",
+          "F-109"
+        ],
+        "ldraw": [
+          "32449.dat",
+          "32523.dat"
+        ],
+        "point_native_mm": [
+          -24.680279354190112,
+          -3.999999999999996,
+          62.974908598829856
+        ],
+        "triangles": [
+          108,
+          872
+        ]
+      },
+      {
+        "parts": [
+          "L-B5-upper-4L-cheek-P",
+          "B-100"
+        ],
+        "ldraw": [
+          "32449.dat",
+          "32523.dat"
+        ],
+        "point_native_mm": [
+          -24.680279354190112,
+          3.999999999999996,
+          -62.974908598829856
+        ],
+        "triangles": [
+          108,
+          589
+        ]
+      }
+    ],
+    "vertical_translation": {
+      "first_blocked_segment": 1,
+      "witnesses": [
+        {
+          "part": "F-B5-upper-pressure-dogbone",
+          "ldraw": "45590.dat",
+          "material": "rubber",
+          "point_native_ldraw_mm": [
+            -27.839863800233513,
+            -27.352820550464305,
+            27.49994064196578
+          ],
+          "triangle": 304,
+          "fraction": 0.6451742278816391
+        },
+        {
+          "part": "B-B5-upper-pressure-dogbone",
+          "ldraw": "45590.dat",
+          "material": "rubber",
+          "point_native_ldraw_mm": [
+            27.839863800233513,
+            -27.352820550464305,
+            -27.49994064196578
+          ],
+          "triangle": 304,
+          "fraction": 0.6451742278816391
+        },
+        {
+          "part": "F-B5-lower-pressure-dogbone",
+          "ldraw": "45590.dat",
+          "material": "rubber",
+          "point_native_ldraw_mm": [
+            27.839863800233513,
+            27.352820550464305,
+            27.49994064196578
+          ],
+          "triangle": 304,
+          "fraction": 0.9958514144260533
+        },
+        {
+          "part": "B-B5-lower-pressure-dogbone",
+          "ldraw": "45590.dat",
+          "material": "rubber",
+          "point_native_ldraw_mm": [
+            -27.839863800233513,
+            27.352820550464305,
+            -27.49994064196578
+          ],
+          "triangle": 304,
+          "fraction": 0.9958514144260533
+        }
+      ]
+    },
+    "candidate_without_strict_hit": false
+  },
+  "checked_transition_chain": [],
+  "missing": "Empty tray under parked other modules must be checked separately. Geometry only; actual stiffness of the reduced locator and force transfer unverified."
+}
