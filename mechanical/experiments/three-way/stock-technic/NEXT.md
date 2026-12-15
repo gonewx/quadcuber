@@ -62,3 +62,5 @@
 - [四臂 S1 裸场、止退轴与手闩](four-arm/recovery/README.md)：1184 个样点与 1168 段外部区间最小保守下界 4.000 mm，不含夹头、内件和受力。新夹桥不能直接复用同孔，继续机械锁、夹口和四翼接口。
 - [转台 448 件宽齿条](turntable/correction/wide-full-fit.md)延展成[473 件实体回架试片](turntable/correction/wide-reaction.md)，缺舵机壳固定、预压回读和带载。继续并行研究不依赖齿相的双摇臂。
 - [单手 A2 可复算 3D](in-hand/five-x-tolerant-a.mpd)与[托柱和原厂回位带负例](in-hand/five-x-stand-belt-notes.md)已恢复。仍提交 0 个物理层转；先证明实际托鞋、预载与正锁，再考虑撤中柱。
+
+- 更正：单手 432 件无带铰鞋版的两根实轴确认存在正交共占，历史稿不能搭建，详见[原模型复核](in-hand/five-x-heel-unbanded-notes.md)。V5 A2 和中央托柱负例不受影响；改短轴另验。
