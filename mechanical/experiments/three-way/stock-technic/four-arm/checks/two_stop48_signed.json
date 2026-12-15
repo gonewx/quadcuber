@@ -1,0 +1,2834 @@
+{
+  "scope": "True-mesh signed contact-onset intervals of the two OEM 48.8-mm stops.\n\nAt each perturbation a translated sliding foot must share the toe's XZ\nprojection before contact. Triangle clipping to the foot's projection box\ngives a conservative lower bound. Actual rays through both triangles give\na real contact-pose upper bound. Measured repeatability is intentionally\nnot inferred from these signed, artificial input cases.\n",
+  "units": "mm, degrees; native Y down",
+  "scenarios": [
+    {
+      "inputs": {
+        "id": "nominal_no_perturbation"
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.0,
+        0.0
+      ],
+      "first_side": "bilateral model tie",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_toe_down_-0.25_mm",
+        "R_toe_delta_mm": [
+          0.0,
+          -0.25,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.55,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.15,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.55,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.15,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.25,
+        -0.25
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.55,
+        48.55
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_foot_down_-0.25_mm",
+        "R_foot_local_y_mm": -0.25
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.05,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.05,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.35000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.25,
+        0.25
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_toe_down_+0.25_mm",
+        "R_toe_delta_mm": [
+          0.0,
+          0.25,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.05,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.65,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.05,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.65,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.25,
+        0.25
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_foot_down_+0.25_mm",
+        "R_foot_local_y_mm": 0.25
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.55,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.55,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.85000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.25,
+        -0.25
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.55,
+        48.55
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_toe_down_-0.5_mm",
+        "R_toe_delta_mm": [
+          0.0,
+          -0.5,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.3,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              115.9,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.3,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                115.9,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.5,
+        -0.5
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.3,
+        48.3
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_foot_down_-0.5_mm",
+        "R_foot_local_y_mm": -0.5
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.3,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.3,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.10000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.5,
+        0.5
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_toe_down_+0.5_mm",
+        "R_toe_delta_mm": [
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.3,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.9,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.3,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.9,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.5,
+        0.5
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_foot_down_+0.5_mm",
+        "R_foot_local_y_mm": 0.5
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.3,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.3,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                68.10000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.5,
+        -0.5
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.3,
+        48.3
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_toe_down_-1_mm",
+        "R_toe_delta_mm": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 47.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              115.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 47.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                115.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -1.0,
+        -1.0
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        47.8,
+        47.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_foot_down_-1_mm",
+        "R_foot_local_y_mm": -1.0
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                66.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        1.0,
+        1.0
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_toe_down_+1_mm",
+        "R_toe_delta_mm": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              117.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                117.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        1.0,
+        1.0
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "R_foot_down_+1_mm",
+        "R_foot_local_y_mm": 1.0
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 47.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 47.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                68.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -1.0,
+        -1.0
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        47.8,
+        47.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_Z_-0.1_deg",
+        "tray_z_deg": -0.1
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.939626269271855,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.939650719717704,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.4603492802823,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 2.445044584931111e-05
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.66037373072814,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.660397739029435,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.73960226097057,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 2.400830129545284e-05
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.27922853024242045,
+        0.2792769889895652
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.66037373072814,
+        48.660397739029435
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_X_-0.1_deg",
+        "tray_x_deg": -0.1
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.806981313463595,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -11.999981722959452
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.810821052349965,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.58917894765004,
+                -6.2
+              ],
+              [
+                80.0,
+                116.4,
+                -6.2
+              ]
+            ]
+          },
+          "band_mm": 0.0038397388863700144
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.77905605960922,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.78289575596294,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.61710424403707,
+                9.8
+              ],
+              [
+                -80.0,
+                116.4,
+                9.8
+              ]
+            ]
+          },
+          "band_mm": 0.0038396963537223883
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.024085557500654886,
+        0.03176499274074729
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.77905605960922,
+        48.78289575596294
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_Z_+0.1_deg",
+        "tray_z_deg": 0.1
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.66037373072814,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.660397739029435,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.73960226097057,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 2.400830129545284e-05
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.939626269271855,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.939650719717704,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.4603492802823,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 2.445044584931111e-05
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.2792769889895652,
+        -0.27922853024242045
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.66037373072814,
+        48.660397739029435
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_X_+0.1_deg",
+        "tray_x_deg": 0.1
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.77905605960922,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.78289575596294,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.61710424403707,
+                -9.8
+              ],
+              [
+                80.0,
+                116.4,
+                -9.8
+              ]
+            ]
+          },
+          "band_mm": 0.0038396963537223883
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.806981313463595,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              11.999981722959452
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.810821052349965,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.58917894765004,
+                6.2
+              ],
+              [
+                -80.0,
+                116.4,
+                6.2
+              ]
+            ]
+          },
+          "band_mm": 0.0038397388863700144
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.03176499274074729,
+        -0.024085557500654886
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.77905605960922,
+        48.78289575596294
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_Z_-0.25_deg",
+        "tray_z_deg": -0.25
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.14906474277973,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.14921963295062,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.25078036704939,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0001548901708900985
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.450935257220266,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.45108323885057,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.94891676114943,
+                7.0
+              ],
+              [
+                -80.0,
+                116.4,
+                7.0
+              ]
+            ]
+          },
+          "band_mm": 0.00014798163030604883
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.6979815039291566,
+        0.6982843757303527
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.450935257220266,
+        48.45108323885057
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_X_-0.25_deg",
+        "tray_x_deg": -0.25
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.81745323713898,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -11.999885768648815
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.82705277508833,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.57294722491167,
+                -6.2
+              ],
+              [
+                80.0,
+                116.4,
+                -6.2
+              ]
+            ]
+          },
+          "band_mm": 0.009599537949355863
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.74764028858304,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.75723916195713,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.64276083804288,
+                9.8
+              ],
+              [
+                -80.0,
+                116.4,
+                9.8
+              ]
+            ]
+          },
+          "band_mm": 0.009598873374088157
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.06021407518184674,
+        0.07941248650529076
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.74764028858304,
+        48.75723916195713
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_Z_+0.25_deg",
+        "tray_z_deg": 0.25
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.450935257220266,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.45108323885057,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.94891676114943,
+                -7.0
+              ],
+              [
+                80.0,
+                116.4,
+                -7.0
+              ]
+            ]
+          },
+          "band_mm": 0.00014798163030604883
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.14906474277973,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.14921963295062,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.25078036704939,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0001548901708900985
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.6982843757303527,
+        -0.6979815039291566
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.450935257220266,
+        48.45108323885057
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_X_+0.25_deg",
+        "tray_x_deg": 0.25
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.74764028858304,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.75723916195713,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.64276083804288,
+                -9.8
+              ],
+              [
+                80.0,
+                116.4,
+                -9.8
+              ]
+            ]
+          },
+          "band_mm": 0.009598873374088157
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.81745323713898,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              11.999885768648815
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.82705277508833,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.57294722491167,
+                6.2
+              ],
+              [
+                -80.0,
+                116.4,
+                6.2
+              ]
+            ]
+          },
+          "band_mm": 0.009599537949355863
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.07941248650529076,
+        -0.06021407518184674
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.74764028858304,
+        48.75723916195713
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_Z_-0.5_deg",
+        "tray_z_deg": -0.5
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.49812283986991,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.49875625117562,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                66.90124374882438,
+                -7.0
+              ],
+              [
+                80.0,
+                116.4,
+                -7.0
+              ]
+            ]
+          },
+          "band_mm": 0.0006334113057135937
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.10187716013009,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.10245530219713,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                68.29754469780288,
+                7.0
+              ],
+              [
+                -80.0,
+                116.4,
+                7.0
+              ]
+            ]
+          },
+          "band_mm": 0.0005781420670416537
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        1.3956675376727787,
+        1.396879091045534
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.10187716013009,
+        48.10245530219713
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_X_-0.5_deg",
+        "tray_x_deg": -0.5
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8349061419935,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -11.999543076770056
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.85410658030271,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.5458934196973,
+                -6.2
+              ],
+              [
+                80.0,
+                116.4,
+                -6.2
+              ]
+            ]
+          },
+          "band_mm": 0.019200438309212586
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.6952815740195,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.71447669565056,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.68552330434945,
+                9.8
+              ],
+              [
+                -80.0,
+                116.4,
+                9.8
+              ]
+            ]
+          },
+          "band_mm": 0.019195121631057077
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.12042944634293917,
+        0.15882500628320884
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.6952815740195,
+        48.71447669565056
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_Z_+0.5_deg",
+        "tray_z_deg": 0.5
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.10187716013009,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.10245530219713,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                68.29754469780288,
+                -7.0
+              ],
+              [
+                80.0,
+                116.4,
+                -7.0
+              ]
+            ]
+          },
+          "band_mm": 0.0005781420670416537
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.49812283986991,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.49875625117562,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                66.90124374882438,
+                7.0
+              ],
+              [
+                -80.0,
+                116.4,
+                7.0
+              ]
+            ]
+          },
+          "band_mm": 0.0006334113057135937
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -1.396879091045534,
+        -1.3956675376727787
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.10187716013009,
+        48.10245530219713
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_roll_about_X_+0.5_deg",
+        "tray_x_deg": 0.5
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.6952815740195,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.71447669565056,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.68552330434945,
+                -9.8
+              ],
+              [
+                80.0,
+                116.4,
+                -9.8
+              ]
+            ]
+          },
+          "band_mm": 0.019195121631057077
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8349061419935,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              11.999543076770056
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.85410658030271,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.5458934196973,
+                6.2
+              ],
+              [
+                -80.0,
+                116.4,
+                6.2
+              ]
+            ]
+          },
+          "band_mm": 0.019200438309212586
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.15882500628320884,
+        -0.12042944634293917
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.6952815740195,
+        48.71447669565056
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_X_-1_mm",
+        "tray_xyz_mm": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 27.394218134034148,
+            "fixed_triangle": 344,
+            "point_fixed_native_mm": [
+              75.4,
+              94.99421813403416,
+              -4.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                79.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                79.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 21.40578186596585
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.99885027436632,
+            "actual_both_surfaces_native_mm": [
+              [
+                -81.0,
+                67.60000000000001,
+                8.4
+              ],
+              [
+                -81.0,
+                116.59885027436633,
+                8.4
+              ]
+            ]
+          },
+          "band_mm": 0.19885027436632186
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -21.60463214033217,
+        0.0
+      ],
+      "first_side": "tie/uncertain interval",
+      "first_stop_stroke_interval_mm": [
+        27.394218134034148,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_X_-0.5_mm",
+        "tray_xyz_mm": [
+          -0.5,
+          0.0,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.81988502743663,
+            "actual_both_surfaces_native_mm": [
+              [
+                79.6,
+                67.58011497256338,
+                -8.4
+              ],
+              [
+                79.6,
+                116.4,
+                -8.4
+              ]
+            ]
+          },
+          "band_mm": 0.019885027436629343
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.89942513718316,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.4,
+                67.58011497256338,
+                8.0
+              ],
+              [
+                -80.4,
+                116.47954010974654,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.09942513718316093
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.09942513718316093,
+        0.019885027436629343
+      ],
+      "first_side": "tie/uncertain interval",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.81988502743663
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_X_+0.5_mm",
+        "tray_xyz_mm": [
+          0.5,
+          0.0,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.89942513718316,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.4,
+                67.58011497256338,
+                -8.0
+              ],
+              [
+                80.4,
+                116.47954010974654,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.09942513718316093
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.81988502743663,
+            "actual_both_surfaces_native_mm": [
+              [
+                -79.6,
+                67.58011497256338,
+                7.6
+              ],
+              [
+                -79.6,
+                116.4,
+                7.6
+              ]
+            ]
+          },
+          "band_mm": 0.019885027436629343
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.019885027436629343,
+        0.09942513718316093
+      ],
+      "first_side": "tie/uncertain interval",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.81988502743663
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_X_+1_mm",
+        "tray_xyz_mm": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.99885027436632,
+            "actual_both_surfaces_native_mm": [
+              [
+                81.0,
+                67.60000000000001,
+                -8.4
+              ],
+              [
+                81.0,
+                116.59885027436633,
+                -8.4
+              ]
+            ]
+          },
+          "band_mm": 0.19885027436632186
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 27.394218134034148,
+            "fixed_triangle": 344,
+            "point_fixed_native_mm": [
+              -75.4,
+              94.99421813403416,
+              4.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -79.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -79.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 21.40578186596585
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.0,
+        21.60463214033217
+      ],
+      "first_side": "tie/uncertain interval",
+      "first_stop_stroke_interval_mm": [
+        27.394218134034148,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_Z_-1_mm",
+        "tray_xyz_mm": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              11.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.0,
+        0.0
+      ],
+      "first_side": "bilateral model tie",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_Z_-0.5_mm",
+        "tray_xyz_mm": [
+          0.0,
+          0.0,
+          -0.5
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              11.5
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.0,
+        0.0
+      ],
+      "first_side": "bilateral model tie",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_Z_+0.5_mm",
+        "tray_xyz_mm": [
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -11.5
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.0,
+        0.0
+      ],
+      "first_side": "bilateral model tie",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "tray_Z_+1_mm",
+        "tray_xyz_mm": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.4,
+              -11.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.60000000000001,
+                -8.0
+              ],
+              [
+                80.0,
+                116.4,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.8,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.4,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.8,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.60000000000001,
+                8.0
+              ],
+              [
+                -80.0,
+                116.4,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.0,
+        0.0
+      ],
+      "first_side": "bilateral model tie",
+      "first_stop_stroke_interval_mm": [
+        48.8,
+        48.8
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "roll_0p25_toe_pair_-1",
+        "tray_z_deg": -0.25,
+        "R_toe_delta_mm": [
+          0.0,
+          0.25,
+          0.0
+        ],
+        "L_toe_delta_mm": [
+          0.0,
+          -0.25,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.39906474277973,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.65,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.39921963295062,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.25078036704939,
+                -8.0
+              ],
+              [
+                80.0,
+                116.65,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0001548901708900985
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.200935257220266,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.15,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.20108323885057,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.94891676114943,
+                7.0
+              ],
+              [
+                -80.0,
+                116.15,
+                7.0
+              ]
+            ]
+          },
+          "band_mm": 0.00014798163030604883
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        1.1979815039291566,
+        1.1982843757303527
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.200935257220266,
+        48.20108323885057
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "toe_axle_roll_-1_combined",
+        "seat_pitch_deg": -0.5,
+        "tray_x_deg": -0.5,
+        "tray_xyz_mm": [
+          -0.5,
+          0.0,
+          0.5
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.80468595067465,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.36977980868116,
+              -11.499543076770056
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.89438401928801,
+            "actual_both_surfaces_native_mm": [
+              [
+                79.6,
+                67.51466270694294,
+                -7.0
+              ],
+              [
+                79.6,
+                116.40904672623095,
+                -7.0
+              ]
+            ]
+          },
+          "band_mm": 0.08969806861335883
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.66005558576505,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.36477401174555,
+              12.073150590443026
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.80288054909467,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.4,
+                67.66127408582769,
+                9.8
+              ],
+              [
+                -80.4,
+                116.46415463492235,
+                9.8
+              ]
+            ]
+          },
+          "band_mm": 0.14282496332961614
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        0.00180540157998621,
+        0.23432843352296118
+      ],
+      "first_side": "L",
+      "first_stop_stroke_interval_mm": [
+        48.66005558576505,
+        48.80288054909467
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "roll_0p25_toe_pair_+1",
+        "tray_z_deg": 0.25,
+        "R_toe_delta_mm": [
+          0.0,
+          -0.25,
+          0.0
+        ],
+        "L_toe_delta_mm": [
+          0.0,
+          0.25,
+          0.0
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.200935257220266,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.15,
+              -12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.20108323885057,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.0,
+                67.94891676114943,
+                -7.0
+              ],
+              [
+                80.0,
+                116.15,
+                -7.0
+              ]
+            ]
+          },
+          "band_mm": 0.00014798163030604883
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 49.39906474277973,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.65,
+              12.0
+            ]
+          },
+          "upper": {
+            "stroke_mm": 49.39921963295062,
+            "actual_both_surfaces_native_mm": [
+              [
+                -80.0,
+                67.25078036704939,
+                8.0
+              ],
+              [
+                -80.0,
+                116.65,
+                8.0
+              ]
+            ]
+          },
+          "band_mm": 0.0001548901708900985
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -1.1982843757303527,
+        -1.1979815039291566
+      ],
+      "first_side": "R",
+      "first_stop_stroke_interval_mm": [
+        48.200935257220266,
+        48.20108323885057
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    },
+    {
+      "inputs": {
+        "id": "toe_axle_roll_+1_combined",
+        "seat_pitch_deg": 0.5,
+        "tray_x_deg": 0.5,
+        "tray_xyz_mm": [
+          0.5,
+          0.0,
+          -0.5
+        ]
+      },
+      "stops": {
+        "R": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.6650560660225,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              80.0,
+              116.369774492003,
+              -4.499847692256685
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.83429727314139,
+            "actual_both_surfaces_native_mm": [
+              [
+                80.4,
+                67.64556572380432,
+                -8.0
+              ],
+              [
+                80.4,
+                116.47986299694571,
+                -8.0
+              ]
+            ]
+          },
+          "band_mm": 0.1692412071188869
+        },
+        "L": {
+          "status": "certified contact-onset bracket under the assumed rigid signed inputs",
+          "lower": {
+            "stroke_mm": 48.79968015373905,
+            "fixed_triangle": 650,
+            "point_fixed_native_mm": [
+              -80.0,
+              116.36477401174555,
+              3.926849409556974
+            ]
+          },
+          "upper": {
+            "stroke_mm": 48.862967295241305,
+            "actual_both_surfaces_native_mm": [
+              [
+                -79.6,
+                67.52164420117553,
+                6.2
+              ],
+              [
+                -79.6,
+                116.38461149641684,
+                6.2
+              ]
+            ]
+          },
+          "band_mm": 0.06328714150225778
+        }
+      },
+      "R_minus_L_stroke_interval_mm": [
+        -0.19791122921880344,
+        0.034617119402341245
+      ],
+      "first_side": "tie/uncertain interval",
+      "first_stop_stroke_interval_mm": [
+        48.6650560660225,
+        48.83429727314139
+      ],
+      "warning": "Do not drive past first contact to force second contact. Elastic twist is not represented."
+    }
+  ],
+  "measurement_pending": true,
+  "requested_observables": "With tray unloaded and power disconnected, use a separate depth gauge at each toe. Always approach from the upper indexed direction with same gentle force; log order of first contact, both Y positions, remaining second-side gap, peak-to-peak over repeats and left/centre/right bench load. Stop at first contact; do not force simultaneous seating.",
+  "precision_note": "Signed deterministic geometry case, not factory tolerance, rigidity/contact-force test, production limit or jam proof."
+}

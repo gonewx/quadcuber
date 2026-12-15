@@ -1,0 +1,1252 @@
+{
+  "scope": "Four actual stock heads + OEM stop48 + virtual, disconnected axial nose.\n\nA deliberately unbuilt kinematic comparison. The nose is transformed off\nits native connections, not a telescoping Lego assembly. No actuator,\nlocks, stock guides, torque transfer or grip feedback is inferred.\n",
+  "does_not_authorize_use": "The translating nose is not mechanically connected in this study; all command and grip acceptance gates remain disabled.",
+  "face": "R",
+  "sign": 1,
+  "physical_arm_models": [
+    "B51-flush-root",
+    "B51-flush-root",
+    "B51-flush-root",
+    "B51-flush-root"
+  ],
+  "tray": {
+    "mode": "OEM bilateral 32140 first stop",
+    "nominal_drop_mm": 48.8
+  },
+  "active_grip_fixture_condition": "F and B remain closed at 0 degrees for eligible middle-band reaction; actual clamp and no-slip are NOT proven.",
+  "staged_notes": [
+    "Roll already stopped at final quarter. No release if any motion, dual contact or feed-back uncertain.",
+    "Open part of existing jaw aperture only after confirmed support transfer; .25 means mechanical aperture coordinate and is not a PWM.",
+    "Only a virtual rigid group of stock nose meshes now translates +X by 16 mm. Current pivots, jaws, fixed actuator and supports do not.",
+    "Empty return uses virtual clearance. Stop at first strict crossing or unverified gate; later frames are independent counterfactuals, not an executable control path."
+  ],
+  "frames": [
+    {
+      "stage": "release_first",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.0,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": true,
+      "R_rotor_outside_x28_plane_mm": -15.693610467524023,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    },
+    {
+      "stage": "release_first",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.05,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": true,
+      "R_rotor_outside_x28_plane_mm": -15.624785636235153,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    },
+    {
+      "stage": "release_first",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.1,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": true,
+      "R_rotor_outside_x28_plane_mm": -15.549128235555989,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    },
+    {
+      "stage": "release_first",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.15,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": true,
+      "R_rotor_outside_x28_plane_mm": -15.466306153893948,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    },
+    {
+      "stage": "release_first",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.2,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": true,
+      "R_rotor_outside_x28_plane_mm": -15.37598677670644,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    },
+    {
+      "stage": "release_first",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": true,
+      "R_rotor_outside_x28_plane_mm": -15.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -15.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 2.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -13.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-124"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3713.dat"
+        ],
+        "triangle": [
+          210,
+          286
+        ],
+        "xyz_native_mm": [
+          61.408026541788026,
+          -7.999999999999998,
+          -32.4
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 4.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -11.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          206,
+          29
+        ],
+        "xyz_native_mm": [
+          61.896190994791596,
+          -7.999999999999998,
+          -31.200000000000003
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 6.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -9.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          204,
+          29
+        ],
+        "xyz_native_mm": [
+          62.647926800739235,
+          -7.999999999999998,
+          -31.200000000000003
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 8.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -7.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          206,
+          10
+        ],
+        "xyz_native_mm": [
+          64.8,
+          -7.999999999999998,
+          -30.42650091293073
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 10.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -5.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          204,
+          12
+        ],
+        "xyz_native_mm": [
+          66.14688415108877,
+          -7.999999999999998,
+          -31.200000000000003
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 12.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -3.2778377227822446,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          765,
+          5
+        ],
+        "xyz_native_mm": [
+          66.16683879860457,
+          -7.999999999999998,
+          -32.800000000000004
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 14.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -1.2778377227822446,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          876,
+          4
+        ],
+        "xyz_native_mm": [
+          64.9217143592923,
+          -7.999999999999998,
+          -32.800000000000004
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "slide_out_virtual_only",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          -7.999999999999998,
+          -31.763728021014597
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 90.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          -7.999999999999998,
+          -31.763728021014597
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 80.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          -2.3627485373404666,
+          -32.67035104100174
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 70.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          3.3462938440177084,
+          -32.58430197660334
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 60.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          8.953660780231791,
+          -31.50819538509825
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 50.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          14.288975264409498,
+          -29.474728220733123
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 40.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          19.190126465748488,
+          -26.545686354313144
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 30.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          23.508195385098258,
+          -22.8100672407828
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 20.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          27.11197968339265,
+          -18.381375776592236
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 10.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          29.891980198330852,
+          -13.39417551085486
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "empty_return_at_retreat",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          31.763728021014597,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 16.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          980,
+          14
+        ],
+        "xyz_native_mm": [
+          66.35298187618191,
+          31.763728021014597,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 14.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -1.2778377227822446,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          876,
+          4
+        ],
+        "xyz_native_mm": [
+          64.9217143592923,
+          32.8,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 12.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -3.2778377227822446,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          765,
+          5
+        ],
+        "xyz_native_mm": [
+          66.16683879860457,
+          32.8,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 10.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -5.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          204,
+          12
+        ],
+        "xyz_native_mm": [
+          66.14688415108877,
+          31.2,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 8.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -7.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          206,
+          10
+        ],
+        "xyz_native_mm": [
+          64.8,
+          30.42650091293073,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 6.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -9.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          204,
+          29
+        ],
+        "xyz_native_mm": [
+          62.647926800739235,
+          31.2,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 4.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -11.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-122"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3707.dat"
+        ],
+        "triangle": [
+          206,
+          29
+        ],
+        "xyz_native_mm": [
+          61.8961909947916,
+          31.2,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 2.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -13.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": {
+        "parts": [
+          "R-B51-lower-root-ear-P",
+          "R-124"
+        ],
+        "ldraw": [
+          "32056.dat",
+          "3713.dat"
+        ],
+        "triangle": [
+          210,
+          286
+        ],
+        "xyz_native_mm": [
+          61.408026541788026,
+          32.4,
+          -8.0
+        ],
+        "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+      },
+      "translated_component_count": 58
+    },
+    {
+      "stage": "approach_unpowered_comparison",
+      "drive": {
+        "R_roll_deg": 0.0,
+        "R_opening_fraction": 0.25,
+        "virtual_R_outward_mm": 0.0,
+        "tray_drop_mm": 48.8
+      },
+      "candidate_pressure_on_goal_layer_allowed": false,
+      "R_rotor_outside_x28_plane_mm": -15.277837722782245,
+      "strict_external": {
+        "neighbor_heads": {},
+        "fixture": null,
+        "cube": []
+      },
+      "new_virtual_own_carrier": null,
+      "translated_component_count": 58
+    }
+  ],
+  "first_by_phase": {
+    "release_first": {},
+    "slide_out_virtual_only": {
+      "new_virtual_own_carrier": {
+        "stage": "slide_out_virtual_only",
+        "drive": {
+          "R_roll_deg": 90.0,
+          "R_opening_fraction": 0.25,
+          "virtual_R_outward_mm": 2.0,
+          "tray_drop_mm": 48.8
+        },
+        "candidate_pressure_on_goal_layer_allowed": false,
+        "R_rotor_outside_x28_plane_mm": -13.277837722782245,
+        "strict_external": {
+          "neighbor_heads": {},
+          "fixture": null,
+          "cube": []
+        },
+        "new_virtual_own_carrier": {
+          "parts": [
+            "R-B51-lower-root-ear-P",
+            "R-124"
+          ],
+          "ldraw": [
+            "32056.dat",
+            "3713.dat"
+          ],
+          "triangle": [
+            210,
+            286
+          ],
+          "xyz_native_mm": [
+            61.408026541788026,
+            -7.999999999999998,
+            -32.4
+          ],
+          "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+        },
+        "translated_component_count": 58
+      }
+    },
+    "empty_return_at_retreat": {
+      "new_virtual_own_carrier": {
+        "stage": "empty_return_at_retreat",
+        "drive": {
+          "R_roll_deg": 90.0,
+          "R_opening_fraction": 0.25,
+          "virtual_R_outward_mm": 16.0,
+          "tray_drop_mm": 48.8
+        },
+        "candidate_pressure_on_goal_layer_allowed": false,
+        "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+        "strict_external": {
+          "neighbor_heads": {},
+          "fixture": null,
+          "cube": []
+        },
+        "new_virtual_own_carrier": {
+          "parts": [
+            "R-B51-lower-root-ear-P",
+            "R-122"
+          ],
+          "ldraw": [
+            "32056.dat",
+            "3707.dat"
+          ],
+          "triangle": [
+            980,
+            14
+          ],
+          "xyz_native_mm": [
+            66.35298187618191,
+            -7.999999999999998,
+            -31.763728021014597
+          ],
+          "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+        },
+        "translated_component_count": 58
+      }
+    },
+    "approach_unpowered_comparison": {
+      "new_virtual_own_carrier": {
+        "stage": "approach_unpowered_comparison",
+        "drive": {
+          "R_roll_deg": 0.0,
+          "R_opening_fraction": 0.25,
+          "virtual_R_outward_mm": 16.0,
+          "tray_drop_mm": 48.8
+        },
+        "candidate_pressure_on_goal_layer_allowed": false,
+        "R_rotor_outside_x28_plane_mm": 0.7221622772177554,
+        "strict_external": {
+          "neighbor_heads": {},
+          "fixture": null,
+          "cube": []
+        },
+        "new_virtual_own_carrier": {
+          "parts": [
+            "R-B51-lower-root-ear-P",
+            "R-122"
+          ],
+          "ldraw": [
+            "32056.dat",
+            "3707.dat"
+          ],
+          "triangle": [
+            980,
+            14
+          ],
+          "xyz_native_mm": [
+            66.35298187618191,
+            31.763728021014597,
+            -8.0
+          ],
+          "classification": "new virtual nose vs current carrier intersection at same jaw/roll"
+        },
+        "translated_component_count": 58
+      }
+    }
+  },
+  "evidence_type": "discrete strict intersections of actual OEM triangle geometry (not complete swept certification)"
+}
