@@ -1,0 +1,151 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src data:">
+<title>QuadCuber 600 · 离线轨迹审阅</title>
+<style>
+:root{color-scheme:dark;--blue:#72ceff;--amber:#ffdb94;--dim:#b8c6da;--line:#40516c}*{box-sizing:border-box}body{margin:0;background:#10151e;color:#f6f7fd;font:16px/1.45 system-ui,sans-serif}
+header{background:#1b2433;border-bottom:1px solid var(--line);padding:10px 15px;position:sticky;top:0;z-index:3}.bar{margin:auto;max-width:1050px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.bar strong{margin-right:auto}
+.badge{border-radius:45px;padding:3px 9px;font-weight:750;white-space:nowrap;background:#80354a;color:#fff0ef}.badge b{color:#ffe298}
+main{max-width:1050px;margin:auto;padding:15px}h1,h2,p{margin:0} h1{font-size:1.6em}h2{font-size:1.12em}.muted,small{color:var(--dim)}.card{min-width:0;background:#1a2535;border:1px solid var(--line);border-radius:13px;margin-top:11px;padding:13px}
+.controls,.row{display:flex;gap:8px;flex-wrap:wrap;align-items:end}.controls label{flex:1 1 140px;min-width:0}
+label select{display:block;width:100%}select,button{font:inherit;padding:6px 9px;border:1px solid #56708b;background:#26354e;color:#fff;border-radius:8px;min-height:40px;max-width:100%}
+button:disabled{opacity:.55}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.status{margin-top:5px}
+.panels{display:grid;grid-template-columns:minmax(275px,.85fr) minmax(380px,1.25fr);gap:11px}.amber{color:var(--amber)}.blue{color:var(--blue)}.warn{color:#ffc4cc}.mono{overflow-wrap:anywhere;font: .82rem ui-monospace,monospace}.callout{margin-top:6px;padding-left:8px;border-left:3px solid currentColor}
+#net{max-width:310px;margin:10px auto;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.face{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);aspect-ratio:1;gap:2px;background:#131c29;padding:3px;border-radius:5px}
+.face[data-face=U]{grid-column:2;grid-row:1}.face[data-face=D]{grid-column:2;grid-row:3}.face[data-face=R]{grid-column:3;grid-row:2}.face[data-face=F]{grid-column:2;grid-row:2}.face[data-face=L]{grid-column:1;grid-row:2}.face[data-face=B]{grid-column:4;grid-row:2}
+.tile{color:#111823;min-width:0;min-height:0;display:grid;place-items:center;font-size:.75em;font-weight:800;border-radius:2px}
+.tile[data-color=U]{background:#f5f1e4}.tile[data-color=D]{background:#f7d254}.tile[data-color=R]{background:#f17c79}.tile[data-color=L]{background:#f9a35d}.tile[data-color=F]{background:#69cb9a}.tile[data-color=B]{background:#65aae9}
+#axis-chart{width:100%;height:auto;display:block;background:#131c29;border-radius:8px;touch-action:pan-y;cursor:ew-resize;margin:6px 0}
+.axis-grid{stroke:#425671}.chart-value{stroke:var(--blue);fill:none;stroke-width:2}.marker{stroke:var(--amber)}.dot{fill:var(--amber)}svg text{font-size:11px;fill:var(--dim)}
+.slider{display:flex;gap:7px;align-items:center}.slider input{width:100%;accent-color:var(--blue);min-height:34px}.slider output{min-width:7ch;font-variant-numeric:tabular-nums;text-align:right}
+#joints{margin:7px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px}#joints div{display:flex;gap:5px;justify-content:space-between;border-bottom:1px solid #344561}dt,dd{margin:0;font-size:.81em}dd{color:var(--blue);white-space:nowrap}
+[hidden]{display:none!important}@media(max-width:710px){.panels{grid-template-columns:minmax(0,1fr)}.controls .stage{flex-basis:100%}main{padding:10px}.card{padding:10px}.badge{font-size:.82rem}}
+</style></head><body>
+<header id="sticky-hold"><div class="bar"><strong>QuadCuber 600</strong><span class="badge">HOLD · 未放行</span><span class="badge">实机贴纸提交 <b id="hardware-stickers">0</b></span></div></header>
+<main><h1>离线轨迹审阅</h1><p class="muted">只读原日志。左是六面数学预测，右是真实记录的名义参数。无实体动画、实机时间或设备输出。</p>
+<section class="card"><div class="controls">
+<label>冻结样本<select id="case-select"><option value="a">合法样本 A</option><option value="b">合法样本 B</option></select></label>
+<label>数学算步<select id="step-select" disabled></select></label><label class="stage">机构动作<select id="stage-select" disabled></select></label>
+</div><p id="load-status" class="muted status" role="status">正在本地核对样本 A…</p><p id="load-error" role="alert" class="warn"></p></section>
+<section id="review" hidden><div class="card"><h2 id="action-label"></h2><p id="stage-id" class="muted"></p><p id="coverage-stage"></p><p id="coverage-reason" class="muted"></p><p id="hold-reason" class="callout warn"></p><p id="domain" class="warn"></p></div>
+<div class="panels"><section class="card"><h2 class="amber">方体预测 · 54 格</h2><p id="facelet-label" class="amber"></p><div id="net" role="img" aria-label="数学面片"></div><p id="prediction-rule" class="callout amber"></p><p class="callout blue" id="world-orientation"></p><p id="world-quaternion" class="mono"></p><p id="cube-center" class="mono muted"></p></section>
+<section class="card"><h2 class="blue">机器轴 · 原日志名义值</h2><p id="frame-index" class="muted"></p>
+<div class="row"><button id="first-frame" type="button">首帧</button><button id="prev-frame" type="button">前一帧</button><button id="next-frame" type="button">后一帧</button><button id="last-frame" type="button">末帧</button></div>
+<label for="frame-scrub">帧索引（非秒）</label><div class="slider"><input id="frame-scrub" type="range" min="0" max="0" step="1"><output id="frame-value" for="frame-scrub"></output></div>
+<label>显示这条轴<select id="axis-select"></select></label>
+<svg id="axis-chart" viewBox="0 0 600 154" role="img" aria-label="实际记录样点曲线，拖动选择">
+<path class="axis-grid" fill="none" d="M55 20H580M55 121H580M55 20V121"/><text x="50" y="24" text-anchor="end" id="chart-high"/><text x="50" y="124" text-anchor="end" id="chart-low"/><text x="55" y="141">0</text><text x="580" y="141" text-anchor="end" id="chart-last"/><path id="chart-path" class="chart-value"/><line id="chart-pointer" class="marker" y1="20" y2="121"/><circle id="chart-dot" class="dot" r="4.2"/>
+</svg><p id="selected-axis" class="blue"></p><small>拖动曲线或滑块只选择已有样点。连线不构造新姿态；左右夹口不是实体传感器。</small><dl id="joints"></dl></section></div>
+<details class="card"><summary>原始日志与覆盖口径</summary><p id="trace-source" class="mono"></p><p id="trace-sha" class="mono"></p><p id="trace-overall"></p><small>命中率只对应过去有限名义样点，不是连续间隙、持方或实机通过率。</small></details></section>
+<noscript>需要支持 JavaScript 的现代浏览器，本文件不访问网络。</noscript></main>
+@@STOCK_ASSETS@@
+<script>
+const META=@@STOCK_SOURCES@@, REV='@@STOCK_REVISION@@';
+const $=x=>document.getElementById(x), put=(id,s)=>$(id).textContent=s;
+const cs=$('case-select'),ss=$('step-select'),ds=$('stage-select'),axis=$('axis-select'),slider=$('frame-scrub'),chart=$('axis-chart');
+const F='URFDLB', normal={U:[0,1,0],R:[1,0,0],F:[0,0,1],D:[0,-1,0],L:[-1,0,0],B:[0,0,-1]};
+const names={close_on_cup:'杯托合夹',lift_for_reindex:'抬方待换杯',empty_cup_reindex:'空杯换位',reseat:'落座',whole_flip_x:'整方 X 翻面',release_at_far_seat:'远端落座后张夹',recover_empty_rocker:'四杆空回',release_at_home:'归位张夹',whole_yaw_y:'整方 Y 转位',bottom_layer_turn:'底层 D 转动'};
+const reasons={close_on_cup:'缺实际双侧压力和舵机安装数据',lift_for_reindex:'缺双侧实际承重与独立故障接方',empty_cup_reindex:'实际持方净空与失持保护未核',reseat:'真实落座与载荷交接未测',whole_flip_x:'实际双夹持力和半空独立接方未验',release_at_far_seat:'无实际双侧杯载荷和四端预压读回',recover_empty_rocker:'夹口张开和杯座承重未独立观察',release_at_home:'未独立观察两个夹口和杯座',whole_yaw_y:'杯托承重与两夹口已退未独立核实',bottom_layer_turn:'抗滑持矩、实际转角和54格前后差分均未实测'};
+const fields=[['table','转杯','°'],['drive','转杯输入','°'],['crank','四杆输入','°'],['follower','随动杆','°'],['carriage_roll','夹座滚角','°'],['jaw_left','左夹口',' mm'],['jaw_right','右夹口',' mm'],['jaw_gear','夹口齿轮','°'],['carriage_y','夹座 Y',' mm'],['carriage_z','夹座 Z',' mm']];
+const states={cup_projected:'杯托假设，非观察',yaw_hypothesis:'随杯转位假设，非观察',jaw_hypothesis:'随夹假设，非观察'};
+let run=null,seqs=null,prefix=null,idx=0,n=0,generation=0,map=null,pointer=null;
+const tile=[], net=$('net');
+const fmt=x=>Math.abs(x)<1e-8?'0':String(+x.toFixed(4));
+function option(target,value,text){const e=document.createElement('option');e.value=value;e.textContent=text;target.append(e);}
+for(const face of F){const d=document.createElement('div');d.className='face';d.dataset.face=face;d.setAttribute('aria-hidden','true');
+ for(let i=0;i<9;i++){const cell=document.createElement('span');cell.className='tile';tile.push(cell);d.append(cell)}net.append(d);}
+fields.forEach(([key,label],i)=>{option(axis,i,label);const d=document.createElement('div'),a=document.createElement('dt'),b=document.createElement('dd');a.textContent=label;b.id='joint-'+key;d.append(a,b);$('joints').append(d);});
+function paint(s){if(net.dataset.facelets===s)return;net.dataset.facelets=s;net.setAttribute('aria-label','数学预测：'+s);
+ tile.forEach((c,i)=>{c.dataset.color=s[i];c.textContent=s[i]});}
+function classify(q){
+ const cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x], a=q.slice(0,3);
+ for(const f of F){
+  const u=normal[f],b=cross(a,u),z=cross(a,b),t=u.map((x,i)=>x+2*(b[i]*q[3]+z[i]));
+  if(Math.hypot(t[0],t[1]+1,t[2])<1e-6)return '逻辑 '+f+' 面朝下';
+ }
+ return '非整方向样点';
+}
+function draw(){
+ const s=run.stages[idx], info=fields[+axis.value], v=s.frames.map(f=>f.joints[info[0]]);
+ let lo=Math.min(...v),hi=Math.max(...v),q=lo,r=hi;if(lo===hi){q--;r++;}
+ const x=i=>55+525*i/Math.max(1,v.length-1),y=u=>121-101*(u-q)/(r-q);
+ map={x,y,info};$('chart-path').setAttribute('d',v.map((p,i)=>(i?'L':'M')+x(i)+','+y(p)).join(' '));
+ put('chart-low',fmt(lo));put('chart-high',fmt(hi));put('chart-last',v.length-1);
+}
+function frame(t){
+ if(!run||!map)return;
+ const s=run.stages[idx],last=s.frames.length-1, a=Math.max(0,Math.min(last,Math.round(Number(t))));
+ if(!Number.isFinite(a))return;
+ n=a;const f=s.frames[a],atEnd=!!s.predictionOnly&&a===last;
+ slider.value=a;slider.setAttribute('aria-valuetext',`原始样点 ${a} / ${last}`);
+ put('frame-value',`${a} / ${last}`);put('frame-index',`当前帧 ${a} · ${f.matches600NominalGrid?'命中旧名义网格':'无对应旧名义网格'}`);
+ $('first-frame').disabled=$('prev-frame').disabled=a===0;
+ $('last-frame').disabled=$('next-frame').disabled=a===last;
+ paint(atEnd?s.predictionOnly.after:prefix[idx][0]);
+ const step=atEnd?s.seq:prefix[idx][1];put('facelet-label',step<0?'输入的数学方态':`数学第 ${step+1} 步后`);
+ put('prediction-rule',s.predictionOnly?(atEnd?`末帧仅显示预测变换 ${s.predictionOnly.move}。实机仍为0。`:'转层段中间仍保留入段54格；仅到末帧显示预测改变。'):'本段不改变方内54格；整方朝向另读下方四元数。');
+ const q=f.cube.quaternion;put('world-orientation','记录的整方朝向：'+classify(q));
+ put('world-quaternion','[x, y, z, w] = '+q.map(fmt).join(' / '));
+ put('cube-center','方心 XYZ '+f.cube.center.map(fmt).join(' / ')+' mm · '+(states[f.cube.supportAssumption]||'承托未证'));
+ for(const [k,l,u] of fields){const d=$('joint-'+k);d.dataset.value=f.joints[k];d.textContent=fmt(f.joints[k])+u;}
+ const {x,y,info}=map,v=f.joints[info[0]];put('selected-axis',info[1]+' · '+fmt(v)+info[2]);
+ $('chart-pointer').setAttribute('x1',x(a));$('chart-pointer').setAttribute('x2',x(a));$('chart-dot').setAttribute('cx',x(a));$('chart-dot').setAttribute('cy',y(v));
+}
+function stage(i){
+ idx=i;const s=run.stages[i],g=s.geometry;
+ $('review').dataset.stage=s.name;
+ put('action-label',names[s.name]||s.name);put('stage-id',`算步 ${s.seq+1} · 原日志段 ${i+1} / ${run.stages.length}`);
+ put('coverage-stage',`段内 ${g.exactMatchingFrames} / ${g.totalFrames} 帧命中有限名义格点`);
+ put('coverage-reason',g.allFramesOnAuditedGrid?'这一段命中已抽样姿态；未覆盖整个实体、样间或受力。':'部分或全部超出旧抽样：杯90°时夹口取0/6/12mm，或四杆90°时每0.25mm取闭合行程。不外推任何未覆盖动作。');
+ $('coverage-reason').title=g.reason;
+ put('hold-reason','HOLD · '+(reasons[s.name]||s.hardwareHoldReason));$('hold-reason').title=s.hardwareHoldReason;
+ put('domain',s.name==='bottom_layer_turn'?'600原始底层D已另证齿相穿齿、杯梁碰轴；这里保留预测作审阅，不放行。':'');
+ slider.max=s.frames.length-1;draw();frame(0);
+}
+function step(j){
+ if(!seqs?.[j])return;
+ ds.replaceChildren();
+ for(const i of seqs[j]){const s=run.stages[i];option(ds,i,names[s.name]||s.name);}
+ stage(+ds.value);
+}
+async function load(key){
+ const token=++generation,start=performance.now(),status=$('load-status');
+ delete status.dataset.case;delete status.dataset.loadMs;
+ run=null;seqs=null;prefix=null;map=null;ss.disabled=ds.disabled=true;$('review').hidden=true;
+ put('load-error','');put('load-status','正在本地核对样本 '+key.toUpperCase()+'…');
+ try{
+  if(!globalThis.crypto?.subtle||!globalThis.DecompressionStream)throw Error('当前浏览器缺本地解压或校验支持。请用新版 Chromium。');
+  const m=META[key],bytes=Uint8Array.from(atob($('case-'+key).textContent),c=>c.charCodeAt(0));
+  const hex=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
+  if(hex!==m.sha256)throw Error('原日志哈希错误，停止显示。');
+  if(token!==generation)return;
+  const t=JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+  if(token!==generation)return;
+  if(t.schema!=='quadcuber-600-trace/v1'||t.mode!=='OFFLINE_ONLY_HOLD'||t.physical?.release!==false||t.physical.actuatorOutput!==false||
+     t.physical.stickersCommitted!==0||!t.frameReplay.verified||!t.algorithm.verifiedWithIndependentFaceletReplay||t.stages.length!==m.stages||
+     t.geometry.totalFrames!==m.frames||t.geometry.exactGridMatchFrames!==m.matches)throw Error('冻结日志格式或实体约束不符。');
+  let color=t.input.facelets, turn=-1;const groups=[],prior=[];
+  for(const [i,s] of t.stages.entries()){
+   (groups[s.seq]??=[]).push(i);prior.push([color,turn]);
+   if(s.predictionOnly){if(s.name!=='bottom_layer_turn'||color!==s.predictionOnly.before)throw Error('原始54格轨迹不一致。');color=s.predictionOnly.after;turn=s.seq;}
+  }
+  if(color!==t.algorithm.lastPredictedFacelets)throw Error('预测终点不一致。');
+  run=t;seqs=groups;prefix=prior;
+  ss.replaceChildren();t.algorithm.moves.forEach((m,i)=>option(ss,i,`${i+1} · ${m}`));
+  ss.disabled=ds.disabled=false;$('review').hidden=false;step(0);
+  put('trace-source',m.file+' · 提交 '+REV);put('trace-sha','SHA-256 '+hex);
+  put('trace-overall',`${t.algorithm.moves.length} 步数学预测 · ${t.geometry.exactGridMatchFrames} / ${t.geometry.totalFrames} 帧命中（${(t.geometry.frameEvidenceRatio*100).toFixed(3)}%）。不是机械通过率。`);
+  status.dataset.case=key;status.dataset.loadMs=Math.round(performance.now()-start);
+  put('load-status','样本 '+key.toUpperCase()+' 本地校验和解压完成 · 仅含原日志');
+ }catch(e){if(token===generation){put('load-status','样本未载入');put('load-error',e.message);}}
+}
+cs.onchange=()=>load(cs.value);ss.onchange=()=>step(+ss.value);ds.onchange=()=>stage(+ds.value);
+axis.onchange=()=>{if(run){draw();frame(n)}};
+slider.oninput=()=>frame(slider.value);
+$('first-frame').onclick=()=>frame(0);$('prev-frame').onclick=()=>frame(n-1);
+$('next-frame').onclick=()=>frame(n+1);$('last-frame').onclick=()=>frame(slider.max);
+function seek(e){const k=chart.getScreenCTM();if(!k)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(k.inverse());frame((p.x-55)/525*slider.max);}
+chart.onpointerdown=e=>{if(e.button!==0)return;pointer=e.pointerId;chart.setPointerCapture(pointer);seek(e)};
+chart.onpointermove=e=>{if(pointer===e.pointerId)seek(e)};
+chart.onpointerup=e=>{if(pointer===e.pointerId){seek(e);pointer=null}};chart.onpointercancel=()=>pointer=null;
+load('a');
+</script></body></html>
