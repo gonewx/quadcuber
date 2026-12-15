@@ -1,0 +1,1132 @@
+{
+  "scope": "Which exact stationary pieces prevent a simple W16 to W24 rail move?\n\nOnly translates the existing original 3708 guides as a diagnostic; no\nclaim of a new carrier or a newly connected 3749/32054 architecture.\n",
+  "commit": "cdd8e07bb484081a500c3e7e0cf0a2cf76a1c676",
+  "mpd_sha256": "c78871ae77b758b19118ebc41e3e7884ef6d3cdfd19dea3cca7df534fc8be73a",
+  "no_motion_certificate": true,
+  "results": {
+    "R": {
+      "original_32316_all_five_positions": {
+        "-16": {
+          "occupant_candidates": [
+            "R-fixed-linear-guide-8L--16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -16.0
+          ]
+        },
+        "-8": {
+          "occupant_candidates": [
+            "R-preload-rib-2780-through--8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -8.0
+          ]
+        },
+        "0": {
+          "occupant_candidates": [
+            "R-moving-8L-stop-spindle"
+          ],
+          "actual_32316_round_section_min_mm": 2.3539263230005107,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            0.0
+          ]
+        },
+        "8": {
+          "occupant_candidates": [
+            "R-preload-rib-2780-through-8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            8.0
+          ]
+        },
+        "16": {
+          "occupant_candidates": [
+            "R-fixed-linear-guide-8L-16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            16.0
+          ]
+        }
+      },
+      "shift_only": [
+        {
+          "side": "N",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            -24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "R-proposed-shifted-W24-N",
+                "R-8mm-stop-insert-second-anchor--1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                -23.773333333333333
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "R-fixed-guide-0.0--1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.4000570300770554
+            },
+            {
+              "label": "R-fixed-guide-48.0--1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "R-fixed-back-bridge-tie-lower--24",
+                "R-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                -23.6
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "R-proposed-shifted-W24-N",
+                "R-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                -23.433333333333334
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "R-proposed-shifted-W24-N",
+              "R-fixed-back-bridge-tie-lower--24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        },
+        {
+          "side": "P",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "R-proposed-shifted-W24-P",
+                "R-8mm-stop-insert-second-anchor-1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                24.226666666666667
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "R-fixed-guide-0.0-1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.400057030077056
+            },
+            {
+              "label": "R-fixed-guide-48.0-1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "R-fixed-back-bridge-tie-lower-24",
+                "R-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                24.4
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "R-proposed-shifted-W24-P",
+                "R-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                24.566666666666666
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "R-proposed-shifted-W24-P",
+              "R-fixed-back-bridge-tie-lower-24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "L": {
+      "original_32316_all_five_positions": {
+        "-16": {
+          "occupant_candidates": [
+            "L-fixed-linear-guide-8L--16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -16.0
+          ]
+        },
+        "-8": {
+          "occupant_candidates": [
+            "L-preload-rib-2780-through--8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -8.0
+          ]
+        },
+        "0": {
+          "occupant_candidates": [
+            "L-moving-8L-stop-spindle"
+          ],
+          "actual_32316_round_section_min_mm": 2.3539263230005107,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            0.0
+          ]
+        },
+        "8": {
+          "occupant_candidates": [
+            "L-preload-rib-2780-through-8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            8.0
+          ]
+        },
+        "16": {
+          "occupant_candidates": [
+            "L-fixed-linear-guide-8L-16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            16.0
+          ]
+        }
+      },
+      "shift_only": [
+        {
+          "side": "N",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            -24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "L-proposed-shifted-W24-N",
+                "L-8mm-stop-insert-second-anchor--1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                -23.773333333333333
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "L-fixed-guide-0.0--1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.4000570300770554
+            },
+            {
+              "label": "L-fixed-guide-48.0--1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "L-fixed-back-bridge-tie-lower--24",
+                "L-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                -23.6
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "L-proposed-shifted-W24-N",
+                "L-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                -23.433333333333334
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "L-proposed-shifted-W24-N",
+              "L-fixed-back-bridge-tie-lower--24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        },
+        {
+          "side": "P",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "L-proposed-shifted-W24-P",
+                "L-8mm-stop-insert-second-anchor-1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                24.226666666666667
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "L-fixed-guide-0.0-1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.400057030077056
+            },
+            {
+              "label": "L-fixed-guide-48.0-1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "L-fixed-back-bridge-tie-lower-24",
+                "L-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                24.4
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "L-proposed-shifted-W24-P",
+                "L-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                24.566666666666666
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "L-proposed-shifted-W24-P",
+              "L-fixed-back-bridge-tie-lower-24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "F": {
+      "original_32316_all_five_positions": {
+        "-16": {
+          "occupant_candidates": [
+            "F-fixed-linear-guide-8L--16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -16.0
+          ]
+        },
+        "-8": {
+          "occupant_candidates": [
+            "F-preload-rib-2780-through--8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -8.0
+          ]
+        },
+        "0": {
+          "occupant_candidates": [
+            "F-moving-8L-stop-spindle"
+          ],
+          "actual_32316_round_section_min_mm": 2.3539263230005107,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            0.0
+          ]
+        },
+        "8": {
+          "occupant_candidates": [
+            "F-preload-rib-2780-through-8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            8.0
+          ]
+        },
+        "16": {
+          "occupant_candidates": [
+            "F-fixed-linear-guide-8L-16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            16.0
+          ]
+        }
+      },
+      "shift_only": [
+        {
+          "side": "N",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            -24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "F-proposed-shifted-W24-N",
+                "F-8mm-stop-insert-second-anchor--1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                -23.773333333333333
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "F-fixed-guide-0.0--1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.4000570300770554
+            },
+            {
+              "label": "F-fixed-guide-48.0--1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "F-fixed-back-bridge-tie-lower--24",
+                "F-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                -23.6
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "F-proposed-shifted-W24-N",
+                "F-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                -23.433333333333334
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "F-proposed-shifted-W24-N",
+              "F-fixed-back-bridge-tie-lower--24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        },
+        {
+          "side": "P",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "F-proposed-shifted-W24-P",
+                "F-8mm-stop-insert-second-anchor-1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                24.226666666666667
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "F-fixed-guide-0.0-1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.400057030077056
+            },
+            {
+              "label": "F-fixed-guide-48.0-1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "F-fixed-back-bridge-tie-lower-24",
+                "F-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                24.4
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "F-proposed-shifted-W24-P",
+                "F-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                24.566666666666666
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "F-proposed-shifted-W24-P",
+              "F-fixed-back-bridge-tie-lower-24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "B": {
+      "original_32316_all_five_positions": {
+        "-16": {
+          "occupant_candidates": [
+            "B-fixed-linear-guide-8L--16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -16.0
+          ]
+        },
+        "-8": {
+          "occupant_candidates": [
+            "B-preload-rib-2780-through--8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            -8.0
+          ]
+        },
+        "0": {
+          "occupant_candidates": [
+            "B-moving-8L-stop-spindle"
+          ],
+          "actual_32316_round_section_min_mm": 2.3539263230005107,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            0.0
+          ]
+        },
+        "8": {
+          "occupant_candidates": [
+            "B-preload-rib-2780-through-8-0"
+          ],
+          "actual_32316_round_section_min_mm": 2.35392632300051,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            8.0
+          ]
+        },
+        "16": {
+          "occupant_candidates": [
+            "B-fixed-linear-guide-8L-16.0"
+          ],
+          "actual_32316_round_section_min_mm": 2.353926323000509,
+          "axis_UVW_mm": [
+            31.0,
+            0.0,
+            16.0
+          ]
+        }
+      },
+      "shift_only": [
+        {
+          "side": "N",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            -24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "B-proposed-shifted-W24-N",
+                "B-8mm-stop-insert-second-anchor--1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                -23.773333333333333
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "B-fixed-guide-0.0--1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.4000570300770554
+            },
+            {
+              "label": "B-fixed-guide-48.0--1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": -24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "B-fixed-back-bridge-tie-lower--24",
+                "B-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                -23.6
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "B-proposed-shifted-W24-N",
+                "B-fixed-back-bridge-spacing-lower--24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                -23.433333333333334
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "B-proposed-shifted-W24-N",
+              "B-fixed-back-bridge-tie-lower--24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        },
+        {
+          "side": "P",
+          "proposed_inboard_VW_mm": [
+            0.0,
+            24
+          ],
+          "hard_witnesses": [
+            {
+              "parts": [
+                "B-proposed-shifted-W24-P",
+                "B-8mm-stop-insert-second-anchor-1"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "2780.dat"
+              ],
+              "witness_UVW_mm": [
+                36.8,
+                2.3548933333333335,
+                24.226666666666667
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 217
+            }
+          ],
+          "new_guide_bores": [
+            {
+              "label": "B-fixed-guide-0.0-1",
+              "U": 0.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.353926323000509,
+              "true_bore_max_mm": 2.400057030077056
+            },
+            {
+              "label": "B-fixed-guide-48.0-1",
+              "U": 48.0,
+              "V": 0.0,
+              "W": 24.0,
+              "true_bore_min_mm": 2.3539263230005094,
+              "true_bore_max_mm": 2.4000570300770527
+            }
+          ],
+          "sleeve_matches_not_new_hard": {
+            "original_tie_vs_sleeve": {
+              "parts": [
+                "B-fixed-back-bridge-tie-lower-24",
+                "B-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "32073.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -3.9999999999999964,
+                2.3204000000000002,
+                24.4
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            },
+            "relocated_tie_vs_same_sleeve": {
+              "parts": [
+                "B-proposed-shifted-W24-P",
+                "B-fixed-back-bridge-spacing-lower-24"
+              ],
+              "ldraw": [
+                "3708.dat",
+                "3713.dat"
+              ],
+              "witness_UVW_mm": [
+                -4.0000000000000036,
+                2.2872333333333335,
+                24.566666666666666
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 73
+            }
+          },
+          "redundant_solid_axles": {
+            "ids": [
+              "B-proposed-shifted-W24-P",
+              "B-fixed-back-bridge-tie-lower-24"
+            ],
+            "native": [
+              "3708.dat",
+              "32073.dat"
+            ],
+            "axial_shared_mm": 40.0,
+            "strict_surface_may_miss_coincident_faces": true,
+            "profile_radial_overlap": [
+              {
+                "U_mm": -18.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": -9.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 4.0,
+                "concentric_solid_common_radial_min_mm": 1.131370849898477
+              },
+              {
+                "U_mm": 10.0,
+                "concentric_solid_common_radial_min_mm": 1.1313708498984767
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
