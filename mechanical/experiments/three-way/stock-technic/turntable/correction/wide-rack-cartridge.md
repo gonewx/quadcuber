@@ -11,3 +11,9 @@
 ```sh
 QC_FROZEN=/path/to/quadcuber-dd9887f OPENBLAS_NUM_THREADS=1 python -B build_wide_rack_cartridge.py
 ```
+
+
+## 齿区后续独立复算
+[连续几何与双向触齿](wide-rack-contact-proof.json)：在行程 0–12 mm、初相 ±0.75°、单侧向内 0–0.20 mm 的理想模型域，原件三角投影和分域误差预算给出两侧均至少 0.001264 mm 的保守下界，不是实物公差。另在锁定齿条位置的独立正反转接触试验，588/588 个筛选位形的首个交线都落在原生齿形区；CAD 双向角空程最高 6.296875°，不能当实测。
+[齿宽的离散截面](wide-rack-flank-width-proof.json)：相对齿轮中心 −0.8/+0.03125/+0.8 mm 三截面各见 588/588 个正确方向齿面；±1.6 mm 各 90/588；±2.5 mm 无。不宣称全部标称齿宽受载，也不据此推算实物夹持力。
+复算：在本目录安装 GEOS C 库（3.11+），设置同一 `QC_FROZEN`，依次执行 `python -B prove_wide_rack_contact.py`、`python -B verify_wide_rack_axial_flanks.py` 及 `python -B rack_seat_gate.py`。最后一个脚本的 8 个判断测试只作用于独立实验模型，不接硬件，也不允许自动夹方。
