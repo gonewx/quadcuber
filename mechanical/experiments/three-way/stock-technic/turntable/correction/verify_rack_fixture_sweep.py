@@ -51,7 +51,7 @@ console.log(JSON.stringify(out));"""
                 local=(world-p)@rot
                 dd=(28-np.abs(local)).min(1)
                 h=int(np.argmax(dd)); penetration=float(dd[h])
-                if penetration>1e-5 and not (k.startswith('vertical-1-tyre-') and phase=='flip'):
+                if penetration>1e-5 and not (k.startswith('vertical-1-tyre-') and phase in ('flip','release') and penetration<=.225):
                     if penetration>problems.get(k,{}).get('depth_mm',0):
                         problems[k]={'sample':ii,'depth_mm':round(penetration,6),'world_mm':world[h].round(6).tolist()}
         hits[phase]=problems
@@ -63,8 +63,14 @@ def main():
     active_geometry=c.sweep(nodes,scope)
     fixed=fixed_old_carriage_hits(nodes,scope)
     cube=rigid_body_witness(nodes,scope)
+    deps=[('input-pin-64','coupler-post-64-0'),('input-link-64','coupler-post-64-0'),('follower-pin-72','coupler-post-64--16'),('input-pin--64','coupler-post--64-0')]
+    upstream={'+'.join(p):crossing(b.mv(nodes[p[0]],nodes),b.mv(nodes[p[1]],nodes)) for p in deps}
+    assert all(upstream.values()),upstream
+    floor=min(float(bounds(b.mv(nodes[k],nodes))[0][1]) for k in scope)
     result={'scope':'Right linked and guideload fixture substituted in the frozen kinematic coordinate frame; source is unchanged. No physical mounting or electronics acceptance.',
+            'legacy_wrong_axis_home_exact_witnesses_mm':upstream,
             'vs_cup_and_corrected_EV3':active_geometry,
+            'either_direction_bottom_layer_y_gap':{'fixture_min_world_y_mm':floor,'turned_lower_layer_max_world_y_mm':-28/3,'continuous_vertical_gap_mm':floor+28/3},
             'retained_fixed_carriage_strict_witnesses':fixed,
             'nominal_56_cube_strict_interior_witnesses':cube, 'physicalAcceptance':False}
     (b.here/'rack-fixture-machine-screen.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')

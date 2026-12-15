@@ -1,5 +1,27 @@
 {
   "scope": "Right linked and guideload fixture substituted in the frozen kinematic coordinate frame; source is unchanged. No physical mounting or electronics acceptance.",
+  "legacy_wrong_axis_home_exact_witnesses_mm": {
+    "input-pin-64+coupler-post-64-0": [
+      66.765,
+      -50.2172,
+      0.9184
+    ],
+    "input-link-64+coupler-post-64-0": [
+      67.4345,
+      -48.8322,
+      0.8322
+    ],
+    "follower-pin-72+coupler-post-64--16": [
+      67.6,
+      -28.9616,
+      -16.8124
+    ],
+    "input-pin--64+coupler-post--64-0": [
+      -61.235,
+      -50.2172,
+      0.9184
+    ]
+  },
   "vs_cup_and_corrected_EV3": {
     "turn seated low layer": {
       "samples": 361,
@@ -73,6 +95,11 @@
       },
       "native_crossings": {}
     }
+  },
+  "either_direction_bottom_layer_y_gap": {
+    "fixture_min_world_y_mm": 0.0,
+    "turned_lower_layer_max_world_y_mm": -9.333333333333334,
+    "continuous_vertical_gap_mm": 9.333333333333334
   },
   "retained_fixed_carriage_strict_witnesses": {
     "vertical-1-interface + coupler-post-64--16": {
@@ -214,31 +241,31 @@
       "jaw_travel_mm": 0.0,
       "case": "retained coupler structure",
       "witness_mm": [
-        62.326,
-        51.2033,
-        -50.6223
+        67.6,
+        47.484,
+        -48.5193
       ]
     },
     "rack-yoke--52 + carrier-side-64-48": {
       "jaw_travel_mm": 0.0,
       "case": "retained coupler structure",
       "witness_mm": [
-        61.5456,
-        44.8,
-        -54.5456
+        67.6,
+        48.516,
+        -55.4807
       ]
     },
     "rack-yoke--52 + coupler-pin-64-48--48": {
       "jaw_travel_mm": 0.0,
       "case": "retained coupler structure",
       "witness_mm": [
-        61.5456,
+        69.5456,
         46.1409,
         -49.4544
       ]
     },
     "rack-yoke--52 + touch-clamp-right": {
-      "jaw_travel_mm": 15.5,
+      "jaw_travel_mm": 7.5,
       "case": "external touch sensor placeholder",
       "witness_mm": [
         78.1,
@@ -295,26 +322,26 @@
       "jaw_travel_mm": 0.0,
       "case": "retained coupler structure",
       "witness_mm": [
-        61.5456,
-        51.1288,
-        -46.5456
+        67.6,
+        48.516,
+        -47.4807
       ]
     },
     "rack-yoke--44 + carrier-side-64-48": {
       "jaw_travel_mm": 0.0,
       "case": "retained coupler structure",
       "witness_mm": [
-        61.5456,
-        44.8,
-        -46.5456
+        67.6,
+        48.516,
+        -47.4807
       ]
     },
     "rack-yoke--44 + coupler-pin-64-48--48": {
       "jaw_travel_mm": 0.0,
       "case": "retained coupler structure",
       "witness_mm": [
-        60.3777,
-        45.5341,
+        68.3777,
+        44.9341,
         -47.326
       ]
     },
@@ -483,26 +510,7 @@
   },
   "nominal_56_cube_strict_interior_witnesses": {
     "flip": {},
-    "release": {
-      "vertical-1-tyre--12": {
-        "sample": 0,
-        "depth_mm": 0.2,
-        "world_mm": [
-          27.8,
-          12.0,
-          9.0
-        ]
-      },
-      "vertical-1-tyre-12": {
-        "sample": 0,
-        "depth_mm": 0.2,
-        "world_mm": [
-          27.8,
-          -12.0,
-          9.0
-        ]
-      }
-    },
+    "release": {},
     "recovery": {}
   },
   "physicalAcceptance": false

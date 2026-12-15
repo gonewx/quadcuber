@@ -62,6 +62,7 @@ def pressure(beta, sy, dy):
 
 
 def measure(dy):
+    B5.assets()
     betas=[brentq(lambda b: pressure(b,sy,dy)+TARGET,5.5,20.) for sy in (-1,1)]
     x,phi=solve(*betas)
     return {"assumed_dy_mm":dy,"beta_degrees":betas,"carrier_x_mm":x,"rocker_yaw_degrees":phi,
