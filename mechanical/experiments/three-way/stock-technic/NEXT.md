@@ -135,3 +135,5 @@
 
 - 四臂 [偏心／滚角误差预算与轴外输入](four-arm/recovery/offaxis-press/STOCK-STOP-OFFAXIS-PRESS-R-REVIEW.md)：名义16 mm整叉各余1.333 mm；指定偏心0.8 mm、滚偏1°的保守结果已转负。优先原实物零点、托座和支承相对层缝，不建议加夹力。轴外新触点可复算，旧外叉停车冲突，不能合装。
 - 转台 [外置独立轴盒与低位中心驱动比较](turntable/correction/bottom-D-study/architecture-compare/D-DRIVE-ARCHITECTURE-CHOICE.md)：三只原生齿轮名义齿带共高，但真实相位/啮合仍未验；X48内探4 mm的原厂轴挡撞杯。外置架优先研究，不是已选定可用方案，不否定需要新的承力与止退布局。
+
+- 现机四臂 [可选、断电、原位对中记录](four-arm/recovery/original-jaw-alignment/ORIGINAL-JAW-ALIGNMENT-OPTIONAL-MEASUREMENT-ZH.md)与[空表](four-arm/recovery/original-jaw-alignment/original-jaw-alignment-blank.csv)：把实际层缝、整体硬叉包络和两个测站分开，不把CAD名义16 mm写成实物读数。只在用户主动选择时使用，不为取数拆件、买件、拨动或转到另一相位；未知项填NA。
