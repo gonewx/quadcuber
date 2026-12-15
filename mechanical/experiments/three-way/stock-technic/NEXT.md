@@ -132,3 +132,6 @@
 
 - 转台 [600 单页离线轨迹技术预览](turntable/offline-trace/review/README.md)可独立选择两份数学日志、逐帧看名义轴和缺证理由。Node 真解压及逻辑复核；真实 Chromium 无法在本次环境跑，不能称浏览器验收；不替代原厂三案 3D 或实机复原。
 - 四臂 [新夹担反向退叉](four-arm/recovery/outboard-corridor/STOCK-SPLIT-OUTBOARD-OPPOSITE-INPUT-R-HOLD.md)即使保持U56真锁并先拔U64键，反向才0.410 mm便硬撞长舌。正反两路皆排除；下一轮换接口，不重复微调此叉。
+
+- 四臂 [偏心／滚角误差预算与轴外输入](four-arm/recovery/offaxis-press/STOCK-STOP-OFFAXIS-PRESS-R-REVIEW.md)：名义16 mm整叉各余1.333 mm；指定偏心0.8 mm、滚偏1°的保守结果已转负。优先原实物零点、托座和支承相对层缝，不建议加夹力。轴外新触点可复算，旧外叉停车冲突，不能合装。
+- 转台 [外置独立轴盒与低位中心驱动比较](turntable/correction/bottom-D-study/architecture-compare/D-DRIVE-ARCHITECTURE-CHOICE.md)：三只原生齿轮名义齿带共高，但真实相位/啮合仍未验；X48内探4 mm的原厂轴挡撞杯。外置架优先研究，不是已选定可用方案，不否定需要新的承力与止退布局。
