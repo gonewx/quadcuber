@@ -70,3 +70,5 @@
 - **四臂**：[R8 四翼 912件静态与插入](four-arm/wing-r8/README.md)和[S1-G24 R2 四翼双向裸动作 1,888 样点](four-arm/recovery/S1-G24-R2.md)为两个独立设计，不能拼接结论。夹口偏心时的双侧接触、邻层、退位空回碰撞、正止退和同一舵机的机械顺序仍是关键。
 - **转台**：[473 件带回架的宽齿条](turntable/correction/wide-reaction.md)与[舵机原厂反力槽、量规和双视](turntable/correction/geekservo-fixture-and-preload.md)作为一条候选；不依赖齿相的[短轴双摇臂](turntable/gearless/grounded-short/README.md)作为另一条。后二者都尚未证明该用户手上舵机实体装配与带载，不能自动运行。
 - **单手**：[424 原厂短轴](in-hand/five-x-heel-short-notes.md)排除432/476的实轴共占；仍不以几何轴肩宣称实际止退。不撤支柱，需证实可重复的进方停姿和真正托鞋承重。
+
+- 无齿相 490 件上方定位尺有禁用 32017，且原 MPD 未通过脱机自包含审计。保留为历史负证，不能当可搭；详见[更正](turntable/gearless/upper-input/README.md)。
