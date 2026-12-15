@@ -29,3 +29,10 @@
 
 - [四臂 24 mm 断电无方手摇台架](four-arm/axial/drive/README.md)已有手摇曲柄实际网格和固定铰架，11 个采样角未见非配合严格交；[验收表](four-arm/axial/drive/bench-checklist.md)明确停止条件。未连接真实夹口、舵机或带载传动。轴退出仍应只移动窄鼻，不照搬整只旧旋转组件。
 - 单手 [X 滑车 V2 同组网格复核](in-hand/five-x-module-v2-internal.json)改用固定半环真实孔向和外移梁，V1 本体碰撞不再照搬。轴孔网格拟合、双侧分载、真实中 EV3 传矩和 Z 交接仍未关。用 [V2 导出器](in-hand/five-x-module-v2-export.py)生成可旋转的 LDraw MPD，别先降柱。
+
+### 最新数字证据与反例
+
+- [四个原厂固定架的竖/横对照](four-arm/axial/narrow-root/four-stators-comparison.json)不能单凭静态净空放行。竖装在 X96 的进料过程仍有上方 3708 硬侵入；X104 的所测两侧竖直进料名义与额外 1 mm 包络清理，仍须装上真正的夹端、传力接头和固定底脚。
+- [两段单输入原厂机构反例](four-arm/sequence/README.md)：有足够理论行程的长曲柄不能硬过定座；单一直槽允许提前关夹或未全开就退，准备用端位与开位独立锁，不能伪称已接同一舵机。
+- [转台对置 12 mm 夹头与杯/壳连续间隔](turntable/correction/opposed-12-machine-envelope.json)：六路径几何最紧是翻方 **0.623 mm**，下界覆盖样间，不包括部件真实制造偏差、舵机架、齿条浮动和持力。
+- [单掌贯穿轴 V4](in-hand/five-x-direct-v4-notes.md)已有原厂轴→杯芯→托鞋的明示孔连接和可离线打开的四步 MPD，仍不减中心托柱。原厂薄止件/短轴 A2 提升平面内容错，但竖向偏位必须证明真正分载，不能以弹簧几何代替承重。
