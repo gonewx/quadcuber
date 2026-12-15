@@ -36,12 +36,41 @@ def lay():
             k=f'fixed-tower-step-pin-{si}-{y}'
             base[k]=dict(id=k,parent='frame',partId='2780',meshId='2780.dat',position=[60*si,y,-72],quaternion=b.d.I,color=0,includeInBom=True)
             towers.append(k)
+    # Same-plane legacy rails had 15.2 mm of coincident ABS. Stagger and bridge using real stock.
+    bed=[]
+    def stock(k,pid,xyz,q=b.d.I,color=72):
+        base[k]=dict(id=k,parent='frame',partId=str(pid),meshId=str(pid)+'.dat',position=list(xyz),quaternion=q,color=color,includeInBom=True)
+        bed.append(k)
+    qx=b.d.rot('y',90); py=b.d.rot('z',90); ay=b.d.rot('x',90)
+    for k,n in list(base.items()):
+        if k.startswith('foundation-'):
+            if n['position'][2]==-88:n.update(position=[*n['position'][:2],-96],partId='32525',meshId='32525.dat')
+            elif n['position'][2]==16:n.update(position=[*n['position'][:2],8])
+        if k.startswith('cross-bed-') and n['position'][2] in (-120,-48):
+            x,y,z=n['position']
+            yy,zz=((-64,-128) if y==-64 else (-80,-120)) if z==-120 else ((-80,-64) if y==-64 else (-80,-48))
+            n['position']=[48 if x>0 else -48,yy,zz]
+            bed.append(k)
+        if k.startswith('cross-pin-') and n['position'][2] in (-120,-48):
+            del base[k];drop.append(k)
+    for y,z in ((-56,-128),(-88,-120),(-88,-64),(-88,-48)):
+        stock(f'bed-new-cross-lap-{y}-{z}',32316,(0,y,z),qx)
+        for x in (-16,-8,8,16):
+            stock(f'bed-new-cross-lap-pin-{x}-{y}-{z}',2780,(x,y-4 if y==-56 else y+4,z),py,0)
+    for x in (-72,72):
+        stock(f'bed-side-bridge-{x}',32316,(x,-64,-48))
+        for y,z in ((-68,-128),(-76,-120),(-68,-56)):
+            stock(f'bed-upper-mount-pin-{x}-{z}',2780,(x,y,z),py,0)
+        stock(f'bed-four-layer-spacer-{x}',43857,(x,-80,-36))
+        for z in (-64,-48,-40):
+            stock(f'bed-four-layer-axle-{x}-{z}',32073,(x,-76,z),py,0)
+            for y in (-94,-58):stock(f'bed-four-layer-cap-{x}-{y}-{z}','32123a',(x,y,z),ay,0)
     # Explicit replacement by actual native structure; no schematic old jaw/servo/coupler solids in this assembly.
     base.update(nd)
     for x in rr:base[x]=rocker_nd[x]
     for x,n in ge.items():base[x]=n
     meta={'named_new_native_assemblies':{'opposed_12mm_and_APQ':sorted(k for k,n in nd.items() if n.get('partId')),
-      'rocker_EV3_mount':rr,'OEM_servo_stock_joiner_only':sorted(ge),'clear_replacement_tower_braces':towers},'frozen_removed_instances':drop,
+      'rocker_EV3_mount':rr,'OEM_servo_stock_joiner_only':sorted(ge),'clear_replacement_tower_braces':towers,'restored_real_foundation_joint':bed},'frozen_removed_instances':drop,
       'unmodelled':['Actual installed OEM grey servo enclosure and load-bearing case mount','external stock safety keeper and wired sensing',
         'loaded three-actuator torque, gear flank fit/temperature, rubber grip and independent retaining force',
         'original parts outside independently resolved and validated pair sets'],
@@ -53,7 +82,7 @@ def lay():
 def check(base):
     identities=[k for k,n in base.items() if n.get('meshId')]
     patched=[k for k in identities if k.startswith(('left_APQ:','adaptor-','guide-','left:guide-','rocker-','OEM-','pinion-front-',
-             'pinion-rear-','fixed-datum-','fixed-3191-L-','fixed-tower-step-','A-keyed-','input-link-'))]
+             'pinion-rear-','fixed-datum-','fixed-3191-L-','fixed-tower-step-','A-keyed-','input-link-','bed-','foundation-','cross-bed-'))]
     # Narrow candidate diagnostic, localized to the mixed assembly HOME; do not test unrelated
     # preserved gear/shaft mating surfaces and do not waive any unknown new penetrations.
     pose={'jaw_left':0,'jaw_right':0,'jaw_gear':0}

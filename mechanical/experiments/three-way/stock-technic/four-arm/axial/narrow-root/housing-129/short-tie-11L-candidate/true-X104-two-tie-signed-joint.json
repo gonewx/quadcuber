@@ -1,0 +1,4102 @@
+{
+  "status": "HOLD_REAL_TIE_REACTION_FEET_AND_GRIP",
+  "base_source_geometry": {
+    "nose_source_sha256": "8df38a8a7d7223d12d853620fb93e0b5f5d97ad6d1b426142ac0c9deacc7c741",
+    "load_adapter_sha256": "8df38a8a7d7223d12d853620fb93e0b5f5d97ad6d1b426142ac0c9deacc7c741",
+    "core_source_sha256": "c7158b69134a4437a18456fd62166f3cafcd8ca2d32edb16686c7f10a3741360",
+    "docked_module_native_instances": 129,
+    "retracted_module_native_instances": 127
+  },
+  "part_23948_geometry_sha256_canonical_lines": "f937753c7f7935f5dc31deb8a00a65fb2fdb29f34c132472f2f2162d3e909ed2",
+  "change": "Two stationary 3708 structural through-ties replaced by OEM 23948 at local U20 rather than U24; no guide, snap mount, collar, actuator or bare output moved or removed.",
+  "mounts": "Original 23948 end limit U[-23.8,63.8] reaches both physical collars U[-8,-4] and U[52,56]. No bending or extraction trial was performed.",
+  "boundary_conditions": "All three mount Euler angles each \u00b12\u00b0 and approaching-axis inward translation \u22641mm plus separate all three cube angles \u00b12\u00b0 and outward \u22641mm, worst signed sum; continuous slide and full spin taken from exact original roles. No new bridge/feet/cord.",
+  "cases": {
+    "original": {
+      "X": {
+        "limiting_part_id": "fixed-structural-tie-12L-48.0",
+        "max_forward_projection_of_any_housing_vertex_mm": 73.8434646430422,
+        "housing_floor_plane_after_signed_mount_error_mm": 29.156535356957804,
+        "signed_cube_plus_position_max_mm": 31.022578408064973,
+        "joint_clearance_lower_mm": -1.8660430511071695
+      },
+      "Z": {
+        "limiting_part_id": "fixed-structural-tie-12L-48.0",
+        "max_forward_projection_of_any_housing_vertex_mm": 73.78129823129301,
+        "housing_floor_plane_after_signed_mount_error_mm": 29.218701768706993,
+        "signed_cube_plus_position_max_mm": 30.954371815340053,
+        "joint_clearance_lower_mm": -1.7356700466330608
+      }
+    },
+    "shortened": {
+      "X": {
+        "limiting_part_id": "dock-side-15100-front-P",
+        "max_forward_projection_of_any_housing_vertex_mm": 69.5775013611771,
+        "housing_floor_plane_after_signed_mount_error_mm": 33.4224986388229,
+        "signed_cube_plus_position_max_mm": 31.022578408064973,
+        "joint_clearance_lower_mm": 2.399920230757928
+      },
+      "Z": {
+        "limiting_part_id": "dock-side-15100-front-P",
+        "max_forward_projection_of_any_housing_vertex_mm": 69.52430392149526,
+        "housing_floor_plane_after_signed_mount_error_mm": 33.47569607850474,
+        "signed_cube_plus_position_max_mm": 30.954371815340053,
+        "joint_clearance_lower_mm": 2.5213242631646864
+      }
+    }
+  },
+  "own_cad_checked_named_poses": 15,
+  "unexpected_crossings": [],
+  "raw_named_joint_pairs": [
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 0.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 8.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": -45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 0.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 45.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-0.0--1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-guide-48.0--1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-structural-tie-spacing--48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L--48.0",
+        "fixed-tie-collar--48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        -45.75908
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-0.0-1"
+      ],
+      "measured_mesh_point": [
+        3.1999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-guide-48.0-1"
+      ],
+      "measured_mesh_point": [
+        51.19999999999999,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-8.0"
+      ],
+      "measured_mesh_point": [
+        11.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-16.0"
+      ],
+      "measured_mesh_point": [
+        20.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-24.0"
+      ],
+      "measured_mesh_point": [
+        27.999999999999993,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-32.0"
+      ],
+      "measured_mesh_point": [
+        36.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-structural-tie-spacing-48.0-40.0"
+      ],
+      "measured_mesh_point": [
+        44.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": true
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0--6.0"
+      ],
+      "measured_mesh_point": [
+        -7.9999999999999964,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    },
+    {
+      "travel": 16.0,
+      "local_phi": 90.0,
+      "parts": [
+        "fixed-structural-tie-12L-48.0",
+        "fixed-tie-collar-48.0-54.0"
+      ],
+      "measured_mesh_point": [
+        52.0,
+        0.7999999999999999,
+        50.24092
+      ],
+      "expected_nominal_pin_bore_or_spacer_fit": true,
+      "same_pair_in_old_12L": false
+    }
+  ]
+}
