@@ -1,0 +1,413 @@
+{
+  "a": {
+    "algorithm": {
+      "moves": [
+        "U'",
+        "L'",
+        "F'",
+        "R'",
+        "F2",
+        "U2",
+        "R",
+        "U'",
+        "F2",
+        "L2",
+        "F",
+        "U",
+        "D",
+        "B2",
+        "R2",
+        "B2",
+        "U'",
+        "F2",
+        "U'",
+        "D'",
+        "L2",
+        "D"
+      ],
+      "lastPredictedFacelets": "UUUUUUUUURRRRRRRRRFFFFFFFFFDDDDDDDDDLLLLLLLLLBBBBBBBBB",
+      "solved": true,
+      "verifiedWithIndependentFaceletReplay": true
+    },
+    "input": {
+      "valid": true,
+      "facelets": "RLLRUULFRBBFLRFUBFBDDBFFLBFDLRRDDBDLDDUFLRUUBUUFRBUDLR",
+      "orientation": {
+        "U": "U",
+        "R": "R",
+        "F": "F",
+        "D": "D",
+        "L": "L",
+        "B": "B"
+      },
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "states": {
+      "firstPose": {
+        "fraction": 0,
+        "model": {
+          "a": 0,
+          "yaw": 0,
+          "q": 12
+        },
+        "joints": {
+          "table": 0,
+          "drive": 0,
+          "crank": 0,
+          "follower": 0,
+          "carriage_y": 0,
+          "carriage_z": 0,
+          "carriage_roll": 0,
+          "jaw_left": 12,
+          "jaw_right": 12,
+          "jaw_gear": 112.5
+        },
+        "cube": {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "supportAssumption": "cup_projected"
+        },
+        "matches600NominalGrid": false
+      },
+      "lastPose": {
+        "fraction": 1,
+        "model": {
+          "a": 0,
+          "yaw": 0,
+          "q": 12
+        },
+        "joints": {
+          "table": 0,
+          "drive": 0,
+          "crank": 0,
+          "follower": 0,
+          "carriage_y": 0,
+          "carriage_z": 0,
+          "carriage_roll": 0,
+          "jaw_left": 12,
+          "jaw_right": 12,
+          "jaw_gear": 112.5
+        },
+        "cube": {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0.7071067811865476,
+            0,
+            -0.7071067811865475
+          ],
+          "supportAssumption": "cup_projected"
+        },
+        "matches600NominalGrid": false
+      }
+    },
+    "geometry": {
+      "basis": "Matching frozen focused mesh sample poses only; duplicate segment boundary frames counted. Not clearance coverage.",
+      "totalFrames": 42365,
+      "exactGridMatchFrames": 12185,
+      "frameEvidenceRatio": 0.2876194972264841,
+      "totalSegments": 373,
+      "allGridSegments": 117,
+      "byStage": {
+        "close_on_cup": {
+          "segments": 47,
+          "frames": 2303,
+          "exactMatches": 96
+        },
+        "lift_for_reindex": {
+          "segments": 59,
+          "frames": 2419,
+          "exactMatches": 1107
+        },
+        "empty_cup_reindex": {
+          "segments": 59,
+          "frames": 12839,
+          "exactMatches": 51
+        },
+        "reseat": {
+          "segments": 59,
+          "frames": 2419,
+          "exactMatches": 615
+        },
+        "whole_flip_x": {
+          "segments": 25,
+          "frames": 4525,
+          "exactMatches": 4525
+        },
+        "release_at_far_seat": {
+          "segments": 25,
+          "frames": 1225,
+          "exactMatches": 1225
+        },
+        "recover_empty_rocker": {
+          "segments": 25,
+          "frames": 4525,
+          "exactMatches": 4525
+        },
+        "bottom_layer_turn": {
+          "segments": 22,
+          "frames": 5602,
+          "exactMatches": 14
+        },
+        "release_at_home": {
+          "segments": 22,
+          "frames": 1078,
+          "exactMatches": 0
+        },
+        "whole_yaw_y": {
+          "segments": 30,
+          "frames": 5430,
+          "exactMatches": 27
+        }
+      }
+    },
+    "physical": {
+      "release": false,
+      "actuatorOutput": false,
+      "observationsIngested": 0,
+      "stickersCommitted": 0
+    },
+    "cliReplay": {
+      "verified": true,
+      "stagesReplayed": 373,
+      "mathematicalLayerTransitions": 22,
+      "physicalStickerUpdates": 0
+    }
+  },
+  "b": {
+    "algorithm": {
+      "moves": [
+        "R2",
+        "F",
+        "L'",
+        "U'",
+        "L'",
+        "B'",
+        "L",
+        "B'",
+        "R'",
+        "D",
+        "R2",
+        "D2",
+        "L2",
+        "F2",
+        "L2",
+        "U'",
+        "B2",
+        "R2",
+        "D",
+        "B2",
+        "U",
+        "R2"
+      ],
+      "lastPredictedFacelets": "UUUUUUUUURRRRRRRRRFFFFFFFFFDDDDDDDDDLLLLLLLLLBBBBBBBBB",
+      "solved": true,
+      "verifiedWithIndependentFaceletReplay": true
+    },
+    "input": {
+      "valid": true,
+      "facelets": "FDUBUBRRRURBLRDBFRFDBRFBDURBRDFDULLFDUUBLFFLLLFLLBDDUU",
+      "orientation": {
+        "U": "U",
+        "R": "R",
+        "F": "F",
+        "D": "D",
+        "L": "L",
+        "B": "B"
+      },
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "states": {
+      "firstPose": {
+        "fraction": 0,
+        "model": {
+          "a": 0,
+          "yaw": 0,
+          "q": 12
+        },
+        "joints": {
+          "table": 0,
+          "drive": 0,
+          "crank": 0,
+          "follower": 0,
+          "carriage_y": 0,
+          "carriage_z": 0,
+          "carriage_roll": 0,
+          "jaw_left": 12,
+          "jaw_right": 12,
+          "jaw_gear": 112.5
+        },
+        "cube": {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "supportAssumption": "cup_projected"
+        },
+        "matches600NominalGrid": false
+      },
+      "lastPose": {
+        "fraction": 1,
+        "model": {
+          "a": 0,
+          "yaw": 0,
+          "q": 12
+        },
+        "joints": {
+          "table": 0,
+          "drive": 0,
+          "crank": 0,
+          "follower": 0,
+          "carriage_y": 0,
+          "carriage_z": 0,
+          "carriage_roll": 0,
+          "jaw_left": 12,
+          "jaw_right": 12,
+          "jaw_gear": 112.5
+        },
+        "cube": {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0.5000000000000004,
+            -0.4999999999999996,
+            0.5000000000000006,
+            -0.4999999999999995
+          ],
+          "supportAssumption": "cup_projected"
+        },
+        "matches600NominalGrid": false
+      }
+    },
+    "geometry": {
+      "basis": "Matching frozen focused mesh sample poses only; duplicate segment boundary frames counted. Not clearance coverage.",
+      "totalFrames": 43234,
+      "exactGridMatchFrames": 10987,
+      "frameEvidenceRatio": 0.25412869500855806,
+      "totalSegments": 370,
+      "allGridSegments": 109,
+      "byStage": {
+        "whole_yaw_y": {
+          "segments": 36,
+          "frames": 6516,
+          "exactMatches": 30
+        },
+        "close_on_cup": {
+          "segments": 44,
+          "frames": 2156,
+          "exactMatches": 84
+        },
+        "lift_for_reindex": {
+          "segments": 60,
+          "frames": 2460,
+          "exactMatches": 1107
+        },
+        "empty_cup_reindex": {
+          "segments": 60,
+          "frames": 13740,
+          "exactMatches": 53
+        },
+        "reseat": {
+          "segments": 60,
+          "frames": 2460,
+          "exactMatches": 656
+        },
+        "whole_flip_x": {
+          "segments": 22,
+          "frames": 3982,
+          "exactMatches": 3982
+        },
+        "release_at_far_seat": {
+          "segments": 22,
+          "frames": 1078,
+          "exactMatches": 1078
+        },
+        "recover_empty_rocker": {
+          "segments": 22,
+          "frames": 3982,
+          "exactMatches": 3982
+        },
+        "bottom_layer_turn": {
+          "segments": 22,
+          "frames": 5782,
+          "exactMatches": 15
+        },
+        "release_at_home": {
+          "segments": 22,
+          "frames": 1078,
+          "exactMatches": 0
+        }
+      }
+    },
+    "physical": {
+      "release": false,
+      "actuatorOutput": false,
+      "observationsIngested": 0,
+      "stickersCommitted": 0
+    },
+    "cliReplay": {
+      "verified": true,
+      "stagesReplayed": 370,
+      "mathematicalLayerTransitions": 22,
+      "physicalStickerUpdates": 0
+    }
+  },
+  "illegal": {
+    "schema": "quadcuber-600-trace/v1",
+    "mode": "OFFLINE_ONLY_HOLD",
+    "physical": {
+      "release": false,
+      "actuatorOutput": false,
+      "observationsIngested": 0,
+      "stickersCommitted": 0
+    },
+    "input": {
+      "valid": false,
+      "reason": "棱块翻转总量非法"
+    },
+    "algorithm": null,
+    "stages": [],
+    "geometry": {
+      "basis": "Matching frozen focused mesh sample poses only; duplicate segment boundary frames counted. Not clearance coverage.",
+      "totalFrames": 0,
+      "exactGridMatchFrames": 0,
+      "frameEvidenceRatio": 0,
+      "totalSegments": 0,
+      "allGridSegments": 0,
+      "byStage": {}
+    }
+  }
+}
