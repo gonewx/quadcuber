@@ -1,0 +1,4010 @@
+{
+  "status": "HOLD_ACTUAL_TORQUE_AND_END_CAPTIVITY_UNKNOWN",
+  "source_geometry": {
+    "nose_source_sha256": "8df38a8a7d7223d12d853620fb93e0b5f5d97ad6d1b426142ac0c9deacc7c741",
+    "load_adapter_sha256": "8df38a8a7d7223d12d853620fb93e0b5f5d97ad6d1b426142ac0c9deacc7c741",
+    "core_source_sha256": "c7158b69134a4437a18456fd62166f3cafcd8ca2d32edb16686c7f10a3741360",
+    "docked_module_native_instances": 129,
+    "retracted_module_native_instances": 127
+  },
+  "scope": "Two keyed parallel axial pins and a separated output crossbeam, before connecting any clamping arm. Source stage unchanged except replacing the central bare 6536. All motions are virtual.",
+  "true_geometry": "Two OEM half-width 41677 share the 8mm U stack between the original spacer and molded 55013 shoulder, centred opposite about Y. Two real 4L 3705 connect to original thick 32523 at U56 when s16. With counters, separate sleeves are clutch-held and their resistance to working out must be measured.",
+  "reports": [
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": -90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.000000000000004,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000004,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            -2.2407665505226477,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            2.2407665505226477,
+            7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615385,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": -45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.000000000000018,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000004,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            3.5067076016125895,
+            -6.675630047473695
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -3.5067076016125895,
+            6.675630047473695
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            3.6,
+            -4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            24
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            -3.6,
+            4.498371971647106
+          ],
+          "triangles": [
+            1247,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 0.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.00000000000001,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000004,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            7.2,
+            -2.240766550522648
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -7.2,
+            2.240766550522648
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 15.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.00000000000001,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000018,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            7.534619008185233,
+            -0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -7.534619008185233,
+            0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            23.999999999999996,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            27.99999999999999,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            6.675630047473695,
+            3.506707601612588
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -6.675630047473695,
+            -3.506707601612588
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            3.6,
+            4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            9
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            -3.6,
+            -4.498371971647106
+          ],
+          "triangles": [
+            864,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.00000000000001,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000018,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            2.2407665505226486,
+            7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -2.2407665505226486,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615384,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": -90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            -2.2407665505226477,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            2.2407665505226477,
+            7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615385,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": -45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            3.5067076016125895,
+            -6.675630047473695
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -3.5067076016125895,
+            6.675630047473695
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            3.6,
+            -4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            24
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -3.6,
+            4.498371971647106
+          ],
+          "triangles": [
+            1247,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 0.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            7.2,
+            -2.240766550522648
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -7.2,
+            2.240766550522648
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 15.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            7.534619008185233,
+            -0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -7.534619008185233,
+            0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            31.999999999999996,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            35.999999999999986,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            6.675630047473695,
+            3.506707601612588
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -6.675630047473695,
+            -3.506707601612588
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            3.6,
+            4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            9
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -3.6,
+            -4.498371971647106
+          ],
+          "triangles": [
+            864,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            2.2407665505226486,
+            7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -2.2407665505226486,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615384,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": -90.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            -2.2407665505226477,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            2.2407665505226477,
+            7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615389,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615389,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": -45.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            3.5067076016125895,
+            -6.675630047473695
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -3.5067076016125895,
+            6.675630047473695
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            3.6,
+            -4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            24
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -3.6,
+            4.498371971647106
+          ],
+          "triangles": [
+            1247,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 0.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            7.2,
+            -2.240766550522648
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -7.2,
+            2.240766550522648
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 15.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            7.534619008185233,
+            -0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -7.534619008185233,
+            0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 45.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            43.999999999999986,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            6.675630047473695,
+            3.506707601612588
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -6.675630047473695,
+            -3.506707601612588
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            3.6,
+            4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            9
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -3.6,
+            -4.498371971647106
+          ],
+          "triangles": [
+            864,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 90.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": true,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            2.2407665505226486,
+            7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -2.2407665505226486,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615389,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615388,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": -90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.000000000000004,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000004,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            -2.2407665505226477,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            2.2407665505226477,
+            7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615385,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": -45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.000000000000018,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000004,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            3.5067076016125895,
+            -6.675630047473695
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -3.5067076016125895,
+            6.675630047473695
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            3.6,
+            -4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            24
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            -3.6,
+            4.498371971647106
+          ],
+          "triangles": [
+            1247,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 0.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.00000000000001,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000004,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            7.2,
+            -2.240766550522648
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -7.2,
+            2.240766550522648
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 15.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.00000000000001,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000018,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            7.534619008185233,
+            -0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -7.534619008185233,
+            0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            23.999999999999996,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            27.99999999999999,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            6.675630047473695,
+            3.506707601612588
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -6.675630047473695,
+            -3.506707601612588
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            3.6,
+            4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            9
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            20.0,
+            -3.6,
+            -4.498371971647106
+          ],
+          "triangles": [
+            864,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 0.0,
+      "local_phi_deg": 90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            24.00000000000001,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            28.000000000000018,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            24.0,
+            2.2407665505226486,
+            7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -2.2407665505226486,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            18.0,
+            0.6392615384615384,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": -90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            -2.2407665505226477,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            2.2407665505226477,
+            7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615385,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": -45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            3.5067076016125895,
+            -6.675630047473695
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -3.5067076016125895,
+            6.675630047473695
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            3.6,
+            -4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            24
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -3.6,
+            4.498371971647106
+          ],
+          "triangles": [
+            1247,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 0.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            7.2,
+            -2.240766550522648
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -7.2,
+            2.240766550522648
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 15.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            7.534619008185233,
+            -0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -7.534619008185233,
+            0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 45.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            31.999999999999996,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            35.999999999999986,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            6.675630047473695,
+            3.506707601612588
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -6.675630047473695,
+            -3.506707601612588
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            3.6,
+            4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            9
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            28.0,
+            -3.6,
+            -4.498371971647106
+          ],
+          "triangles": [
+            864,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 8.0,
+      "local_phi_deg": 90.0,
+      "manual_dock_pins": false,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            32.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            36.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            32.0,
+            2.2407665505226486,
+            7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -2.2407665505226486,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615385,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            26.0,
+            0.6392615384615384,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": -90.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            2.24092,
+            -0.7999999999999998
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            -2.2407665505226477,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            2.2407665505226477,
+            7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615389,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615389,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": -45.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            2.150255153045796,
+            1.0188843031473203
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            3.5067076016125895,
+            -6.675630047473695
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -3.5067076016125895,
+            6.675630047473695
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            3.6,
+            -4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            24
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -3.6,
+            4.498371971647106
+          ],
+          "triangles": [
+            1247,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 0.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            0.7999999999999999,
+            2.24092
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            7.2,
+            -2.240766550522648
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -7.2,
+            2.240766550522648
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 15.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.000000000000014,
+            0.19274788648011382,
+            2.3716177387297157
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            7.534619008185233,
+            -0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -7.534619008185233,
+            0.30091715709634487
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": []
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 45.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            43.999999999999986,
+            -1.01888430314732,
+            2.150255153045796
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            6.675630047473695,
+            3.506707601612588
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -6.675630047473695,
+            -3.506707601612588
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            3.6,
+            4.4983719716471064
+          ],
+          "triangles": [
+            16,
+            9
+          ]
+        },
+        {
+          "ids": [
+            "moving-round-through-hole-crossbar",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "32316.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            36.0,
+            -3.6,
+            -4.498371971647106
+          ],
+          "triangles": [
+            864,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "s_mm": 16.0,
+      "local_phi_deg": 90.0,
+      "manual_dock_pins": true,
+      "two_end_collar_pairs": false,
+      "expected_nominal_joint_hits": [
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-P"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            40.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            316
+          ]
+        },
+        {
+          "ids": [
+            "moving-8L-stop-spindle",
+            "twin-root-41677-N"
+          ],
+          "ldraw": [
+            "55013.dat",
+            "41677.dat"
+          ],
+          "native_point_mm": [
+            44.000000000000014,
+            -2.24092,
+            0.8
+          ],
+          "triangles": [
+            73,
+            249
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-P",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            40.0,
+            2.2407665505226486,
+            7.2
+          ],
+          "triangles": [
+            326,
+            29
+          ]
+        },
+        {
+          "ids": [
+            "twin-root-41677-N",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "41677.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            44.0,
+            -2.2407665505226486,
+            -7.2
+          ],
+          "triangles": [
+            326,
+            5
+          ]
+        }
+      ],
+      "unmodelled_or_strict_interferences": [
+        {
+          "ids": [
+            "preload-rib-2780-through--8-0",
+            "twin-rail-N"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615389,
+            -5.727230769230769
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        },
+        {
+          "ids": [
+            "preload-rib-2780-through-8-0",
+            "twin-rail-P"
+          ],
+          "ldraw": [
+            "2780.dat",
+            "3705.dat"
+          ],
+          "native_point_mm": [
+            34.0,
+            0.6392615384615388,
+            10.27276923076923
+          ],
+          "triangles": [
+            900,
+            52
+          ]
+        }
+      ]
+    }
+  ]
+}
