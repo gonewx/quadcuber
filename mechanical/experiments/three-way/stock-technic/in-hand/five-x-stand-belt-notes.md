@@ -32,4 +32,4 @@
 python -B five-x-stand-belt-witness.py
 ```
 
-仅需 Python/NumPy 与 Node；无需再生成磁盘 mesh。结果 [five-x-stand-belt-witness.json](five-x-stand-belt-witness.json) 包含27个真实 CAD 站位、0网络、0运动、0层提交；所有力字段是空值。当前已发布快照的[V5 A2 报告](five-x-tolerant-a-audit.json)与同一件中心见证一致，但 V5 再生链在此快照缺少 `five-x-direct.cjs`，也未收录 V5 MPD。这份检查没有依赖或替代 V5 的全模型再生。
+仅需 Python/NumPy 与 Node；无需再生成磁盘 mesh。结果 [five-x-stand-belt-witness.json](five-x-stand-belt-witness.json) 包含27个真实 CAD 站位、0网络、0运动、0层提交；所有力字段是空值。[V5 A2 全模](five-x-tolerant-a.mpd) 和[存档审计](five-x-tolerant-a-audit.json)也给出同一中心见证。此次从 V4 归档回读恢复三个现有接点，复生成的 V5 377/383件 MPD 与重置前 SHA256 一致，完整 A2 审计也与既有 JSON 完全相等；这份独立托柱检查不依赖 V5 全模型重生。

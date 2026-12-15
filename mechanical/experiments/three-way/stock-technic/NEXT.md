@@ -55,3 +55,10 @@
 - 四臂：[3L 双偏轴裸输出](four-arm/axial/narrow-root/housing-129/twin-axial-port-3L-experiment/README.md)已独立复算，适用 129 件退鼻台架，不等于短导、W24 或四翼组合通过。首先验证后向实体防窜、真正夹指、空回、取放和正反受载，不合并不同架构的净距结论。
 - 转台：[8.4 mm 轴距齿条的反例](turntable/correction/rack-inward-float-proof.json)显示内浮与相位叠加会卡齿。分别推进原厂防浮与无齿相双摇臂，不以 PWM 到位代替两侧实际持方；已有[实机数据空表](turntable/correction/turntable-loaded-acceptance.csv)，未测不填。
 - 单手：中柱不退。实体托鞋回位和下止挡修正未冻结前，先按独立支撑实验设计核对夹鞋受力和接管顺序；仍不能提交物理层转或宣布可解。
+
+
+### 已复算的装配阶段（仍非整机放行）
+
+- [四臂 S1 裸场、止退轴与手闩](four-arm/recovery/README.md)：1184 个样点与 1168 段外部区间最小保守下界 4.000 mm，不含夹头、内件和受力。新夹桥不能直接复用同孔，继续机械锁、夹口和四翼接口。
+- [转台 448 件宽齿条](turntable/correction/wide-full-fit.md)延展成[473 件实体回架试片](turntable/correction/wide-reaction.md)，缺舵机壳固定、预压回读和带载。继续并行研究不依赖齿相的双摇臂。
+- [单手 A2 可复算 3D](in-hand/five-x-tolerant-a.mpd)与[托柱和原厂回位带负例](in-hand/five-x-stand-belt-notes.md)已恢复。仍提交 0 个物理层转；先证明实际托鞋、预载与正锁，再考虑撤中柱。
