@@ -1,0 +1,98 @@
+{
+  "physicalAcceptance": false,
+  "automaticPoweredRelease": false,
+  "rotating_20T_y_top_annulus": {
+    "radius_mm": [
+      7.04,
+      7.28
+    ],
+    "triangulated_top_count": 352,
+    "critical_radii_count": 2,
+    "tested_radius_and_midpoint_count": 3,
+    "azimuth_intervals_checked": 291,
+    "has_continuous_coverage": true,
+    "first_gap": null
+  },
+  "wider_annulus_negative": {
+    "radius_mm": [
+      7.04,
+      7.45
+    ],
+    "triangulated_top_count": 352,
+    "critical_radii_count": 170,
+    "tested_radius_and_midpoint_count": 214,
+    "azimuth_intervals_checked": 40588,
+    "has_continuous_coverage": false,
+    "first_gap": [
+      7.351048599541814,
+      0.17745029286442118,
+      0.17949704015641194
+    ]
+  },
+  "radial_tooth_negative": {
+    "radius_mm": [
+      8.6,
+      8.7
+    ],
+    "triangulated_top_count": 352,
+    "critical_radii_count": 2,
+    "tested_radius_and_midpoint_count": 3,
+    "azimuth_intervals_checked": 123,
+    "has_continuous_coverage": false,
+    "first_gap": [
+      8.6,
+      0.0,
+      0.13603557436626426
+    ]
+  },
+  "possible_independent_force_return_native_hole_rows": [
+    {
+      "native_instance": "fix-underpan-right-0",
+      "oem_part": "32278",
+      "bore_axis": "+Y",
+      "hole_centers_mm": [
+        [
+          56,
+          -112,
+          0
+        ],
+        [
+          64,
+          -112,
+          0
+        ],
+        [
+          72,
+          -112,
+          0
+        ]
+      ],
+      "evidence": "native 15L 8mm drilled row; mount stock connectors without omission of the old bed; complete thrust bracket not designed or measured at either row"
+    },
+    {
+      "native_instance": "fix-underpan-right-48",
+      "oem_part": "32278",
+      "bore_axis": "+Y",
+      "hole_centers_mm": [
+        [
+          56,
+          -112,
+          48
+        ],
+        [
+          64,
+          -112,
+          48
+        ],
+        [
+          72,
+          -112,
+          48
+        ]
+      ],
+      "evidence": "native 15L 8mm drilled row; mount stock connectors without omission of the old bed; complete thrust bracket not designed or measured at either row"
+    }
+  ],
+  "proof": "Own top planar triangles only; exact circle/triangle split at edge-circle crossings. Radius intervals split at projected vertices, tangencies to individual edges, and intersections of those edges, so edge-order topology and existence of open angular gaps are invariant in each interval. Numerical feature collapse tested below 1e-9 mm/rad. No assembly or static fit implied for prospective return or roller. Gear/cube mechanically separate.",
+  "tentative": "Top axial stop may react through genuine 20T top annulus and a separate original captive smooth roller span in [47.04,47.28] at Z=0, but a single point, sampled lip or attached-at-one-hole bracket is not acceptance. For a real direct stop need axial capture both directions, retractable use, all phases no binding, and actual load return to both known rows."
+}
