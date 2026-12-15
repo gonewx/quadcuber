@@ -1,0 +1,5099 @@
+{
+  "scope": "Rack RK and P1 coexistence screen\u2014still no mechanically connected pad.",
+  "architecture": "G24-RK + P1 four stationary-peer port meshes",
+  "native_assets": {
+    "99008.dat": {
+      "url": "https://library.ldraw.org/library/official/parts/99008.dat",
+      "sha256": "a5671cc4ca006562873348b6852245b65fcc5f6c5986a1195dd99b28dea20f80"
+    },
+    "axleho10.dat": {
+      "url": "https://library.ldraw.org/library/official/p/axleho10.dat",
+      "sha256": "57347651b39b4b4bd3059167a38c84876ee32a0abaae31e6936ae4aaf9a2eccd"
+    },
+    "axlehol3.dat": {
+      "url": "https://library.ldraw.org/library/official/p/axlehol3.dat",
+      "sha256": "81caa1e48cb356fd74575f2a37a4422d75cafb930fae19182783f48381e48d2f"
+    },
+    "axleho12.dat": {
+      "url": "https://library.ldraw.org/library/official/p/axleho12.dat",
+      "sha256": "f6f21441d872a114c06992b59d3f95974265220041db16ed418ce75643e46106"
+    },
+    "11272.dat": {
+      "url": "https://library.ldraw.org/library/official/parts/11272.dat",
+      "sha256": "1f59084f4ad154540afc909648fc51a50269fb8c33e57bae2e13774bb1982ee0"
+    },
+    "s/11272s01.dat": {
+      "url": "https://library.ldraw.org/library/official/parts/s/11272s01.dat",
+      "sha256": "f6fdb4f1cb6acf6edd2f4dc922a73c489bcc14baf4710744bd38137ef026943f"
+    },
+    "24316.dat": {
+      "url": "https://library.ldraw.org/library/official/parts/24316.dat",
+      "sha256": "9dc8ccbeff15c6a7ef20e9109d8d5eac17a4ef9e9a7ff229cec58a56880062f0"
+    },
+    "6632.dat": {
+      "url": "https://library.ldraw.org/library/official/parts/6632.dat",
+      "sha256": "a79de214f796e2cfcae6e2327e69ae0674f3a9727b64ab3d644203d18fde394a"
+    }
+  },
+  "no_release": true,
+  "no_jaw_mounting": true,
+  "one_direction_clutch_unproved": true,
+  "posts": [
+    {
+      "s": 0.0,
+      "phi": 0.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            16.0,
+            -0.7999999999999999,
+            -2.2409197805069248
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.44444444444445,
+            0.44444444444444503,
+            -5.688377777777778
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.63636363636364,
+            0.363636363636364,
+            10.32769090909091
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            2.6408955625707335,
+            -7.2
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            7.999999999999998,
+            -5.75908
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            -4.0,
+            -7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            4.0,
+            -7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            8.0,
+            -10.240919780506923
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            2.64089556257073,
+            8.8
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -12.0,
+            10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -8.0,
+            10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            4.0,
+            10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -12.0,
+            5.759080219493075
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -4.0,
+            -7.2
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -8.0,
+            7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            4.0,
+            -7.2
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            4.0,
+            7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 0.0,
+      "phi": -45.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            16.0,
+            -2.150254997840754,
+            -1.0188841479422786
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.44444444444446,
+            -3.708020820090175,
+            -4.336560181144887
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.63636363636364,
+            7.559910014430131,
+            7.045650537203552
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            -3.2237736638439163,
+            -6.958563985242366
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            1.584569728096561,
+            -9.729138770888202
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            -7.919595949289333,
+            -2.2627416997969494
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            -2.2627416997969503,
+            -7.919595949289332
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -1.5845695728915152,
+            -12.898278071876277
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            8.089934835140841,
+            4.355144513742394
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -1.2438573966496325,
+            15.726705351827508
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            1.5845697280965574,
+            12.89827822708132
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            10.069851102335127,
+            4.412996852842749
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -4.412996697637707,
+            12.557566050839434
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -7.919595949289332,
+            -2.2627416997969516
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -0.5656854249492391,
+            10.748023074035522
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -2.2627416997969494,
+            -7.919595949289331
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            7.919595949289332,
+            2.262741699796952
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 0.0,
+      "phi": 45.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131208,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            16.0,
+            1.018884147942278,
+            -2.150254997840754
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.44444444444445,
+            4.336560181144885,
+            -3.708020820090177
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.636363636363637,
+            -7.045650537203551,
+            7.559910014430132
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            6.958563985242366,
+            -3.22377366384392
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            9.729138770888202,
+            1.5845697280965556
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            2.262741699796951,
+            -7.919595949289334
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            7.919595949289331,
+            -2.2627416997969547
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            12.898278071876277,
+            -1.584569572891517
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -4.355144513742395,
+            8.089934835140841
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -15.726705351827508,
+            -1.2438573966496307
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -12.898278227081317,
+            1.5845697280965627
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -4.412996852842747,
+            10.069851102335129
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -12.557566050839434,
+            -4.4129966976377055
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            2.2627416997969516,
+            -7.919595949289333
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -10.748023074035522,
+            -0.565685424949236
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            7.919595949289333,
+            -2.262741699796953
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -2.2627416997969516,
+            7.9195959492893335
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 0.0,
+      "phi": -90.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            16.0,
+            -2.2409197805069248,
+            0.7999999999999998
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.44444444444445,
+            -5.688377777777778,
+            -0.44444444444444525
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.636363636363637,
+            10.32769090909091,
+            -0.3636363636363632
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            -7.2,
+            -2.6408955625707318
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            -5.75908,
+            -8.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            -7.200000000000001,
+            3.9999999999999982
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            -7.2,
+            -4.0000000000000036
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -10.240919780506923,
+            -8.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            8.8,
+            -2.6408955625707353
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            10.24092,
+            12.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            10.24092,
+            7.999999999999998
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            10.240920000000001,
+            -4.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            5.759080219493074,
+            12.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -7.200000000000001,
+            3.999999999999999
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            7.2,
+            8.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -7.2,
+            -4.000000000000001
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            7.200000000000001,
+            -4.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 0.0,
+      "phi": 90.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            16.0,
+            2.2409197805069248,
+            -0.8
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.44444444444445,
+            5.688377777777779,
+            0.44444444444444486
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.636363636363637,
+            -10.32769090909091,
+            0.3636363636363644
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            7.2,
+            2.6408955625707264
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            5.75908,
+            7.999999999999998
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            7.199999999999999,
+            -4.0
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            7.2,
+            4.000000000000002
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            10.240919780506923,
+            8.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -8.799999999999999,
+            2.64089556257073
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -10.240920000000001,
+            -11.999999999999998
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -10.240920000000001,
+            -7.9999999999999964
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -10.24092,
+            4.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -5.759080219493075,
+            -12.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            7.199999999999999,
+            -4.000000000000001
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -7.2,
+            -8.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            7.2,
+            3.999999999999999
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -7.199999999999999,
+            4.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 0.0,
+      "phi": -180.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            16.0,
+            0.7999999999999997,
+            2.2409197805069248
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.44444444444445,
+            -0.44444444444444575,
+            5.688377777777778
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.636363636363637,
+            -0.36363636363636254,
+            -10.32769090909091
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            -2.6408955625707318,
+            7.2
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            -8.0,
+            5.75908
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            4.000000000000002,
+            7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            -4.0,
+            7.199999999999999
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -8.000000000000002,
+            10.240919780506923
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -2.640895562570728,
+            -8.8
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            12.0,
+            -10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            7.999999999999998,
+            -10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -3.9999999999999982,
+            -10.240920000000001
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            12.000000000000002,
+            -5.759080219493074
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            3.999999999999999,
+            7.2
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            8.0,
+            -7.199999999999999
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -4.000000000000001,
+            7.199999999999999
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -3.999999999999999,
+            -7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 0.0,
+      "phi": 180.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            16.0,
+            0.8000000000000002,
+            2.2409197805069248
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.44444444444445,
+            -0.44444444444444425,
+            5.688377777777778
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.636363636363637,
+            -0.3636363636363651,
+            -10.32769090909091
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            -2.64089556257073,
+            7.199999999999999
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            24.8,
+            -7.999999999999998,
+            5.75908
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            4.0,
+            7.199999999999999
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.24092,
+            -3.9999999999999982,
+            7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -7.999999999999998,
+            10.240919780506925
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -2.640895562570737,
+            -8.799999999999999
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            11.999999999999998,
+            -10.240920000000001
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            7.9999999999999964,
+            -10.240920000000001
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            -4.000000000000002,
+            -10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            23.2,
+            11.999999999999998,
+            -5.759080219493078
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            4.000000000000001,
+            7.199999999999999
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            7.999999999999999,
+            -7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -3.999999999999999,
+            7.2
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            26.240919780506925,
+            -4.000000000000001,
+            -7.199999999999999
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 8.0,
+      "phi": 90.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            24.0,
+            2.2409197805069248,
+            -0.8
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            32.44444444444445,
+            5.688377777777778,
+            0.4444444444444447
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.636363636363637,
+            -10.32769090909091,
+            0.3636363636363644
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            32.8,
+            7.2,
+            2.6408955625707264
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            32.8,
+            5.75908,
+            7.999999999999998
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24092,
+            7.199999999999999,
+            -4.0
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24092,
+            7.2,
+            4.000000000000002
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            10.240919780506923,
+            8.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            -8.799999999999999,
+            2.64089556257073
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            -10.240920000000001,
+            -11.999999999999998
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            -10.240920000000001,
+            -7.9999999999999964
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            -10.24092,
+            4.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            -5.759080219493075,
+            -12.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            7.199999999999999,
+            -4.000000000000001
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            -7.2,
+            -8.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            7.2,
+            3.999999999999999
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            -7.199999999999999,
+            4.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 8.0,
+      "phi": -90.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.5999999999999979,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            24.0,
+            -2.2409197805069248,
+            0.7999999999999998
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            32.44444444444444,
+            -5.688377777777778,
+            -0.444444444444445
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.636363636363637,
+            10.32769090909091,
+            -0.3636363636363632
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            32.8,
+            -7.2,
+            -2.6408955625707318
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            32.8,
+            -5.75908,
+            -8.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24092,
+            -7.200000000000001,
+            3.9999999999999982
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24092,
+            -7.2,
+            -4.0000000000000036
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            -10.240919780506923,
+            -8.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            8.8,
+            -2.6408955625707353
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            10.24092,
+            12.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            10.24092,
+            7.999999999999998
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            10.240920000000001,
+            -4.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            31.2,
+            5.759080219493074,
+            12.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            -7.200000000000001,
+            3.999999999999999
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            7.2,
+            8.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            -7.2,
+            -4.000000000000001
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            34.24091978050692,
+            7.200000000000001,
+            -4.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 16.0,
+      "phi": 0.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.6000000000000014,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            32.0,
+            -0.7999999999999999,
+            -2.2409197805069248
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.44444444444445,
+            0.44444444444444475,
+            -5.688377777777778
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.63636363636364,
+            0.36363636363636415,
+            10.32769090909091
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            2.6408955625707335,
+            -7.2
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            7.9999999999999964,
+            -5.75908
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            -4.0,
+            -7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            4.0,
+            -7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            8.0,
+            -10.240919780506925
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            2.64089556257073,
+            8.8
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -11.999999999999996,
+            10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -7.999999999999998,
+            10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            4.0,
+            10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -12.0,
+            5.759080219493074
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -4.0,
+            -7.2
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -8.0,
+            7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            4.0,
+            -7.2
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            4.0,
+            7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 16.0,
+      "phi": -45.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.6000000000000014,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            32.0,
+            -2.150254997840754,
+            -1.0188841479422786
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.44444444444446,
+            -3.7080208200901756,
+            -4.336560181144887
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.63636363636363,
+            7.559910014430131,
+            7.045650537203553
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            -3.2237736638439163,
+            -6.958563985242366
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            1.5845697280965592,
+            -9.7291387708882
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            -7.919595949289333,
+            -2.2627416997969494
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            -2.2627416997969503,
+            -7.919595949289332
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -1.5845695728915163,
+            -12.898278071876277
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            8.089934835140841,
+            4.355144513742394
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -1.243857396649629,
+            15.726705351827505
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            1.5845697280965592,
+            12.898278227081317
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            10.069851102335129,
+            4.412996852842749
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -4.412996697637708,
+            12.557566050839434
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -7.919595949289331,
+            -2.2627416997969516
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -0.5656854249492402,
+            10.74802307403552
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -2.2627416997969503,
+            -7.919595949289332
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            7.919595949289331,
+            2.2627416997969516
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 16.0,
+      "phi": 45.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131208,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.6000000000000014,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            32.0,
+            1.018884147942278,
+            -2.150254997840754
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.44444444444445,
+            4.336560181144885,
+            -3.708020820090177
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.63636363636364,
+            -7.045650537203551,
+            7.559910014430132
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            6.958563985242366,
+            -3.22377366384392
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            9.7291387708882,
+            1.5845697280965538
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            2.262741699796951,
+            -7.919595949289334
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            7.919595949289331,
+            -2.2627416997969547
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            12.898278071876277,
+            -1.5845695728915181
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -4.355144513742395,
+            8.089934835140841
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -15.726705351827508,
+            -1.2438573966496307
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -12.898278227081315,
+            1.5845697280965645
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -4.412996852842747,
+            10.069851102335129
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -12.557566050839434,
+            -4.412996697637706
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            2.262741699796951,
+            -7.919595949289333
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -10.748023074035524,
+            -0.5656854249492358
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            7.919595949289333,
+            -2.262741699796953
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -2.2627416997969516,
+            7.919595949289333
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 16.0,
+      "phi": -90.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.6000000000000014,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            32.0,
+            -2.2409197805069248,
+            0.7999999999999998
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.44444444444444,
+            -5.688377777777778,
+            -0.444444444444445
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.63636363636364,
+            10.32769090909091,
+            -0.36363636363636337
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            -7.2,
+            -2.6408955625707318
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            -5.75908,
+            -8.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            -7.200000000000001,
+            3.9999999999999982
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            -7.2,
+            -4.0000000000000036
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -10.240919780506925,
+            -8.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            8.8,
+            -2.6408955625707353
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            10.24092,
+            12.0
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            10.24092,
+            8.000000000000004
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            10.240920000000001,
+            -3.999999999999999
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            5.7590802194930735,
+            12.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -7.200000000000001,
+            3.999999999999999
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            7.2,
+            8.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -7.2,
+            -4.000000000000001
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            7.200000000000001,
+            -4.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 16.0,
+      "phi": 90.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.6000000000000014,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            32.0,
+            2.2409197805069248,
+            -0.8
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.44444444444445,
+            5.688377777777778,
+            0.4444444444444447
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.63636363636364,
+            -10.32769090909091,
+            0.3636363636363646
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            7.2,
+            2.6408955625707264
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            5.75908,
+            7.999999999999998
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            7.199999999999999,
+            -4.0
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            7.2,
+            4.000000000000002
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            10.240919780506925,
+            8.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -8.799999999999999,
+            2.64089556257073
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -10.240920000000001,
+            -11.999999999999995
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -10.240920000000001,
+            -8.000000000000002
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -10.24092,
+            3.9999999999999982
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -5.759080219493074,
+            -12.0
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            7.199999999999999,
+            -4.000000000000001
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -7.2,
+            -8.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            7.2,
+            3.999999999999999
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -7.199999999999999,
+            4.0
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 16.0,
+      "phi": -180.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.6000000000000014,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            32.0,
+            0.7999999999999997,
+            2.2409197805069248
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.44444444444445,
+            -0.4444444444444456,
+            5.688377777777778
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.63636363636364,
+            -0.3636363636363627,
+            -10.32769090909091
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            -2.6408955625707318,
+            7.2
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            -8.0,
+            5.75908
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            4.000000000000002,
+            7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            -4.0,
+            7.199999999999999
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -8.000000000000002,
+            10.240919780506925
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -2.640895562570728,
+            -8.8
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            11.999999999999996,
+            -10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            8.000000000000004,
+            -10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -3.9999999999999964,
+            -10.240920000000001
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            12.000000000000002,
+            -5.7590802194930735
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            3.999999999999999,
+            7.2
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            8.0,
+            -7.199999999999999
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -4.000000000000001,
+            7.199999999999999
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -3.999999999999999,
+            -7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    },
+    {
+      "s": 16.0,
+      "phi": 180.0,
+      "port_actual_native_radial_bound_mm": 17.895517266131204,
+      "U_axis_gap_3749_tip_to_new_ear_outer_U_mm": 0.6000000000000014,
+      "strict_unmatched": [],
+      "same_frame_external": [],
+      "recognized_hole_pairs": [
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "R-moving-8L-stop-spindle"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "55013.dat"
+          ],
+          "known_fit": "same actual keyed central 55013 through bore",
+          "witness_UVW_mm": [
+            32.0,
+            0.8000000000000002,
+            2.2409197805069248
+          ],
+          "moving_triangle": 688,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.44444444444445,
+            -0.4444444444444441,
+            5.688377777777778
+          ],
+          "moving_triangle": 48,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-11272-CENTER-KEY",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "11272.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.63636363636364,
+            -0.36363636363636526,
+            -10.32769090909091
+          ],
+          "moving_triangle": 344,
+          "fixed_triangle": 90
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            -2.64089556257073,
+            7.199999999999999
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 272
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-OPPOSING-PARTIAL-BUSH--8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            40.8,
+            -7.999999999999998,
+            5.75908
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 176
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            4.0,
+            7.199999999999999
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316--8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24092,
+            -3.9999999999999982,
+            7.2
+          ],
+          "moving_triangle": 75,
+          "fixed_triangle": 154
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH--8",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -7.999999999999998,
+            10.240919780506927
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 81
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-11272-CENTER-KEY"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "11272.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -2.640895562570737,
+            -8.799999999999999
+          ],
+          "moving_triangle": 72,
+          "fixed_triangle": 569
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-OPPOSING-PARTIAL-BUSH-+8"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "32123a.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            11.999999999999995,
+            -10.240920000000001
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 174
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK--6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            8.000000000000002,
+            -10.240920000000001
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-POSITIVE-24316-+8",
+            "P1-6632-REAL-KEYED-CHEEK-+6"
+          ],
+          "ldraw": [
+            "24316.dat",
+            "6632.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            -4.000000000000001,
+            -10.24092
+          ],
+          "moving_triangle": 73,
+          "fixed_triangle": 723
+        },
+        {
+          "parts": [
+            "P1-OPPOSING-PARTIAL-BUSH-+8",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            39.2,
+            11.999999999999998,
+            -5.759080219493077
+          ],
+          "moving_triangle": 12,
+          "fixed_triangle": 85
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            4.000000000000001,
+            7.199999999999999
+          ],
+          "moving_triangle": 174,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK--6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            7.999999999999999,
+            -7.2
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316--8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -3.999999999999999,
+            7.2
+          ],
+          "moving_triangle": 154,
+          "fixed_triangle": 75
+        },
+        {
+          "parts": [
+            "P1-6632-REAL-KEYED-CHEEK-+6",
+            "P1-POSITIVE-24316-+8"
+          ],
+          "ldraw": [
+            "6632.dat",
+            "24316.dat"
+          ],
+          "known_fit": "matching actual transverse keyed bore; half sleeve clutch not proven",
+          "witness_UVW_mm": [
+            42.24091978050692,
+            -4.000000000000001,
+            -7.199999999999999
+          ],
+          "moving_triangle": 414,
+          "fixed_triangle": 83
+        }
+      ]
+    }
+  ]
+}

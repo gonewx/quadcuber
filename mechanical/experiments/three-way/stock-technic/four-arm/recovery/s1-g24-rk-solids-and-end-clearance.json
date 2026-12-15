@@ -1,0 +1,5553 @@
+{
+  "scope": "Independent solid/axis/overshoot audit of combined S1-G24-RK stock CAD.\n\nThis imports RK combined poses. No copying of the R2 zero-end claim or\nRS1 / FR1 screening results into RK. The isolated overtravel test does\nNOT move the other parts/stop faces and never authorizes overtravel.\n",
+  "no_release": true,
+  "inputs": {
+    "frozen_old_g24": "R2 inner-splice",
+    "original_published_s1_cdd": "cdd8e07bb484081a500c3e7e0cf0a2cf76a1c676",
+    "reference_native_bare_scene_sha": "c78871ae77b758b19118ebc41e3e7884ef6d3cdfd19dea3cca7df534fc8be73a",
+    "stock_additional_Front_99008_source": {
+      "99008.dat": {
+        "url": "https://library.ldraw.org/library/official/parts/99008.dat",
+        "sha256": "a5671cc4ca006562873348b6852245b65fcc5f6c5986a1195dd99b28dea20f80"
+      },
+      "axleho10.dat": {
+        "url": "https://library.ldraw.org/library/official/p/axleho10.dat",
+        "sha256": "57347651b39b4b4bd3059167a38c84876ee32a0abaae31e6936ae4aaf9a2eccd"
+      },
+      "axlehol3.dat": {
+        "url": "https://library.ldraw.org/library/official/p/axlehol3.dat",
+        "sha256": "81caa1e48cb356fd74575f2a37a4422d75cafb930fae19182783f48381e48d2f"
+      },
+      "axleho12.dat": {
+        "url": "https://library.ldraw.org/library/official/p/axleho12.dat",
+        "sha256": "f6f21441d872a114c06992b59d3f95974265220041db16ed418ce75643e46106"
+      }
+    }
+  },
+  "arms": {
+    "R": {
+      "rear_front_independent_physical_end_probes": [
+        {
+          "side": "N",
+          "location": "rear",
+          "ids": [
+            "R-G24-RS1-monolithic-32278-rear",
+            "R-G24-3749-inner-key-N"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.588467391721621
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "rear",
+          "ids": [
+            "R-G24-RS1-monolithic-32278-rear",
+            "R-G24-3749-inner-key-P"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216214
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "N",
+          "location": "front",
+          "ids": [
+            "R-G24-FR1-inner-keyed-U36-stop-N",
+            "R-moving-dock-seat-guiding-axle-N"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "front",
+          "ids": [
+            "R-G24-FR1-inner-keyed-U36-stop-P",
+            "R-moving-dock-seat-guiding-axle-P"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        }
+      ],
+      "challenged_interface_postures": [
+        {
+          "stage": "retracted empty index",
+          "s_mm": 0.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return +45",
+          "s_mm": 0.0,
+          "phi_deg": 45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return -45",
+          "s_mm": 0.0,
+          "phi_deg": -45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half +90",
+          "s_mm": 0.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half -90",
+          "s_mm": 0.0,
+          "phi_deg": -90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted with reverse 180",
+          "s_mm": 0.0,
+          "phi_deg": -180.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "half stroke +90",
+          "s_mm": 8.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "at lock station without lock",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "outer snap begins at seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            15.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank touches inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            8.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "R-dock-W-round-hole-7L-rail-N",
+                "R-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "32524.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -21.23
+                ],
+                "safe_inside_ball_radius_mm": 0.06539560487323368,
+                "boundary_distances_mm": [
+                  0.06539560487323368,
+                  0.06999999999999673
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    3,
+                    5
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    5
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 1252,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2876,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 2000
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -12.73
+                ]
+              },
+              "probes": 334,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank first enters inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            7.5,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-G24-guide-and-rear-tie-N",
+                  "R-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "first pin almost seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            1.0,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "R-moving-dock-hard-seat-N",
+                "R-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "6536.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -13.26666667
+                ],
+                "safe_inside_ball_radius_mm": 0.06999999638370384,
+                "boundary_distances_mm": [
+                  0.12608616135615158,
+                  0.06999999638370384
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    3,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 280,
+                    "nonmanifold_edges": 16,
+                    "triangles": 868,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 544
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -12.26666667
+                ]
+              },
+              "probes": 333,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-moving-dock-seat-guiding-axle-N",
+                  "R-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "complete pair both seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            0.0,
+            0.0
+          ],
+          "pin_pairs_before_rays": 52,
+          "open_or_nonmanifold_pairs": 52,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 2,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "R-G24-FR1-side-second-hole-2780-N",
+                  "R-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 216,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "R-moving-dock-seat-guiding-axle-N",
+                  "R-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        }
+      ]
+    },
+    "L": {
+      "rear_front_independent_physical_end_probes": [
+        {
+          "side": "N",
+          "location": "rear",
+          "ids": [
+            "L-G24-RS1-monolithic-32278-rear",
+            "L-G24-3749-inner-key-N"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.588467391721621
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "rear",
+          "ids": [
+            "L-G24-RS1-monolithic-32278-rear",
+            "L-G24-3749-inner-key-P"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216214
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "N",
+          "location": "front",
+          "ids": [
+            "L-G24-FR1-inner-keyed-U36-stop-N",
+            "L-moving-dock-seat-guiding-axle-N"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "front",
+          "ids": [
+            "L-G24-FR1-inner-keyed-U36-stop-P",
+            "L-moving-dock-seat-guiding-axle-P"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        }
+      ],
+      "challenged_interface_postures": [
+        {
+          "stage": "retracted empty index",
+          "s_mm": 0.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return +45",
+          "s_mm": 0.0,
+          "phi_deg": 45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return -45",
+          "s_mm": 0.0,
+          "phi_deg": -45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half +90",
+          "s_mm": 0.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half -90",
+          "s_mm": 0.0,
+          "phi_deg": -90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted with reverse 180",
+          "s_mm": 0.0,
+          "phi_deg": -180.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "half stroke +90",
+          "s_mm": 8.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "at lock station without lock",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "outer snap begins at seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            15.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank touches inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            8.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "L-dock-W-round-hole-7L-rail-N",
+                "L-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "32524.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -21.23
+                ],
+                "safe_inside_ball_radius_mm": 0.06539560487323368,
+                "boundary_distances_mm": [
+                  0.06539560487323368,
+                  0.06999999999999673
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    3,
+                    5
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    5
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 1252,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2876,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 2000
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -12.73
+                ]
+              },
+              "probes": 334,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank first enters inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            7.5,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-G24-guide-and-rear-tie-N",
+                  "L-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "first pin almost seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            1.0,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "L-moving-dock-hard-seat-N",
+                "L-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "6536.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -13.26666667
+                ],
+                "safe_inside_ball_radius_mm": 0.06999999638370384,
+                "boundary_distances_mm": [
+                  0.12608616135615158,
+                  0.06999999638370384
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    3,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 280,
+                    "nonmanifold_edges": 16,
+                    "triangles": 868,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 544
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -12.26666667
+                ]
+              },
+              "probes": 333,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-moving-dock-seat-guiding-axle-N",
+                  "L-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "complete pair both seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            0.0,
+            0.0
+          ],
+          "pin_pairs_before_rays": 52,
+          "open_or_nonmanifold_pairs": 52,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 2,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "L-G24-FR1-side-second-hole-2780-N",
+                  "L-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 216,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "L-moving-dock-seat-guiding-axle-N",
+                  "L-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        }
+      ]
+    },
+    "F": {
+      "rear_front_independent_physical_end_probes": [
+        {
+          "side": "N",
+          "location": "rear",
+          "ids": [
+            "F-G24-RS1-monolithic-32278-rear",
+            "F-G24-3749-inner-key-N"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.588467391721621
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "rear",
+          "ids": [
+            "F-G24-RS1-monolithic-32278-rear",
+            "F-G24-3749-inner-key-P"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216214
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "N",
+          "location": "front",
+          "ids": [
+            "F-G24-FR1-inner-keyed-U36-stop-N",
+            "F-moving-dock-seat-guiding-axle-N"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "front",
+          "ids": [
+            "F-G24-FR1-inner-keyed-U36-stop-P",
+            "F-moving-dock-seat-guiding-axle-P"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        }
+      ],
+      "challenged_interface_postures": [
+        {
+          "stage": "retracted empty index",
+          "s_mm": 0.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return +45",
+          "s_mm": 0.0,
+          "phi_deg": 45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return -45",
+          "s_mm": 0.0,
+          "phi_deg": -45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half +90",
+          "s_mm": 0.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half -90",
+          "s_mm": 0.0,
+          "phi_deg": -90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted with reverse 180",
+          "s_mm": 0.0,
+          "phi_deg": -180.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "half stroke +90",
+          "s_mm": 8.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "at lock station without lock",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "outer snap begins at seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            15.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank touches inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            8.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "F-dock-W-round-hole-7L-rail-N",
+                "F-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "32524.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -21.23
+                ],
+                "safe_inside_ball_radius_mm": 0.06539560487323368,
+                "boundary_distances_mm": [
+                  0.06539560487323368,
+                  0.06999999999999673
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    3,
+                    5
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    5
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 1252,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2876,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 2000
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -12.73
+                ]
+              },
+              "probes": 334,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank first enters inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            7.5,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-G24-guide-and-rear-tie-N",
+                  "F-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "first pin almost seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            1.0,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "F-moving-dock-hard-seat-N",
+                "F-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "6536.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -13.26666667
+                ],
+                "safe_inside_ball_radius_mm": 0.06999999638370384,
+                "boundary_distances_mm": [
+                  0.12608616135615158,
+                  0.06999999638370384
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    3,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 280,
+                    "nonmanifold_edges": 16,
+                    "triangles": 868,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 544
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -12.26666667
+                ]
+              },
+              "probes": 333,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-moving-dock-seat-guiding-axle-N",
+                  "F-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "complete pair both seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            0.0,
+            0.0
+          ],
+          "pin_pairs_before_rays": 52,
+          "open_or_nonmanifold_pairs": 52,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 2,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "F-G24-FR1-side-second-hole-2780-N",
+                  "F-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 216,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "F-moving-dock-seat-guiding-axle-N",
+                  "F-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        }
+      ]
+    },
+    "B": {
+      "rear_front_independent_physical_end_probes": [
+        {
+          "side": "N",
+          "location": "rear",
+          "ids": [
+            "B-G24-RS1-monolithic-32278-rear",
+            "B-G24-3749-inner-key-N"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.588467391721621
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "rear",
+          "ids": [
+            "B-G24-RS1-monolithic-32278-rear",
+            "B-G24-3749-inner-key-P"
+          ],
+          "ldraw": [
+            "32278.dat",
+            "3749.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 4.0,
+            "native_surface_triangles": [
+              984,
+              32
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.9059999999999997,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.935333333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216205
+                },
+                {
+                  "U_native_mm": 3.9646666666666666,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216214
+                },
+                {
+                  "U_native_mm": 3.9939999999999998,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                }
+              ],
+              "material_probes": 203,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 3.248,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216219
+                },
+                {
+                  "U_native_mm": 3.482666666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216201
+                },
+                {
+                  "U_native_mm": 3.7173333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                },
+                {
+                  "U_native_mm": 3.952,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.5884673917216232
+                }
+              ],
+              "material_probes": 687,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "N",
+          "location": "front",
+          "ids": [
+            "B-G24-FR1-inner-keyed-U36-stop-N",
+            "B-moving-dock-seat-guiding-axle-N"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        },
+        {
+          "side": "P",
+          "location": "front",
+          "ids": [
+            "B-G24-FR1-inner-keyed-U36-stop-P",
+            "B-moving-dock-seat-guiding-axle-P"
+          ],
+          "ldraw": [
+            "60483.dat",
+            "32062.dat"
+          ],
+          "legacy_r2_two_pin_contact_is_replaced_by_native_open_bore": true,
+          "end_plane_coplanar_common_material": {
+            "coplanar_U_mm": 36.0,
+            "native_surface_triangles": [
+              124,
+              16
+            ],
+            "mesh_intersection_areas_sum_mm2": 0,
+            "largest_individual_patch_mm2": 0.0,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load."
+          },
+          "isolated_axial_overshoot_probe_only": [
+            {
+              "artificial_overshoot_mm": 0.0,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [],
+              "material_probes": 0,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.1,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.006,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.035333333333334,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.06466666666667,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787174
+                },
+                {
+                  "U_native_mm": 36.094,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787188
+                }
+              ],
+              "material_probes": 143,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            },
+            {
+              "artificial_overshoot_mm": 0.8,
+              "strict_triangle": null,
+              "material_ball_witness": null,
+              "sample_bore_polar_radial_margin": [
+                {
+                  "U_native_mm": 36.048,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                },
+                {
+                  "U_native_mm": 36.282666666666664,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.784644690478717
+                },
+                {
+                  "U_native_mm": 36.51733333333333,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787183
+                },
+                {
+                  "U_native_mm": 36.751999999999995,
+                  "tested_polar_rays": 719,
+                  "minimum_sampled_radial_aperture_mm": 0.7846446904787179
+                }
+              ],
+              "material_probes": 191,
+              "this_probe_does_not_relocate_the_actual_hard_stop": true
+            }
+          ]
+        }
+      ],
+      "challenged_interface_postures": [
+        {
+          "stage": "retracted empty index",
+          "s_mm": 0.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return +45",
+          "s_mm": 0.0,
+          "phi_deg": 45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted empty return -45",
+          "s_mm": 0.0,
+          "phi_deg": -45.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half +90",
+          "s_mm": 0.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted outer half -90",
+          "s_mm": 0.0,
+          "phi_deg": -90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "retracted with reverse 180",
+          "s_mm": 0.0,
+          "phi_deg": -180.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "half stroke +90",
+          "s_mm": 8.0,
+          "phi_deg": 90.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "at lock station without lock",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            null,
+            null
+          ],
+          "pin_pairs_before_rays": 48,
+          "open_or_nonmanifold_pairs": 48,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 150,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "outer snap begins at seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            15.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank touches inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            8.5,
+            null
+          ],
+          "pin_pairs_before_rays": 49,
+          "open_or_nonmanifold_pairs": 49,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "B-dock-W-round-hole-7L-rail-N",
+                "B-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "32524.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -21.23
+                ],
+                "safe_inside_ball_radius_mm": 0.06539560487323368,
+                "boundary_distances_mm": [
+                  0.06539560487323368,
+                  0.06999999999999673
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    3,
+                    5
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    5
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 1252,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2876,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 2000
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  22.7964,
+                  -26.10546667,
+                  -12.73
+                ]
+              },
+              "probes": 334,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "shank first enters inner seat",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            7.5,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-G24-guide-and-rear-tie-N",
+                  "B-G24-FR1-side-second-hole-2780-N"
+                ],
+                "physical_capsule_lower_mm": 2.3997876004031977,
+                "material_AABB_lower_mm": 2.4795999999999996,
+                "common_safe_separation_bound_mm": 2.4795999999999996,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    0.0,
+                    -24.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    -24.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "first pin almost seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            1.0,
+            null
+          ],
+          "pin_pairs_before_rays": 50,
+          "open_or_nonmanifold_pairs": 50,
+          "positive_stock_fit": [
+            {
+              "ids": [
+                "B-moving-dock-hard-seat-N",
+                "B-G24-hand-32054-N"
+              ],
+              "ldraw": [
+                "6536.dat",
+                "32054.dat"
+              ],
+              "mathematical_candidate_point": {
+                "point_native_UVW_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -13.26666667
+                ],
+                "safe_inside_ball_radius_mm": 0.06999999638370384,
+                "boundary_distances_mm": [
+                  0.12608616135615158,
+                  0.06999999638370384
+                ],
+                "ray_crossing_counts": [
+                  [
+                    1,
+                    1,
+                    3,
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                ],
+                "native_mesh_quality": [
+                  {
+                    "boundary_edges": 280,
+                    "nonmanifold_edges": 16,
+                    "triangles": 868,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 544
+                  },
+                  {
+                    "boundary_edges": 1528,
+                    "nonmanifold_edges": 0,
+                    "triangles": 2016,
+                    "merged_tolerance_mm": 1e-07,
+                    "welded_vertices": 1678
+                  }
+                ],
+                "both_welded_surfaces_topologically_closed": false,
+                "inside_RK_right_reference_native_mm": [
+                  26.41227853,
+                  -24.58474286,
+                  -12.26666667
+                ]
+              },
+              "probes": 333,
+              "fit": "same explicit two round lock holes, manual only",
+              "mesh_topology_closed": [
+                false,
+                false
+              ],
+              "axis": null
+            }
+          ],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 1,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 183,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-moving-dock-seat-guiding-axle-N",
+                  "B-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        },
+        {
+          "stage": "complete pair both seated",
+          "s_mm": 16.0,
+          "phi_deg": 0.0,
+          "manual_latch_mm": [
+            0.0,
+            0.0
+          ],
+          "pin_pairs_before_rays": 52,
+          "open_or_nonmanifold_pairs": 52,
+          "positive_stock_fit": [],
+          "unrelated_positive_probe": [],
+          "finite_axis_screen": {
+            "coaxial": {
+              "pairs": 2,
+              "tightest_bound": {
+                "relation": "coaxial",
+                "ids": [
+                  "B-G24-FR1-side-second-hole-2780-N",
+                  "B-G24-FR1-side-second-hole-2780-P"
+                ],
+                "physical_capsule_lower_mm": 17.5995752008064,
+                "material_AABB_lower_mm": 24.0,
+                "common_safe_separation_bound_mm": 24.0,
+                "finite_axis_best_points": [
+                  [
+                    56.0,
+                    -8.0,
+                    -12.0
+                  ],
+                  [
+                    56.0,
+                    -8.0,
+                    12.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            },
+            "orthogonal": {
+              "pairs": 216,
+              "tightest_bound": {
+                "relation": "orthogonal",
+                "ids": [
+                  "B-moving-dock-seat-guiding-axle-N",
+                  "B-G24-hand-32054-N"
+                ],
+                "physical_capsule_lower_mm": 1.9999091011475842,
+                "material_AABB_lower_mm": 2.0,
+                "common_safe_separation_bound_mm": 2.0,
+                "finite_axis_best_points": [
+                  [
+                    24.0,
+                    -16.0,
+                    -16.0
+                  ],
+                  [
+                    24.0,
+                    -24.0,
+                    -16.0
+                  ]
+                ]
+              },
+              "not_separated_by_bound": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}
