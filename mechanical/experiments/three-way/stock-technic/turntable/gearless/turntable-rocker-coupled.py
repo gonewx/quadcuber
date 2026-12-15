@@ -1,0 +1,86 @@
+"""Run the real fourbar trajectory with the local gearless jaw parts installed."""
+import argparse, hashlib, importlib.util, json, math, subprocess
+from collections import defaultdict
+import numpy as np
+from pathlib import Path
+
+P=Path(__file__).resolve().parent
+s=importlib.util.spec_from_file_location('stock_rocker',P/'turntable-rocker.py')
+r=importlib.util.module_from_spec(s);s.loader.exec_module(r)
+
+def run(mode, divisions):
+    b=r.B;n=r.assembly()
+    names=[k for k,v in n.items() if v.get('meshId') and not r.dropped(k,mode)
+           and v['parent'] in ('frame','crank-root','follower-root','center-y','center-z','coupler','jaw-left','jaw-right','yaw-ring','deck','cup','flip-arm','tray','table','input_drive')]
+    excluded={k:v.get('parent') for k,v in n.items() if v.get('meshId') and not r.dropped(k,mode) and k not in names}
+    v8="""const m=require('./mechanism'),s=m.initial(),D=Number(process.argv[1]);
+const fs=(N,fn)=>Array.from({length:N+1},(_,i)=>m.geom({...s,...fn(i/N)}));
+console.log(JSON.stringify({
+'flip-held':fs(3*D,t=>({deckDeg:90,crank:90*t,jaw:0})),
+'open-up':fs(D,t=>({deckDeg:90,crank:90,jaw:12*t})),
+'open-return':fs(3*D,t=>({deckDeg:90,crank:90*(1-t),jaw:12})),
+'close-home':fs(D,t=>({deckDeg:0,crank:0,jaw:12*(1-t)})),
+'cup-reindex-and-hold':fs(D,t=>({deckDeg:90*t,crank:20,jaw:0}))
+}));"""
+    poses=json.loads(subprocess.check_output(['node','-e',v8,str(divisions)],cwd=b.td,text=True))
+    b.ac.N=n
+    local={};fixed={}
+    for k in names:
+        a=n[k];part=('99550c01.dat' if k in ('motor-table','motor-rocker') else a['meshId'])
+        A=r.native(part)
+        v=A.reshape(-1,3);l,h=v.min(0),v.max(0)
+        local[k]=(A, (l+h)/2.,(h-l)/2.)
+        if a['parent']=='frame':
+            T,p=b.ac.transform(a,{},{});fixed[k]=A@T.T+p
+    seen={}
+    result={}
+    for seg,steps in poses.items():
+        stage={};checks=0;candidates=0;new_penetration=0;lower=float('inf')
+        for i,p0 in enumerate(steps):
+            p=dict(p0); q=float(p['jaw_left']);p['jaw_gear']=0
+            c0={};R,t=b.ac.transform(n['coupler'],c0,p)
+            W={a['id']:r.mesh(a)@R.T+t for a in r.model(q,mode)}
+            pose_names=[];lo=[];hi=[];trans={}
+            for k in names:
+                A,u,e=local[k]
+                if k in fixed:
+                    L,H=r.bounds(fixed[k]);trans[k]=None
+                else:
+                    T,d=b.ac.transform(n[k],c0,p);trans[k]=(T,d)
+                    c=T@u+d;v=abs(T)@e;L,H=c-v,c+v
+                pose_names.append(k);lo.append(L);hi.append(H)
+            lo=np.asarray(lo);hi=np.asarray(hi)
+            for k,m in W.items():
+                a,z=r.bounds(m)
+                g=np.maximum(a-hi,lo-z).max(1)
+                lower=min(lower,min((float(x) for j,x in enumerate(g) if not r.intended(k,pose_names[j],mode)),default=1e9))
+                checks+=len(g)
+                for j in np.flatnonzero(g<-1e-7):
+                    old=pose_names[j]
+                    if r.intended(k,old,mode):continue
+                    candidates+=1
+                    key=f'{k} :: {old}'
+                    if key in stage:continue
+                    if old in fixed: mesh=fixed[old]
+                    else:
+                        T,d=trans[old];mesh=local[old][0]@T.T+d
+                    cross=r.crossing(m,mesh)
+                    if cross is None:continue
+                    stage[key]={'sample':i,'local_jaw_mm':q,'crank_deg':p['crank'],'deck_deg':p['table'],'witness_world_mm':cross}
+                    if key not in seen:
+                        new_penetration+=1
+                        seen[key]=seg
+        result[seg]={'samples':len(steps),'pair_checks':checks,'AABB_candidates':candidates,
+                     'minimum_AABB_separation_mm_not_penetration':round(lower,6),'unique_strict_crossings':stage}
+        print(seg,'poses',len(steps),'pairs',checks,'strict',len(stage),'new',new_penetration,list(stage.items())[:4],flush=True)
+    return {'phase':mode,'native_base_sha256':hashlib.sha256((r.FOUR/'build_integrated_turntable_candidate.py').read_bytes()).hexdigest(),
+            'purpose':'Diagnose swept new components only. Local self pairs are in the companion HOME report. True nominal geometry samples, not continuous solver or load sign acceptance.',
+            'evaluated_legacy_nodes':names,'excluded_other_parent':excluded,'physical_acceptance':False,'paths':result}
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--mode',default='mount')
+    ap.add_argument('--divisions',type=int,default=4)
+    c=ap.parse_args()
+    out=run(c.mode,c.divisions)
+    (P/f'rocker-{c.mode}-coupled-{c.divisions}.json').write_text(json.dumps(out,indent=2)+'\n')
