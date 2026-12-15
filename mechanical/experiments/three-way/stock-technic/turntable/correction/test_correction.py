@@ -52,5 +52,29 @@ class LocalCorrection(unittest.TestCase):
             for n in path['stock_rows']:
                 self.assertIn(n,self.nodes)
 
+    def test_no_nonmating_strict_case_or_new_structural_crossing(self):
+        result=self.notes['case_audit']
+        self.assertEqual(result['motor_witness_fixed'],{})
+        self.assertEqual(result['new_structural_hard_crossings'],{})
+        self.assertSetEqual(set(result['expected_mount_pin_surfaces']),{'fix-motor-pin-16','fix-motor-pin-32'})
+        self.assertEqual(len(result['restored_or_bypassed']),6)
+
+    def test_dual_bolt_paths_use_true_8mm_stacking_and_four_positions(self):
+        for z in (16,32):
+            rows=[('fix-motor-pin',16,-76),('fix-arm',0,-72),('fix-arm-spine-pin',-16,-68)]
+            for prefix,x,y in rows:
+                self.assertEqual(self.nodes[f'{prefix}-{z}']['position'],[x,y,z])
+        self.assertEqual(self.nodes['fix-motor-spine']['position'],[-16,-64,24])
+        for z in (0,48):
+            self.assertEqual(self.nodes[f'fix-spine-return-pin-{z}']['position'],[-16,-72,z])
+
+    def test_continuous_case_clearance_is_not_a_boolean_waiver(self):
+        import json
+        path=Path(__file__).with_name('motor-motion-proof.json')
+        q=json.loads(path.read_text())
+        self.assertGreater(q['worst_moving_proof_gap_mm'][0],5.)
+        self.assertEqual(q['worst_yaw_proof_gap_mm'][0],8.)
+        self.assertFalse(q['physicalAcceptance'])
+
 if __name__ == '__main__':
     unittest.main()

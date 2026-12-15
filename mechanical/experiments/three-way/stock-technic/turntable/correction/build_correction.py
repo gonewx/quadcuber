@@ -132,6 +132,7 @@ def main():
     payload={**meta,'parts':list(nodes.values()),'case_audit':result}
     path=here/'correction.json'
     path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
+    (here/'motor-static-proof.json').write_text(json.dumps({**meta,'case_audit':result},ensure_ascii=False,indent=2)+'\n')
     mesh_nodes=[n for n in nodes.values() if n['id'] in ('frame','fixed-ring','motor-table','motor-drive-axle','input_drive','pinion-20')
       or n['id'].startswith(('fix-','foundat','cross-bed','cross-pin','ring-bearer','ring-pin','foot-')) and n['parent']=='frame']
     b.write_mpd(mesh_nodes,b.joints(),b.native(),here/'motor-cradle-study.mpd',{})

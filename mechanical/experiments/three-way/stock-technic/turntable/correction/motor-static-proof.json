@@ -1,0 +1,275 @@
+{
+  "source_sha": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "status": "partial native digital correction; manufacture, loaded and manual release not proven",
+  "physicalAcceptance": false,
+  "axes": "RH_Y_UP all lengths mm",
+  "removed_instances_replaced_by_cradle": [
+    "cross-bed-1--80-0",
+    "cross-bed-1--64-0",
+    "cross-bed--1--64-0",
+    "cross-pin--72-0",
+    "cross-pin--8-0",
+    "cross-pin-8-0",
+    "cross-pin-72-0",
+    "cross-bed-1--80-48",
+    "cross-bed-1--64-48",
+    "cross-bed--1--64-48",
+    "cross-pin--72-48",
+    "cross-pin--8-48",
+    "cross-pin-8-48",
+    "cross-pin-72-48",
+    "foot--72-32",
+    "foot-72-32"
+  ],
+  "motor_load_paths": [
+    {
+      "lug_center_mm": [
+        16,
+        -80,
+        16
+      ],
+      "rigid_spacing_mm": 16,
+      "axis": "Y",
+      "stock_rows": [
+        "fix-motor-pin-16",
+        "fix-arm-16",
+        "fix-arm-spine-pin-16"
+      ],
+      "bridge_to_original": "fix-motor-spine → left factory-founded foundation at two 48 mm-separated rows"
+    },
+    {
+      "lug_center_mm": [
+        16,
+        -80,
+        32
+      ],
+      "rigid_spacing_mm": 16,
+      "axis": "Y",
+      "stock_rows": [
+        "fix-motor-pin-32",
+        "fix-arm-32",
+        "fix-arm-spine-pin-32"
+      ],
+      "bridge_to_original": "fix-motor-spine → left factory-founded foundation at two 48 mm-separated rows"
+    }
+  ],
+  "not_claimed": [
+    "other EV3 rocker and its drive coupling",
+    "original deck and old moving jaw clearance",
+    "foot loaded coplanarity, power or physical grip"
+  ],
+  "case_audit": {
+    "native_id": "99550c01.dat",
+    "case_bounds_mm": [
+      [
+        -3.6,
+        -100.0,
+        -11.60029
+      ],
+      [
+        51.60029,
+        -60.0,
+        95.6
+      ]
+    ],
+    "motor_witness_fixed": {},
+    "restored_or_bypassed": {
+      "ring-bearer--8--56": {
+        "frozen_witness_mm": [
+          42.5456,
+          -58.5456,
+          -10.8882
+        ],
+        "replacement_present": true,
+        "case_aabb_gap_mm": 0.4
+      },
+      "ring-bearer-8--56": {
+        "frozen_witness_mm": [
+          43.326,
+          -57.3777,
+          11.0945
+        ],
+        "replacement_present": true,
+        "case_aabb_gap_mm": 0.4
+      },
+      "cross-bed-1--64-0": {
+        "frozen_witness_mm": [
+          30.3568,
+          -63.0357,
+          -3.6
+        ],
+        "replacement_present": false
+      },
+      "cross-bed-1--80-48": {
+        "frozen_witness_mm": [
+          11.2,
+          -82.88,
+          51.6
+        ],
+        "replacement_present": false
+      },
+      "cross-bed-1--64-48": {
+        "frozen_witness_mm": [
+          34.4,
+          -63.44,
+          44.4
+        ],
+        "replacement_present": false
+      },
+      "cross-pin-8-48": {
+        "frozen_witness_mm": [
+          10.5921,
+          -80.42,
+          46.2303
+        ],
+        "replacement_present": false
+      }
+    },
+    "expected_mount_pin_surfaces": {
+      "fix-motor-pin-16": [
+        13.5897,
+        -76.1701,
+        13.9581
+      ],
+      "fix-motor-pin-32": [
+        13.5897,
+        -76.1701,
+        29.9581
+      ]
+    },
+    "positive_AABB_gaps_mm": {
+      "ring-bearer--8--56": 0.4,
+      "ring-pin--16--56--8": 9.19979,
+      "ring-pin-16--56--8": 0.8796,
+      "ring-bearer-8--56": 0.4,
+      "ring-pin--16--56-8": 9.19979,
+      "ring-pin-16--56-8": 0.8796,
+      "foundation--72--88": 64.8,
+      "foundation-low--72--88": 64.8,
+      "foundation--72-16": 64.8,
+      "foundation-low--72-16": 64.8,
+      "foundation-72--88": 16.79971,
+      "foundation-low-72--88": 16.79971,
+      "foundation-72-16": 16.79971,
+      "foundation-low-72-16": 16.79971,
+      "cross-bed--1--80--120": 104.79971,
+      "cross-bed--1--64--120": 104.79971,
+      "cross-bed-1--80--120": 104.79971,
+      "cross-bed-1--64--120": 104.79971,
+      "cross-pin--72--120": 105.1995,
+      "cross-pin--8--120": 105.1995,
+      "cross-pin-8--120": 105.1995,
+      "cross-pin-72--120": 105.1995,
+      "cross-bed--1--80--48": 32.79971,
+      "cross-bed--1--64--48": 32.79971,
+      "cross-bed-1--80--48": 32.79971,
+      "cross-bed-1--64--48": 32.79971,
+      "cross-pin--72--48": 65.2796,
+      "cross-pin--8--48": 33.1995,
+      "cross-pin-8--48": 33.1995,
+      "cross-pin-72--48": 33.1995,
+      "outer-rear-frame--56--16": 56.39971,
+      "outer-rear-frame--56--48": 56.39971,
+      "outer-y-brace--56--96": 80.39971,
+      "tower-side-pin--56--56--96": 81.1995,
+      "tower-side-pin--56--32--96": 81.1995,
+      "tower-side-pin--56--16--96": 81.1995,
+      "outer-y-brace--56--48": 48.8,
+      "tower-side-pin--56--56--48": 48.4,
+      "tower-side-pin--56--32--48": 48.4,
+      "tower-side-pin--56--16--48": 48.4,
+      "outer-rear-frame-56--16": 56.39971,
+      "outer-rear-frame-56--48": 56.39971,
+      "outer-y-brace-56--96": 80.39971,
+      "tower-side-pin-56--56--96": 81.1995,
+      "tower-side-pin-56--32--96": 81.1995,
+      "tower-side-pin-56--16--96": 81.1995,
+      "outer-y-brace-56--48": 32.39971,
+      "tower-side-pin-56--56--48": 33.1995,
+      "tower-side-pin-56--32--48": 33.1995,
+      "tower-side-pin-56--16--48": 40.8796,
+      "back-cross-rig--32--56": 104.79971,
+      "back-cross-rig-32--56": 104.79971,
+      "back-cross-rig--32--24": 104.79971,
+      "back-cross-rig-32--24": 104.79971,
+      "back-cross-rig--32-8": 104.79971,
+      "back-cross-rig-32-8": 104.79971,
+      "foot--72--112": 72.79971,
+      "foot-72--112": 72.79971,
+      "motor-rocker": 40.39971,
+      "touch-cup-home": 56.79971,
+      "scan-mast--96--48": 88.8,
+      "scan-mast--96-48": 88.8,
+      "scan-mast--80--48": 72.8,
+      "scan-mast--80-48": 72.8,
+      "scan-outrigger-80": 136.0,
+      "scan-track-80": 136.0,
+      "scan-outrigger-88": 144.0,
+      "scan-track-88": 144.0,
+      "scan-colour": 136.4,
+      "fix-arm-spine-pin-16": 9.2796,
+      "fix-arm-spine-pin-32": 9.2796,
+      "fix-motor-spine": 8.8,
+      "fix-spine-spacer-0": 8.8,
+      "fix-spine-return-pin-0": 9.2796,
+      "fix-left-existing-stack-pin-0": 65.2796,
+      "fix-underpan-right-0": 8.0,
+      "fix-underpan-left-0": 8.8,
+      "fix-underpan-lap--32-0": 25.2796,
+      "fix-underpan-lap--24-0": 17.2796,
+      "fix-low-spacer1--72-0": 64.8,
+      "fix-upper-column-pin--72-0": 65.2796,
+      "fix-deep-column-pin--72-0": 65.2796,
+      "fix-low-spacer1-72-0": 16.79971,
+      "fix-upper-column-pin-72-0": 17.27931,
+      "fix-low-spacer2-72-0": 16.79971,
+      "fix-deep-column-pin-72-0": 17.27931,
+      "fix-spine-spacer-48": 8.8,
+      "fix-spine-return-pin-48": 9.2796,
+      "fix-left-existing-stack-pin-48": 65.2796,
+      "fix-underpan-right-48": 8.0,
+      "fix-underpan-left-48": 8.8,
+      "fix-underpan-lap--32-48": 25.2796,
+      "fix-underpan-lap--24-48": 17.2796,
+      "fix-low-spacer1--72-48": 64.8,
+      "fix-upper-column-pin--72-48": 65.2796,
+      "fix-deep-column-pin--72-48": 65.2796,
+      "fix-low-spacer1-72-48": 16.79971,
+      "fix-upper-column-pin-72-48": 17.27931,
+      "fix-low-spacer2-72-48": 16.79971,
+      "fix-deep-column-pin-72-48": 17.27931,
+      "fix-front-sole-right-0": 24.79971,
+      "fix-front-sole-right-pin-0": 25.27931,
+      "fix-front-sole-left-shim-0": 72.8,
+      "fix-front-sole-left-0": 72.8,
+      "fix-front-sole-left-pin-0": 73.2796,
+      "fix-front-sole-right-48": 24.79971,
+      "fix-front-sole-right-pin-48": 25.27931,
+      "fix-front-sole-left-shim-48": 72.8,
+      "fix-front-sole-left-48": 72.8,
+      "fix-front-sole-left-pin-48": 73.2796,
+      "fix-rear-foot--72--104": 80.79971,
+      "fix-rear-foot--72--112": 80.79971,
+      "fix-rear-foot--72--120": 80.79971,
+      "fix-rear-hanging-pin--72--128": 113.1995,
+      "fix-rear-hanging-pin--72--96": 81.1995,
+      "fix-rear-stack-pin--72--120": 105.1995,
+      "fix-rear-stack-pin--72--104": 89.1995,
+      "fix-rear-foot-72--104": 80.79971,
+      "fix-rear-foot-72--112": 80.79971,
+      "fix-rear-foot-72--120": 80.79971,
+      "fix-rear-hanging-pin-72--128": 113.1995,
+      "fix-rear-hanging-pin-72--96": 81.1995,
+      "fix-rear-stack-pin-72--120": 105.1995,
+      "fix-rear-stack-pin-72--104": 89.1995
+    },
+    "zero_or_negative_aabb_without_strict_crossing": {
+      "fixed-ring": -0.0,
+      "cross-bed--1--80-0": -7.2,
+      "cross-bed--1--80-48": -7.2,
+      "fix-arm-16": -16.0,
+      "fix-arm-32": -16.0
+    },
+    "new_structural_hard_crossings": {}
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "source": "2e0e002d0984f58ba94a311e563a7ba28fac323f9001d1e1f8fba39c308e881e",
+  "axes": "Y-up mm",
+  "guides": {
+    "lower-bearing": {
+      "hole_world_xz_mm": [
+        0,
+        -40
+      ],
+      "nominal_band_y": [
+        28.0,
+        36.0
+      ],
+      "whole_turn_safe_gap_toward_20T_mm": 8.0
+    },
+    "upper-bearing": {
+      "hole_world_xz_mm": [
+        0,
+        -40
+      ],
+      "nominal_band_y": [
+        60.0,
+        68.0
+      ],
+      "whole_turn_safe_gap_toward_20T_mm": 8.0
+    }
+  },
+  "hardware_shafts": {
+    "lower-bearing": {
+      "part": "32316.dat",
+      "center": [
+        0,
+        32,
+        -56
+      ],
+      "near": [
+        [
+          0.79999999999999,
+          "layer-shell-rim0-v-1"
+        ],
+        [
+          4.799999999999999,
+          "layer-motor"
+        ],
+        [
+          8.0,
+          "layer-turntable-ring"
+        ],
+        [
+          8.0,
+          "replacement-pinion"
+        ]
+      ],
+      "strict_crossings": [],
+      "modeled_target_engagement": false
+    },
+    "upper-bearing": {
+      "part": "32316.dat",
+      "center": [
+        0,
+        64,
+        -56
+      ],
+      "near": [
+        [
+          5.700999999999997,
+          "layer-turntable-ring"
+        ],
+        [
+          8.0,
+          "replacement-pinion"
+        ],
+        [
+          10.0,
+          "layer-ring-base"
+        ],
+        [
+          23.999999999999964,
+          "layer-motor"
+        ]
+      ],
+      "strict_crossings": [],
+      "modeled_target_engagement": false
+    },
+    "drive-axle": {
+      "part": "3707.dat",
+      "center": [
+        0,
+        48,
+        -40
+      ],
+      "near": [
+        [
+          -13.199999999999996,
+          "replacement-pinion"
+        ],
+        [
+          1.999999999999993,
+          "layer-shell-rim0-v-1"
+        ],
+        [
+          5.999999999999993,
+          "layer-motor"
+        ],
+        [
+          6.901,
+          "layer-turntable-ring"
+        ]
+      ],
+      "strict_crossings": [
+        [
+          "replacement-pinion",
+          [
+            2.241,
+            44.0,
+            -40.8
+          ]
+        ]
+      ],
+      "modeled_target_engagement": true
+    },
+    "shaft-stop-26": {
+      "part": "32123a.dat",
+      "center": [
+        0,
+        26,
+        -40
+      ],
+      "near": [
+        [
+          0.79999999999999,
+          "layer-shell-rim0-v-1"
+        ],
+        [
+          4.799999999999999,
+          "layer-motor"
+        ],
+        [
+          8.399999999999999,
+          "layer-inner-paddle"
+        ],
+        [
+          9.599999999999998,
+          "layer-ring-base"
+        ]
+      ],
+      "strict_crossings": [],
+      "modeled_target_engagement": false
+    },
+    "shaft-stop-40": {
+      "part": "32123a.dat",
+      "center": [
+        0,
+        40,
+        -40
+      ],
+      "near": [
+        [
+          2.0,
+          "replacement-pinion"
+        ],
+        [
+          4.799999999999999,
+          "layer-motor"
+        ],
+        [
+          5.700999999999997,
+          "layer-turntable-ring"
+        ],
+        [
+          8.399999999999999,
+          "layer-inner-paddle"
+        ]
+      ],
+      "strict_crossings": [],
+      "modeled_target_engagement": false
+    },
+    "shaft-stop-56": {
+      "part": "32123a.dat",
+      "center": [
+        0,
+        56,
+        -40
+      ],
+      "near": [
+        [
+          2.0,
+          "replacement-pinion"
+        ],
+        [
+          5.700999999999997,
+          "layer-turntable-ring"
+        ],
+        [
+          9.599999999999998,
+          "layer-ring-base"
+        ],
+        [
+          17.999999999999964,
+          "layer-motor"
+        ]
+      ],
+      "strict_crossings": [],
+      "modeled_target_engagement": false
+    },
+    "shaft-stop-70": {
+      "part": "32123a.dat",
+      "center": [
+        0,
+        70,
+        -40
+      ],
+      "near": [
+        [
+          8.0,
+          "layer-turntable-ring"
+        ],
+        [
+          16.0,
+          "replacement-pinion"
+        ],
+        [
+          18.0,
+          "layer-ring-base"
+        ],
+        [
+          31.999999999999964,
+          "layer-motor"
+        ]
+      ],
+      "strict_crossings": [],
+      "modeled_target_engagement": false
+    }
+  },
+  "scope": "Two nominal bearing holes 32 mm apart; real medium EV3 mount, fixed carrier link, axle support bending and loaded trial not supplied. Stock 95658 in inherited station is not the user's medium motor; its geometry was used only to detect a potential physical packaging blocker.",
+  "status": "HOLD"
+}

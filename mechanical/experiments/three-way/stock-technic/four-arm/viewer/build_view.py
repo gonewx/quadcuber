@@ -11,16 +11,21 @@ a=ap.parse_args()
 sys.path.insert(0,str(a.models.resolve()))
 import stock_head as s
 from html import escape
+try:
+    sys.path.insert(0,str(a.models.resolve()/'b2'))
+    import b2_head as b2
+except (ModuleNotFoundError, ImportError):
+    b2=None
 mesh={}
 def poses(name,opening,turn):
-    parts=s.parts(name,opening_fraction=opening,roll_deg=turn,coord='viewer',include_fixed=True)
+    parts=(b2.parts(opening_fraction=opening,roll_deg=turn,coord='viewer',include_fixed=True) if name=='B2-cage' else s.parts(name,opening_fraction=opening,roll_deg=turn,coord='viewer',include_fixed=True))
     for r in parts:
         key=r['part_id']
         if key not in mesh:
             mesh[key]=np.round(s.C.mesh(key).flatten()*.4,4).tolist()
-    return [{'n':r['part_id'],'id':r['id'],'c':r['color'],'p':np.round(r['origin_mm'],4).tolist(),'r':np.round(r['rotation'],7).flatten().tolist(),'tip':r['group']=='stock-front'} for r in parts]
+    return [{'n':r['part_id'],'id':r['id'],'c':r['color'],'p':np.round(r['origin_mm'],4).tolist(),'r':np.round(r['rotation'],7).flatten().tolist(),'tip':r['group'] in ('stock-front','B2','stock-captive','b2-front') or r['id'].startswith('L-B2')} for r in parts]
 
-variants={v:[poses(v,t,r) for t,r in [(0,0),(.25,0),(.50,0),(.75,0),(1,0),(0,30),(0,45),(0,60),(0,90),(0,180)]] for v in s.VARIANTS if v!='C'}
+variants={v:[poses(v,t,r) for t,r in [(0,0),(.25,0),(.50,0),(.75,0),(1,0),(0,30),(0,45),(0,60),(0,90),(0,180)]] for v in (*s.VARIANTS,*(['B2-cage'] if b2 is not None else []))}
 j=json.dumps(dict(mesh=mesh,variants=variants),ensure_ascii=False,separators=(',',':'))
 base=a.baseline/'mechanical/experiments/three-way/viewer'
 data=json.loads((a.baseline/'web/native-presentation.json').read_text())
