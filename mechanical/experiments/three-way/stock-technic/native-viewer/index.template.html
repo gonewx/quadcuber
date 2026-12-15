@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none';">
+<title>QuadCuber · 原厂三案离线审阅</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header><span class="brand">QUADCUBER</span><span class="chip">原厂机械审阅</span><span class="offline">离线 · 零网络请求</span></header>
+<main>
+<section class="intro" aria-labelledby="main-title">
+<div><p class="eyebrow">端位与原厂网格</p><h1 id="main-title">三案 3D 审阅</h1></div>
+<p>拖动查看、放大局部，再切换已有的工程样点。图中姿态不代表连续动作、实物验收或可执行解方。</p>
+</section>
+<div id="families" class="segmented" aria-label="三种机构方案"></div>
+<div class="workspace">
+<section class="viewport" aria-labelledby="model-title">
+<div class="stage-head"><div><h2 id="model-title"></h2><span id="pose-line"></span></div><span id="status-badge" class="hold"></span></div>
+<div id="view" aria-label="三维模型：拖动旋转，滚轮或双指缩放" tabindex="0"></div>
+<div class="navtool" aria-label="视角工具">
+<button data-camera="iso">等轴</button><button data-camera="front">正视</button><button data-camera="side">侧视</button><button data-camera="top">俯视</button>
+<button id="zoom-out" aria-label="缩小">−</button><button id="zoom-in" aria-label="放大">+</button><button id="reset">复位</button><button id="full">全屏</button>
+</div>
+<p class="render" id="render-status" role="status" aria-live="polite">正在准备本地模型…</p>
+</section>
+<aside class="review" aria-label="版本与样点">
+<div class="select"><label for="version">原厂版本</label><select id="version"></select></div>
+<div id="version-note" class="version-note"></div>
+<div class="select"><label for="sample">原生取证样点</label><select id="sample"></select></div>
+<div class="pose-controls"><button id="prev">上一个</button><span id="pose-counter"></span><button id="next">下一个</button></div>
+<div class="sample-note"><p id="sample-note"></p><p id="model-stats"></p></div>
+<button class="export" id="download">导出本姿态 MPD</button>
+<details id="source"><summary>数据来源、版本及哈希</summary><p id="source-note"></p><code id="source-hash"></code></details>
+</aside>
+</div>
+<details class="notices"><summary>原厂模型与第三方许可</summary><p>LDraw 原生几何段保留原作者与许可。LEGO 商标归 LEGO Group；此审阅页面未获其背书。</p><pre>{{LICENSE}}</pre></details>
+</main>
+<footer>QuadCuber · 数字证据审阅 · 不控制硬件</footer>
+<script id="payload" type="application/json">{{PAYLOAD}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>

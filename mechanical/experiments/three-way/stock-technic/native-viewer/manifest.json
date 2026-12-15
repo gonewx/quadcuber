@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "families": [
+    {
+      "id": "four",
+      "label": "四机械臂",
+      "variants": [
+        {
+          "id": "r8",
+          "label": "R8 · 四翼移动台架",
+          "note": "保持 HOLD。四臂原厂安装位的 0／24.4／48.8 mm 冻结样点；本页没有魔方或电机动作，不证明沿整个行程连续无碰。",
+          "samples": [
+            {
+              "id": "s0",
+              "label": "移动架 · 0 mm",
+              "file": "twin-8184-r8-four-physical-mounts-four-0.mpd",
+              "sha": "b214b987e2a7fd9fa1d134072a9c31ec70e9247c2909de64318eeb65f70a0e13",
+              "leaves": 912,
+              "note": "四侧原厂安装位的起点；未验证实物持方。",
+              "origin": "stock-technic/four-arm/wing-r8/evidence/ · R8 原厂四侧安装证物"
+            },
+            {
+              "id": "s24",
+              "label": "移动架 · 24.4 mm",
+              "file": "twin-8184-r8-four-physical-mounts-four-24.4.mpd",
+              "sha": "18c1b54771bb1a3aeecdee00e821c37180c171f3f1b99c01b88aeadc49e0998d",
+              "leaves": 912,
+              "note": "独立导出的中间取证网格，不是插值动画。",
+              "origin": "stock-technic/four-arm/wing-r8/evidence/ · R8 原厂四侧安装证物"
+            },
+            {
+              "id": "s48",
+              "label": "移动架 · 48.8 mm",
+              "file": "twin-8184-r8-four-physical-mounts-four-48.8.mpd",
+              "sha": "3d4b3fac142a7ce4be2246e5b44999fec292cb85e1338e3908ec432e5c498efb",
+              "leaves": 912,
+              "note": "移到 48.8 mm 的模型样点，不等于已完成带载退让。",
+              "origin": "stock-technic/four-arm/wing-r8/evidence/ · R8 原厂四侧安装证物"
+            }
+          ]
+        },
+        {
+          "id": "g24",
+          "label": "G24 R2 · 原厂双端",
+          "note": "保持 HOLD。新增端点反例（db028ed）：端点名义同平面接触是零正余量；不是穿透体积，也不是实物可装、抗拔或带载合格。",
+          "samples": [
+            {
+              "id": "dock",
+              "label": "四站接驳 · 裸台",
+              "file": "s1-g24-r2-bare-two-poses.mpd",
+              "root": "s1-g24-r2-docked-all-stations.ldr",
+              "sha": "a751ffc3038a9ccffc7c987bbb5f0da3694eddd9667d43b1b2b5fb019590bc4d",
+              "leaves": 1069,
+              "note": "原模型四站接驳，不包含持方验收。端点零正余量，不能以名义贴面放行。",
+              "origin": "stock-technic/four-arm/recovery/s1-g24-r2-bare-two-poses.mpd · 端位证据 db028ed"
+            },
+            {
+              "id": "return",
+              "label": "R 侧解锁、退零 · 裸台",
+              "file": "s1-g24-r2-bare-two-poses.mpd",
+              "root": "s1-g24-r2-r-unlocked-retracted-zero.ldr",
+              "sha": "a751ffc3038a9ccffc7c987bbb5f0da3694eddd9667d43b1b2b5fb019590bc4d",
+              "leaves": 1067,
+              "note": "同份原生 MPD 的第二个取证根，R 侧退零。两个离散姿态不证明切换路径。",
+              "origin": "stock-technic/four-arm/recovery/s1-g24-r2-bare-two-poses.mpd · 端位证据 db028ed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "label": "单臂＋转台",
+      "variants": [
+        {
+          "id": "table551",
+          "label": "551 · 原厂 Z 向止退",
+          "note": "保持 HOLD。551 件合装证物只冻结了一个稳态，未验证舵机固定、轴向止退、载荷与供电。旧 490 件版本含项目禁止的 32017 全圆薄梁，已撤回，不提供切换。",
+          "samples": [
+            {
+              "id": "locked",
+              "label": "原厂 Z 向止退 · 冻结稳态",
+              "file": "oem-servo-zlock-study.mpd",
+              "sha": "bf884b086aa7394cfc28d0df3646175219e88741bf33381beeac591bd3dd57ce",
+              "leaves": 551,
+              "note": "单样点可拖动、旋转和放大。没有把 551 稳态拼成盘体升降或夹口动画。",
+              "origin": "b393087 · stock-technic/turntable/correction/geekservo-fit/z-lock/oem-servo-zlock-study.mpd"
+            }
+          ]
+        },
+        {
+          "id": "table494",
+          "label": "494 · 十字薄梁校正版",
+          "note": "保持 HOLD。合规494用11478两端十字和32062真轴更换禁件；这不是旧490，更不是已经装配或跑通。三 HOME 样点为离散检视，不外推无碰、力或调参。",
+          "samples": [
+            {
+              "file": "rocker-servo-stock-cross-ended-q00.mpd",
+              "id": "q00",
+              "label": "原生样点 · q00",
+              "note": "0 mm · 定位尺只用来读位置，不是承载/制造件。未验证轴向止退、外壳、公差和带载。",
+              "origin": "e084542 · stock-technic/turntable/gearless/stock-cross-ended/ · 原厂交叉端校正版",
+              "leaves": 494,
+              "sha": "14b7539c2974e4ee3bdee1449f7ec263768d350cac9c2a8aa5ae98945b2cf38b"
+            },
+            {
+              "file": "rocker-servo-stock-cross-ended-q06.mpd",
+              "id": "q06",
+              "label": "原生样点 · q06",
+              "note": "6 mm · 定位尺只用来读位置，不是承载/制造件。未验证轴向止退、外壳、公差和带载。",
+              "origin": "e084542 · stock-technic/turntable/gearless/stock-cross-ended/ · 原厂交叉端校正版",
+              "leaves": 494,
+              "sha": "5cfc02cde3196a8d81be9859266d53ca09a94141013cad308e4aa627910adb6c"
+            },
+            {
+              "file": "rocker-servo-stock-cross-ended-q12.mpd",
+              "id": "q12",
+              "label": "原生样点 · q12",
+              "note": "12 mm · 定位尺只用来读位置，不是承载/制造件。未验证轴向止退、外壳、公差和带载。",
+              "origin": "e084542 · stock-technic/turntable/gearless/stock-cross-ended/ · 原厂交叉端校正版",
+              "leaves": 494,
+              "sha": "ac26518d0798b2ceecadb8a6a0b4d499b903a267a645a2b7ea345a4e656161ba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palm",
+      "label": "单掌原厂夹具",
+      "variants": [
+        {
+          "id": "palm428",
+          "label": "428 · 无带、两端角挡",
+          "account": "机械审计 428 件（EV3 壳与轴分别计）；渲染根 427",
+          "note": "保持 HOLD。保留中央托柱与双横锁，未验证承力。审计偏移是试验标签，MPD 只重放已记录的铰鞋姿态；不渲染假想魔方、不撤托柱、不翻面、不转层。",
+          "samples": [
+            {
+              "id": "neutral",
+              "label": "零偏移 · 角挡审计",
+              "file": "heel428-neutral.mpd",
+              "sha": "38803addf04db2ffef7c3a7a622e983e961eb8f7600be769c7f58e08b48165f8",
+              "leaves": 427,
+              "note": "冻结审计 [0, 0, 0] mm；四只铰鞋 0°。原厂导出器按已审计行重放。",
+              "origin": "b393087 · five-x-heel-short-stop-audit.json 的确切行；配套 palm_samples.py"
+            },
+            {
+              "id": "upper",
+              "label": "上偏 +0.25 mm · 冻结原 MPD",
+              "file": "five-x-heel-short-stop-inspection.mpd",
+              "sha": "604098bb72fb12dd7eba67f8a32d626a2ab62ee40b483d8dcbb9f2bd4d47ff91",
+              "leaves": 427,
+              "note": "审计 [X +0.50, Y +0.25, Z −0.50] mm；鞋约 +1.249°，中央托柱不动。不证明载荷。",
+              "origin": "b393087 · stock-technic/in-hand/five-x-heel-short-stop-inspection.mpd"
+            },
+            {
+              "id": "blocked",
+              "label": "禁止案例 · Y −0.25 mm",
+              "file": "heel428-blocked-down.mpd",
+              "sha": "254a92662d2d4fd6ceaede11fadc0dd7ba2b11559ced4d2cb24bbed0d6174b46",
+              "leaves": 427,
+              "note": "停止：原审计 [0, −0.25, 0] mm 有中央托柱帽/轴穿入理想方包络。鞋约 −3.037°；原MPD不含理想魔方，画面本身不显示穿入。",
+              "origin": "b393087 · five-x-heel-short-stop-audit.json 的确切行；配套 palm_samples.py"
+            }
+          ]
+        },
+        {
+          "id": "palm430",
+          "label": "430 · 双向挡与浅停车",
+          "note": "保持 HOLD。430只冻结一帧检视，不是浅停车动画。审计中−1.9°样点四鞋对56 mm理想方最小数学裕量约0.1525 mm；非全机连续间隙、实物余量或载荷。负Y中央托柱仍有侵入，不能降托柱或硬拧。",
+          "account": "机械审计430件（EV3壳/轴分别计）；渲染根429",
+          "samples": [
+            {
+              "file": "five-x-heel-centre-spine-inspection.mpd",
+              "id": "inspection",
+              "label": "原生单帧 · +0.50 / +0.25 / −0.50 mm",
+              "note": "冻结 MPD是+0.50/+0.25/−0.50 mm检视，不把它冒充−1.9°浅停演示，也不撤托柱或动画转方。",
+              "origin": "92bbb88 · stock-technic/in-hand/five-x-heel-centre-spine-inspection.mpd",
+              "leaves": 429,
+              "sha": "13df094c7c45d3c57b32310e24f78264c2f9b44ae1af048f7438ff3eff9fc905"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
