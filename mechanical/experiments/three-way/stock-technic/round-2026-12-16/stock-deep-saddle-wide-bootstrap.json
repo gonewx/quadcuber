@@ -1,0 +1,1447 @@
+{
+  "scope": "Independent wide four-arm base pickup and service path, not a released saddle.",
+  "release": false,
+  "reference": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "old_fixture_unchanged": true,
+  "old_moving_tray_down": 40.8,
+  "old_open_parked_angles_deg": [
+    50.0,
+    50.0,
+    50.0,
+    50.0
+  ],
+  "prior_experimental_32524_at_V86_not_the_path_used_for_this_raised_outer_pickup": true,
+  "only_two_assembly_snapshots_no_end_to_end_cube_turn": true,
+  "old_fixed_ground_compression_distinct_from_32054_service_lips": true,
+  "no_datum_compensation_or_load_test": true,
+  "sides": [
+    {
+      "side": -1,
+      "details": [
+        {
+          "id": "W-1-80-wide-oem-cross-foot",
+          "ldraw": "32278.dat",
+          "UVW": [
+            8.0,
+            104.0,
+            -80.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "lo": [
+            -51.6,
+            100.0,
+            -83.6
+          ],
+          "hi": [
+            67.6,
+            108.0,
+            -76.4
+          ]
+        },
+        {
+          "id": "W-1-80-upper-serviced-stop-pin--32",
+          "ldraw": "32054.dat",
+          "UVW": [
+            -32.0,
+            104.0,
+            -80.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "lo": [
+            -35.6,
+            92.0,
+            -83.6
+          ],
+          "hi": [
+            -28.4,
+            116.0,
+            -76.4
+          ]
+        },
+        {
+          "id": "W-1-80-upper-serviced-stop-pin-48",
+          "ldraw": "32054.dat",
+          "UVW": [
+            48.0,
+            104.0,
+            -80.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "lo": [
+            44.4,
+            92.0,
+            -83.6
+          ],
+          "hi": [
+            51.6,
+            116.0,
+            -76.4
+          ]
+        }
+      ],
+      "true_base_and_foot_attachment": [
+        {
+          "bore_cross_sections": [
+            {
+              "pos": [
+                -32.0,
+                104.0,
+                -80.0
+              ],
+              "id": "W-1-80-wide-oem-cross-foot",
+              "r": [
+                2.3539263230005036,
+                2.4000570300770594
+              ]
+            },
+            {
+              "pos": [
+                -32.0,
+                112.0,
+                -80.0
+              ],
+              "id": "stock-base-fixture-045:retained59",
+              "r": [
+                2.3539263230005023,
+                2.4000570300770594
+              ]
+            }
+          ],
+          "native_base_seat": {
+            "pair": [
+              "W-1-80-wide-oem-cross-foot",
+              "stock-base-fixture-045:retained59"
+            ],
+            "native_surface_triangles": [
+              984,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 14.696542759541217,
+            "largest_individual_patch_mm2": 0.4437083520001579,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 108.0
+          },
+          "handle_lower_flange_seat": {
+            "pair": [
+              "W-1-80-upper-serviced-stop-pin--32",
+              "W-1-80-wide-oem-cross-foot"
+            ],
+            "native_surface_triangles": [
+              72,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 8.327366657917992,
+            "largest_individual_patch_mm2": 0.1458762352942813,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 100.0
+          },
+          "native_base_bore_unoccupied_before_trial": true,
+          "checked_32054_side_clash_nonmate": [],
+          "continuous_unloaded_32054_up24_after_unlatch_with_native_two_boress_exempt": {
+            "eligible_native_part_pairs": 0,
+            "eligible_native_triangle_pairs": 0,
+            "exact_surface_encounters_including_touch": []
+          }
+        },
+        {
+          "bore_cross_sections": [
+            {
+              "pos": [
+                48.0,
+                104.0,
+                -80.0
+              ],
+              "id": "W-1-80-wide-oem-cross-foot",
+              "r": [
+                2.3539263230005036,
+                2.4000570300770594
+              ]
+            },
+            {
+              "pos": [
+                48.0,
+                112.0,
+                -80.0
+              ],
+              "id": "stock-base-fixture-007:closed_base_15L",
+              "r": [
+                2.353926323000499,
+                2.400057030077059
+              ]
+            }
+          ],
+          "native_base_seat": {
+            "pair": [
+              "W-1-80-wide-oem-cross-foot",
+              "stock-base-fixture-007:closed_base_15L"
+            ],
+            "native_surface_triangles": [
+              984,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 14.696542759545082,
+            "largest_individual_patch_mm2": 0.4437083520001579,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 108.0
+          },
+          "handle_lower_flange_seat": {
+            "pair": [
+              "W-1-80-upper-serviced-stop-pin-48",
+              "W-1-80-wide-oem-cross-foot"
+            ],
+            "native_surface_triangles": [
+              72,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 8.327366657918446,
+            "largest_individual_patch_mm2": 0.14587623529473603,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 100.0
+          },
+          "native_base_bore_unoccupied_before_trial": true,
+          "checked_32054_side_clash_nonmate": [],
+          "continuous_unloaded_32054_up24_after_unlatch_with_native_two_boress_exempt": {
+            "eligible_native_part_pairs": 0,
+            "eligible_native_triangle_pairs": 0,
+            "exact_surface_encounters_including_touch": []
+          }
+        }
+      ],
+      "beam_full_nominal_load_pose_against_old": [],
+      "beam_full_nominal_held_pose_against_old": [],
+      "beam_V_24_up_reverse_of_overhead_install_after_new_pins_out": {
+        "eligible_native_part_pairs": 2,
+        "eligible_native_triangle_pairs": 3504,
+        "exact_surface_encounters_including_touch": [
+          {
+            "ids": [
+              "W-1-80-wide-oem-cross-foot",
+              "stock-base-fixture-007:closed_base_15L"
+            ],
+            "ldraw": [
+              "32278.dat",
+              "32278.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 1752,
+            "encountering_native_triangle_pairs": 1252,
+            "first_exact_encounter": {
+              "s_enter_mm": 0.0,
+              "s_exit_mm": 1.4993137695558137e-13,
+              "actual_mesh_triangles": [
+                5110,
+                4015
+              ]
+            }
+          },
+          {
+            "ids": [
+              "W-1-80-wide-oem-cross-foot",
+              "stock-base-fixture-045:retained59"
+            ],
+            "ldraw": [
+              "32278.dat",
+              "32278.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 1752,
+            "encountering_native_triangle_pairs": 1252,
+            "first_exact_encounter": {
+              "s_enter_mm": 0.0,
+              "s_exit_mm": 0.0,
+              "actual_mesh_triangles": [
+                750,
+                1401
+              ]
+            }
+          }
+        ]
+      },
+      "simple_nominal_branch_80mm_width": true,
+      "arm_or_cube_sweeps_not_verified": true,
+      "potential_independent_inbound_branches": [
+        {
+          "level": 96.0,
+          "hardware": [
+            {
+              "id": "W-1-incoming-lower-riser-V96-x-8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                -8.0,
+                96.0,
+                -64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                -11.6,
+                92.0,
+                -91.6
+              ],
+              "hi": [
+                -4.4,
+                100.0,
+                -36.4
+              ]
+            },
+            {
+              "id": "W-1-incoming-lower-riser-V96-x8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                8.0,
+                96.0,
+                -64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                4.4,
+                92.0,
+                -91.6
+              ],
+              "hi": [
+                11.6,
+                100.0,
+                -36.4
+              ]
+            }
+          ],
+          "minimum_W_slot_from_zero_mm": 36.4,
+          "actual_press_surfaces": [
+            {
+              "pair": [
+                "W-1-incoming-lower-riser-V96-x-8",
+                "W-1-80-wide-oem-cross-foot"
+              ],
+              "native_surface_triangles": [
+                440,
+                984
+              ],
+              "mesh_intersection_areas_sum_mm2": 14.696542759544002,
+              "largest_individual_patch_mm2": 0.4437083520000442,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 100.0
+            },
+            {
+              "pair": [
+                "W-1-incoming-lower-riser-V96-x8",
+                "W-1-80-wide-oem-cross-foot"
+              ],
+              "native_surface_triangles": [
+                440,
+                984
+              ],
+              "mesh_intersection_areas_sum_mm2": 14.69654275954403,
+              "largest_individual_patch_mm2": 0.4437083520000442,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 100.0
+            }
+          ],
+          "old_and_fixed_wide_base_strict": [],
+          "whole_risers_stacked_strict": null,
+          "rise_single_level_outside_FBW_20_after_removing_unverified_tie_pins": {
+            "eligible_native_part_pairs": 2,
+            "eligible_native_triangle_pairs": 3552,
+            "exact_surface_encounters_including_touch": [
+              {
+                "ids": [
+                  "W-1-incoming-lower-riser-V96-x-8",
+                  "W-1-80-wide-oem-cross-foot"
+                ],
+                "ldraw": [
+                  "32524.dat",
+                  "32278.dat"
+                ],
+                "material": [
+                  "hard",
+                  "hard"
+                ],
+                "swept_box_triangle_pairs": 1776,
+                "encountering_native_triangle_pairs": 1284,
+                "first_exact_encounter": {
+                  "s_enter_mm": 0.0,
+                  "s_exit_mm": 0.0,
+                  "actual_mesh_triangles": [
+                    17,
+                    2202
+                  ]
+                }
+              },
+              {
+                "ids": [
+                  "W-1-incoming-lower-riser-V96-x8",
+                  "W-1-80-wide-oem-cross-foot"
+                ],
+                "ldraw": [
+                  "32524.dat",
+                  "32278.dat"
+                ],
+                "material": [
+                  "hard",
+                  "hard"
+                ],
+                "swept_box_triangle_pairs": 1776,
+                "encountering_native_triangle_pairs": 1284,
+                "first_exact_encounter": {
+                  "s_enter_mm": 0.0,
+                  "s_exit_mm": 0.0,
+                  "actual_mesh_triangles": [
+                    17,
+                    3074
+                  ]
+                }
+              }
+            ]
+          },
+          "nominal_clearance_from_candidate_top_to_previous_V82_underside_mm": 10.0,
+          "no_pretend_2mm_shim_or_connected_pressure_saddle": true
+        },
+        {
+          "level": 88.0,
+          "hardware": [
+            {
+              "id": "W-1-incoming-lower-riser-V88-x-8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                -8.0,
+                88.0,
+                -64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                -11.6,
+                84.0,
+                -91.6
+              ],
+              "hi": [
+                -4.4,
+                92.0,
+                -36.4
+              ]
+            },
+            {
+              "id": "W-1-incoming-lower-riser-V88-x8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                8.0,
+                88.0,
+                -64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                4.4,
+                84.0,
+                -91.6
+              ],
+              "hi": [
+                11.6,
+                92.0,
+                -36.4
+              ]
+            }
+          ],
+          "minimum_W_slot_from_zero_mm": 36.4,
+          "actual_press_surfaces": [
+            {
+              "pair": [
+                "W-1-incoming-lower-riser-V88-x-8",
+                "W-1-incoming-lower-riser-V96-x-8"
+              ],
+              "native_surface_triangles": [
+                440,
+                440
+              ],
+              "mesh_intersection_areas_sum_mm2": 124.00994551738623,
+              "largest_individual_patch_mm2": 1.027193270400005,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 92.0
+            },
+            {
+              "pair": [
+                "W-1-incoming-lower-riser-V88-x8",
+                "W-1-incoming-lower-riser-V96-x8"
+              ],
+              "native_surface_triangles": [
+                440,
+                440
+              ],
+              "mesh_intersection_areas_sum_mm2": 124.0099455173861,
+              "largest_individual_patch_mm2": 1.027193270400005,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 92.0
+            }
+          ],
+          "old_and_fixed_wide_base_strict": [],
+          "whole_risers_stacked_strict": [],
+          "rise_single_level_outside_FBW_20_after_removing_unverified_tie_pins": null,
+          "nominal_clearance_from_candidate_top_to_previous_V82_underside_mm": 2.0,
+          "no_pretend_2mm_shim_or_connected_pressure_saddle": true
+        }
+      ],
+      "no_unjustified_column_to_carrier_connection": {
+        "old_deep_carrier_and_guides_unchanged_geometry": [
+          {
+            "id": "long-down-stem-32526--1",
+            "ldraw": "32526.dat",
+            "UVW": [
+              0.0,
+              63.6,
+              -32.0
+            ],
+            "rotation": [
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                -1.0
+              ],
+              [
+                1.0,
+                -0.0,
+                0.0
+              ]
+            ],
+            "lo": [
+              -4.0,
+              28.0,
+              -35.6
+            ],
+            "hi": [
+              4.0,
+              67.2,
+              -12.399999999999999
+            ]
+          },
+          {
+            "id": "true-optional-thin-11478-U-guide-6--1",
+            "ldraw": "11478.dat",
+            "UVW": [
+              6.0,
+              70.4,
+              -32.0
+            ],
+            "rotation": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "lo": [
+              4.0,
+              66.80000000000001,
+              -51.6
+            ],
+            "hi": [
+              8.0,
+              74.0,
+              -12.399999999999999
+            ]
+          },
+          {
+            "id": "true-optional-thin-11478-U-guide-10--1",
+            "ldraw": "11478.dat",
+            "UVW": [
+              10.0,
+              70.4,
+              -32.0
+            ],
+            "rotation": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "lo": [
+              8.0,
+              66.80000000000001,
+              -51.6
+            ],
+            "hi": [
+              12.0,
+              74.0,
+              -12.399999999999999
+            ]
+          }
+        ],
+        "sample_V_offsets_mm": [
+          0.0,
+          -0.2,
+          0.2
+        ],
+        "actual_top_of_inbound_braces_mm": 84.0,
+        "actual_previous_32316_floor_mm": 82.0,
+        "absent_nominal_interface_gap_mm": 2.0,
+        "signed_riser_near_guide_and_old": [
+          {
+            "dV_mm": 0.0,
+            "strict": []
+          },
+          {
+            "dV_mm": -0.2,
+            "strict": []
+          },
+          {
+            "dV_mm": 0.2,
+            "strict": []
+          }
+        ]
+      }
+    },
+    {
+      "side": 1,
+      "details": [
+        {
+          "id": "W+1-80-wide-oem-cross-foot",
+          "ldraw": "32278.dat",
+          "UVW": [
+            -8.0,
+            104.0,
+            80.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "lo": [
+            -67.6,
+            100.0,
+            76.4
+          ],
+          "hi": [
+            51.6,
+            108.0,
+            83.6
+          ]
+        },
+        {
+          "id": "W+1-80-upper-serviced-stop-pin--48",
+          "ldraw": "32054.dat",
+          "UVW": [
+            -48.0,
+            104.0,
+            80.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "lo": [
+            -51.6,
+            92.0,
+            76.4
+          ],
+          "hi": [
+            -44.4,
+            116.0,
+            83.6
+          ]
+        },
+        {
+          "id": "W+1-80-upper-serviced-stop-pin-32",
+          "ldraw": "32054.dat",
+          "UVW": [
+            32.0,
+            104.0,
+            80.0
+          ],
+          "rotation": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "lo": [
+            28.4,
+            92.0,
+            76.4
+          ],
+          "hi": [
+            35.6,
+            116.0,
+            83.6
+          ]
+        }
+      ],
+      "true_base_and_foot_attachment": [
+        {
+          "bore_cross_sections": [
+            {
+              "pos": [
+                -48.0,
+                104.0,
+                80.0
+              ],
+              "id": "W+1-80-wide-oem-cross-foot",
+              "r": [
+                2.3539263230005036,
+                2.4000570300770594
+              ]
+            },
+            {
+              "pos": [
+                -48.0,
+                112.0,
+                80.0
+              ],
+              "id": "stock-base-fixture-018:retained59",
+              "r": [
+                2.3539263230004988,
+                2.4000570300770594
+              ]
+            }
+          ],
+          "native_base_seat": {
+            "pair": [
+              "W+1-80-wide-oem-cross-foot",
+              "stock-base-fixture-018:retained59"
+            ],
+            "native_surface_triangles": [
+              984,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 14.696542759545082,
+            "largest_individual_patch_mm2": 0.4437083520001579,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 108.0
+          },
+          "handle_lower_flange_seat": {
+            "pair": [
+              "W+1-80-upper-serviced-stop-pin--48",
+              "W+1-80-wide-oem-cross-foot"
+            ],
+            "native_surface_triangles": [
+              72,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 8.327366657918446,
+            "largest_individual_patch_mm2": 0.14587623529473603,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 100.0
+          },
+          "native_base_bore_unoccupied_before_trial": true,
+          "checked_32054_side_clash_nonmate": [],
+          "continuous_unloaded_32054_up24_after_unlatch_with_native_two_boress_exempt": {
+            "eligible_native_part_pairs": 0,
+            "eligible_native_triangle_pairs": 0,
+            "exact_surface_encounters_including_touch": []
+          }
+        },
+        {
+          "bore_cross_sections": [
+            {
+              "pos": [
+                32.0,
+                104.0,
+                80.0
+              ],
+              "id": "W+1-80-wide-oem-cross-foot",
+              "r": [
+                2.3539263230005036,
+                2.4000570300770594
+              ]
+            },
+            {
+              "pos": [
+                32.0,
+                112.0,
+                80.0
+              ],
+              "id": "stock-base-fixture-029:retained59",
+              "r": [
+                2.3539263230005023,
+                2.4000570300770594
+              ]
+            }
+          ],
+          "native_base_seat": {
+            "pair": [
+              "W+1-80-wide-oem-cross-foot",
+              "stock-base-fixture-029:retained59"
+            ],
+            "native_surface_triangles": [
+              984,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 14.696542759541217,
+            "largest_individual_patch_mm2": 0.4437083520001579,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 108.0
+          },
+          "handle_lower_flange_seat": {
+            "pair": [
+              "W+1-80-upper-serviced-stop-pin-32",
+              "W+1-80-wide-oem-cross-foot"
+            ],
+            "native_surface_triangles": [
+              72,
+              984
+            ],
+            "mesh_intersection_areas_sum_mm2": 8.327366657917992,
+            "largest_individual_patch_mm2": 0.1458762352942813,
+            "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+            "coplanar_V_mm": 100.0
+          },
+          "native_base_bore_unoccupied_before_trial": true,
+          "checked_32054_side_clash_nonmate": [],
+          "continuous_unloaded_32054_up24_after_unlatch_with_native_two_boress_exempt": {
+            "eligible_native_part_pairs": 0,
+            "eligible_native_triangle_pairs": 0,
+            "exact_surface_encounters_including_touch": []
+          }
+        }
+      ],
+      "beam_full_nominal_load_pose_against_old": [],
+      "beam_full_nominal_held_pose_against_old": [],
+      "beam_V_24_up_reverse_of_overhead_install_after_new_pins_out": {
+        "eligible_native_part_pairs": 2,
+        "eligible_native_triangle_pairs": 3504,
+        "exact_surface_encounters_including_touch": [
+          {
+            "ids": [
+              "W+1-80-wide-oem-cross-foot",
+              "stock-base-fixture-018:retained59"
+            ],
+            "ldraw": [
+              "32278.dat",
+              "32278.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 1752,
+            "encountering_native_triangle_pairs": 1252,
+            "first_exact_encounter": {
+              "s_enter_mm": 0.0,
+              "s_exit_mm": 2.042810365310288e-14,
+              "actual_mesh_triangles": [
+                750,
+                4017
+              ]
+            }
+          },
+          {
+            "ids": [
+              "W+1-80-wide-oem-cross-foot",
+              "stock-base-fixture-029:retained59"
+            ],
+            "ldraw": [
+              "32278.dat",
+              "32278.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "swept_box_triangle_pairs": 1752,
+            "encountering_native_triangle_pairs": 1252,
+            "first_exact_encounter": {
+              "s_enter_mm": 0.0,
+              "s_exit_mm": 7.49656884777891e-14,
+              "actual_mesh_triangles": [
+                5110,
+                1399
+              ]
+            }
+          }
+        ]
+      },
+      "simple_nominal_branch_80mm_width": true,
+      "arm_or_cube_sweeps_not_verified": true,
+      "potential_independent_inbound_branches": [
+        {
+          "level": 96.0,
+          "hardware": [
+            {
+              "id": "W+1-incoming-lower-riser-V96-x-8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                -8.0,
+                96.0,
+                64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                -11.6,
+                92.0,
+                36.4
+              ],
+              "hi": [
+                -4.4,
+                100.0,
+                91.6
+              ]
+            },
+            {
+              "id": "W+1-incoming-lower-riser-V96-x8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                8.0,
+                96.0,
+                64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                4.4,
+                92.0,
+                36.4
+              ],
+              "hi": [
+                11.6,
+                100.0,
+                91.6
+              ]
+            }
+          ],
+          "minimum_W_slot_from_zero_mm": 36.4,
+          "actual_press_surfaces": [
+            {
+              "pair": [
+                "W+1-incoming-lower-riser-V96-x-8",
+                "W+1-80-wide-oem-cross-foot"
+              ],
+              "native_surface_triangles": [
+                440,
+                984
+              ],
+              "mesh_intersection_areas_sum_mm2": 14.696542759544087,
+              "largest_individual_patch_mm2": 0.4437083520000442,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 100.0
+            },
+            {
+              "pair": [
+                "W+1-incoming-lower-riser-V96-x8",
+                "W+1-80-wide-oem-cross-foot"
+              ],
+              "native_surface_triangles": [
+                440,
+                984
+              ],
+              "mesh_intersection_areas_sum_mm2": 14.696542759544059,
+              "largest_individual_patch_mm2": 0.4437083520000442,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 100.0
+            }
+          ],
+          "old_and_fixed_wide_base_strict": [],
+          "whole_risers_stacked_strict": null,
+          "rise_single_level_outside_FBW_20_after_removing_unverified_tie_pins": {
+            "eligible_native_part_pairs": 2,
+            "eligible_native_triangle_pairs": 3552,
+            "exact_surface_encounters_including_touch": [
+              {
+                "ids": [
+                  "W+1-incoming-lower-riser-V96-x-8",
+                  "W+1-80-wide-oem-cross-foot"
+                ],
+                "ldraw": [
+                  "32524.dat",
+                  "32278.dat"
+                ],
+                "material": [
+                  "hard",
+                  "hard"
+                ],
+                "swept_box_triangle_pairs": 1776,
+                "encountering_native_triangle_pairs": 1284,
+                "first_exact_encounter": {
+                  "s_enter_mm": 0.0,
+                  "s_exit_mm": 0.0,
+                  "actual_mesh_triangles": [
+                    17,
+                    3074
+                  ]
+                }
+              },
+              {
+                "ids": [
+                  "W+1-incoming-lower-riser-V96-x8",
+                  "W+1-80-wide-oem-cross-foot"
+                ],
+                "ldraw": [
+                  "32524.dat",
+                  "32278.dat"
+                ],
+                "material": [
+                  "hard",
+                  "hard"
+                ],
+                "swept_box_triangle_pairs": 1776,
+                "encountering_native_triangle_pairs": 1284,
+                "first_exact_encounter": {
+                  "s_enter_mm": 0.0,
+                  "s_exit_mm": 0.0,
+                  "actual_mesh_triangles": [
+                    17,
+                    3946
+                  ]
+                }
+              }
+            ]
+          },
+          "nominal_clearance_from_candidate_top_to_previous_V82_underside_mm": 10.0,
+          "no_pretend_2mm_shim_or_connected_pressure_saddle": true
+        },
+        {
+          "level": 88.0,
+          "hardware": [
+            {
+              "id": "W+1-incoming-lower-riser-V88-x-8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                -8.0,
+                88.0,
+                64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                -11.6,
+                84.0,
+                36.4
+              ],
+              "hi": [
+                -4.4,
+                92.0,
+                91.6
+              ]
+            },
+            {
+              "id": "W+1-incoming-lower-riser-V88-x8",
+              "ldraw": "32524.dat",
+              "UVW": [
+                8.0,
+                88.0,
+                64.0
+              ],
+              "rotation": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "lo": [
+                4.4,
+                84.0,
+                36.4
+              ],
+              "hi": [
+                11.6,
+                92.0,
+                91.6
+              ]
+            }
+          ],
+          "minimum_W_slot_from_zero_mm": 36.4,
+          "actual_press_surfaces": [
+            {
+              "pair": [
+                "W+1-incoming-lower-riser-V88-x-8",
+                "W+1-incoming-lower-riser-V96-x-8"
+              ],
+              "native_surface_triangles": [
+                440,
+                440
+              ],
+              "mesh_intersection_areas_sum_mm2": 124.00994551738559,
+              "largest_individual_patch_mm2": 1.027193270400005,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 92.0
+            },
+            {
+              "pair": [
+                "W+1-incoming-lower-riser-V88-x8",
+                "W+1-incoming-lower-riser-V96-x8"
+              ],
+              "native_surface_triangles": [
+                440,
+                440
+              ],
+              "mesh_intersection_areas_sum_mm2": 124.00994551738624,
+              "largest_individual_patch_mm2": 1.027193270400005,
+              "caution": "Area identifies rigid contact polygons in the file. It does not establish clearance sign under bending/load.",
+              "coplanar_V_mm": 92.0
+            }
+          ],
+          "old_and_fixed_wide_base_strict": [],
+          "whole_risers_stacked_strict": [],
+          "rise_single_level_outside_FBW_20_after_removing_unverified_tie_pins": null,
+          "nominal_clearance_from_candidate_top_to_previous_V82_underside_mm": 2.0,
+          "no_pretend_2mm_shim_or_connected_pressure_saddle": true
+        }
+      ],
+      "no_unjustified_column_to_carrier_connection": {
+        "old_deep_carrier_and_guides_unchanged_geometry": [
+          {
+            "id": "long-down-stem-32526-+1",
+            "ldraw": "32526.dat",
+            "UVW": [
+              0.0,
+              63.6,
+              32.0
+            ],
+            "rotation": [
+              [
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "lo": [
+              -4.0,
+              28.0,
+              12.399999999999999
+            ],
+            "hi": [
+              4.0,
+              67.2,
+              35.6
+            ]
+          },
+          {
+            "id": "true-optional-thin-11478-U-guide-6-+1",
+            "ldraw": "11478.dat",
+            "UVW": [
+              6.0,
+              70.4,
+              32.0
+            ],
+            "rotation": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "lo": [
+              4.0,
+              66.80000000000001,
+              12.399999999999999
+            ],
+            "hi": [
+              8.0,
+              74.0,
+              51.6
+            ]
+          },
+          {
+            "id": "true-optional-thin-11478-U-guide-10-+1",
+            "ldraw": "11478.dat",
+            "UVW": [
+              10.0,
+              70.4,
+              32.0
+            ],
+            "rotation": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "lo": [
+              8.0,
+              66.80000000000001,
+              12.399999999999999
+            ],
+            "hi": [
+              12.0,
+              74.0,
+              51.6
+            ]
+          }
+        ],
+        "sample_V_offsets_mm": [
+          0.0,
+          -0.2,
+          0.2
+        ],
+        "actual_top_of_inbound_braces_mm": 84.0,
+        "actual_previous_32316_floor_mm": 82.0,
+        "absent_nominal_interface_gap_mm": 2.0,
+        "signed_riser_near_guide_and_old": [
+          {
+            "dV_mm": 0.0,
+            "strict": []
+          },
+          {
+            "dV_mm": -0.2,
+            "strict": []
+          },
+          {
+            "dV_mm": 0.2,
+            "strict": []
+          }
+        ]
+      }
+    }
+  ]
+}
