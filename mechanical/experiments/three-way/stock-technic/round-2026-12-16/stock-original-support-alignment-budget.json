@@ -1,0 +1,1705 @@
+{
+  "scope": "Conservative held-R width-axis clearance bounds, not a gripper/tray release.",
+  "final_machine_verdict": "HOLD; no machine or signed measurements observed",
+  "baseline": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "actual_operator_measurements_present": false,
+  "tray_down040p8mm_comparison_shape_and_foundation_included_R_arm_only": true,
+  "cannot_infer_between_phase_transitions_or_F_B_hold_torque_orthogonal_layer_or_tray_motion": true,
+  "model_side_bound_56mm_and_design_reserve_0p5_not_real_parts_tolerances_only": true,
+  "readings_must_use_same_world_datum_for_lip_seams_and_arm_orientation": true,
+  "existing_collected_readings_retained_in_optional_csv_not_modified": true,
+  "known_exact_original_strict_witnesses_at_phase0": [
+    {
+      "W_cube_delta_mm": 0.8,
+      "roll_actual_deg": 1.0,
+      "rows": [
+        {
+          "layer_sign": -1,
+          "hits": [
+            {
+              "id": "original-R-147",
+              "part": "32449.dat",
+              "material": "hard",
+              "assumption_only": false,
+              "radial_inside_envelope_mm": 1.0469380438181872,
+              "native_triangle": 108,
+              "point_UVW_mm": [
+                22.49241207306381,
+                -31.309331124974435,
+                -9.347725031996754
+              ],
+              "world_UVW_mm": [
+                22.49241207306381,
+                -31.309331124974435,
+                -8.547725031996753
+              ],
+              "strict_signed_ideal_quarter_turn_points": [
+                [
+                  -9.306788640876352,
+                  [
+                    27.259703009733975,
+                    -27.259703009733983
+                  ],
+                  0.7402969902660175
+                ],
+                [
+                  80.69321135912365,
+                  [
+                    -27.259703009733983,
+                    -27.25970300973398
+                  ],
+                  0.7402969902660175
+                ]
+              ],
+              "role_is_holding_static_here": true,
+              "normally_rotates_only_when_R_active": true
+            }
+          ]
+        },
+        {
+          "layer_sign": 1,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "W_cube_delta_mm": -0.8,
+      "roll_actual_deg": -1.0,
+      "rows": [
+        {
+          "layer_sign": -1,
+          "hits": []
+        },
+        {
+          "layer_sign": 1,
+          "hits": [
+            {
+              "id": "original-R-146",
+              "part": "32449.dat",
+              "material": "hard",
+              "assumption_only": false,
+              "radial_inside_envelope_mm": 1.0469380438181872,
+              "native_triangle": 108,
+              "point_UVW_mm": [
+                22.49241207306381,
+                -31.309331124974435,
+                9.347725031996754
+              ],
+              "world_UVW_mm": [
+                22.49241207306381,
+                -31.309331124974435,
+                8.547725031996753
+              ],
+              "strict_signed_ideal_quarter_turn_points": [
+                [
+                  -9.306788640876352,
+                  [
+                    27.259703009733975,
+                    -27.259703009733983
+                  ],
+                  0.7402969902660175
+                ],
+                [
+                  80.69321135912365,
+                  [
+                    -27.259703009733983,
+                    -27.25970300973398
+                  ],
+                  0.7402969902660175
+                ]
+              ],
+              "role_is_holding_static_here": true,
+              "normally_rotates_only_when_R_active": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "angular_boxes": [
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 0.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "input_model_assumptions": {
+        "name": "nominal",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.0,
+          0.0
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          0.0,
+          0.0
+        ],
+        "abs_holder_roll_deg": 0.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 39.59797974644666,
+      "candidate_native_piece_count": 6,
+      "clipped_native_triangle_count": 624,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.0,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.0,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.679007435953938,
+          33.52822045067637,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.679007435953938,
+          33.52822045067637,
+          -8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.0,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.0,
+          28.0
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.679007435953938,
+          33.52822045067637,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.679007435953938,
+          33.52822045067637,
+          8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.0,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.0,
+          28.0
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 1.333333333333334,
+      "lower_bound_positive_clearance_mm": 1.333333333333334,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.8333333333333339,
+        "positive_side_more_negative_cube_shift": 0.8333333333333339
+      },
+      "geometric_status": "CAD_RESERVE_MET_IN_THIS_ERROR_BOX",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 0.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "input_model_assumptions": {
+        "name": "known_counterexample_Box",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.0,
+          0.0
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.8,
+          0.8
+        ],
+        "abs_holder_roll_deg": 1.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 39.59797974644666,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 642,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.591928240619843,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.591928240619843,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.61944411714858,
+          33.98652681509727,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.61944411714858,
+          33.98652681509727,
+          -8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.410677414426537,
+          29.410677414426537
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.61944411714858,
+          33.98652681509727,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.61944411714858,
+          33.98652681509727,
+          8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.410677414426537,
+          29.410677414426537
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": -0.05859490728651018,
+      "lower_bound_positive_clearance_mm": -0.05859490728651018,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_BOUND_CAN_NOT_CERTIFY",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 0.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "input_model_assumptions": {
+        "name": "independent_budget_example",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.4,
+          0.4
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.705045706932445,
+          28.705045706932445
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.705045706932445,
+          28.705045706932445
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.6332353301038154,
+      "lower_bound_positive_clearance_mm": 0.6332353301038154,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.13323533010381539,
+        "positive_side_more_negative_cube_shift": 0.13323533010381539
+      },
+      "geometric_status": "CAD_RESERVE_MET_IN_THIS_ERROR_BOX",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 0.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "input_model_assumptions": {
+        "name": "tight_W_only_not_tight_roll",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.4,
+          0.4
+        ],
+        "abs_holder_roll_deg": 1.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.601171720851635,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.601171720851635,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.55061008691059,
+          34.51616610954122,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.55061008691059,
+          34.51616610954122,
+          -8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.01067741442653,
+          29.01067741442653
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.550610086910595,
+          34.51616610954122,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.550610086910595,
+          34.51616610954122,
+          8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.01067741442653,
+          29.01067741442653
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.3321616124816984,
+      "lower_bound_positive_clearance_mm": 0.3321616124816984,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 0.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "input_model_assumptions": {
+        "name": "improved_roll_only_not_tight_W",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.8,
+          0.8
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.105045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.105045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.23323533010381503,
+      "lower_bound_positive_clearance_mm": 0.23323533010381503,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 0.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "input_model_assumptions": {
+        "name": "signed_one_side_datum_error",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          0.0,
+          0.8
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.305045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.305045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.23323533010381503,
+      "lower_bound_positive_clearance_mm": 1.0332353301038157,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.5332353301038157
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "nominal",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.0,
+          0.0
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          0.0,
+          0.0
+        ],
+        "abs_holder_roll_deg": 0.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 39.59797974644666,
+      "candidate_native_piece_count": 6,
+      "clipped_native_triangle_count": 624,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.0,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.0,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.679007435953938,
+          33.52822045067637,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.679007435953938,
+          8.000000000000002,
+          33.52822045067637
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.0,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.0,
+          28.0
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.679007435953938,
+          33.52822045067637,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.679007435953938,
+          -7.999999999999998,
+          33.52822045067637
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.0,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.0,
+          28.0
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 1.333333333333334,
+      "lower_bound_positive_clearance_mm": 1.333333333333334,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.8333333333333339,
+        "positive_side_more_negative_cube_shift": 0.8333333333333339
+      },
+      "geometric_status": "CAD_RESERVE_MET_IN_THIS_ERROR_BOX",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "known_counterexample_Box",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.0,
+          0.0
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.8,
+          0.8
+        ],
+        "abs_holder_roll_deg": 1.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 39.59797974644666,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 642,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.591928240619843,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.591928240619843,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.61944411714858,
+          33.98652681509727,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.61944411714858,
+          8.000000000000002,
+          33.98652681509727
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.410677414426537,
+          29.410677414426537
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.61944411714858,
+          33.98652681509727,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.61944411714858,
+          -7.999999999999998,
+          33.98652681509727
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.410677414426537,
+          29.410677414426537
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": -0.05859490728651018,
+      "lower_bound_positive_clearance_mm": -0.05859490728651018,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_BOUND_CAN_NOT_CERTIFY",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "independent_budget_example",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.4,
+          0.4
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          8.000000000000002,
+          34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.705045706932445,
+          28.705045706932445
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          -7.999999999999998,
+          34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.705045706932445,
+          28.705045706932445
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.6332353301038154,
+      "lower_bound_positive_clearance_mm": 0.6332353301038154,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.13323533010381539,
+        "positive_side_more_negative_cube_shift": 0.13323533010381539
+      },
+      "geometric_status": "CAD_RESERVE_MET_IN_THIS_ERROR_BOX",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "tight_W_only_not_tight_roll",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.4,
+          0.4
+        ],
+        "abs_holder_roll_deg": 1.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.601171720851635,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.601171720851635,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.55061008691059,
+          34.51616610954122,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.55061008691059,
+          8.000000000000002,
+          34.51616610954122
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.01067741442653,
+          29.01067741442653
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.550610086910595,
+          34.51616610954122,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.550610086910595,
+          -7.999999999999998,
+          34.51616610954122
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.01067741442653,
+          29.01067741442653
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.3321616124816984,
+      "lower_bound_positive_clearance_mm": 0.3321616124816984,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "improved_roll_only_not_tight_W",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.8,
+          0.8
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          8.000000000000002,
+          34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.105045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          -7.999999999999998,
+          34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.105045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.23323533010381503,
+      "lower_bound_positive_clearance_mm": 0.23323533010381503,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": 90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "signed_one_side_datum_error",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          0.0,
+          0.8
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          8.000000000000002,
+          34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.305045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          -7.999999999999998,
+          34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.305045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.23323533010381503,
+      "lower_bound_positive_clearance_mm": 1.0332353301038157,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.5332353301038157
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": -90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "nominal",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.0,
+          0.0
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          0.0,
+          0.0
+        ],
+        "abs_holder_roll_deg": 0.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 39.59797974644666,
+      "candidate_native_piece_count": 6,
+      "clipped_native_triangle_count": 624,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.0,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.0,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.679007435953938,
+          33.52822045067637,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.679007435953938,
+          -7.999999999999998,
+          -33.52822045067637
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.0,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.0,
+          28.0
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.679007435953938,
+          33.52822045067637,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.679007435953938,
+          8.000000000000002,
+          -33.52822045067637
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.0,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.0,
+          28.0
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 1.333333333333334,
+      "lower_bound_positive_clearance_mm": 1.333333333333334,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.8333333333333339,
+        "positive_side_more_negative_cube_shift": 0.8333333333333339
+      },
+      "geometric_status": "CAD_RESERVE_MET_IN_THIS_ERROR_BOX",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": -90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "known_counterexample_Box",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.0,
+          0.0
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.8,
+          0.8
+        ],
+        "abs_holder_roll_deg": 1.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 39.59797974644666,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 642,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.591928240619843,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.591928240619843,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.61944411714858,
+          33.98652681509727,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.61944411714858,
+          -7.999999999999998,
+          -33.98652681509727
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.410677414426537,
+          29.410677414426537
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.61944411714858,
+          33.98652681509727,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.61944411714858,
+          8.000000000000002,
+          -33.98652681509727
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.410677414426537,
+          29.410677414426537
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": -0.05859490728651018,
+      "lower_bound_positive_clearance_mm": -0.05859490728651018,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_BOUND_CAN_NOT_CERTIFY",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": -90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "independent_budget_example",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.4,
+          0.4
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          -7.999999999999998,
+          -34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.705045706932445,
+          28.705045706932445
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          8.000000000000002,
+          -34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.705045706932445,
+          28.705045706932445
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.6332353301038154,
+      "lower_bound_positive_clearance_mm": 0.6332353301038154,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.13323533010381539,
+        "positive_side_more_negative_cube_shift": 0.13323533010381539
+      },
+      "geometric_status": "CAD_RESERVE_MET_IN_THIS_ERROR_BOX",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": -90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "tight_W_only_not_tight_roll",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.4,
+          0.4
+        ],
+        "abs_holder_roll_deg": 1.0,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.601171720851635,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.601171720851635,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.55061008691059,
+          34.51616610954122,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.55061008691059,
+          -7.999999999999998,
+          -34.51616610954122
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.01067741442653,
+          29.01067741442653
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.550610086910595,
+          34.51616610954122,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.550610086910595,
+          8.000000000000002,
+          -34.51616610954122
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.1449379194028973,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.01067741442653,
+          29.01067741442653
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.3321616124816984,
+      "lower_bound_positive_clearance_mm": 0.3321616124816984,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": -90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "improved_roll_only_not_tight_W",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          -0.8,
+          0.8
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          -7.999999999999998,
+          -34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.105045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          8.000000000000002,
+          -34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -29.105045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.23323533010381503,
+      "lower_bound_positive_clearance_mm": 0.23323533010381503,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.0
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    },
+    {
+      "scope": "hard geometry only under supplied error model and hypothetical tray bottom",
+      "geometry_exact_over_rotation_interval_projection_only": true,
+      "signed_error_corners_included_without_sampling_true_article_motion": true,
+      "finite_outer_polygon_and_atomic_W_axial_cut_can_be_conservative_not_a_collision_proof": true,
+      "design_reserve_request_mm": 0.5,
+      "parked_R_head_deg": -90.0,
+      "width_axis_W_physical_direction": [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "input_model_assumptions": {
+        "name": "signed_one_side_datum_error",
+        "scope_tag": "MODEL_ONLY",
+        "side_limit_mm": 56.0,
+        "abs_cube_axis_cross_offsets_U_V_mm": [
+          0.3,
+          0.3
+        ],
+        "cube_layer_axis_W_shift_interval_mm": [
+          0.0,
+          0.8
+        ],
+        "abs_holder_roll_deg": 0.5,
+        "actual_band_seams_from_cube_center_abs_mm": [
+          9.333333333333334,
+          9.333333333333334
+        ],
+        "engineering_reserve_mm": 0.5
+      },
+      "true_rigid_allowed_turn_union_nominal_radius_mm": 39.59797974644666,
+      "expanded_cross_section_raster_free_bound_mm": 40.02224381515859,
+      "candidate_native_piece_count": 8,
+      "clipped_native_triangle_count": 794,
+      "hard_supporting_W_plus_bound_without_seating_shift_mm": 8.300098003229518,
+      "hard_supporting_W_minus_absolute_bound_without_seating_shift_mm": 8.300098003229518,
+      "limiting_negative_feature": {
+        "part": "32449.dat",
+        "id": "original-R-138",
+        "original_triangle": 117,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          -8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          -7.999999999999998,
+          -34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.305045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "limiting_positive_feature": {
+        "part": "32449.dat",
+        "id": "original-R-137",
+        "original_triangle": 116,
+        "canonical_UVW_support_point": [
+          20.56258298906064,
+          34.42404133600591,
+          8.0
+        ],
+        "world_uvw_pre_error_at_parked_pose": [
+          20.56258298906064,
+          8.000000000000002,
+          -34.42404133600591
+        ],
+        "max_vertical_excursion_bound_this_triangle_mm": 0.07114197627845234,
+        "width_axis_source_interval_clipped_to_possible_outer_layer_mm": [
+          -28.305045706932447,
+          29.105045706932447
+        ],
+        "geometric_support_point_is_not_a_strict_collision": true
+      },
+      "lower_bound_negative_clearance_mm": 0.23323533010381503,
+      "lower_bound_positive_clearance_mm": 1.0332353301038157,
+      "additional_signed_W_budget_above_requested_reserve_mm": {
+        "negative_side_more_positive_cube_shift": 0.0,
+        "positive_side_more_negative_cube_shift": 0.5332353301038157
+      },
+      "geometric_status": "CAD_POSITIVE_BUT_DESIGN_RESERVE_NOT_MET",
+      "whole_machine_always_hold": true
+    }
+  ]
+}

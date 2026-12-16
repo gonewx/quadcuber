@@ -1,0 +1,790 @@
+{
+  "scope": "Independent original four-arm dynamic R gate, native surfaces and same parked error box. No release.",
+  "baseline": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "model_box": {
+    "name": "identical_parked_R_box",
+    "scope_tag": "MODEL_ONLY",
+    "side_limit_mm": 56.0,
+    "abs_cube_axis_cross_offsets_U_V_mm": [
+      0.3,
+      0.3
+    ],
+    "cube_layer_axis_W_shift_interval_mm": [
+      -0.4,
+      0.4
+    ],
+    "abs_holder_roll_deg": 0.5,
+    "actual_band_seams_from_cube_center_abs_mm": [
+      9.333333333333334,
+      9.333333333333334
+    ],
+    "engineering_reserve_mm": 0.5
+  },
+  "scope_exactly_56_for_tire_contact_possible_only_cube_size_upper_bound_elsewhere": true,
+  "compared_motion": "old R active/lower 40.8; original closed F/B at 0 stationary; original script all closed L at 0; separate open L diagnostic only",
+  "exact_old_public_module_sign_check_for_positive_25_model_degrees": [
+    4.440892098500626e-16,
+    4.440892098500626e-16,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.0658141036401503e-14,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.0658141036401503e-14,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    3.552713678800501e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    1.0658141036401503e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    1.0658141036401503e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    1.0658141036401503e-14,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    1.0658141036401503e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    1.4210854715202004e-14,
+    8.881784197001252e-16,
+    1.7763568394002505e-15,
+    3.552713678800501e-15,
+    3.552713678800501e-15,
+    1.4210854715202004e-14,
+    1.0658141036401503e-14,
+    1.4210854715202004e-14,
+    1.0658141036401503e-14,
+    2.220446049250313e-16,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14,
+    1.4210854715202004e-14
+  ],
+  "machine_always_hold": true,
+  "actual_resolving_wrench_not_validated": true,
+  "active_R_rotating_hardware_count": 73,
+  "exact_active_R_axis_invariant_hard_min_U_mm": 18.502464319921682,
+  "strict_cube_non_target_layers_separation_along_U_mm": 8.869130986588347,
+  "active_native_tire_contact_loss": [
+    {
+      "world_dir": -1,
+      "center_shift_UVW_mm": [
+        0.0,
+        -0.3,
+        0.4
+      ],
+      "side_losing_contact": {
+        "id": "orig-R-145:\u6a61\u80f6\u80ce",
+        "part_id": "50945_nominal.dat",
+        "material": "rubber",
+        "arm": "R",
+        "geometric_asset_is_only_approx_servo_shell": false
+      },
+      "co_rotating_tire_min_signed_V_mm": 27.695729171917804,
+      "positive_gap_peak_mm": 0.19572917191780453,
+      "exact_axis_projection_positive_gap_interval_absolute_deg": [
+        0.6142321007210716,
+        90.0
+      ],
+      "interval_start_is_first_sufficient_plane_separator_not_first_3D_loss_proof": true,
+      "signed_phase_corners_included_in_same_box_with_other_errors_zero": true,
+      "evaluated": [
+        {
+          "ideal_target_world_Rx_deg": -0.0,
+          "original_R_public_module_deg": 0.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.3,
+            0.4
+          ],
+          "head_V_separating_plane_lower_bound_mm": -0.0042708280821955324,
+          "exact_mesh_surface_clip_into_56mm_cube": [
+            {
+              "id": "orig-R-145:\u6a61\u80f6\u80ce",
+              "ldraw": "50945_nominal.dat",
+              "material": "rubber",
+              "tri": 454,
+              "depth_mm": 0.002023665707849176,
+              "witness_world_mm": [
+                23.613390314332065,
+                27.69797633429215,
+                -0.0074705193501708456
+              ]
+            }
+          ]
+        },
+        {
+          "ideal_target_world_Rx_deg": -1.0,
+          "original_R_public_module_deg": 1.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.3069352711218308,
+            0.3947033561313715
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0026644430396352316,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": -45.0,
+          "original_R_public_module_deg": 45.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.49497474683058323,
+            0.07071067811865482
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.19070391874838774,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": -53.13010235415599,
+          "original_R_public_module_deg": 53.13010235415599,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.5,
+            -8.659739592076221e-17
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.1957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": -90.0,
+          "original_R_public_module_deg": 90.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.4,
+            -0.3
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        }
+      ]
+    },
+    {
+      "world_dir": -1,
+      "center_shift_UVW_mm": [
+        0.0,
+        0.3,
+        -0.4
+      ],
+      "side_losing_contact": {
+        "id": "orig-R-154:\u6a61\u80f6\u80ce",
+        "part_id": "50945_nominal.dat",
+        "material": "rubber",
+        "arm": "R",
+        "geometric_asset_is_only_approx_servo_shell": false
+      },
+      "co_rotating_tire_min_signed_V_mm": 27.695729171917804,
+      "positive_gap_peak_mm": 0.19572917191780453,
+      "exact_axis_projection_positive_gap_interval_absolute_deg": [
+        0.6142321007210716,
+        90.0
+      ],
+      "interval_start_is_first_sufficient_plane_separator_not_first_3D_loss_proof": true,
+      "signed_phase_corners_included_in_same_box_with_other_errors_zero": true,
+      "evaluated": [
+        {
+          "ideal_target_world_Rx_deg": -0.0,
+          "original_R_public_module_deg": 0.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.3,
+            -0.4
+          ],
+          "head_V_separating_plane_lower_bound_mm": -0.0042708280821955324,
+          "exact_mesh_surface_clip_into_56mm_cube": [
+            {
+              "id": "orig-R-154:\u6a61\u80f6\u80ce",
+              "ldraw": "50945_nominal.dat",
+              "material": "rubber",
+              "tri": 470,
+              "depth_mm": 0.002023665707849176,
+              "witness_world_mm": [
+                23.636465044372336,
+                -27.69797633429215,
+                -0.015087709489919887
+              ]
+            }
+          ]
+        },
+        {
+          "ideal_target_world_Rx_deg": -1.0,
+          "original_R_public_module_deg": 1.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.3069352711218308,
+            -0.3947033561313715
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0026644430396352316,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": -45.0,
+          "original_R_public_module_deg": 45.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.49497474683058323,
+            -0.07071067811865482
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.19070391874838774,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": -53.13010235415599,
+          "original_R_public_module_deg": 53.13010235415599,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.5,
+            8.659739592076221e-17
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.1957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": -90.0,
+          "original_R_public_module_deg": 90.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.4,
+            0.3
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        }
+      ]
+    },
+    {
+      "world_dir": 1,
+      "center_shift_UVW_mm": [
+        0.0,
+        -0.3,
+        -0.4
+      ],
+      "side_losing_contact": {
+        "id": "orig-R-145:\u6a61\u80f6\u80ce",
+        "part_id": "50945_nominal.dat",
+        "material": "rubber",
+        "arm": "R",
+        "geometric_asset_is_only_approx_servo_shell": false
+      },
+      "co_rotating_tire_min_signed_V_mm": 27.695729171917804,
+      "positive_gap_peak_mm": 0.19572917191780453,
+      "exact_axis_projection_positive_gap_interval_absolute_deg": [
+        0.6142321007210716,
+        90.0
+      ],
+      "interval_start_is_first_sufficient_plane_separator_not_first_3D_loss_proof": true,
+      "signed_phase_corners_included_in_same_box_with_other_errors_zero": true,
+      "evaluated": [
+        {
+          "ideal_target_world_Rx_deg": 0.0,
+          "original_R_public_module_deg": -0.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.3,
+            -0.4
+          ],
+          "head_V_separating_plane_lower_bound_mm": -0.0042708280821955324,
+          "exact_mesh_surface_clip_into_56mm_cube": [
+            {
+              "id": "orig-R-145:\u6a61\u80f6\u80ce",
+              "ldraw": "50945_nominal.dat",
+              "material": "rubber",
+              "tri": 454,
+              "depth_mm": 0.002023665707849176,
+              "witness_world_mm": [
+                23.613390314332065,
+                27.69797633429215,
+                -0.0074705193501708456
+              ]
+            }
+          ]
+        },
+        {
+          "ideal_target_world_Rx_deg": 1.0,
+          "original_R_public_module_deg": -1.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.3069352711218308,
+            -0.3947033561313715
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0026644430396352316,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": 45.0,
+          "original_R_public_module_deg": -45.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.49497474683058323,
+            -0.07071067811865482
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.19070391874838774,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": 53.13010235415599,
+          "original_R_public_module_deg": -53.13010235415599,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.5,
+            8.659739592076221e-17
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.1957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": 90.0,
+          "original_R_public_module_deg": -90.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            -0.4,
+            0.3
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        }
+      ]
+    },
+    {
+      "world_dir": 1,
+      "center_shift_UVW_mm": [
+        0.0,
+        0.3,
+        0.4
+      ],
+      "side_losing_contact": {
+        "id": "orig-R-154:\u6a61\u80f6\u80ce",
+        "part_id": "50945_nominal.dat",
+        "material": "rubber",
+        "arm": "R",
+        "geometric_asset_is_only_approx_servo_shell": false
+      },
+      "co_rotating_tire_min_signed_V_mm": 27.695729171917804,
+      "positive_gap_peak_mm": 0.19572917191780453,
+      "exact_axis_projection_positive_gap_interval_absolute_deg": [
+        0.6142321007210716,
+        90.0
+      ],
+      "interval_start_is_first_sufficient_plane_separator_not_first_3D_loss_proof": true,
+      "signed_phase_corners_included_in_same_box_with_other_errors_zero": true,
+      "evaluated": [
+        {
+          "ideal_target_world_Rx_deg": 0.0,
+          "original_R_public_module_deg": -0.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.3,
+            0.4
+          ],
+          "head_V_separating_plane_lower_bound_mm": -0.0042708280821955324,
+          "exact_mesh_surface_clip_into_56mm_cube": [
+            {
+              "id": "orig-R-154:\u6a61\u80f6\u80ce",
+              "ldraw": "50945_nominal.dat",
+              "material": "rubber",
+              "tri": 470,
+              "depth_mm": 0.002023665707849176,
+              "witness_world_mm": [
+                23.636465044372336,
+                -27.69797633429215,
+                -0.015087709489919887
+              ]
+            }
+          ]
+        },
+        {
+          "ideal_target_world_Rx_deg": 1.0,
+          "original_R_public_module_deg": -1.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.3069352711218308,
+            0.3947033561313715
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0026644430396352316,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": 45.0,
+          "original_R_public_module_deg": -45.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.49497474683058323,
+            0.07071067811865482
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.19070391874838774,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": 53.13010235415599,
+          "original_R_public_module_deg": -53.13010235415599,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.5,
+            -8.659739592076221e-17
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.1957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        },
+        {
+          "ideal_target_world_Rx_deg": 90.0,
+          "original_R_public_module_deg": -90.0,
+          "actual_head_phase_error_deg": 0.0,
+          "shifted_layer_in_head_coordinates_mm": [
+            0.0,
+            0.4,
+            -0.3
+          ],
+          "head_V_separating_plane_lower_bound_mm": 0.0957291719178045,
+          "exact_mesh_surface_clip_into_56mm_cube": []
+        }
+      ]
+    }
+  ],
+  "stationary_FB_real_rubber_against_non_target_band_only": [
+    {
+      "id": "orig-F-479:\u6a61\u80f6\u80ce",
+      "part_id": "50945_nominal.dat",
+      "material": "rubber",
+      "arm": "F",
+      "geometric_asset_is_only_approx_servo_shell": false,
+      "ranges": [
+        {
+          "bias_interval_deg": [
+            -0.5,
+            0
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 350,
+          "same_material_point_world_before_bias_mm": [
+            2.6247360000000004,
+            27.695729171917804,
+            23.62088098238744
+          ]
+        },
+        {
+          "bias_interval_deg": [
+            0,
+            0.5
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 222,
+          "same_material_point_world_before_bias_mm": [
+            -2.6247360000000004,
+            27.695729171917804,
+            23.62088098238744
+          ]
+        }
+      ],
+      "actual_gravity_retention_or_two_direction_anti_torque_not_established": true
+    },
+    {
+      "id": "orig-F-488:\u6a61\u80f6\u80ce",
+      "part_id": "50945_nominal.dat",
+      "material": "rubber",
+      "arm": "F",
+      "geometric_asset_is_only_approx_servo_shell": false,
+      "ranges": [
+        {
+          "bias_interval_deg": [
+            -0.5,
+            0
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 286,
+          "same_material_point_world_before_bias_mm": [
+            -2.6247360000000004,
+            -27.695729171917804,
+            23.62088098238744
+          ]
+        },
+        {
+          "bias_interval_deg": [
+            0,
+            0.5
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 414,
+          "same_material_point_world_before_bias_mm": [
+            2.6247360000000004,
+            -27.695729171917804,
+            23.62088098238744
+          ]
+        }
+      ],
+      "actual_gravity_retention_or_two_direction_anti_torque_not_established": true
+    },
+    {
+      "id": "orig-B-646:\u6a61\u80f6\u80ce",
+      "part_id": "50945_nominal.dat",
+      "material": "rubber",
+      "arm": "B",
+      "geometric_asset_is_only_approx_servo_shell": false,
+      "ranges": [
+        {
+          "bias_interval_deg": [
+            -0.5,
+            0
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 222,
+          "same_material_point_world_before_bias_mm": [
+            2.6247360000000004,
+            27.695729171917804,
+            -23.62088098238744
+          ]
+        },
+        {
+          "bias_interval_deg": [
+            0,
+            0.5
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 350,
+          "same_material_point_world_before_bias_mm": [
+            -2.6247360000000004,
+            27.695729171917804,
+            -23.62088098238744
+          ]
+        }
+      ],
+      "actual_gravity_retention_or_two_direction_anti_torque_not_established": true
+    },
+    {
+      "id": "orig-B-655:\u6a61\u80f6\u80ce",
+      "part_id": "50945_nominal.dat",
+      "material": "rubber",
+      "arm": "B",
+      "geometric_asset_is_only_approx_servo_shell": false,
+      "ranges": [
+        {
+          "bias_interval_deg": [
+            -0.5,
+            0
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 414,
+          "same_material_point_world_before_bias_mm": [
+            -2.6247360000000004,
+            -27.695729171917804,
+            -23.62088098238744
+          ]
+        },
+        {
+          "bias_interval_deg": [
+            0,
+            0.5
+          ],
+          "guaranteed_point_signed_surface_inside_min_mm": 0.004270828082194811,
+          "native_triangle": 286,
+          "same_material_point_world_before_bias_mm": [
+            2.6247360000000004,
+            -27.695729171917804,
+            -23.62088098238744
+          ]
+        }
+      ],
+      "actual_gravity_retention_or_two_direction_anti_torque_not_established": true
+    }
+  ],
+  "separate_working_total_native_asset_count": 979,
+  "cached_parked_legacy_tray_is_not_silent_substitute_for_digitally_proposed_new_lever": true,
+  "nominal_all_closed_inter_arm_strict_initial": [],
+  "hard_vs_own_rotating_ideal_R_layer_samples": {
+    "-1": {
+      "actual_angles_tested": [
+        0.0,
+        1.0,
+        15.0,
+        30.0,
+        45.0,
+        53.1301023542,
+        60.0,
+        75.0,
+        90.0
+      ],
+      "total_strict_hit_records": 0,
+      "strongest_3": []
+    },
+    "1": {
+      "actual_angles_tested": [
+        0.0,
+        1.0,
+        15.0,
+        30.0,
+        45.0,
+        53.1301023542,
+        60.0,
+        75.0,
+        90.0
+      ],
+      "total_strict_hit_records": 0,
+      "strongest_3": []
+    }
+  },
+  "motion_class": {
+    "four_closed_runtime_start": {
+      "stationary_native_vs_target_layer_union": {
+        "equivalent_cube_union_for_positive_and_negative_quarters": true,
+        "includes_expanded_signed_axis_slab_mm": [
+          9.033333333333333,
+          28.3
+        ],
+        "expanded_ideal_turn_disk_mm": 40.09797974644666,
+        "worst_bounds_by_material": {
+          "hard": {
+            "id": "orig-B-652:\u8584\u6881\u56fa\u5b9a\u6321\u5957\u9500",
+            "part_id": "32054.dat",
+            "material": "hard",
+            "arm": "B",
+            "geometric_asset_is_only_approx_servo_shell": false,
+            "original_triangle": 1756,
+            "on_source_triangle": [
+              16.0,
+              -31.238712455838154,
+              -37.34353600527062
+            ],
+            "expanded_radial_bound_mm": 8.271960577388471,
+            "true_nominal_disk_radius_mm": 39.59797974644666,
+            "bound_only_not_real_cubie_penetration": true
+          }
+        }
+      },
+      "rigid_rotation_against_other_three_arms_and_candidate_low_tray": [
+        {
+          "sign": -1,
+          "phase_cell_count": 45,
+          "angular_bias_bound_deg": 0.5,
+          "rotational_boxes_use_endpoint_and_intermediate_sine_extrema_not_only_samples": true,
+          "continuous_no_unresolved_boxes": true,
+          "whole_arc_piece_candidate_count": 0,
+          "phase_piece_candidate_count": 0,
+          "unresolved_native_pairs": [],
+          "strict_native_triangle_hits_at_actual_scenario_frames": [],
+          "from_nominal_workframe_only_excludes_same_R_axle_and_bearings": true
+        },
+        {
+          "sign": 1,
+          "phase_cell_count": 45,
+          "angular_bias_bound_deg": 0.5,
+          "rotational_boxes_use_endpoint_and_intermediate_sine_extrema_not_only_samples": true,
+          "continuous_no_unresolved_boxes": true,
+          "whole_arc_piece_candidate_count": 0,
+          "phase_piece_candidate_count": 0,
+          "unresolved_native_pairs": [],
+          "strict_native_triangle_hits_at_actual_scenario_frames": [],
+          "from_nominal_workframe_only_excludes_same_R_axle_and_bearings": true
+        }
+      ]
+    },
+    "L_open_alternate_not_runtime_start": {
+      "stationary_native_vs_target_layer_union": {
+        "equivalent_cube_union_for_positive_and_negative_quarters": true,
+        "includes_expanded_signed_axis_slab_mm": [
+          9.033333333333333,
+          28.3
+        ],
+        "expanded_ideal_turn_disk_mm": 40.09797974644666,
+        "worst_bounds_by_material": {
+          "hard": {
+            "id": "orig-B-652:\u8584\u6881\u56fa\u5b9a\u6321\u5957\u9500",
+            "part_id": "32054.dat",
+            "material": "hard",
+            "arm": "B",
+            "geometric_asset_is_only_approx_servo_shell": false,
+            "original_triangle": 1756,
+            "on_source_triangle": [
+              16.0,
+              -31.238712455838154,
+              -37.34353600527062
+            ],
+            "expanded_radial_bound_mm": 8.271960577388471,
+            "true_nominal_disk_radius_mm": 39.59797974644666,
+            "bound_only_not_real_cubie_penetration": true
+          }
+        }
+      },
+      "rigid_rotation_against_other_three_arms_and_candidate_low_tray": [
+        {
+          "sign": -1,
+          "phase_cell_count": 45,
+          "angular_bias_bound_deg": 0.5,
+          "rotational_boxes_use_endpoint_and_intermediate_sine_extrema_not_only_samples": true,
+          "continuous_no_unresolved_boxes": true,
+          "whole_arc_piece_candidate_count": 0,
+          "phase_piece_candidate_count": 0,
+          "unresolved_native_pairs": [],
+          "strict_native_triangle_hits_at_actual_scenario_frames": [],
+          "from_nominal_workframe_only_excludes_same_R_axle_and_bearings": true
+        },
+        {
+          "sign": 1,
+          "phase_cell_count": 45,
+          "angular_bias_bound_deg": 0.5,
+          "rotational_boxes_use_endpoint_and_intermediate_sine_extrema_not_only_samples": true,
+          "continuous_no_unresolved_boxes": true,
+          "whole_arc_piece_candidate_count": 0,
+          "phase_piece_candidate_count": 0,
+          "unresolved_native_pairs": [],
+          "strict_native_triangle_hits_at_actual_scenario_frames": [],
+          "from_nominal_workframe_only_excludes_same_R_axle_and_bearings": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "scope": "Analytical lower bounds supplemental to the frozen independent R-motion gate.",
+  "source_JSON": "stock-original-R-layer-motion-gate.json",
+  "source_sha": "7f37f32d022e57678529e8435566fa2012af9a7ee9a30d24cb10b30067dbf194",
+  "physical_machine": "HOLD",
+  "no_changes_to_original_files_used_as_inputs": true,
+  "cross_arm_and_fixed_platform": [
+    {
+      "alternate_L_open": false,
+      "rows": [
+        {
+          "turn_world_Rx_sign": -1,
+          "min_conservative_and_continuous_separating_axis_gap_mm": 0.781593043917514,
+          "limiting_pair": {
+            "a": {
+              "id": "orig-R-145:\u6a61\u80f6\u80ce",
+              "part_id": "50945_nominal.dat",
+              "material": "rubber",
+              "arm": "R",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "b": {
+              "id": "orig-B-643:\u8584\u6881\u56fa\u5b9a\u6321\u5957\u9500",
+              "part_id": "32054.dat",
+              "material": "hard",
+              "arm": "B",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "separating_axis": "U"
+          }
+        },
+        {
+          "turn_world_Rx_sign": 1,
+          "min_conservative_and_continuous_separating_axis_gap_mm": 0.781593043917514,
+          "limiting_pair": {
+            "a": {
+              "id": "orig-R-154:\u6a61\u80f6\u80ce",
+              "part_id": "50945_nominal.dat",
+              "material": "rubber",
+              "arm": "R",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "b": {
+              "id": "orig-B-652:\u8584\u6881\u56fa\u5b9a\u6321\u5957\u9500",
+              "part_id": "32054.dat",
+              "material": "hard",
+              "arm": "B",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "separating_axis": "U"
+          }
+        }
+      ]
+    },
+    {
+      "alternate_L_open": true,
+      "rows": [
+        {
+          "turn_world_Rx_sign": -1,
+          "min_conservative_and_continuous_separating_axis_gap_mm": 0.781593043917514,
+          "limiting_pair": {
+            "a": {
+              "id": "orig-R-145:\u6a61\u80f6\u80ce",
+              "part_id": "50945_nominal.dat",
+              "material": "rubber",
+              "arm": "R",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "b": {
+              "id": "orig-B-643:\u8584\u6881\u56fa\u5b9a\u6321\u5957\u9500",
+              "part_id": "32054.dat",
+              "material": "hard",
+              "arm": "B",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "separating_axis": "U"
+          }
+        },
+        {
+          "turn_world_Rx_sign": 1,
+          "min_conservative_and_continuous_separating_axis_gap_mm": 0.781593043917514,
+          "limiting_pair": {
+            "a": {
+              "id": "orig-R-154:\u6a61\u80f6\u80ce",
+              "part_id": "50945_nominal.dat",
+              "material": "rubber",
+              "arm": "R",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "b": {
+              "id": "orig-B-652:\u8584\u6881\u56fa\u5b9a\u6321\u5957\u9500",
+              "part_id": "32054.dat",
+              "material": "hard",
+              "arm": "B",
+              "geometric_asset_is_only_approx_servo_shell": false
+            },
+            "separating_axis": "U"
+          }
+        }
+      ]
+    }
+  ],
+  "R_hard_rotating_group_vs_its_own_cube_layer": {
+    "analytic_inflated_whole_cube_box_encloses_actual_target_layer_positive_and_negative": true,
+    "expanded_half_extents_before_residual_roll_mm": [
+      28.3,
+      28.5,
+      28.5
+    ],
+    "worst": {
+      "id": "orig-R-144:\u8f6e\u6bc2",
+      "part_id": "42610.dat",
+      "material": "hard",
+      "arm": "R",
+      "geometric_asset_is_only_approx_servo_shell": false,
+      "conservative_positive_separating_axis_gap_mm": 0.32739140648597953,
+      "triangle": 438,
+      "strongest_separating_axis": "V",
+      "residual_roll_displacement_bound_mm": 0.2651919310482662
+    },
+    "rigid_part_count": 71,
+    "no_hard_skin_covers_any_piece_containment_checker_not_a_lubrication_or_fit_test": true
+  },
+  "same_R_original_gear_and_coaxial_interfaces_not_certified": {
+    "samples": [
+      {
+        "R_head_world_Rx_deg": -90.0,
+        "strict_static_mesh_crossings_at_original_interfaces": [
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-028:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "3648b.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              103.30000000000001,
+              -0.34129600000000687,
+              30.699200000000005
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                103.30000000000001,
+                -0.34129600000000687,
+                30.699200000000005
+              ],
+              "moving_triangle": 2916,
+              "fixed_triangle": 1921
+            }
+          },
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-034:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "18939.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              106.79996561198136,
+              -26.75678376160148,
+              0.6557812919775511
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                106.79996561198136,
+                -26.75678376160148,
+                0.6557812919775511
+              ],
+              "moving_triangle": 598,
+              "fixed_triangle": 1422
+            }
+          }
+        ]
+      },
+      {
+        "R_head_world_Rx_deg": -45.0,
+        "strict_static_mesh_crossings_at_original_interfaces": [
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-028:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "3648b.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              105.60000000000001,
+              0.44003389745668375,
+              27.359562798840074
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                105.60000000000001,
+                0.44003389745668375,
+                27.359562798840074
+              ],
+              "moving_triangle": 1400,
+              "fixed_triangle": 3
+            }
+          },
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-034:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "18939.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              107.47448683080019,
+              -19.140144177555456,
+              -18.734015241556182
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                107.47448683080019,
+                -19.140144177555456,
+                -18.734015241556182
+              ],
+              "moving_triangle": 598,
+              "fixed_triangle": 674
+            }
+          },
+          {
+            "ids": [
+              "orig-R-163:",
+              "orig-R-063:"
+            ],
+            "ldraw": [
+              "3708.dat",
+              "64179.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              124.80000000000001,
+              1.5901663036754834,
+              -1.768464837740923
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                124.80000000000001,
+                1.5901663036754834,
+                -1.768464837740923
+              ],
+              "moving_triangle": 0,
+              "fixed_triangle": 6834
+            }
+          },
+          {
+            "ids": [
+              "orig-R-163:",
+              "orig-R-087:"
+            ],
+            "ldraw": [
+              "3708.dat",
+              "6536.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              156.62158370347453,
+              -1.59016630367376,
+              -1.768464837742074
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                156.62158370347453,
+                -1.59016630367376,
+                -1.768464837742074
+              ],
+              "moving_triangle": 6,
+              "fixed_triangle": 394
+            }
+          }
+        ]
+      },
+      {
+        "R_head_world_Rx_deg": 0.0,
+        "strict_static_mesh_crossings_at_original_interfaces": [
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-028:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "3648b.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              102.10000000000001,
+              6.04905259824,
+              30.099462251960002
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                102.10000000000001,
+                6.04905259824,
+                30.099462251960002
+              ],
+              "moving_triangle": 4868,
+              "fixed_triangle": 451
+            }
+          },
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-034:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "18939.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              106.79996561198136,
+              -0.655781291977557,
+              -26.75678376160148
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                106.79996561198136,
+                -0.655781291977557,
+                -26.75678376160148
+              ],
+              "moving_triangle": 598,
+              "fixed_triangle": 735
+            }
+          }
+        ]
+      },
+      {
+        "R_head_world_Rx_deg": 45.0,
+        "strict_static_mesh_crossings_at_original_interfaces": [
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-028:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "3648b.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              105.60000000000001,
+              0.37772648012672616,
+              27.195759878017366
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                105.60000000000001,
+                0.37772648012672616,
+                27.195759878017366
+              ],
+              "moving_triangle": 2730,
+              "fixed_triangle": 3
+            }
+          },
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-034:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "18939.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              107.47448683080077,
+              18.734015241556428,
+              -19.140144177555243
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                107.47448683080077,
+                18.734015241556428,
+                -19.140144177555243
+              ],
+              "moving_triangle": 598,
+              "fixed_triangle": 2003
+            }
+          },
+          {
+            "ids": [
+              "orig-R-163:",
+              "orig-R-063:"
+            ],
+            "ldraw": [
+              "3708.dat",
+              "64179.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              124.80000000000001,
+              1.5901663036756668,
+              -1.7684648377408003
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                124.80000000000001,
+                1.5901663036756668,
+                -1.7684648377408003
+              ],
+              "moving_triangle": 14,
+              "fixed_triangle": 6834
+            }
+          },
+          {
+            "ids": [
+              "orig-R-163:",
+              "orig-R-087:"
+            ],
+            "ldraw": [
+              "3708.dat",
+              "6536.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              156.62158370325,
+              1.7684648377431342,
+              -1.5901663036721734
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                156.62158370325,
+                1.7684648377431342,
+                -1.5901663036721734
+              ],
+              "moving_triangle": 6,
+              "fixed_triangle": 418
+            }
+          }
+        ]
+      },
+      {
+        "R_head_world_Rx_deg": 90.0,
+        "strict_static_mesh_crossings_at_original_interfaces": [
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-028:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "3648b.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              102.10000000000001,
+              6.049052598240007,
+              30.099462251960002
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                102.10000000000001,
+                6.049052598240007,
+                30.099462251960002
+              ],
+              "moving_triangle": 4181,
+              "fixed_triangle": 451
+            }
+          },
+          {
+            "ids": [
+              "orig-R-115:",
+              "orig-R-034:"
+            ],
+            "ldraw": [
+              "18938.dat",
+              "18939.dat"
+            ],
+            "material": [
+              "hard",
+              "hard"
+            ],
+            "witness_world_mm": [
+              106.79996561198136,
+              26.75678376160148,
+              -0.6557812919775626
+            ],
+            "actual_triangle_witness": {
+              "witness_UVW_mm": [
+                106.79996561198136,
+                26.75678376160148,
+                -0.6557812919775626
+              ],
+              "moving_triangle": 598,
+              "fixed_triangle": 2087
+            }
+          }
+        ]
+      }
+    ],
+    "known_interface_role_is_not_sufficient_to_disregard_native_mesh_crossings": true,
+    "motion_of_original_mating_gears_and_operating_contact_phase_not_modelled_by_static_fixtures": true,
+    "own_same_arm_geartrain_revolving_bearing_fit_separate_unresolved_gate": true
+  },
+  "FB_size_edge_case": {
+    "nominal_same_signed_box_corner_V_mm": -0.3,
+    "actual_model_F_B_bias_deg": 0.0,
+    "conditional_side_length_mm": 55.99,
+    "minimum_tire_V_mm": 27.695729171917804,
+    "ideal_cube_V_max_mm": 27.695,
+    "positive_axis_plane_gap_mm": 0.0007291719178041944,
+    "not_measured_physical_gap": true
+  }
+}
