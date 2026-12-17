@@ -1,0 +1,1384 @@
+{
+  "admission_blocked": 20,
+  "completion_withheld": 4,
+  "firmware_changed": false,
+  "hardware_commands": 0,
+  "hardware_connected": false,
+  "local_stock50_source_sha256": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+  "maximum_synthetic_age_ticks": 4,
+  "physical_layer_updates": 0,
+  "rows": [
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": -15,
+        "generation": 1,
+        "last_capture": 7,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": true,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "both_fresh",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [],
+      "simulated_intent": true,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 15,
+        "generation": 1,
+        "last_capture": 7,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": true,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "both_fresh",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [],
+      "simulated_intent": true,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "left_only",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": null,
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_UNKNOWN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "left_only",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": null,
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_UNKNOWN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "right_only",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": null,
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_UNKNOWN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "right_only",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": null,
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_UNKNOWN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "both_unknown",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": null,
+        "right": null,
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_UNKNOWN",
+        "RIGHT_UNKNOWN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "both_unknown",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": null,
+        "right": null,
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_UNKNOWN",
+        "RIGHT_UNKNOWN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "left_closed",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "CLOSED",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_NOT_OPEN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "left_closed",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "CLOSED",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_NOT_OPEN"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "left_expired",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 98
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_STALE",
+        "LEFT_UNSYNC"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "left_expired",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 98
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_STALE",
+        "LEFT_UNSYNC"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "right_expired",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 98
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_STALE",
+        "RIGHT_UNSYNC"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "right_expired",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 98
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_STALE",
+        "RIGHT_UNSYNC"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "mixed_frames",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 6,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_UNSYNC"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "mixed_frames",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 6,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_UNSYNC"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "one_source_reused",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_SOURCE"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "one_source_reused",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "RIGHT_SOURCE"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "wrong_revision",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "old",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_REVISION"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "wrong_revision",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "old",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "LEFT_REVISION"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "support_lost",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": -15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "LOST",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "SUPPORT_UNCONFIRMED"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "support_lost",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 15,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "LOST",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "SUPPORT_UNCONFIRMED"
+      ],
+      "simulated_intent": false,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "completion_missing",
+      "completion": null,
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "COMPLETION_REQUIRED"
+      ],
+      "simulated_intent": true,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "completion_missing",
+      "completion": null,
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "COMPLETION_REQUIRED"
+      ],
+      "simulated_intent": true,
+      "test_delta_deg": 15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "cube_did_not_follow",
+      "completion": {
+        "b_delta": -15,
+        "capture": 7,
+        "cube_delta": 0,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "COMPLETION_MISMATCH"
+      ],
+      "simulated_intent": true,
+      "test_delta_deg": -15
+    },
+    {
+      "a_reading": 42,
+      "after": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "b_state_updated": false,
+      "before": {
+        "a": 42,
+        "b": 0,
+        "generation": 0,
+        "last_capture": -1,
+        "layers": "fixture-layer-digest"
+      },
+      "case": "cube_did_not_follow",
+      "completion": {
+        "b_delta": 15,
+        "capture": 7,
+        "cube_delta": 0,
+        "generation": 0,
+        "layers": "fixture-layer-digest",
+        "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+        "source": "injected-cube-relative-readback"
+      },
+      "hardware_commands": [],
+      "inputs": {
+        "a": 42,
+        "capture": 7,
+        "left": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-L-end",
+          "tick": 100
+        },
+        "right": {
+          "capture": 7,
+          "position": "OPEN",
+          "revision": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "source": "injected-R-end",
+          "tick": 100
+        },
+        "support": "CONFIRMED",
+        "tick": 100
+      },
+      "now_tick": 103,
+      "reasons": [
+        "COMPLETION_MISMATCH"
+      ],
+      "simulated_intent": true,
+      "test_delta_deg": 15
+    }
+  ],
+  "scope": "HOLD_PHYSICAL_SYNTHETIC_INTERLOCK_ONLY",
+  "signed_cases": 26,
+  "simulated_b_commits": 2,
+  "simulated_layer_updates": 0
+}

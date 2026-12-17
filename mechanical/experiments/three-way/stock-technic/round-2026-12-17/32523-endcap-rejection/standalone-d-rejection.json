@@ -1,0 +1,78 @@
+{
+  "status": "REJECT_32523_LOWER_CAP_FIXED_EVEN_WITH_IDEAL_ANCHOR",
+  "source_path": "turntable-stock-integrated-study.mpd",
+  "source_sha256": "1664a50d7c2fcc087fef35ca7e1b8ab701066da1fd55c682afbb9cf020b371b6",
+  "native_32523_triangle_count": 1132,
+  "same_lower_cap_assembly_mirrored_Z_original_shafts": [
+    16,
+    -16
+  ],
+  "verification": "A clipped real OEM surface triangle strictly inside ideal 56mm D layer at signed 25 degrees",
+  "signed_D_strict_counterexamples": {
+    "-1": {
+      "physical_yaw_not_measured_deg": -25,
+      "OEM_cap_model_xyz_mm": [
+        36.92459424956331,
+        -9.752746524715596,
+        -13.252215338884158
+      ],
+      "D_local_xyz_mm": [
+        27.864419090815286,
+        -9.752746524715596,
+        -27.615593794348325
+      ],
+      "real_OEM_cap_surface_triangle_world_xyz_mm": [
+        [
+          37.45444,
+          -10.54556,
+          -20.0
+        ],
+        [
+          37.45444,
+          -10.54556,
+          -12.0
+        ],
+        [
+          36.67396,
+          -9.37772,
+          -12.0
+        ]
+      ],
+      "minimum_strict_clearance_to_D_prism_plane_mm": 0.13558090918471422,
+      "clipped_OEM_triangles_crossing_D_prism": 3
+    },
+    "1": {
+      "physical_yaw_not_measured_deg": 25,
+      "OEM_cap_model_xyz_mm": [
+        36.85261645525526,
+        -9.64504543397051,
+        13.243485576862355
+      ],
+      "D_local_xyz_mm": [
+        27.802874412191233,
+        -9.64504543397051,
+        27.57726281273459
+      ],
+      "real_OEM_cap_surface_triangle_world_xyz_mm": [
+        [
+          37.45444,
+          -10.54556,
+          12.0
+        ],
+        [
+          36.67396,
+          -9.37772,
+          20.0
+        ],
+        [
+          36.67396,
+          -9.37772,
+          12.0
+        ]
+      ],
+      "minimum_strict_clearance_to_D_prism_plane_mm": 0.19712558780876677,
+      "clipped_OEM_triangles_crossing_D_prism": 2
+    }
+  },
+  "physicalAcceptance": false
+}
