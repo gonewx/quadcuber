@@ -1,0 +1,274 @@
+{
+  "status": "HOLD: BOTH ORIGINAL B0 HARD STOP SIGNS REMAIN; THE ONE TWO-ROOT STOCK CAP CANNOT FIT WITH THE SEATED TRANSVERSE AXLE",
+  "scope": "One +50 R/L/F reference unit, original high tray and keys left in place. No load, real visibility/hand path, actuator, or remote work. Same existing transverse shaft orientation and length; no new bottom frame.",
+  "frozen_work_report": "mechanical/experiments/three-way/stock-technic/four-arm/fixed-B-cheek-stop/report.json",
+  "fixture_parts": 979,
+  "frozen_work_candidates": 14,
+  "native_asset_hash_24316": "9dc8ccbeff15c6a7ef20e9109d8d5eac17a4ef9e9a7ff229cec58a56880062f0",
+  "seat": {
+    "transverse_24316_outer_Z_interval_mm": [
+      -92.8,
+      -68.99999999999999
+    ],
+    "positive_stop_plane_mm": -92.0,
+    "near6536_Z_port_outer_plane_mm": -68.0,
+    "tip_recess_mm": 0.9999999999999858,
+    "proved_true_zero_gap_flange_area_at_Z_minus92_mm2": 18.419256068736786,
+    "flange_area_point_XYZ_mm": [
+      -79.18802651094335,
+      21.936567369028538,
+      -92.0
+    ],
+    "plus_Z_0p05_existing_far_support_hit": [
+      {
+        "other": "far6536",
+        "part": "6536.dat",
+        "true_strict_point_mm": [
+          -79.2,
+          22.0687,
+          -91.95
+        ]
+      }
+    ],
+    "separate_two_seat_key_overlap_nominal_mm": [
+      8.0,
+      7.0
+    ],
+    "minimum_conditional_near_engagement_mm": 2.0,
+    "needed_negative_stop_before_Z_mm": -97.8
+  },
+  "nominal_shaft_face_rays": {
+    "start_xyz": [
+      [
+        -80.0,
+        24.0,
+        -140.0
+      ],
+      [
+        -80.0,
+        24.0,
+        -38.0
+      ]
+    ],
+    "normal_xyz": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "first_surface_hits": [
+      [
+        47.199999999999996,
+        "seated-transverse-24316",
+        "24316.dat",
+        [
+          -80.0,
+          24.0,
+          -92.8
+        ]
+      ],
+      [
+        30.999999999999982,
+        "seated-transverse-24316",
+        "24316.dat",
+        [
+          -80.0,
+          24.0,
+          -69.0
+        ]
+      ]
+    ],
+    "caveat": "Visible axis point is not a rigid stop, reachable tool width, or camera. +Z-side visible shaft end is recessed and not a shoulder."
+  },
+  "proposed_cover": {
+    "origin_mm": [
+      -80.0,
+      8.0,
+      -64.0
+    ],
+    "rotation": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "true_two_root_probe": [
+      {
+        "old_far_32526_center_XYZ_mm": [
+          -96.0,
+          8.0,
+          -80.0
+        ],
+        "cover_32526_center_XYZ_mm": [
+          -80.0,
+          8.0,
+          -80.0
+        ],
+        "common_3705_probe_X_interval_mm": [
+          -104.0,
+          -72.0
+        ],
+        "native_seat_strict_hits": [],
+        "old_remote_end_caught_or_root_load_measured": false
+      },
+      {
+        "old_far_32526_center_XYZ_mm": [
+          -96.0,
+          16.0,
+          -96.0
+        ],
+        "cover_32526_center_XYZ_mm": [
+          -80.0,
+          16.0,
+          -96.0
+        ],
+        "common_3705_probe_X_interval_mm": [
+          -104.0,
+          -72.0
+        ],
+        "native_seat_strict_hits": [],
+        "old_remote_end_caught_or_root_load_measured": false
+      }
+    ],
+    "alone_without_shaft_strict_hit": false,
+    "final_with_seated_shaft": [
+      {
+        "other": "seated-transverse-24316",
+        "part": "24316.dat",
+        "true_strict_point_mm": [
+          -77.1458,
+          25.3777,
+          -92.674
+        ]
+      }
+    ],
+    "real_side_insert_start_mm": [
+      -80.0,
+      8.0,
+      -88.0
+    ],
+    "step_mm": 0.25,
+    "last_sample_without_strict_touch_mm": 2.0,
+    "first_hit_at_move_mm": 2.25,
+    "first_hit": [
+      {
+        "other": "return-axis8",
+        "part": "23948.dat",
+        "true_strict_point_mm": [
+          -79.6502,
+          8.6286,
+          -82.275
+        ]
+      }
+    ],
+    "retreat_or_different_approach_cannot_fix_interfering_end_pose": true
+  },
+  "original_b0_bare_sign_tests": [
+    {
+      "B_jaw_opening_native_LDU": 0.0,
+      "B_requested_static_displacement_degrees": -0.1,
+      "original_true_shoes_vs_old_rotating_B": {
+        "shoe--24": [
+          {
+            "other": "B100",
+            "part": "32524.dat",
+            "true_strict_point_mm": [
+              -36.0471,
+              -26.9708,
+              -62.8475
+            ]
+          }
+        ],
+        "shoe-24": []
+      }
+    },
+    {
+      "B_jaw_opening_native_LDU": 0.0,
+      "B_requested_static_displacement_degrees": 0.0,
+      "original_true_shoes_vs_old_rotating_B": {
+        "shoe--24": [],
+        "shoe-24": []
+      }
+    },
+    {
+      "B_jaw_opening_native_LDU": 0.0,
+      "B_requested_static_displacement_degrees": 0.1,
+      "original_true_shoes_vs_old_rotating_B": {
+        "shoe--24": [],
+        "shoe-24": [
+          {
+            "other": "B100",
+            "part": "32524.dat",
+            "true_strict_point_mm": [
+              -36.0205,
+              23.9686,
+              -60.8062
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "B_jaw_opening_native_LDU": 32.30767650520832,
+      "B_requested_static_displacement_degrees": -0.1,
+      "original_true_shoes_vs_old_rotating_B": {
+        "shoe--24": [
+          {
+            "other": "B100",
+            "part": "32524.dat",
+            "true_strict_point_mm": [
+              -36.0471,
+              -26.9708,
+              -62.8475
+            ]
+          }
+        ],
+        "shoe-24": []
+      }
+    },
+    {
+      "B_jaw_opening_native_LDU": 32.30767650520832,
+      "B_requested_static_displacement_degrees": 0.0,
+      "original_true_shoes_vs_old_rotating_B": {
+        "shoe--24": [],
+        "shoe-24": []
+      }
+    },
+    {
+      "B_jaw_opening_native_LDU": 32.30767650520832,
+      "B_requested_static_displacement_degrees": 0.1,
+      "original_true_shoes_vs_old_rotating_B": {
+        "shoe--24": [],
+        "shoe-24": [
+          {
+            "other": "B100",
+            "part": "32524.dat",
+            "true_strict_point_mm": [
+              -36.0205,
+              23.9686,
+              -60.8062
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "decision": "The actual positive stop and original two shoe signs are independent observations. This cap cannot reach its correct seat while preserving the transverse shaft and fixed return. The small keyed-root gauges do not supply their own axial keepers; no prototype/operating release."
+}
