@@ -1,0 +1,3203 @@
+{
+  "scope": "SIMULATION_POLICY_ONLY_NO_PHYSICAL_STOP_OR_RESET",
+  "runs": [
+    {
+      "id": "no-review",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "wrong-run",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "other",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "UNBOUND_OR_INVALID_RECOVERY_EPOCH",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "pre-fault-capture",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 58,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "UNBOUND_OR_INVALID_RECOVERY_EPOCH",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "missing-actual-rest",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "MISSING_INDEPENDENT_REVIEW_WITNESS",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "support-not-proven",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "UNKNOWN"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "MISSING_INDEPENDENT_REVIEW_WITNESS",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "undetermined-absolute-pose",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.19509032201612825,
+                0,
+                0.9807852804032304
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "POSE_OR_SIX_FACES_NOT_VALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "illegal-color-configuration",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "POSE_OR_SIX_FACES_NOT_VALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "one-shared-observation",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cup-rest",
+              "value": [
+                0,
+                0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "MISSING_INDEPENDENT_REVIEW_WITNESS",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "qualified",
+      "sign": 1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "REFERENCE_REVIEWED_NOT_RUNNING",
+          "reason": "REFERENCE_ONLY",
+          "candidate": {
+            "id": "review-1",
+            "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+            "orientation": {
+              "U": "U",
+              "R": "B",
+              "F": "R",
+              "D": "D",
+              "L": "F",
+              "B": "L"
+            },
+            "facelets": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU",
+            "mode": "INJECTED_REFERENCE_NOT_MACHINE_STATE",
+            "captured": 89
+          },
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "REFERENCE_REVIEWED_NOT_RUNNING",
+          "reason": "FAULTED_REQUEST_MAY_NOT_BE_REUSED",
+          "candidate": {
+            "id": "review-1",
+            "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+            "orientation": {
+              "U": "U",
+              "R": "B",
+              "F": "R",
+              "D": "D",
+              "L": "F",
+              "B": "L"
+            },
+            "facelets": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU",
+            "mode": "INJECTED_REFERENCE_NOT_MACHINE_STATE",
+            "captured": 89
+          },
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "NEW_PLAN_REVIEW_ONLY",
+          "reason": "NO_EXISTING_PLAN_CONTINUES",
+          "candidate": {
+            "id": "review-1",
+            "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+            "orientation": {
+              "U": "U",
+              "R": "B",
+              "F": "R",
+              "D": "D",
+              "L": "F",
+              "B": "L"
+            },
+            "facelets": "UUDUUDLLFURRURRRBBFFRFFRDBBRUURDDBDDFFDLLDLBBFLLFBBLLU",
+            "mode": "INJECTED_REFERENCE_NOT_MACHINE_STATE",
+            "captured": 89
+          },
+          "planReview": {
+            "request": "new-1",
+            "referTo": "review-1",
+            "status": "PENDING_RECOMPUTE_FROM_OBSERVED_54_AND_ABSOLUTE_ORIENTATION"
+          },
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "no-review",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "wrong-run",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "other",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                -0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "UNBOUND_OR_INVALID_RECOVERY_EPOCH",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "pre-fault-capture",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 58,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                -0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "UNBOUND_OR_INVALID_RECOVERY_EPOCH",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "missing-actual-rest",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                -0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "MISSING_INDEPENDENT_REVIEW_WITNESS",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "support-not-proven",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "UNKNOWN"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                -0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "MISSING_INDEPENDENT_REVIEW_WITNESS",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "undetermined-absolute-pose",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                0.19509032201612825,
+                0,
+                0.9807852804032304
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "POSE_OR_SIX_FACES_NOT_VALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "illegal-color-configuration",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                -0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "POSE_OR_SIX_FACES_NOT_VALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "one-shared-observation",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cup-rest",
+              "value": [
+                0,
+                -0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "MISSING_INDEPENDENT_REVIEW_WITNESS",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "REJECT_EVENT",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    },
+    {
+      "id": "qualified",
+      "sign": -1,
+      "scenario": [
+        {
+          "type": "START_MIRROR",
+          "request": "old",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 40
+        },
+        {
+          "type": "OBSERVATION_LOST",
+          "request": "old",
+          "tick": 60,
+          "reason": "LEFT_OPEN_UNPROVEN"
+        },
+        {
+          "type": "LATE_END",
+          "request": "old",
+          "tick": 80,
+          "endpoint": "OK_SIMULATED"
+        },
+        {
+          "type": "AUTO_HOME",
+          "request": "old",
+          "tick": 81
+        },
+        {
+          "type": "RESUME",
+          "request": "old",
+          "tick": 82
+        },
+        {
+          "type": "REVIEW_INDEPENDENT_EVIDENCE",
+          "mode": "INJECTED_ONLY",
+          "sourceRequest": "old",
+          "request": "review-1",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "clock": "sim-tick",
+          "tick": 90,
+          "capture": 89,
+          "channels": {
+            "rest": {
+              "token": "absolute-cup-rest",
+              "value": "STOP_WITNESSED"
+            },
+            "seat": {
+              "token": "independent-support",
+              "value": "SUPPORT_WITNESSED"
+            },
+            "pose": {
+              "token": "absolute-cube-orientation",
+              "value": [
+                0,
+                -0.7071067811865476,
+                0,
+                0.7071067811865476
+              ]
+            },
+            "state54": {
+              "token": "independent-six-faces",
+              "value": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB"
+            }
+          }
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "old",
+          "recoveryId": "review-1",
+          "tick": 91
+        },
+        {
+          "type": "REPLAN_REVIEW_ONLY",
+          "request": "new-1",
+          "recoveryId": "review-1",
+          "tick": 92
+        }
+      ],
+      "trace": [
+        {
+          "mode": "SIM_MOTION_ACTIVE",
+          "reason": "MIRROR_REPLAY_ONLY",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "LEFT_OPEN_UNPROVEN",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "ORIGINAL_COMPLETION_INVALIDATED",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "FAULT_LATCHED",
+          "reason": "NO_AUTOMATIC_OPERATION",
+          "candidate": null,
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "REFERENCE_REVIEWED_NOT_RUNNING",
+          "reason": "REFERENCE_ONLY",
+          "candidate": {
+            "id": "review-1",
+            "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+            "orientation": {
+              "U": "U",
+              "R": "F",
+              "F": "L",
+              "D": "D",
+              "L": "B",
+              "B": "R"
+            },
+            "facelets": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB",
+            "mode": "INJECTED_REFERENCE_NOT_MACHINE_STATE",
+            "captured": 89
+          },
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "REFERENCE_REVIEWED_NOT_RUNNING",
+          "reason": "FAULTED_REQUEST_MAY_NOT_BE_REUSED",
+          "candidate": {
+            "id": "review-1",
+            "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+            "orientation": {
+              "U": "U",
+              "R": "F",
+              "F": "L",
+              "D": "D",
+              "L": "B",
+              "B": "R"
+            },
+            "facelets": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB",
+            "mode": "INJECTED_REFERENCE_NOT_MACHINE_STATE",
+            "captured": 89
+          },
+          "planReview": null,
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        },
+        {
+          "mode": "NEW_PLAN_REVIEW_ONLY",
+          "reason": "NO_EXISTING_PLAN_CONTINUES",
+          "candidate": {
+            "id": "review-1",
+            "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+            "orientation": {
+              "U": "U",
+              "R": "F",
+              "F": "L",
+              "D": "D",
+              "L": "B",
+              "B": "R"
+            },
+            "facelets": "UURUURBBLFDDRRDLLFRRDFFUDBBFDDFDDLLRFFUULLURRBLLFBBUBB",
+            "mode": "INJECTED_REFERENCE_NOT_MACHINE_STATE",
+            "captured": 89
+          },
+          "planReview": {
+            "request": "new-1",
+            "referTo": "review-1",
+            "status": "PENDING_RECOMPUTE_FROM_OBSERVED_54_AND_ABSOLUTE_ORIENTATION"
+          },
+          "mayIssueHardware": false,
+          "physicalStopVerified": false,
+          "currentPhysicalPose": null,
+          "simulatedOrientationUpdates": 0,
+          "simulatedLayerUpdates": 0,
+          "hardwareCommands": 0
+        }
+      ]
+    }
+  ]
+}

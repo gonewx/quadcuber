@@ -1,0 +1,332 @@
+{
+  "disposition": "HOLD_NO_VALIDATED_PHYSICAL_OBSERVER",
+  "baseline_shas": {
+    "IO": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+    "physical_witness_source": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f"
+  },
+  "source_evidence": {
+    "CLAUDE.md": {
+      "sha256": "35a717e74fa3b9e157f2940fc56428b09b60576f4a282eb1ba6e575c8cc75f51",
+      "line_matches": {
+        "摄像头模块待确认": [
+          21
+        ],
+        "每个占 1 个引脚": [
+          28
+        ]
+      }
+    },
+    "docs/single_arm.md": {
+      "sha256": "3d34010baa7ed62719f796b8ed38bd5b591b0f54e660861b9fa9e6d9ccbfb06d",
+      "line_matches": {
+        "留给限位开关": [
+          51
+        ]
+      }
+    },
+    "docs/ev3-interface-verification.md": {
+      "sha256": "c33ce2ababe1f5ec833a72823db337fe3153b5a7176d67161ff45fb7a4d1cf31",
+      "line_matches": {
+        "正交解码": [
+          20
+        ],
+        "单臂": [
+          1
+        ]
+      }
+    },
+    "mechanical/experiments/three-way/turntable/README.md": {
+      "sha256": "c0da7745400e613ec77e4a5fec1ff003153f67d201d141229fc514c4b3a9de11",
+      "line_matches": {
+        "相机或颜色传感器可作扫描附件": [
+          11
+        ]
+      }
+    },
+    "firmware/pico/config.py": {
+      "sha256": "d62459e2a506892fccef90432f90f2b8dce807fc7c5b4688b00158405f66e0f0",
+      "line_matches": {
+        "'ENC_A': 4": [
+          13
+        ],
+        "'ENC_B': 5": [
+          14
+        ],
+        "'SERVO': 8": [
+          15
+        ],
+        "编码器 A 相": [
+          13,
+          81,
+          149,
+          216
+        ],
+        "编码器 B 相": [
+          14,
+          82,
+          150,
+          217
+        ]
+      }
+    },
+    "firmware/pico/encoder.py": {
+      "sha256": "b3ef4284ff927fd73221435e96d35b8394d02a055aeb0a0fa590aefc6bf62670",
+      "line_matches": {
+        "Pin.IN": [
+          57,
+          58
+        ],
+        "return self._sign": [
+          108
+        ],
+        "return a - b": [
+          105
+        ]
+      }
+    },
+    "firmware/pico/arm_test.py": {
+      "sha256": "81be18ed4cb3ee7d5b4d52a2dbcb96218a5dae851dd17370e203d4cc9b988013",
+      "line_matches": {
+        "return self.enc.count() * self.deg_per_count": [
+          110
+        ],
+        "ok = mc.state == DONE": [
+          173
+        ],
+        "不代表实际到位": [
+          284
+        ]
+      }
+    },
+    "firmware/pico/motor.py": {
+      "sha256": "9377d154ef57f65fa48b5bd943f4aab5a380e3ea079852f37200f699e42ac0e3",
+      "line_matches": {
+        "self._pin = Pin(pin, Pin.OUT": [
+          95
+        ],
+        "self._pwm.duty_ns(us * 1000)": [
+          109
+        ],
+        "self.us = us": [
+          110
+        ]
+      }
+    },
+    "mechanical/experiments/three-way/stock-technic/turntable/physical-witness/README.md": {
+      "sha256": "163db36c49a819a50face1859c8e1349c15b0f494d3f8c66752c671131973c5e",
+      "line_matches": {
+        "not a PLC/sensor driver": [
+          3
+        ],
+        "do not supply or prove those sensors": [
+          6
+        ],
+        "34 fixture tests are synthetic": [
+          24
+        ]
+      }
+    },
+    "independent local injection logic README": {
+      "sha256": "75c926a582848038c4c08eb99438448c5c3ed92ca581f188aff5b49a9e8a7a84",
+      "line_matches": {
+        "注入观测": [
+          3
+        ],
+        "不表示硬件传感器存在": [
+          3
+        ]
+      }
+    }
+  },
+  "same_frame_single_fixed_oblique_camera_synthetic_cases": {
+    "A_right_lift_ok": {
+      "indistinguishable_by_motor_or_pwm_snapshot": {
+        "A_count_sample": 250,
+        "B_count_sample": 0,
+        "PWM_last_requested_us": 1500
+      },
+      "synthetic_physical_pose": {
+        "L": 34.0,
+        "R": 34.0,
+        "cup_world_deg": 0.0,
+        "actual_cube_world_deg": 0.0
+      },
+      "conditional_single_frame_observations": {
+        "left_distal_marker_px": [
+          562.9315357282816,
+          278.06822953566285
+        ],
+        "right_distal_marker_px": [
+          722.3798513948212,
+          317.55237467525967
+        ],
+        "cup_unique_marker_px": [
+          717.2630535264803,
+          415.03869527650613
+        ],
+        "cube_unique_marker_px": [
+          710.2295332723368,
+          348.73922601259096
+        ]
+      },
+      "actual_truth_not_measured": true
+    },
+    "A_reaches_right_side_not_lifted": {
+      "indistinguishable_by_motor_or_pwm_snapshot": {
+        "A_count_sample": 250,
+        "B_count_sample": 0,
+        "PWM_last_requested_us": 1500
+      },
+      "synthetic_physical_pose": {
+        "L": 34.0,
+        "R": 0.0,
+        "cup_world_deg": 0.0,
+        "actual_cube_world_deg": 0.0
+      },
+      "conditional_single_frame_observations": {
+        "left_distal_marker_px": [
+          562.9315357282816,
+          278.06822953566285
+        ],
+        "right_distal_marker_px": [
+          718.1880893549475,
+          397.41471604927375
+        ],
+        "cup_unique_marker_px": [
+          717.2630535264803,
+          415.03869527650613
+        ],
+        "cube_unique_marker_px": [
+          710.2295332723368,
+          348.73922601259096
+        ]
+      },
+      "actual_truth_not_measured": true
+    },
+    "B_physical_cup_and_cube_rotate": {
+      "indistinguishable_by_motor_or_pwm_snapshot": {
+        "A_count_sample": 250,
+        "B_count_sample": -450,
+        "PWM_last_requested_us": 1500
+      },
+      "synthetic_physical_pose": {
+        "L": 34.0,
+        "R": 34.0,
+        "cup_world_deg": -90.0,
+        "actual_cube_world_deg": -90.0
+      },
+      "conditional_single_frame_observations": {
+        "left_distal_marker_px": [
+          562.9315357282816,
+          278.06822953566285
+        ],
+        "right_distal_marker_px": [
+          722.3798513948212,
+          317.55237467525967
+        ],
+        "cup_unique_marker_px": [
+          600.0782597292355,
+          438.7474662718727
+        ],
+        "cube_unique_marker_px": [
+          603.8224640215387,
+          368.21779151706227
+        ]
+      },
+      "actual_truth_not_measured": true
+    },
+    "B_physical_cup_rotates_cube_not_following": {
+      "indistinguishable_by_motor_or_pwm_snapshot": {
+        "A_count_sample": 250,
+        "B_count_sample": -450,
+        "PWM_last_requested_us": 1500
+      },
+      "synthetic_physical_pose": {
+        "L": 34.0,
+        "R": 34.0,
+        "cup_world_deg": -90.0,
+        "actual_cube_world_deg": 0.0
+      },
+      "conditional_single_frame_observations": {
+        "left_distal_marker_px": [
+          562.9315357282816,
+          278.06822953566285
+        ],
+        "right_distal_marker_px": [
+          722.3798513948212,
+          317.55237467525967
+        ],
+        "cup_unique_marker_px": [
+          600.0782597292355,
+          438.7474662718727
+        ],
+        "cube_unique_marker_px": [
+          710.2295332723368,
+          348.73922601259096
+        ]
+      },
+      "actual_truth_not_measured": true
+    },
+    "B_encoder_count_only_stall_in_transmission": {
+      "indistinguishable_by_motor_or_pwm_snapshot": {
+        "A_count_sample": 250,
+        "B_count_sample": -450,
+        "PWM_last_requested_us": 1500
+      },
+      "synthetic_physical_pose": {
+        "L": 34.0,
+        "R": 34.0,
+        "cup_world_deg": 0.0,
+        "actual_cube_world_deg": 0.0
+      },
+      "conditional_single_frame_observations": {
+        "left_distal_marker_px": [
+          562.9315357282816,
+          278.06822953566285
+        ],
+        "right_distal_marker_px": [
+          722.3798513948212,
+          317.55237467525967
+        ],
+        "cup_unique_marker_px": [
+          717.2630535264803,
+          415.03869527650613
+        ],
+        "cube_unique_marker_px": [
+          710.2295332723368,
+          348.73922601259096
+        ]
+      },
+      "actual_truth_not_measured": true
+    }
+  },
+  "overhead_projective_alias_central_feature_two_Y_poses_same_pixels": true,
+  "synthetic_camera_sensitivity_not_sensor_datasheet": {
+    "left": {
+      "assumed_local_sensitivity_px_per_mm": 2.374471490537613,
+      "example_two_0p25px_signed_difference_uncertainty_mm": 0.21057317470120188,
+      "small_separation_0p5_mm_pixel_difference": 1.1872357452688065
+    },
+    "right": {
+      "assumed_local_sensitivity_px_per_mm": 2.4762738008250036,
+      "example_two_0p25px_signed_difference_uncertainty_mm": 0.2019162823729017,
+      "small_separation_0p5_mm_pixel_difference": 1.2381369004125018
+    }
+  },
+  "angular_error_illustration_unmeasured": {
+    "chord_demo_px": 120.0,
+    "each_endpoint_demo_error_px": 0.25,
+    "one_orientation_shot_uncertainty_small_angle_deg": 0.2387331054199025,
+    "both_cup_and_cube_at_two_times_total_worst_case_deg_without_other_errors": 0.95493242167961
+  },
+  "evidence_open_method_needed": [
+    "Real paths for an unobstructed single camera simultaneously reading two distal moving bodies, cup, identifiable cube edge/layer marks and a fixed frame reference. No claim that the synthetic centers are actually visible.",
+    "A known guided line plus calibrated camera can read Y if lateral health is independently guaranteed; test multiple identifiable native points on each moving body to reject lateral escape/deflection masquerading as lift. One optical chain has common-mode errors.",
+    "Cup and cube geometric measurements on registered planes or calibrated pose, not motor counts or command. Rigid transfer and every layer still need separate validation of physical support and load.",
+    "Track unique capture/phase/counter from actual exposure; no mixed/duplicate/cached/future/blurred observations. Age bound includes clock offset, exposure/readout, processing and stopping with actual relative motion bounds. Existing ages in simulation not real."
+  ],
+  "actual_capture_done": false,
+  "forces_measured": false,
+  "hardware_commands": 0,
+  "paste_allowed_into_production_interlock": false
+}

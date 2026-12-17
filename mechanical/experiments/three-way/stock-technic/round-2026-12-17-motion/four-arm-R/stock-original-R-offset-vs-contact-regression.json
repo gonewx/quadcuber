@@ -1,0 +1,578 @@
+{
+  "status": "HOLD_DIGITAL_GEOMETRY_ONLY",
+  "independent_separation_geometry": {
+    "nominal_min_R_tire_inner_radius_along_V_mm": 27.695729171917804,
+    "nominal_for_central_axis_without_bias_geometric_margin_mm": 0.3042708280821955,
+    "necessary_limiter_against_V_plane_separation_for_all_unknown_azimuths_mm": 0.3042708280821955,
+    "interpretation_of_margin": "Not loaded contact pressure or overall alignment; each native tire also needs its U and W target slab witness",
+    "R_plus_and_R_minus_BC_sufficient_strict_V_plane_separation_beyond_abs_deg": 0.6142321007210716,
+    "common_conservative_transverse_radius_for_positive_native_point_inside_mm_at_abs_fixed_or_varying_bias_le_0p5deg": 0.28242054470674205,
+    "sufficient_bound_subject_to_fixed_axis_cross_section_and_cube_exactly_56_and_abs_U_le_0p30": true
+  },
+  "verified_inputs": {
+    "results.json": "a0877fc625e4f39179349bb0f79da99e74791dc93fde2f497e4286dadd557de9",
+    "stock-original-support-all-arm-parked-gate.json": "f90443b570ae1e59325ae60c60ef224e08a43ede18209e7c9570e397b54a2d97",
+    "stock-original-R-layer-motion-gate.json": "7f37f32d022e57678529e8435566fa2012af9a7ee9a30d24cb10b30067dbf194"
+  },
+  "R_parts": 167,
+  "bench_evidence_scope": "Archived EV3 unloaded, encoder angle only, no linkage or installed head axis metrology inferred",
+  "newly_observed_physical_data": false,
+  "all_results_no_real_contact_pressure_friction_torque_or_drop_claim": true,
+  "fixed_bias_and_parallel_axes_only": true,
+  "rows": [
+    {
+      "name": "A_same_start_no_loss",
+      "cube_center_UVW_mm": [
+        0.0,
+        -0.3,
+        0.0
+      ],
+      "world_Rx_fixed_bias_deg": 0.0,
+      "actual_target_angle_arc_deg": [
+        0,
+        90
+      ],
+      "observed_motor_return_from_this_rigid_CAD_simulation": null,
+      "parked_W_neighbor_hard_sweep_margin_lower_mm": 0.6332353301038154,
+      "parked_W_neighbor_true_hard_overlap": [],
+      "active_56_R_tire_cases": [
+        {
+          "id": "orig-R-145:\u6a61\u80f6\u80ce",
+          "V_side": 1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.004270828082194811,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.004270828082194811,
+          "representative_native_triangle": 222,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.0042708280821955324,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -0.3042708280821955
+        },
+        {
+          "id": "orig-R-154:\u6a61\u80f6\u80ce",
+          "V_side": -1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.6042708280821962,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.3042708280821955,
+          "representative_native_triangle": 286,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            -27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.3042708280821955,
+          "strongest_certified_angle_deg": 90.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -0.3042708280821955
+        }
+      ],
+      "smaller_exact_55p990_only_Vplus_gap_at_start_mm": null
+    },
+    {
+      "name": "B_same_start_loss",
+      "cube_center_UVW_mm": [
+        0.0,
+        -0.3,
+        -0.4
+      ],
+      "world_Rx_fixed_bias_deg": 0.0,
+      "actual_target_angle_arc_deg": [
+        0,
+        90
+      ],
+      "observed_motor_return_from_this_rigid_CAD_simulation": null,
+      "parked_W_neighbor_hard_sweep_margin_lower_mm": 0.6332353301038154,
+      "parked_W_neighbor_true_hard_overlap": [],
+      "active_56_R_tire_cases": [
+        {
+          "id": "orig-R-145:\u6a61\u80f6\u80ce",
+          "V_side": 1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.004270828082194811,
+          "true_fixed_triangle_point_continuous_target_interior_mm": -0.19572917191780448,
+          "representative_native_triangle": 222,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": 0.19572917191780448,
+          "strongest_certified_angle_deg": 53.13010235415599,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": 0.0957291719178045
+        },
+        {
+          "id": "orig-R-154:\u6a61\u80f6\u80ce",
+          "V_side": -1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.6042708280821962,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.6042708280821962,
+          "representative_native_triangle": 286,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            -27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.6042708280821956,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -0.7042708280821955
+        }
+      ],
+      "smaller_exact_55p990_only_Vplus_gap_at_start_mm": null
+    },
+    {
+      "name": "C_reverse_loss",
+      "cube_center_UVW_mm": [
+        0.0,
+        -0.3,
+        0.4
+      ],
+      "world_Rx_fixed_bias_deg": 0.0,
+      "actual_target_angle_arc_deg": [
+        -90,
+        0
+      ],
+      "observed_motor_return_from_this_rigid_CAD_simulation": null,
+      "parked_W_neighbor_hard_sweep_margin_lower_mm": 0.6332353301038154,
+      "parked_W_neighbor_true_hard_overlap": [],
+      "active_56_R_tire_cases": [
+        {
+          "id": "orig-R-145:\u6a61\u80f6\u80ce",
+          "V_side": 1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.004270828082194811,
+          "true_fixed_triangle_point_continuous_target_interior_mm": -0.19572917191780448,
+          "representative_native_triangle": 222,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": 0.19572917191780448,
+          "strongest_certified_angle_deg": -53.13010235415599,
+          "V_plane_separation_at_terminal_deg": -90.0,
+          "V_plane_separation_at_terminal_mm": 0.0957291719178045
+        },
+        {
+          "id": "orig-R-154:\u6a61\u80f6\u80ce",
+          "V_side": -1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.6042708280821962,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.6042708280821962,
+          "representative_native_triangle": 286,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            -27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.6042708280821956,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": -90.0,
+          "V_plane_separation_at_terminal_mm": -0.7042708280821955
+        }
+      ],
+      "smaller_exact_55p990_only_Vplus_gap_at_start_mm": null
+    },
+    {
+      "name": "D_independent_hard_overlap_but_tire_geometry_kept",
+      "cube_center_UVW_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_Rx_fixed_bias_deg": 2.5,
+      "actual_target_angle_arc_deg": [
+        0,
+        90
+      ],
+      "observed_motor_return_from_this_rigid_CAD_simulation": null,
+      "parked_W_neighbor_hard_sweep_margin_lower_mm": null,
+      "parked_W_neighbor_true_hard_overlap": [
+        {
+          "signed_W_neighbor": -1,
+          "part": "32449.dat",
+          "id": "orig-R-147:\u538b\u5934\u652f\u627f\u8584\u6881",
+          "triangle": 108,
+          "witness_world_UVW_mm": [
+            22.49241207306381,
+            -31.074848842853406,
+            -9.364378682525025
+          ],
+          "witness_across_ideal_seam_mm": 0.03104534919169133,
+          "signed_actual_quarter_witnesses": [
+            [
+              -9.10245245884091,
+              [
+                27.125217339873004,
+                -27.12521733987301
+              ],
+              0.8747826601269892
+            ],
+            [
+              80.89754754115908,
+              [
+                -27.125217339873007,
+                -27.125217339873007
+              ],
+              0.8747826601269928
+            ]
+          ]
+        },
+        {
+          "signed_W_neighbor": -1,
+          "part": "32062.dat",
+          "id": "orig-R-152:\u8f6e\u6bc2\u8d2f\u7a7f\u8f74",
+          "triangle": 42,
+          "witness_world_UVW_mm": [
+            23.14153696203519,
+            -32.11782967919479,
+            -9.409916209275199
+          ],
+          "witness_across_ideal_seam_mm": 0.07658287594186497,
+          "signed_actual_quarter_witnesses": [
+            [
+              -9.2264977120535,
+              [
+                27.99183556206173,
+                -27.991835562061716
+              ],
+              0.008164437938269486
+            ],
+            [
+              80.7735022879465,
+              [
+                -27.991835562061716,
+                -27.99183556206173
+              ],
+              0.008164437938269486
+            ]
+          ]
+        },
+        {
+          "signed_W_neighbor": 1,
+          "part": "32449.dat",
+          "id": "orig-R-137:\u538b\u5934\u652f\u627f\u8584\u6881",
+          "triangle": 120,
+          "witness_world_UVW_mm": [
+            22.49241207306381,
+            31.074848842853406,
+            9.364378682525025
+          ],
+          "witness_across_ideal_seam_mm": 0.03104534919169133,
+          "signed_actual_quarter_witnesses": [
+            [
+              -80.89754754115908,
+              [
+                -27.125217339873007,
+                27.125217339873007
+              ],
+              0.8747826601269928
+            ],
+            [
+              9.102452458840915,
+              [
+                27.125217339873004,
+                27.125217339873004
+              ],
+              0.8747826601269963
+            ]
+          ]
+        },
+        {
+          "signed_W_neighbor": 1,
+          "part": "32062.dat",
+          "id": "orig-R-143:\u8f6e\u6bc2\u8d2f\u7a7f\u8f74",
+          "triangle": 79,
+          "witness_world_UVW_mm": [
+            23.14153696203519,
+            32.11782967919479,
+            9.409916209275199
+          ],
+          "witness_across_ideal_seam_mm": 0.07658287594186497,
+          "signed_actual_quarter_witnesses": [
+            [
+              -80.7735022879465,
+              [
+                -27.991835562061716,
+                27.99183556206173
+              ],
+              0.008164437938269486
+            ],
+            [
+              9.226497712053494,
+              [
+                27.991835562061727,
+                27.99183556206172
+              ],
+              0.00816443793827304
+            ]
+          ]
+        }
+      ],
+      "active_56_R_tire_cases": [
+        {
+          "id": "orig-R-145:\u6a61\u80f6\u80ce",
+          "V_side": 1,
+          "min_signed_native_tire_V_mm": 27.55487959830152,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.44512040169848177,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.44512040169848177,
+          "representative_native_triangle": 222,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            27.55487959830152,
+            3.8303085720371985
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.44512040169848177,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -0.44512040169848177
+        },
+        {
+          "id": "orig-R-154:\u6a61\u80f6\u80ce",
+          "V_side": -1,
+          "min_signed_native_tire_V_mm": 27.55487959830152,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.44512040169848177,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.44512040169848177,
+          "representative_native_triangle": 414,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            -27.55487959830152,
+            -3.8303085720371985
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.44512040169848177,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -0.44512040169848177
+        }
+      ],
+      "smaller_exact_55p990_only_Vplus_gap_at_start_mm": null
+    },
+    {
+      "name": "E_archived_signed_hard_overlap_and_tire_loss",
+      "cube_center_UVW_mm": [
+        0.0,
+        0.0,
+        0.8
+      ],
+      "world_Rx_fixed_bias_deg": 1.0,
+      "actual_target_angle_arc_deg": [
+        0,
+        90
+      ],
+      "observed_motor_return_from_this_rigid_CAD_simulation": null,
+      "parked_W_neighbor_hard_sweep_margin_lower_mm": null,
+      "parked_W_neighbor_true_hard_overlap": [
+        {
+          "signed_W_neighbor": -1,
+          "part": "32449.dat",
+          "id": "orig-R-147:\u538b\u5934\u652f\u627f\u8584\u6881",
+          "triangle": 108,
+          "witness_world_UVW_mm": [
+            22.49241207306381,
+            -31.309331124974435,
+            -8.547725031996753
+          ],
+          "witness_across_ideal_seam_mm": 0.014391698663420271,
+          "signed_actual_quarter_witnesses": [
+            [
+              -9.306788640876352,
+              [
+                27.259703009733975,
+                -27.259703009733983
+              ],
+              0.7402969902660175
+            ],
+            [
+              80.69321135912365,
+              [
+                -27.259703009733983,
+                -27.25970300973398
+              ],
+              0.7402969902660175
+            ]
+          ]
+        }
+      ],
+      "active_56_R_tire_cases": [
+        {
+          "id": "orig-R-145:\u6a61\u80f6\u80ce",
+          "V_side": 1,
+          "min_signed_native_tire_V_mm": 27.645703018755075,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.35429698124492504,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.35429698124492504,
+          "representative_native_triangle": 222,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            27.645703018755075,
+            3.107693362079245
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.35429698124492504,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -1.154296981244925
+        },
+        {
+          "id": "orig-R-154:\u6a61\u80f6\u80ce",
+          "V_side": -1,
+          "min_signed_native_tire_V_mm": 27.645703018755075,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.35429698124492504,
+          "true_fixed_triangle_point_continuous_target_interior_mm": -0.4457030187550757,
+          "representative_native_triangle": 414,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            -27.645703018755075,
+            -3.107693362079245
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": 0.445703018755075,
+          "strongest_certified_angle_deg": 90.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": 0.445703018755075
+        }
+      ],
+      "smaller_exact_55p990_only_Vplus_gap_at_start_mm": null
+    },
+    {
+      "name": "F_archived_reverse_hard_overlap_and_tire_loss",
+      "cube_center_UVW_mm": [
+        0.0,
+        0.0,
+        -0.8
+      ],
+      "world_Rx_fixed_bias_deg": -1.0,
+      "actual_target_angle_arc_deg": [
+        -90,
+        0
+      ],
+      "observed_motor_return_from_this_rigid_CAD_simulation": null,
+      "parked_W_neighbor_hard_sweep_margin_lower_mm": null,
+      "parked_W_neighbor_true_hard_overlap": [
+        {
+          "signed_W_neighbor": 1,
+          "part": "32449.dat",
+          "id": "orig-R-146:\u538b\u5934\u652f\u627f\u8584\u6881",
+          "triangle": 108,
+          "witness_world_UVW_mm": [
+            22.49241207306381,
+            -31.309331124974435,
+            8.547725031996753
+          ],
+          "witness_across_ideal_seam_mm": 0.014391698663420271,
+          "signed_actual_quarter_witnesses": [
+            [
+              -9.306788640876352,
+              [
+                27.259703009733975,
+                -27.259703009733983
+              ],
+              0.7402969902660175
+            ],
+            [
+              80.69321135912365,
+              [
+                -27.259703009733983,
+                -27.25970300973398
+              ],
+              0.7402969902660175
+            ]
+          ]
+        }
+      ],
+      "active_56_R_tire_cases": [
+        {
+          "id": "orig-R-145:\u6a61\u80f6\u80ce",
+          "V_side": 1,
+          "min_signed_native_tire_V_mm": 27.645703018755075,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.35429698124492504,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.35429698124492504,
+          "representative_native_triangle": 350,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            27.645703018755075,
+            -3.107693362079245
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.35429698124492504,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": -90.0,
+          "V_plane_separation_at_terminal_mm": -1.154296981244925
+        },
+        {
+          "id": "orig-R-154:\u6a61\u80f6\u80ce",
+          "V_side": -1,
+          "min_signed_native_tire_V_mm": 27.645703018755075,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.35429698124492504,
+          "true_fixed_triangle_point_continuous_target_interior_mm": -0.4457030187550757,
+          "representative_native_triangle": 286,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            -27.645703018755075,
+            3.107693362079245
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": 0.445703018755075,
+          "strongest_certified_angle_deg": -90.0,
+          "V_plane_separation_at_terminal_deg": -90.0,
+          "V_plane_separation_at_terminal_mm": 0.445703018755075
+        }
+      ],
+      "smaller_exact_55p990_only_Vplus_gap_at_start_mm": null
+    },
+    {
+      "name": "G_smaller_same_axis_may_lose_nominal_start_overlap",
+      "cube_center_UVW_mm": [
+        0.0,
+        -0.3,
+        0.0
+      ],
+      "world_Rx_fixed_bias_deg": 0.0,
+      "actual_target_angle_arc_deg": [
+        0,
+        90
+      ],
+      "observed_motor_return_from_this_rigid_CAD_simulation": null,
+      "parked_W_neighbor_hard_sweep_margin_lower_mm": 0.6332353301038154,
+      "parked_W_neighbor_true_hard_overlap": [],
+      "active_56_R_tire_cases": [
+        {
+          "id": "orig-R-145:\u6a61\u80f6\u80ce",
+          "V_side": 1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.004270828082194811,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.004270828082194811,
+          "representative_native_triangle": 222,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.0042708280821955324,
+          "strongest_certified_angle_deg": 0.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -0.3042708280821955
+        },
+        {
+          "id": "orig-R-154:\u6a61\u80f6\u80ce",
+          "V_side": -1,
+          "min_signed_native_tire_V_mm": 27.695729171917804,
+          "true_surface_vertex_edge_mid_or_centroid_at_start_inside_target_mm": 0.6042708280821962,
+          "true_fixed_triangle_point_continuous_target_interior_mm": 0.3042708280821955,
+          "representative_native_triangle": 286,
+          "relative_bias_rotated_triangle_point_UVW_mm": [
+            23.62088098238744,
+            -27.695729171917804,
+            2.6247360000000004
+          ],
+          "strongest_V_plane_separation_lower_bound_mm": -0.3042708280821955,
+          "strongest_certified_angle_deg": 90.0,
+          "V_plane_separation_at_terminal_deg": 90.0,
+          "V_plane_separation_at_terminal_mm": -0.3042708280821955
+        }
+      ],
+      "smaller_exact_55p990_only_Vplus_gap_at_start_mm": 0.0007291719178041944
+    }
+  ]
+}

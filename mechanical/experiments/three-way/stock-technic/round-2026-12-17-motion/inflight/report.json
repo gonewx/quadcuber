@@ -1,0 +1,1158 @@
+{
+  "status": "HOLD_OFFLINE_NOT_A_STOP_CONTROLLER",
+  "limits": [
+    "Injected interval labels are not evidence of real continuous physical state",
+    "No speed, braking, sustained support or sensors asserted",
+    "No physical dispatch/stop observed"
+  ],
+  "rows": [
+    {
+      "sign": -1,
+      "id": "control",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        -90
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "OK_SIMULATED",
+      "fixtureFaultTick": null,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "right-down-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "NOT_OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "RIGHT_NOT_OPEN",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "left-occluded-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OCCLUDED",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "LEFT_OPEN_UNPROVEN",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "seat-lost-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "NOT_SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "CUP_SUPPORT_UNPROVEN",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "no-frame-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "stale-coverage-gap",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 59,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 59,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "foreign-capture",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "unrelated-placement",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_BINDING",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "reordered-intervals",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "mere-camera-snapshot",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "single-frame",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_BINDING",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "uncovered-tail",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 106,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 106,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": -1,
+      "id": "missing-intervals",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": null,
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 40,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "control",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        90
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "OK_SIMULATED",
+      "fixtureFaultTick": null,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "right-down-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "NOT_OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "RIGHT_NOT_OPEN",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "left-occluded-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OCCLUDED",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "LEFT_OPEN_UNPROVEN",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "seat-lost-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "NOT_SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "CUP_SUPPORT_UNPROVEN",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "no-frame-then-recovers",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "stale-coverage-gap",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 59,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 59,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "foreign-capture",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "unrelated-placement",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_BINDING",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "reordered-intervals",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "mere-camera-snapshot",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "single-frame",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 107,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_BINDING",
+      "fixtureFaultTick": 60,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "uncovered-tail",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": [
+        {
+          "from": 40,
+          "to": 60,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 60,
+          "to": 80,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        },
+        {
+          "from": 80,
+          "to": 106,
+          "request": "synthetic-b-test",
+          "session": "fixture-session",
+          "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+          "binding": "fixture-profile-only",
+          "clock": "sim-tick",
+          "source": "continuous-coverage-injected-only",
+          "left": "OPEN",
+          "right": "OPEN",
+          "cupSeat": "SUPPORTED"
+        }
+      ],
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 106,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    },
+    {
+      "sign": 1,
+      "id": "missing-intervals",
+      "unchangedStartAndEndFromControl": true,
+      "model": "6657c1764615616d557398b0ba78e36b98d43e679b8d062cc7f4cfd952d5e5ed",
+      "beforeAfterYaw": [
+        0,
+        0
+      ],
+      "sourceIntervalFixture": null,
+      "legacy": "OK_SIMULATED",
+      "refined": "INFLIGHT_GAP",
+      "fixtureFaultTick": 40,
+      "hardwareCommands": 0,
+      "layerUpdates": 0,
+      "actualHardwareStoppedVerified": false
+    }
+  ]
+}
