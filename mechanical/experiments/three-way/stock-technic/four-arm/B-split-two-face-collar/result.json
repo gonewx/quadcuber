@@ -1,0 +1,324 @@
+{
+  "status": "HOLD: THE SAME MOLDED COLLAR HAS TWO REAL OPPOSING FACES AND THE NEW LOOSE BLADE ENTERS; THE ROOTED SPLIT CAGE CANNOT ASSEMBLE",
+  "source_scope": "Original existing transverse 24316 far orientation, B0 and R/L/F +50, original high tray/keys and both working shoes. No original component moved to force a fit.",
+  "existing_collar": {
+    "local_Z_faces_mm": [
+      -92.8,
+      -92.0
+    ],
+    "radial_max_mm": 3.200080798979928,
+    "existing_inner_reaction_patch_Z_minus92": {
+      "area_mm2": 18.419256068736786,
+      "area_triangle_pairs": 76,
+      "witness_mm": [
+        -79.18802651094335,
+        21.936567369028538,
+        -92.0
+      ]
+    },
+    "plus_Z_0p05_original_far_stop_strict": [
+      {
+        "other": "far6536",
+        "part": "6536.dat",
+        "true_strict_point_mm": [
+          -79.2,
+          22.0687,
+          -91.95
+        ]
+      }
+    ]
+  },
+  "genuine_new_loose_axial_blade": {
+    "XYZ_mm": [
+      -80.0,
+      8.0,
+      -96.0
+    ],
+    "part": "32056.dat",
+    "model_rotation": [
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ],
+    "opposite_axial_Z_plane_mm": -94.0,
+    "initial_shoulder_clearance_mm": 1.2,
+    "outer_reaction_patch_at_1p2_withdraw_mm": {
+      "area_mm2": 17.13925604283577,
+      "area_triangle_pairs": 90,
+      "witness_mm": [
+        -79.69384000000001,
+        26.872453333333336,
+        -94.0
+      ]
+    },
+    "strict_hit_at_1p25": [
+      {
+        "other": "split-blade-32056",
+        "part": "32056.dat",
+        "true_strict_point_mm": [
+          -79.2,
+          25.9313,
+          -94.05
+        ]
+      }
+    ],
+    "conditional_sleeve_axial_overlaps_at_1p2_mm": [
+      8.0,
+      5.8
+    ],
+    "conservative_near_sleeve_overlap_using_1p25_witness_mm": 5.75,
+    "side_in_paths_with_original_shaft": [
+      {
+        "opening_native_LDU": 0.0,
+        "from_mm": [
+          -80.0,
+          -24.0,
+          -96.0
+        ],
+        "to_mm": [
+          -80.0,
+          8.0,
+          -96.0
+        ],
+        "swept_aabb_mm": [
+          [
+            -99.60000000000001,
+            -27.6,
+            -98.0
+          ],
+          [
+            -76.4,
+            27.6,
+            -94.0
+          ]
+        ],
+        "only_broad_candidate": [
+          "far32526"
+        ],
+        "native_clipped_minimum_separation_Y_mm": 0.7999999999999989
+      },
+      {
+        "opening_native_LDU": 32.30767650520832,
+        "from_mm": [
+          -80.0,
+          -24.0,
+          -96.0
+        ],
+        "to_mm": [
+          -80.0,
+          8.0,
+          -96.0
+        ],
+        "swept_aabb_mm": [
+          [
+            -99.60000000000001,
+            -27.6,
+            -98.0
+          ],
+          [
+            -76.4,
+            27.6,
+            -94.0
+          ]
+        ],
+        "only_broad_candidate": [
+          "far32526"
+        ],
+        "native_clipped_minimum_separation_Y_mm": 0.7999999999999989
+      }
+    ],
+    "old_32526_original_static_conflict_retained": [
+      {
+        "other": "seated-transverse-24316",
+        "part": "24316.dat",
+        "true_strict_point_mm": [
+          -77.1458,
+          25.3777,
+          -92.674
+        ]
+      }
+    ]
+  },
+  "carrier_and_fastening": {
+    "carrier_part": "39793.dat",
+    "carrier_XYZ_mm": [
+      -88.0,
+      16.0,
+      -96.0
+    ],
+    "rotation": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "new_root_X_2780_XYZ_mm": [
+      -92.0,
+      16.0,
+      -96.0
+    ],
+    "new_leaf_Z_2780_XYZ_mm": [
+      -88.0,
+      8.0,
+      -96.0
+    ],
+    "pin_mate_geometry_X": [
+      {
+        "other": "far32526",
+        "part": "32526.dat",
+        "true_strict_point_mm": [
+          -92.1701,
+          13.5897,
+          -93.9581
+        ]
+      },
+      {
+        "other": "split-carrier-39793",
+        "part": "39793.dat",
+        "true_strict_point_mm": [
+          -86.557,
+          17.9049,
+          -94.6139
+        ]
+      }
+    ],
+    "pin_mate_geometry_Z": [
+      {
+        "other": "split-blade-32056",
+        "part": "32056.dat",
+        "true_strict_point_mm": [
+          -88.9183,
+          10.2174,
+          -96.8
+        ]
+      },
+      {
+        "other": "split-carrier-39793",
+        "part": "39793.dat",
+        "true_strict_point_mm": [
+          -90.2626,
+          5.7372,
+          -96.6898
+        ]
+      }
+    ],
+    "stored_old_far6558_intersections_not_needed_for_refusal": [
+      {
+        "other": "far6558",
+        "part": "6558.dat",
+        "true_strict_point_mm": [
+          -84.8,
+          14.1457,
+          -89.638
+        ]
+      }
+    ],
+    "solid_body_to_body_strict_conflict": [
+      {
+        "other": "split-carrier-39793",
+        "part": "39793.dat",
+        "true_strict_point_mm": [
+          -84.8,
+          10.4959,
+          -94.8845
+        ]
+      }
+    ],
+    "conflict_radial_distance_from_Z_leaf_pin_mm": 4.058265246382994,
+    "no_fastener_load_or_positive_capture_credited": true
+  },
+  "B_original_working_shoes_preserved": [
+    {
+      "old_B_opening_native_LDU": 0.0,
+      "old_B_angle_deg": -0.1,
+      "old_stopping_shoe": "shoe--24",
+      "old_hard_hit": [
+        {
+          "other": "B100",
+          "part": "32524.dat",
+          "true_strict_point_mm": [
+            -36.0471,
+            -26.9708,
+            -62.8475
+          ]
+        }
+      ],
+      "loose_blade_hits_old_B": []
+    },
+    {
+      "old_B_opening_native_LDU": 32.30767650520832,
+      "old_B_angle_deg": -0.1,
+      "old_stopping_shoe": "shoe--24",
+      "old_hard_hit": [
+        {
+          "other": "B100",
+          "part": "32524.dat",
+          "true_strict_point_mm": [
+            -36.0471,
+            -26.9708,
+            -62.8475
+          ]
+        }
+      ],
+      "loose_blade_hits_old_B": []
+    },
+    {
+      "old_B_opening_native_LDU": 0.0,
+      "old_B_angle_deg": 0.1,
+      "old_stopping_shoe": "shoe-24",
+      "old_hard_hit": [
+        {
+          "other": "B100",
+          "part": "32524.dat",
+          "true_strict_point_mm": [
+            -36.0205,
+            23.9686,
+            -60.8062
+          ]
+        }
+      ],
+      "loose_blade_hits_old_B": []
+    },
+    {
+      "old_B_opening_native_LDU": 32.30767650520832,
+      "old_B_angle_deg": 0.1,
+      "old_stopping_shoe": "shoe-24",
+      "old_hard_hit": [
+        {
+          "other": "B100",
+          "part": "32524.dat",
+          "true_strict_point_mm": [
+            -36.0205,
+            23.9686,
+            -60.8062
+          ]
+        }
+      ],
+      "loose_blade_hits_old_B": []
+    }
+  ],
+  "decision": "The proposed two-piece cage is a terminal-pose hard contradiction at a structural interface, regardless of insertion order. The direct \u2212Y access and outer bearing face apply to the unattached blade only. No material load or real jaw-motion clearance claimed."
+}
