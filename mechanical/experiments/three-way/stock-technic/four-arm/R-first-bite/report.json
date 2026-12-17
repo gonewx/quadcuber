@@ -1,0 +1,683 @@
+{
+  "analysis_scope": "R outer ideal solid 56mm layer plus original R 73 rotating parts, after hypothetical independent F/B support and no tray; no frame, neighbor motion, tire pressure, force or physical clearance assumed.",
+  "axis": "U=right R, V=down, W=front F; exact acute positive share belongs to actual world U target angle",
+  "base": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "body_count_71_hard_2_tires": 73,
+  "exact_plane_limit_for_selected_stress_path": {
+    "actual_plane_touch_extreme_native_point_in_layer_coordinates_at_limit_mm": [
+      23.659629854448397,
+      28.0,
+      3.1047879814597383
+    ],
+    "formula_g_mm": "g(theta)=g_base + 0.21*cos(theta)+0.80*sin(theta)",
+    "g_base": -0.22814875666496007,
+    "strict_first_separation_after_limit_when_ideal_box_model_holds": true,
+    "theta_limit_deg": 1.303815421365539
+  },
+  "full_stacked_positive_example_before_move": {
+    "hard_aux_strict_points_inside_target": [],
+    "head_minus_cube_translation_world_UVW_mm": [
+      0.0,
+      0.21,
+      0.8
+    ],
+    "original_head_W_pitch_deg": -0.08,
+    "relative_roll_R_minus_actual_target_layer_deg": 1.0,
+    "theta_true_layer_world_U_deg": 0.0,
+    "tires": [
+      {
+        "V_plane_sign": 1,
+        "id": 145,
+        "nearest_signed_V_plane_separation_mm": -0.018148756664960075,
+        "strict_actual_triangle_point_currently_inside_ideal_target": [
+          0.006049652221651769,
+          222,
+          [
+            23.704731390716407,
+            27.99395034777835,
+            3.1578893616469568
+          ]
+        ],
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.509227534863874,
+          3.7238634764262555
+        ]
+      },
+      {
+        "V_plane_sign": -1,
+        "id": 154,
+        "nearest_signed_V_plane_separation_mm": -0.6625753415428548,
+        "strict_actual_triangle_point_currently_inside_ideal_target": [
+          0.5316164301947133,
+          414,
+          [
+            24.483059003639507,
+            -27.468383569805287,
+            -1.603999206977193
+          ]
+        ],
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.119990895581415,
+          4.113144000593846
+        ]
+      }
+    ],
+    "walk_per_tire_R_local_W_mm": [
+      -0.8,
+      0.8
+    ]
+  },
+  "full_stacked_positive_example_plus5": {
+    "hard_aux_strict_points_inside_target": [],
+    "head_minus_cube_translation_world_UVW_mm": [
+      0.0,
+      0.21,
+      0.8
+    ],
+    "original_head_W_pitch_deg": -0.08,
+    "relative_roll_R_minus_actual_target_layer_deg": 1.0,
+    "theta_true_layer_world_U_deg": 5.0,
+    "tires": [
+      {
+        "V_plane_sign": 1,
+        "id": 145,
+        "nearest_signed_V_plane_separation_mm": 0.05077672413243306,
+        "strict_actual_triangle_point_currently_inside_ideal_target": null,
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.5305744823674856,
+          3.7025165289226436
+        ]
+      },
+      {
+        "V_plane_sign": -1,
+        "id": 154,
+        "nearest_signed_V_plane_separation_mm": -0.7315008223402479,
+        "strict_actual_triangle_point_currently_inside_ideal_target": [
+          0.6005419109921029,
+          414,
+          [
+            24.483059003639507,
+            -27.399458089007897,
+            -1.6253461544808048
+          ]
+        ],
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.1413378430850267,
+          4.091797053090234
+        ]
+      }
+    ],
+    "walk_per_tire_R_local_W_mm": [
+      -0.8,
+      0.8
+    ]
+  },
+  "independent_adversarial_box_proof": {
+    "all71_hard_checked_by_closed_native_triangle_clipping_against_motion_plus_extra_each_axis_mm": 0.1,
+    "all_hard_target_clear_with_conservative_model_margin_0p10_mm": true,
+    "box_parameters_halfwidth": {
+      "head_minus_layer_roll_bound_deg": 1.0,
+      "individual_tire_axis_walk_bound_mm": 0.8,
+      "relative_frameV_bound_mm": 0.21,
+      "relative_frameW_bound_mm": 0.8,
+      "w_pitch_max_deg": 0.08
+    },
+    "explanation": "This bound is continuous on |theta|<=5 and the entire independent parameter box. It claims no proof when the fixed material witness lower bound is negative.",
+    "finite_true_tire_fixed_vertex_test": [
+      {
+        "certified_upper_bound_absolute_motion_UVW_mm": [
+          0.03874887206097284,
+          0.4559871526446992,
+          2.104140593413181
+        ],
+        "continuous_lower_remaining_margin_UVW_mm": [
+          4.340370145551587,
+          -0.15171632456250367,
+          23.27112340658682
+        ],
+        "each_initial_face_pair_minimum_margin_UVW_mm": [
+          4.37911901761256,
+          0.3042708280821955,
+          25.375264
+        ],
+        "guaranteed_strict_nominal_ideal_geometry_if_positive_all_axes": false,
+        "id": 145,
+        "native_triangle": 222,
+        "native_triangle_vertex": 2,
+        "original_UVW_mm": [
+          23.62088098238744,
+          27.695729171917804,
+          2.6247360000000004
+        ]
+      },
+      {
+        "certified_upper_bound_absolute_motion_UVW_mm": [
+          0.03874887206097284,
+          0.4559871526446992,
+          2.104140593413181
+        ],
+        "continuous_lower_remaining_margin_UVW_mm": [
+          4.340370145551587,
+          -0.15171632456250367,
+          23.27112340658682
+        ],
+        "each_initial_face_pair_minimum_margin_UVW_mm": [
+          4.37911901761256,
+          0.3042708280821955,
+          25.375264
+        ],
+        "guaranteed_strict_nominal_ideal_geometry_if_positive_all_axes": false,
+        "id": 154,
+        "native_triangle": 286,
+        "native_triangle_vertex": 2,
+        "original_UVW_mm": [
+          23.62088098238744,
+          -27.695729171917804,
+          2.6247360000000004
+        ]
+      }
+    ],
+    "hard_hits_after_expansion": []
+  },
+  "no_probability_no_RSS_no_assumed_tolerance_or_hardware_operation": true,
+  "nominal_one_knob_at_a_time_selected_controls_at_plus5": {
+    "donor_local_center_only": {
+      "hard_aux_strict_points_inside_target": [],
+      "head_minus_cube_translation_world_UVW_mm": [
+        0.0,
+        0.06,
+        0.8
+      ],
+      "original_head_W_pitch_deg": 0.0,
+      "relative_roll_R_minus_actual_target_layer_deg": 0.0,
+      "theta_true_layer_world_U_deg": 5.0,
+      "tires": [
+        {
+          "V_plane_sign": 1,
+          "id": 145,
+          "nearest_signed_V_plane_separation_mm": -0.1747745519985635,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.08727557766603411,
+            454,
+            [
+              23.29719555883959,
+              27.912724422333966,
+              0.46954220029528015
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -2.208273586091463,
+            3.791726413908537
+          ]
+        },
+        {
+          "V_plane_sign": -1,
+          "id": 154,
+          "nearest_signed_V_plane_separation_mm": -0.43376710416582753,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.3161944888031769,
+            470,
+            [
+              24.523720383257274,
+              -27.683805511196823,
+              -0.0831855860914632
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -2.208273586091463,
+            3.791726413908537
+          ]
+        }
+      ],
+      "walk_per_tire_R_local_W_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "head_pitch_only": {
+      "hard_aux_strict_points_inside_target": [],
+      "head_minus_cube_translation_world_UVW_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_head_W_pitch_deg": -0.08,
+      "relative_roll_R_minus_actual_target_layer_deg": 0.0,
+      "theta_true_layer_world_U_deg": 5.0,
+      "tires": [
+        {
+          "V_plane_sign": 1,
+          "id": 145,
+          "nearest_signed_V_plane_separation_mm": -0.19206743953251504,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.095922032019498,
+            457,
+            [
+              24.405768598553415,
+              27.904077967980502,
+              0.7229252190079403
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.0,
+            3.0
+          ]
+        },
+        {
+          "V_plane_sign": -1,
+          "id": 154,
+          "nearest_signed_V_plane_separation_mm": -0.4165282108730821,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.2976951089139952,
+            470,
+            [
+              24.48496317204949,
+              -27.702304891086005,
+              -0.8749120000000001
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.0,
+            3.0
+          ]
+        }
+      ],
+      "walk_per_tire_R_local_W_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "nominal": {
+      "hard_aux_strict_points_inside_target": [],
+      "head_minus_cube_translation_world_UVW_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_head_W_pitch_deg": 0.0,
+      "relative_roll_R_minus_actual_target_layer_deg": 0.0,
+      "theta_true_layer_world_U_deg": 5.0,
+      "tires": [
+        {
+          "V_plane_sign": 1,
+          "id": 145,
+          "nearest_signed_V_plane_separation_mm": -0.3042708280821955,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.1520237157078519,
+            457,
+            [
+              24.790488315223634,
+              27.847976284292148,
+              1.1334323354449007
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.0,
+            3.0
+          ]
+        },
+        {
+          "V_plane_sign": -1,
+          "id": 154,
+          "nearest_signed_V_plane_separation_mm": -0.3042708280821955,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.1520237157078519,
+            473,
+            [
+              23.057047916150573,
+              -27.847976284292148,
+              0.5612070009505065
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.0,
+            3.0
+          ]
+        }
+      ],
+      "walk_per_tire_R_local_W_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "relative_base_only": {
+      "hard_aux_strict_points_inside_target": [],
+      "head_minus_cube_translation_world_UVW_mm": [
+        0.0,
+        0.15,
+        0.0
+      ],
+      "original_head_W_pitch_deg": 0.0,
+      "relative_roll_R_minus_actual_target_layer_deg": 0.0,
+      "theta_true_layer_world_U_deg": 5.0,
+      "tires": [
+        {
+          "V_plane_sign": 1,
+          "id": 145,
+          "nearest_signed_V_plane_separation_mm": -0.15484162336843355,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.0773091133509709,
+            454,
+            [
+              23.334160682217522,
+              27.92269088664903,
+              -0.29846559686928326
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.0130733614121485,
+            2.9869266385878515
+          ]
+        },
+        {
+          "V_plane_sign": -1,
+          "id": 154,
+          "nearest_signed_V_plane_separation_mm": -0.4537000327959575,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.3361274174333033,
+            470,
+            [
+              24.523720383257274,
+              -27.663872582566697,
+              -0.8879853614121487
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.0130733614121485,
+            2.9869266385878515
+          ]
+        }
+      ],
+      "walk_per_tire_R_local_W_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "roll_difference_only": {
+      "hard_aux_strict_points_inside_target": [],
+      "head_minus_cube_translation_world_UVW_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_head_W_pitch_deg": 0.0,
+      "relative_roll_R_minus_actual_target_layer_deg": 1.0,
+      "theta_true_layer_world_U_deg": 5.0,
+      "tires": [
+        {
+          "V_plane_sign": 1,
+          "id": 145,
+          "nearest_signed_V_plane_separation_mm": -0.35429698124492504,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.20620363311935463,
+            457,
+            [
+              24.523720383257274,
+              27.793796366880645,
+              1.360187793819111
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -2.5113071356832632,
+            3.721806046173248
+          ]
+        },
+        {
+          "V_plane_sign": -1,
+          "id": 154,
+          "nearest_signed_V_plane_separation_mm": -0.35429698124492504,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.20620363311935463,
+            470,
+            [
+              24.523720383257274,
+              -27.793796366880645,
+              -1.360187793819111
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.721806046173248,
+            2.5113071356832632
+          ]
+        }
+      ],
+      "walk_per_tire_R_local_W_mm": [
+        0.0,
+        0.0
+      ]
+    },
+    "tire_walk_only": {
+      "hard_aux_strict_points_inside_target": [],
+      "head_minus_cube_translation_world_UVW_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_head_W_pitch_deg": 0.0,
+      "relative_roll_R_minus_actual_target_layer_deg": 0.0,
+      "theta_true_layer_world_U_deg": 5.0,
+      "tires": [
+        {
+          "V_plane_sign": 1,
+          "id": 145,
+          "nearest_signed_V_plane_separation_mm": -0.3042708280821955,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.1520237157078519,
+            457,
+            [
+              24.790488315223634,
+              27.847976284292148,
+              0.3334323354449008
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -3.8,
+            2.2
+          ]
+        },
+        {
+          "V_plane_sign": -1,
+          "id": 154,
+          "nearest_signed_V_plane_separation_mm": -0.3042708280821955,
+          "strict_actual_triangle_point_currently_inside_ideal_target": [
+            0.1520237157078519,
+            473,
+            [
+              23.057047916150573,
+              -27.847976284292148,
+              1.3612070009505064
+            ]
+          ],
+          "world_axis_aligned_to_layer_W_span_mm": [
+            -2.2,
+            3.8
+          ]
+        }
+      ],
+      "walk_per_tire_R_local_W_mm": [
+        -0.8,
+        0.8
+      ]
+    }
+  },
+  "pure_common_world_SE3_gauge_exactly_cancels_in_relative_transform": true,
+  "reverse_phase_same_absolute_fixture_minus5": {
+    "hard_aux_strict_points_inside_target": [],
+    "head_minus_cube_translation_world_UVW_mm": [
+      0.0,
+      0.21,
+      0.8
+    ],
+    "original_head_W_pitch_deg": -0.08,
+    "relative_roll_R_minus_actual_target_layer_deg": 1.0,
+    "theta_true_layer_world_U_deg": -5.0,
+    "tires": [
+      {
+        "V_plane_sign": 1,
+        "id": 145,
+        "nearest_signed_V_plane_separation_mm": -0.08867246426381925,
+        "strict_actual_triangle_point_currently_inside_ideal_target": [
+          0.03956004633396759,
+          222,
+          [
+            23.95922342524733,
+            27.960439953666032,
+            3.2064856502685726
+          ]
+        ],
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.493969070413469,
+          3.73912194087666
+        ]
+      },
+      {
+        "V_plane_sign": -1,
+        "id": 154,
+        "nearest_signed_V_plane_separation_mm": -0.5920516339439956,
+        "strict_actual_triangle_point_currently_inside_ideal_target": [
+          0.46109272259585055,
+          414,
+          [
+            24.483059003639507,
+            -27.53890727740415,
+            -1.588740742526788
+          ]
+        ],
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.1047324311310103,
+          4.128402465044251
+        ]
+      }
+    ],
+    "walk_per_tire_R_local_W_mm": [
+      -0.8,
+      0.8
+    ]
+  },
+  "same_raw_0p15_frame_sag_passed_to_cube_also_common_cancels_when_same_reference": {
+    "hard_aux_strict_points_inside_target": [],
+    "head_minus_cube_translation_world_UVW_mm": [
+      0.0,
+      0.06,
+      0.8
+    ],
+    "original_head_W_pitch_deg": -0.08,
+    "relative_roll_R_minus_actual_target_layer_deg": 1.0,
+    "theta_true_layer_world_U_deg": 5.0,
+    "tires": [
+      {
+        "V_plane_sign": 1,
+        "id": 145,
+        "nearest_signed_V_plane_separation_mm": -0.09865248058132892,
+        "strict_actual_triangle_point_currently_inside_ideal_target": [
+          0.044550054492717095,
+          222,
+          [
+            23.997041094406057,
+            27.955449945507283,
+            3.1840202795466475
+          ]
+        ],
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.517501120955337,
+          3.715589890334792
+        ]
+      },
+      {
+        "V_plane_sign": -1,
+        "id": 154,
+        "nearest_signed_V_plane_separation_mm": -0.582071617626486,
+        "strict_actual_triangle_point_currently_inside_ideal_target": [
+          0.4511127062783373,
+          414,
+          [
+            24.483059003639507,
+            -27.548887293721663,
+            -1.6122727930686562
+          ]
+        ],
+        "world_axis_aligned_to_layer_W_span_mm": [
+          -2.128264481672878,
+          4.104870414502383
+        ]
+      }
+    ],
+    "walk_per_tire_R_local_W_mm": [
+      -0.8,
+      0.8
+    ]
+  },
+  "source_manifest_sha256": "55dc37ef67b38b8a75197df26c61935add9338478d262e99edb14d28aeb02362",
+  "status": "HOLD_CORRELATED_FIRST_BITE_SENSITIVITY_ONLY_NO_PHYSICAL_ACCEPTANCE",
+  "tighter_example_box_proof": {
+    "all71_hard_checked_by_closed_native_triangle_clipping_against_motion_plus_extra_each_axis_mm": 0.1,
+    "all_hard_target_clear_with_conservative_model_margin_0p10_mm": true,
+    "box_parameters_halfwidth": {
+      "head_minus_layer_roll_bound_deg": 0.5,
+      "individual_tire_axis_walk_bound_mm": 0.4,
+      "relative_frameV_bound_mm": 0.06,
+      "relative_frameW_bound_mm": 0.2,
+      "w_pitch_max_deg": 0.04
+    },
+    "explanation": "This bound is continuous on |theta|<=5 and the entire independent parameter box. It claims no proof when the fixed material witness lower bound is negative.",
+    "finite_true_tire_fixed_vertex_test": [
+      {
+        "certified_upper_bound_absolute_motion_UVW_mm": [
+          0.01935485284407131,
+          0.16100527587230876,
+          0.8475220312549703
+        ],
+        "continuous_lower_remaining_margin_UVW_mm": [
+          4.359764164768488,
+          0.14326555220988677,
+          24.52774196874503
+        ],
+        "each_initial_face_pair_minimum_margin_UVW_mm": [
+          4.37911901761256,
+          0.3042708280821955,
+          25.375264
+        ],
+        "guaranteed_strict_nominal_ideal_geometry_if_positive_all_axes": true,
+        "id": 145,
+        "native_triangle": 222,
+        "native_triangle_vertex": 2,
+        "original_UVW_mm": [
+          23.62088098238744,
+          27.695729171917804,
+          2.6247360000000004
+        ]
+      },
+      {
+        "certified_upper_bound_absolute_motion_UVW_mm": [
+          0.01935485284407131,
+          0.16100527587230876,
+          0.8475220312549703
+        ],
+        "continuous_lower_remaining_margin_UVW_mm": [
+          4.359764164768488,
+          0.14326555220988677,
+          24.52774196874503
+        ],
+        "each_initial_face_pair_minimum_margin_UVW_mm": [
+          4.37911901761256,
+          0.3042708280821955,
+          25.375264
+        ],
+        "guaranteed_strict_nominal_ideal_geometry_if_positive_all_axes": true,
+        "id": 154,
+        "native_triangle": 286,
+        "native_triangle_vertex": 2,
+        "original_UVW_mm": [
+          23.62088098238744,
+          -27.695729171917804,
+          2.6247360000000004
+        ]
+      }
+    ],
+    "hard_hits_after_expansion": []
+  },
+  "true_tire_axle_ids_axis_W_at_zero": [
+    143,
+    152
+  ]
+}
