@@ -1,0 +1,522 @@
+{
+  "status": "HOLD_BOTH_NATIVE_TOE_BODIES_CLEAR_FIXEDB65_WITHOUT_SUPPORT_SYSTEM",
+  "hardwareCommandsIssued": 0,
+  "upstreamCustodySHA256": "1b04707c9c94b00e7cb4fe10ea61c5dba814f0cda82110486de973899818d213",
+  "B0_F_R_L_OpenPark65": "B at 0\u00b0, R/L/F at +65\u00b0, all open. Old high tray and original B0 outside work lock retained.",
+  "nominalToeBodyHalfExtentsXYZ_mm": [
+    11.600000000000001,
+    4.0,
+    3.6
+  ],
+  "nominalNativeToeTopFacets": 168,
+  "nominalNativePressureAreaPerToe_mm2": 46.88804456102949,
+  "idealTwoToeConvexHullMinInteriorMarginProjectedOverZ0To8_mm": 11.400000000000002,
+  "noActualLoadOrWeightSplitEvidence": true,
+  "oneToeOnlySignedMarginAtZ0OrZ8_mm": [
+    [
+      -12.200000000000001,
+      -20.200000000000003
+    ],
+    [
+      -12.200000000000001,
+      -4.200000000000001
+    ]
+  ],
+  "nominalWithCubeFootprintAndTopPlane": [
+    {
+      "bodyCenterXYZ_mm": [
+        0.0,
+        -115.0,
+        8.0
+      ],
+      "separationZToCubeFootprint_mm": [
+        [
+          -1,
+          0.5999999999999979,
+          48.2
+        ],
+        [
+          1,
+          32.2,
+          16.599999999999998
+        ]
+      ],
+      "commonYPlane_mm": -87.0
+    },
+    {
+      "bodyCenterXYZ_mm": [
+        0.0,
+        -16.0,
+        8.0
+      ],
+      "separationZToCubeFootprint_mm": [
+        [
+          -1,
+          0.5999999999999979,
+          48.2
+        ],
+        [
+          1,
+          32.2,
+          16.599999999999998
+        ]
+      ],
+      "commonYPlane_mm": 12.0
+    },
+    {
+      "bodyCenterXYZ_mm": [
+        0.0,
+        -8.0,
+        0.0
+      ],
+      "separationZToCubeFootprint_mm": [
+        [
+          -1,
+          8.599999999999998,
+          40.2
+        ],
+        [
+          1,
+          40.2,
+          8.599999999999998
+        ]
+      ],
+      "commonYPlane_mm": 20.0
+    },
+    {
+      "bodyCenterXYZ_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "separationZToCubeFootprint_mm": [
+        [
+          -1,
+          8.599999999999998,
+          40.2
+        ],
+        [
+          1,
+          40.2,
+          8.599999999999998
+        ]
+      ],
+      "commonYPlane_mm": 28.0
+    }
+  ],
+  "boundaryEarlyCADRegTest": {
+    "strictIntervalStarts": 0.2500034244999999,
+    "strictIntervalEnds": 0.2549109427689673,
+    "exampleParameter": 0.2501034244999999,
+    "exampleXYZ_mm": [
+      -41.591678,
+      27.998345,
+      -80.008322
+    ],
+    "direction": "toe-edge"
+  },
+  "perSideResults": [
+    {
+      "sign": -1,
+      "rigidToeWorldOrientationUnchanged": true,
+      "threeSegmentsSupportFollowYOnly": [
+        [
+          1,
+          [
+            0,
+            -83.0,
+            -15.8
+          ],
+          [
+            0,
+            16.0,
+            -15.8
+          ],
+          []
+        ],
+        [
+          2,
+          [
+            0,
+            16.0,
+            -15.8
+          ],
+          [
+            0,
+            24.0,
+            -15.8
+          ],
+          []
+        ],
+        [
+          3,
+          [
+            0,
+            24.0,
+            -15.8
+          ],
+          [
+            0,
+            32.0,
+            -15.8
+          ],
+          []
+        ]
+      ],
+      "toeDoesNotFollowCubeZ": true,
+      "afterSeatOutwardZ16Strict": [],
+      "firstWaypointNativeToeOnlySideAccessZ16Strict": [],
+      "conservativeMovingWholeToeBoxAdditionalSkin_mm": [
+        [
+          0,
+          [
+            {},
+            {},
+            {},
+            {}
+          ]
+        ],
+        [
+          0.25,
+          [
+            {},
+            {},
+            {},
+            {}
+          ]
+        ],
+        [
+          0.5,
+          [
+            {},
+            {},
+            {},
+            {}
+          ]
+        ],
+        [
+          0.6,
+          [
+            {},
+            {
+              "BASE": [
+                259,
+                "32524.dat",
+                0.925,
+                1.0,
+                [
+                  0.0,
+                  23.4,
+                  -15.8
+                ]
+              ]
+            },
+            {
+              "BASE": [
+                259,
+                "32524.dat",
+                0.0,
+                1.0,
+                [
+                  0.0,
+                  24.0,
+                  -15.8
+                ]
+              ]
+            },
+            {
+              "BASE": [
+                259,
+                "32524.dat",
+                0.0,
+                0.0,
+                [
+                  0.0,
+                  32.0,
+                  -15.8
+                ]
+              ]
+            }
+          ]
+        ]
+      ],
+      "misbuiltLongAxisParallelZContinuousContacts": [
+        [
+          1,
+          [
+            [
+              "B",
+              153,
+              "50945_nominal.dat",
+              {
+                "strictIntervalStarts": 0.23436946262266514,
+                "strictIntervalEnds": 0.23467134237700343,
+                "exampleParameter": 0.23446946262266513,
+                "exampleXYZ_mm": [
+                  0.32359,
+                  -55.787523,
+                  -27.335654
+                ],
+                "direction": "toe-edge"
+              }
+            ],
+            [
+              "B",
+              152,
+              "42610.dat",
+              {
+                "strictIntervalStarts": 0.2487715039648277,
+                "strictIntervalEnds": 0.2488262707406035,
+                "exampleParameter": 0.2487988873527156,
+                "exampleXYZ_mm": [
+                  -1.288922,
+                  -54.36891,
+                  -27.143697
+                ],
+                "direction": "toe-edge"
+              }
+            ],
+            [
+              "B",
+              151,
+              "32062.dat",
+              {
+                "strictIntervalStarts": 0.2871039533077159,
+                "strictIntervalEnds": 0.28761336939575,
+                "exampleParameter": 0.28720395330771586,
+                "exampleXYZ_mm": [
+                  -2.725502,
+                  -50.566809,
+                  -26.076312
+                ],
+                "direction": "toe-edge"
+              }
+            ]
+          ]
+        ],
+        [
+          2,
+          []
+        ],
+        [
+          3,
+          [
+            [
+              "BASE",
+              259,
+              "32524.dat",
+              {
+                "strictIntervalStarts": 1.9999999999955614e-05,
+                "strictIntervalEnds": 0.006227784456943639,
+                "exampleParameter": 0.00011999999999995562,
+                "exampleXYZ_mm": [
+                  -1.225886,
+                  28.00096,
+                  -10.955647
+                ],
+                "direction": "stationary-edge"
+              }
+            ]
+          ]
+        ]
+      ],
+      "misbuiltLongAxisParallelZOutwardsContacts": [
+        [
+          "BASE",
+          259,
+          "32524.dat",
+          {
+            "strictIntervalStarts": 0.0,
+            "strictIntervalEnds": 0.025783848500000026,
+            "exampleParameter": 0.0001,
+            "exampleXYZ_mm": [
+              2.54556,
+              30.147341,
+              -11.6
+            ],
+            "direction": "toe-edge"
+          }
+        ]
+      ]
+    },
+    {
+      "sign": 1,
+      "rigidToeWorldOrientationUnchanged": true,
+      "threeSegmentsSupportFollowYOnly": [
+        [
+          1,
+          [
+            0,
+            -83.0,
+            15.8
+          ],
+          [
+            0,
+            16.0,
+            15.8
+          ],
+          []
+        ],
+        [
+          2,
+          [
+            0,
+            16.0,
+            15.8
+          ],
+          [
+            0,
+            24.0,
+            15.8
+          ],
+          []
+        ],
+        [
+          3,
+          [
+            0,
+            24.0,
+            15.8
+          ],
+          [
+            0,
+            32.0,
+            15.8
+          ],
+          []
+        ]
+      ],
+      "toeDoesNotFollowCubeZ": true,
+      "afterSeatOutwardZ16Strict": [],
+      "firstWaypointNativeToeOnlySideAccessZ16Strict": [],
+      "conservativeMovingWholeToeBoxAdditionalSkin_mm": [
+        [
+          0,
+          [
+            {},
+            {},
+            {},
+            {}
+          ]
+        ],
+        [
+          0.25,
+          [
+            {},
+            {},
+            {},
+            {}
+          ]
+        ],
+        [
+          0.5,
+          [
+            {},
+            {},
+            {},
+            {}
+          ]
+        ],
+        [
+          0.6,
+          [
+            {},
+            {
+              "BASE": [
+                261,
+                "32524.dat",
+                0.925,
+                1.0,
+                [
+                  0.0,
+                  23.4,
+                  15.8
+                ]
+              ]
+            },
+            {
+              "BASE": [
+                261,
+                "32524.dat",
+                0.0,
+                1.0,
+                [
+                  0.0,
+                  24.0,
+                  15.8
+                ]
+              ]
+            },
+            {
+              "BASE": [
+                261,
+                "32524.dat",
+                0.0,
+                0.0,
+                [
+                  0.0,
+                  32.0,
+                  15.8
+                ]
+              ]
+            }
+          ]
+        ]
+      ],
+      "misbuiltLongAxisParallelZContinuousContacts": [
+        [
+          1,
+          []
+        ],
+        [
+          2,
+          []
+        ],
+        [
+          3,
+          [
+            [
+              "BASE",
+              261,
+              "32524.dat",
+              {
+                "strictIntervalStarts": 1.9999999999944514e-05,
+                "strictIntervalEnds": 0.036114718147042826,
+                "exampleParameter": 0.00011999999999994452,
+                "exampleXYZ_mm": [
+                  -1.887613,
+                  28.00096,
+                  10.513408
+                ],
+                "direction": "toe-edge"
+              }
+            ]
+          ]
+        ]
+      ],
+      "misbuiltLongAxisParallelZOutwardsContacts": [
+        [
+          "BASE",
+          261,
+          "32524.dat",
+          {
+            "strictIntervalStarts": 0.0,
+            "strictIntervalEnds": 0.02578384850000003,
+            "exampleParameter": 0.0001,
+            "exampleXYZ_mm": [
+              2.54556,
+              30.147341,
+              11.6
+            ],
+            "direction": "toe-edge"
+          }
+        ]
+      ]
+    }
+  ],
+  "afterOutwardToeInnerEdgeBeyondNominalCube_mm": 0.2,
+  "conservativeHalfMillimetreToeInflationOnlyAgainstOldMachine": true,
+  "verifiedSupportHardwareInstalled": false,
+  "assumedGroundOrGuide": false,
+  "actualSeatingOrTransferProven": false
+}

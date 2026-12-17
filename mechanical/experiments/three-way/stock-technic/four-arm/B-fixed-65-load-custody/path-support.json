@@ -1,0 +1,177 @@
+{
+  "status": "LOCAL NECESSARY SUPPORT CHECK: NO ORIGINAL TRAY CUSTODY BEFORE TERMINAL SEAT; HOLD INDEPENDENT WEIGHT TRANSFER",
+  "convention": "Original LDraw XYZ mm with +Y down, ideal 56 mm body no rotation; original tray held in high geometric pose",
+  "geometry_publish_ref": "0a0a0fba221b335f88fe62a96f172432de038706",
+  "original_high_tray_moving_parts": 100,
+  "original_sha_manifest": "1822799cb1343b76b44c51a72eabf02459e41abe74e6a69e39b22efc73b2b02d",
+  "model_path": [
+    [
+      0.0,
+      -115.0,
+      8.0
+    ],
+    [
+      0.0,
+      -16.0,
+      8.0
+    ],
+    [
+      0.0,
+      -8.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "cube_bottom_Y": [
+    -87.0,
+    12.0,
+    20.0,
+    28.0
+  ],
+  "native_common_three_deck_y": 28.0,
+  "necessary_deck_shoulder_gap_at_path_stations_mm": [
+    115.0,
+    16.0,
+    8.0,
+    0.0
+  ],
+  "first_original_surface_in_offset_or_diagonal_footprint": {
+    "part": "32526.dat",
+    "original_role": "z_locator_positiveZ_L",
+    "tri_index": 6,
+    "earliest_hard_original_height_Y_mm": 20.400000000000002,
+    "native_mesh_triangle_XYZ_mm": [
+      [
+        -16.0,
+        20.400000000000002,
+        36.0
+      ],
+      [
+        -16.0,
+        20.400000000000002,
+        28.0
+      ],
+      [
+        -17.37772,
+        20.67396,
+        28.0
+      ]
+    ],
+    "clipped_point_XYZ_mm": [
+      -16.0,
+      20.400000000000002,
+      35.999999
+    ]
+  },
+  "min_original_surface_in_fixed_Z0_footprint": {
+    "part": "32524.dat",
+    "original_role": "seat_deck_-8",
+    "tri_index": 68,
+    "earliest_hard_original_height_Y_mm": 28.0,
+    "native_mesh_triangle_XYZ_mm": [
+      [
+        24.0,
+        28.0,
+        -11.600000000000001
+      ],
+      [
+        25.37772,
+        28.0,
+        -11.32604
+      ],
+      [
+        25.22464,
+        28.0,
+        -10.95648
+      ]
+    ],
+    "clipped_point_XYZ_mm": [
+      24.0,
+      28.0,
+      -11.600000000000001
+    ]
+  },
+  "conservative_no_vertical_support_at_segment_endpoints_first_two_mm": [
+    8.400000000000002,
+    0.40000000000000213
+  ],
+  "tighter_diagonal_separation_lower_bound_and_native_footprint_witness": {
+    "mm": 0.40000000000000213,
+    "part": "32526.dat",
+    "original_role": "z_locator_positiveZ_L",
+    "triangle": 6,
+    "XYZ_mm": [
+      -16.0,
+      20.400000000000002,
+      28.0
+    ]
+  },
+  "centered_on_nominal_seat_pressure_hull": {
+    "support_projection_bounds_XZ_mm": [
+      [
+        -27.6,
+        -11.600000000000001
+      ],
+      [
+        27.6,
+        11.600000000000001
+      ]
+    ],
+    "signed_interior_margin_at_center_mm": 11.600000000000001,
+    "contact_body_names": [
+      "seat_corner_longpin_-16_-8",
+      "seat_corner_longpin_-16_8",
+      "seat_corner_longpin_16_-8",
+      "seat_corner_longpin_16_8",
+      "seat_deck_-8",
+      "seat_deck_0",
+      "seat_deck_8",
+      "seat_middle_deck_pin_-16",
+      "seat_middle_deck_pin_16",
+      "x_locator_deck_root_-8",
+      "x_locator_deck_root_8"
+    ]
+  },
+  "centered_three_decks_alone": {
+    "support_projection_bounds_XZ_mm": [
+      [
+        -27.6,
+        -11.600000000000001
+      ],
+      [
+        27.6,
+        11.600000000000001
+      ]
+    ],
+    "signed_interior_margin_at_center_mm": 11.600000000000001,
+    "contact_body_names": [
+      "seat_deck_-8",
+      "seat_deck_0",
+      "seat_deck_8"
+    ]
+  },
+  "centered_middle_original_32524_alone": {
+    "support_projection_bounds_XZ_mm": [
+      [
+        -27.6,
+        -3.6
+      ],
+      [
+        27.6,
+        3.6
+      ]
+    ],
+    "signed_interior_margin_at_center_mm": 3.6,
+    "contact_body_names": [
+      "seat_deck_0"
+    ]
+  },
+  "claim_bounds": "Positive gaps rule out lending the original tray gravity support before seating within this crop. Exact border friction, B/R/L/F load, stiffness, forces and full clearance were not checked.",
+  "operator_risk": "An independent continuous carrier/guide would have to carry the cube all the way to genuine seating and acceptance. A human is not the only theoretical carrier, but none is verified in this candidate; the clear path is not hands-free.",
+  "no_machine_or_controls_used": true,
+  "no_new_software_gate": true
+}
