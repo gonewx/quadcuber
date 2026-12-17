@@ -1,0 +1,197 @@
+{
+  "status": "HOLD read-only existing solver/primitive evidence, no force or continuous clearance",
+  "workUnderExistingFixedBRouteFromAlreadyLoadedState": true,
+  "minimumOneLayerPrimitives": {
+    "R": {
+      "B_open_original_gate_reject": "目标夹臂或正交双臂反扭矩支撑未确认"
+    },
+    "logicalBPhysicalF": {
+      "B_open_F_turn_and_empty_reset_accept": true
+    }
+  },
+  "coverage72": {
+    "U": [
+      "F"
+    ],
+    "R": [
+      "R"
+    ],
+    "F": [
+      "F"
+    ],
+    "D": [
+      "F"
+    ],
+    "L": [
+      "L"
+    ],
+    "B": [
+      "F"
+    ]
+  },
+  "twoCases": {
+    "a": {
+      "moves": 22,
+      "counts": {
+        "R": 3,
+        "L": 3,
+        "F": 16
+      },
+      "BRequiredByDigitalLayerGate": 6,
+      "BIndependentPhysicalFLayerGate": 16,
+      "originalWholeX_count": 13,
+      "xEmptyReturnsOnF_B_count": 19,
+      "B0_all_steps": true,
+      "earliestPhysicalF": {
+        "index0": 0,
+        "move": "U'",
+        "activeArm": "F",
+        "atThisLayerOriginalBJawClosed": true,
+        "mandatoryAnchor": [
+          "R",
+          "L"
+        ],
+        "negativeOrPositiveQ": -1,
+        "mapping": {
+          "R": "R",
+          "L": "L",
+          "U": "B",
+          "D": "F",
+          "F": "U",
+          "B": "D"
+        },
+        "without": {
+          "B_open_F_turn_and_empty_reset_accept": true
+        }
+      },
+      "earliestRorL": {
+        "index0": 1,
+        "move": "L'",
+        "activeArm": "L",
+        "atThisLayerOriginalBJawClosed": true,
+        "mandatoryAnchor": [
+          "F",
+          "B"
+        ],
+        "negativeOrPositiveQ": -1,
+        "mapping": {
+          "R": "R",
+          "L": "L",
+          "U": "B",
+          "D": "F",
+          "F": "U",
+          "B": "D"
+        },
+        "without": {
+          "B_open_original_gate_reject": "目标夹臂或正交双臂反扭矩支撑未确认"
+        }
+      },
+      "earliestSignedXQuarter": {
+        "index0": 1,
+        "move": "L'",
+        "activeArm": "L",
+        "atThisLayerOriginalBJawClosed": true,
+        "mandatoryAnchor": [
+          "F",
+          "B"
+        ],
+        "negativeOrPositiveQ": -1,
+        "mapping": {
+          "R": "R",
+          "L": "L",
+          "U": "B",
+          "D": "F",
+          "F": "U",
+          "B": "D"
+        },
+        "without": {
+          "B_open_original_gate_reject": "目标夹臂或正交双臂反扭矩支撑未确认"
+        }
+      }
+    },
+    "b": {
+      "moves": 22,
+      "counts": {
+        "R": 5,
+        "L": 5,
+        "F": 12
+      },
+      "BRequiredByDigitalLayerGate": 10,
+      "BIndependentPhysicalFLayerGate": 12,
+      "originalWholeX_count": 11,
+      "xEmptyReturnsOnF_B_count": 21,
+      "B0_all_steps": true,
+      "earliestPhysicalF": {
+        "index0": 1,
+        "move": "F",
+        "activeArm": "F",
+        "atThisLayerOriginalBJawClosed": true,
+        "mandatoryAnchor": [
+          "R",
+          "L"
+        ],
+        "negativeOrPositiveQ": 1,
+        "mapping": {
+          "R": "R",
+          "L": "L",
+          "U": "D",
+          "D": "U",
+          "F": "B",
+          "B": "F"
+        },
+        "without": {
+          "B_open_F_turn_and_empty_reset_accept": true
+        }
+      },
+      "earliestRorL": {
+        "index0": 0,
+        "move": "R2",
+        "activeArm": "R",
+        "atThisLayerOriginalBJawClosed": true,
+        "mandatoryAnchor": [
+          "F",
+          "B"
+        ],
+        "negativeOrPositiveQ": 2,
+        "mapping": {
+          "R": "R",
+          "L": "L",
+          "U": "U",
+          "D": "D",
+          "F": "F",
+          "B": "B"
+        },
+        "without": {
+          "B_open_original_gate_reject": "目标夹臂或正交双臂反扭矩支撑未确认"
+        }
+      },
+      "earliestSignedXQuarter": {
+        "index0": 2,
+        "move": "L'",
+        "activeArm": "L",
+        "atThisLayerOriginalBJawClosed": true,
+        "mandatoryAnchor": [
+          "F",
+          "B"
+        ],
+        "negativeOrPositiveQ": -1,
+        "mapping": {
+          "R": "R",
+          "L": "L",
+          "U": "D",
+          "D": "U",
+          "F": "B",
+          "B": "F"
+        },
+        "without": {
+          "B_open_original_gate_reject": "目标夹臂或正交双臂反扭矩支撑未确认"
+        }
+      }
+    }
+  },
+  "emptyXafterHandoffRequiresF_B": true,
+  "BOpenForBothSignedWholeX": true,
+  "singleBOpeningAfterRLAlreadyOpenRejects": true,
+  "temporalNote": "Opening the B jaw in the primitive witness never changes any B roll-lock flag in hardware; there is no such measured state in this model. Original working candidate still parks B0.",
+  "doesNotModifyFirmwareOrCommitCube": true
+}
