@@ -1,0 +1,1263 @@
+{
+  "status": "HOLD_REAL_OPTICAL_HARDWARE_AND_METROLOGY_NOT_AVAILABLE",
+  "originalSHA": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "sourceFilesSHA256": {
+    "build.py": "3a694d83966e61914265a09652c120293c828bbc552818889a21f73a5c2a7ec0",
+    "fixtures-validation.json": "4637fc728dabe76aba3c6dc9f9401c39083cc55491a72c0e366d5b8f8f5f470e",
+    "r5-base.ldr": "9258497010a0e5e0cdb4535a9d08a05d789e4d2fed8303668de4d19f5e150f71"
+  },
+  "axes": "U along right arm, V downward, W side-to-side transverse, mm",
+  "mode": "D nominal low 40.8 mm, both upper tray keys retracted per original, arms all closed 0 except the declared static R/L roll hypotheses",
+  "eyeWorldUVWmm": [
+    [
+      0.0,
+      -180.0,
+      -50.0
+    ],
+    [
+      0.0,
+      -180.0,
+      50.0
+    ]
+  ],
+  "focalPxOnlySynthetic": 900,
+  "lookAtUVWmm": [
+    0.0,
+    -27.0,
+    0.0
+  ],
+  "realSeamNote": "only ideal top layer-side surface proxies here; real grooves, lighting and identity unverified",
+  "observations": [
+    {
+      "idealCubeShiftWmm": 0.0,
+      "headMeshWorldRollAboutUdeg": 0.0,
+      "idealUsesFrozenNoiselessSyntheticCameraOnly": true,
+      "arms": {
+        "R": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.27191071,
+                -8.0
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 147,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.27191071,
+                8.0
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                40.29512859,
+                -37.19991071,
+                8.0
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 376,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                -9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                -9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.06745884,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": 0.0,
+          "rawUpperPairMidWMinusSeamCenterMm": 0.0,
+          "rawMidpointContributionFromRollMm": 0.0,
+          "separatedRelativeHeadWmm": 0.0,
+          "thirdPointAreaTwiceMm2": 256.0
+        },
+        "L": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.27191071,
+                -8.0
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 313,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.27191071,
+                8.0
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                -40.29512859,
+                -37.19991071,
+                8.0
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 358,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                -9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                -9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                9.33333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.06745884,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": 0.0,
+          "rawUpperPairMidWMinusSeamCenterMm": 0.0,
+          "rawMidpointContributionFromRollMm": 0.0,
+          "separatedRelativeHeadWmm": 0.0,
+          "thirdPointAreaTwiceMm2": 256.0
+        }
+      }
+    },
+    {
+      "idealCubeShiftWmm": 0.8,
+      "headMeshWorldRollAboutUdeg": 1.0,
+      "idealUsesFrozenNoiselessSyntheticCameraOnly": true,
+      "arms": {
+        "R": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.12646246,
+                -8.6667185
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 147,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.40570097,
+                7.33084462
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                40.29512859,
+                -37.33386424,
+                7.3495536
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 376,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                -8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                -8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.04726265,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": 1.0,
+          "rawUpperPairMidWMinusSeamCenterMm": -1.46793694,
+          "rawMidpointContributionFromRollMm": -0.66793694,
+          "separatedRelativeHeadWmm": -0.8,
+          "thirdPointAreaTwiceMm2": 256.0
+        },
+        "L": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.12646246,
+                -8.6667185
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 313,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.40570097,
+                7.33084462
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                -40.29512859,
+                -37.33386424,
+                7.3495536
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 358,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                -8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                -8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.04726265,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": 1.0,
+          "rawUpperPairMidWMinusSeamCenterMm": -1.46793694,
+          "rawMidpointContributionFromRollMm": -0.66793694,
+          "separatedRelativeHeadWmm": -0.8,
+          "thirdPointAreaTwiceMm2": 256.0
+        }
+      }
+    },
+    {
+      "idealCubeShiftWmm": -0.8,
+      "headMeshWorldRollAboutUdeg": -1.0,
+      "idealUsesFrozenNoiselessSyntheticCameraOnly": true,
+      "arms": {
+        "R": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.40570097,
+                -7.33084462
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 147,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.12646246,
+                8.6667185
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                40.29512859,
+                -37.05462573,
+                8.64800952
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 376,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.04726265,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": -1.0,
+          "rawUpperPairMidWMinusSeamCenterMm": 1.46793694,
+          "rawMidpointContributionFromRollMm": 0.66793694,
+          "separatedRelativeHeadWmm": 0.8,
+          "thirdPointAreaTwiceMm2": 256.0
+        },
+        "L": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.40570097,
+                -7.33084462
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 313,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.12646246,
+                8.6667185
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                -40.29512859,
+                -37.05462573,
+                8.64800952
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 358,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.04726265,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": -1.0,
+          "rawUpperPairMidWMinusSeamCenterMm": 1.46793694,
+          "rawMidpointContributionFromRollMm": 0.66793694,
+          "separatedRelativeHeadWmm": 0.8,
+          "thirdPointAreaTwiceMm2": 256.0
+        }
+      }
+    },
+    {
+      "idealCubeShiftWmm": -0.8,
+      "headMeshWorldRollAboutUdeg": 1.0,
+      "idealUsesFrozenNoiselessSyntheticCameraOnly": true,
+      "arms": {
+        "R": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.12646246,
+                -8.6667185
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 147,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                24.33108098,
+                -38.40570097,
+                7.33084462
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                40.29512859,
+                -37.33386424,
+                7.3495536
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 146,
+                "triangle0Based": 376,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                12.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                18.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.04726265,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": 1.0,
+          "rawUpperPairMidWMinusSeamCenterMm": 0.13206306,
+          "rawMidpointContributionFromRollMm": -0.66793694,
+          "separatedRelativeHeadWmm": 0.8,
+          "thirdPointAreaTwiceMm2": 256.0
+        },
+        "L": {
+          "rays": {
+            "nearWminus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.12646246,
+                -8.6667185
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 313,
+                "triangle0Based": 122,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "nearWplus": {
+              "nominalTargetUVWmm": [
+                -24.33108098,
+                -38.40570097,
+                7.33084462
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 122,
+                "vertex0Based": 0
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "secondStationWplus": {
+              "nominalTargetUVWmm": [
+                -40.29512859,
+                -37.33386424,
+                7.3495536
+              ],
+              "actualStockVertex": {
+                "part": "32449.dat",
+                "instanceOneBased": 314,
+                "triangle0Based": 358,
+                "vertex0Based": 1
+              },
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W-1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU12W+1": {
+              "nominalTargetUVWmm": [
+                -12.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W-1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                -10.13333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            },
+            "idealTopSeamReferenceAtU18W+1": {
+              "nominalTargetUVWmm": [
+                -18.0,
+                -28.0,
+                8.53333333
+              ],
+              "actualStockVertex": null,
+              "viewBoth": [
+                {
+                  "clearInNominalStaticMesh": true
+                },
+                {
+                  "clearInNominalStaticMesh": true
+                }
+              ]
+            }
+          },
+          "minConvergenceDeg": 36.04726265,
+          "allBothViewClear": true,
+          "geometryOnlyRollDeg": 1.0,
+          "rawUpperPairMidWMinusSeamCenterMm": 0.13206306,
+          "rawMidpointContributionFromRollMm": -0.66793694,
+          "separatedRelativeHeadWmm": 0.8,
+          "thirdPointAreaTwiceMm2": 256.0
+        }
+      }
+    }
+  ],
+  "originalTrayDirectStopRaysSeparateRecord": {
+    "R": [
+      {
+        "clearInNominalStaticMesh": false,
+        "occluder": "arm-100",
+        "part": "32523.dat",
+        "triangle": 1129,
+        "pointUVWmm": [
+          60.4,
+          37.742,
+          -18.29
+        ]
+      },
+      {
+        "clearInNominalStaticMesh": false,
+        "occluder": "stock-184:R_inner9L",
+        "part": "40490.dat",
+        "triangle": 3746,
+        "pointUVWmm": [
+          68.4,
+          66.582,
+          0.41
+        ]
+      }
+    ],
+    "L": [
+      {
+        "clearInNominalStaticMesh": false,
+        "occluder": "stock-204:L_inner9L",
+        "part": "40490.dat",
+        "triangle": 3746,
+        "pointUVWmm": [
+          -68.4,
+          66.582,
+          -0.41
+        ]
+      },
+      {
+        "clearInNominalStaticMesh": false,
+        "occluder": "arm-267",
+        "part": "32523.dat",
+        "triangle": 1129,
+        "pointUVWmm": [
+          -60.4,
+          37.742,
+          18.29
+        ]
+      }
+    ]
+  },
+  "offAxisCounterexampleAtNominal": {
+    "R": {
+      "idealTopSeamReferenceAtU12W-1": {
+        "clearInNominalStaticMesh": true
+      },
+      "idealTopSeamReferenceAtU12W+1": {
+        "clearInNominalStaticMesh": true
+      },
+      "idealTopSeamReferenceAtU18W-1": {
+        "clearInNominalStaticMesh": false,
+        "occluder": "arm-154",
+        "part": "50945_nominal.dat",
+        "triangle": 448,
+        "pointUVWmm": [
+          17.36947192,
+          -36.12680631,
+          -1.29993859
+        ]
+      },
+      "idealTopSeamReferenceAtU18W+1": {
+        "clearInNominalStaticMesh": true
+      }
+    },
+    "L": {
+      "idealTopSeamReferenceAtU12W-1": {
+        "clearInNominalStaticMesh": true
+      },
+      "idealTopSeamReferenceAtU12W+1": {
+        "clearInNominalStaticMesh": true
+      },
+      "idealTopSeamReferenceAtU18W-1": {
+        "clearInNominalStaticMesh": false,
+        "occluder": "arm-321",
+        "part": "50945_nominal.dat",
+        "triangle": 449,
+        "pointUVWmm": [
+          -17.36947192,
+          -36.12680631,
+          -1.29993859
+        ]
+      },
+      "idealTopSeamReferenceAtU18W+1": {
+        "clearInNominalStaticMesh": true
+      }
+    }
+  },
+  "realCameraAndActualInstrumentAvailable": false,
+  "realFixtureOperated": false,
+  "forcesOrMechanicalReleaseProven": false
+}
