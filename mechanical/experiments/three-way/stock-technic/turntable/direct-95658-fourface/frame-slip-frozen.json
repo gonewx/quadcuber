@@ -1,0 +1,146 @@
+{
+  "status": "HOLD_OPEN_FRAME_BIDIRECTIONAL_TORQUE_SHAPE_CANDIDATE_BUT_INDEPENDENT_AXIAL_SLIDE_OFF_AND_LATERAL_TRAVEL",
+  "exactUnaffectedParents": "95658/39793 + four 2780; no change to pin poses or motor geometry",
+  "onlyTrialAddition": "native 64179 centered at [22,0,0] rigid, same orientation relative to 39793",
+  "newFrameBoundsMm": [
+    [
+      18.0,
+      -20.0,
+      -28.0
+    ],
+    [
+      26.0,
+      20.0,
+      28.0
+    ]
+  ],
+  "oldDrivenBlockBoundsMm": [
+    [
+      12.0,
+      -12.0,
+      -11.6
+    ],
+    [
+      20.0,
+      12.0,
+      11.6
+    ]
+  ],
+  "nominalAxialEnvelopeOverlapMm": 2.000000000000007,
+  "frameHasNoAxialEnvelopeOverlapBeyondPositiveMm": 2.000000000000007,
+  "wholePartNoUnintendedStaticInterference": {},
+  "signedRelativeTorqueContactByAngleOnly": {
+    "-2.0": {
+      "realDriven39793": [
+        18.4097,
+        -11.7993,
+        5.9572
+      ],
+      "realStator": null
+    },
+    "-1.0": {
+      "realDriven39793": [
+        18.3821,
+        -11.8986,
+        5.9159
+      ],
+      "realStator": null
+    },
+    "-0.1": {
+      "realDriven39793": [
+        18.3571,
+        -11.9898,
+        5.8785
+      ],
+      "realStator": null
+    },
+    "0.0": {
+      "realDriven39793": null,
+      "realStator": null
+    },
+    "0.1": {
+      "realDriven39793": [
+        18.3571,
+        11.9898,
+        5.8785
+      ],
+      "realStator": null
+    },
+    "1.0": {
+      "realDriven39793": [
+        18.3821,
+        11.8986,
+        5.9159
+      ],
+      "realStator": null
+    },
+    "2.0": {
+      "realDriven39793": [
+        18.4097,
+        11.7993,
+        5.9572
+      ],
+      "realStator": null
+    }
+  },
+  "axialUnseatCounterexample": {
+    "initialToOutwardMm": [
+      0,
+      8
+    ],
+    "stepMm": 0.25,
+    "allFrozenComponentsChecked": true,
+    "anyStrictSample": {},
+    "axialEnvelopeSeparationFrom39793AndPinTipsAfterPositive2Mm": true,
+    "noForceOrToleranceClaim": true
+  },
+  "centreSideShiftCounterexamples": {
+    "1/-1": {
+      "lastNonIntersectingSampleMm": 0.0,
+      "firstStrictSampleMm": -0.025,
+      "strictXYZmm": [
+        18.3543,
+        11.975,
+        5.8743
+      ]
+    },
+    "1/1": {
+      "lastNonIntersectingSampleMm": 0.0,
+      "firstStrictSampleMm": 0.025,
+      "strictXYZmm": [
+        18.3543,
+        -11.975,
+        5.8743
+      ]
+    },
+    "2/-1": {
+      "lastNonIntersectingSampleMm": -8.4,
+      "firstStrictSampleMm": -8.425,
+      "strictXYZmm": [
+        18.4,
+        -0.0289,
+        11.5943
+      ]
+    },
+    "2/1": {
+      "lastNonIntersectingSampleMm": 8.4,
+      "firstStrictSampleMm": 8.425,
+      "strictXYZmm": [
+        18.4,
+        -0.0289,
+        -11.5943
+      ]
+    }
+  },
+  "commonWholeRollToMotorStatorOnly": {
+    "spanDeg": [
+      -180,
+      180
+    ],
+    "stepDeg": 1.0,
+    "sampleCount": 361,
+    "anyStrictSample": {},
+    "notContinuous": true
+  },
+  "hardwareOrRemoteChanges": false
+}
