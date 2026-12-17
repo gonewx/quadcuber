@@ -35,9 +35,16 @@ EXTRA = tuple(STOCK/p for p in (
 EXTRA_CLOSURE = STOCK/"in-hand/five-x-level-shoe-stock-outboard-inspection.mpd"
 EXTRA_ARGS = tuple(n+".dat" for n in ("32269","3706","6536","15100","6558","42610","32140","87083"))
 FAMILIES = ("four-arm","in-hand","turntable")
+# Source-only transitive imports exercised by the original cassette-trial.py
+# when the final 14-frame viewer is regenerated from this exact slim tree.
+PALM_AUDIT_CODE = tuple(STOCK/"in-hand"/name for name in (
+    "five-x-level-shoe-band-install-path.py", "five-x-heel-belt-tube.py",
+    "five-x-heel-audit.py", "five-x-module-audit.py", "five-ev3-medium-audit.py",
+    "five-native-audit.py", "five-native-v3-audit.py",
+))
 ARTS = ("web/native-presentation.json","web/candidate-colors.ldr","web/vendor/THREE-LICENSE",
         "generated/mechanical/models",THREE/"viewer",*(THREE/k for k in FAMILIES),
-        *EXTRA,EXTRA_CLOSURE)
+        *EXTRA,EXTRA_CLOSURE,*PALM_AUDIT_CODE)
 FILE = re.compile(r"(?im)^0\s+FILE[ \t]+([^\r\n]+)[\r\n]+")
 ROOTS = ("c40-closed-stock-coupon-hold.ldr","c20-open-box-approach-plus16.ldr",
          "c50-no-carrier-pins-escape-plus8.ldr")
