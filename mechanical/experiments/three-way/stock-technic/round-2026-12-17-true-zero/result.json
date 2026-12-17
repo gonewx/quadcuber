@@ -1,0 +1,92 @@
+{
+  "status": "HOLD_NO_GEOMETRIC_OR_PHYSICAL_EQUIVALENCE_CLAIM",
+  "sourceGit": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "sourceSHA256": {
+    "four-arm/runtime.js": "1838cafc3331f48a4ca154876544dac205473be2e1bbce0297cb7273f7b41730",
+    "four-arm/README.md": "f88f3a495f4cac96f6cda63d13211fcd6462ce8a0d3d10a90c3c92a78189ed09",
+    "four-arm/fixtures-validation.json": "4637fc728dabe76aba3c6dc9f9401c39083cc55491a72c0e366d5b8f8f5f470e",
+    "core/cube3.js": "9d90915f3bf67b3b73110c589447ad88a79f11657b4234d8952a686c585ffbc4"
+  },
+  "lowerTray": {
+    "emptyOrRegrip": {
+      "anchor": "F/B remain closed",
+      "rollOrder": [
+        "R",
+        "L",
+        "F",
+        "B"
+      ],
+      "headRollDegrees": [
+        180,
+        -180,
+        0,
+        0
+      ],
+      "cubeOrientationUnchanged": true,
+      "layerStateDidNotAdvance": true
+    },
+    "primitiveTargetAndOrthogonalAnchorAdmitModulo180": true,
+    "alternateRollIncomingPlanRejected": "上一段未回到四爪工作基准，不能续编",
+    "alternateRollUnloadStartRejected": true,
+    "movingWholeFlipPairStarts180Rejected": "整翻须零位同轴夹紧，正交对开且竖直，同步接力",
+    "openedOrthogonalPairAt180AllowedByWholeFlipPrimitive": true
+  },
+  "upperTray": {
+    "raisedWithFB180FromLegalLowStateRejected": "托盘移动前须F/B零位已承重、R/L开至50°",
+    "upperCommandToFB180Rejection": "上位仅允许 F/B 50°↔0°装卸轨迹",
+    "exact50AllOpenRequiredForInsertAndRemove": true,
+    "syntheticAlternateInsertRejection": "装方需要托盘上位及四爪开在装料角",
+    "syntheticAlternateRemoveRejection": "卸方需要托盘上位承重及四爪开在装料角",
+    "both32054AreTrayIndexOnly": true,
+    "nominalCadMountChecksNotARollPermit": true
+  },
+  "distinct180Meanings": {
+    "emptyHeadVsCube": {
+      "emptyRHead180LeavesCubeOrientationAndFaceMapUnchanged": true
+    },
+    "wholeCube": {
+      "constructedByTwoLegalQuarterFlipsWithEmptyHeadReset": true,
+      "headRollDegrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientationMatrix": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "faceMap": {
+        "R": "R",
+        "L": "L",
+        "U": "D",
+        "D": "U",
+        "F": "B",
+        "B": "F"
+      },
+      "layerCounterUnchanged": true,
+      "fixedLogicalFace": "F",
+      "physicalArmAtIdentity": "B",
+      "physicalArmAfterCubeX180": "F"
+    },
+    "logicalLayerR2": {
+      "rHeadReaches180": true,
+      "physicalWholeCubeOrientationUnchanged": true,
+      "independentNonSymmetric54StickerStateChanges": true
+    },
+    "manualLoad": {
+      "initialSessionAssumesIdentity": true,
+      "sameLogicalSessionReinsertInheritsPreviousOrientation": true,
+      "actualManualPlacementSensed": false
+    }
+  },
+  "noHardwareOrGeometrySurvey": true,
+  "noForceOrRetentionProved": true
+}
