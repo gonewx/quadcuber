@@ -1,0 +1,159 @@
+{
+  "status": "KINEMATIC CONSTRAINT ONLY: absolute tooth phase and installed fit HOLD",
+  "source": "same frozen original F arm at full-open; no loaded grasp, movement or machine instrumentation",
+  "same_signed_world_axis": [
+    0,
+    0,
+    -1
+  ],
+  "native_axes_LDraw": {
+    "ring": [
+      0,
+      0,
+      1
+    ],
+    "pinion": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "centres_mm": {
+    "turntable": [
+      0.0,
+      0.0,
+      104.0
+    ],
+    "pinion": [
+      -40.0,
+      0.0,
+      104.0
+    ],
+    "projected_distance": 40.0
+  },
+  "counts": {
+    "turntable": 60,
+    "turntable_repeated_five_tooth_subparts": 12,
+    "pinion": 24
+  },
+  "signed_relation": "60*(F-65) + 24*(pinion-pinion_at_F65) = 0 when external teeth engaged without slip; candidate offset still unknown, tooth contact phase modulo 15 degrees",
+  "tooth_spacing_deg": {
+    "ring": 6.0,
+    "pinion": 15.0,
+    "quarter_cross_axis_shift_preserves_tooth_phase": true
+  },
+  "digital_trace": [
+    {
+      "F_nominal_deg": 65,
+      "large_delta_from_F65_deg": 0,
+      "small_required_delta_same_signed_axis_deg": -0.0,
+      "small_tooth_relative_modulo_15_deg": 0.0,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 60,
+      "large_delta_from_F65_deg": -5,
+      "small_required_delta_same_signed_axis_deg": 12.5,
+      "small_tooth_relative_modulo_15_deg": 12.5,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 55,
+      "large_delta_from_F65_deg": -10,
+      "small_required_delta_same_signed_axis_deg": 25.0,
+      "small_tooth_relative_modulo_15_deg": 10.0,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 50,
+      "large_delta_from_F65_deg": -15,
+      "small_required_delta_same_signed_axis_deg": 37.5,
+      "small_tooth_relative_modulo_15_deg": 7.5,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 45,
+      "large_delta_from_F65_deg": -20,
+      "small_required_delta_same_signed_axis_deg": 50.0,
+      "small_tooth_relative_modulo_15_deg": 5.0,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 40,
+      "large_delta_from_F65_deg": -25,
+      "small_required_delta_same_signed_axis_deg": 62.5,
+      "small_tooth_relative_modulo_15_deg": 2.5,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 35,
+      "large_delta_from_F65_deg": -30,
+      "small_required_delta_same_signed_axis_deg": 75.0,
+      "small_tooth_relative_modulo_15_deg": 0.0,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 30,
+      "large_delta_from_F65_deg": -35,
+      "small_required_delta_same_signed_axis_deg": 87.5,
+      "small_tooth_relative_modulo_15_deg": 12.5,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 25,
+      "large_delta_from_F65_deg": -40,
+      "small_required_delta_same_signed_axis_deg": 100.0,
+      "small_tooth_relative_modulo_15_deg": 10.0,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 20,
+      "large_delta_from_F65_deg": -45,
+      "small_required_delta_same_signed_axis_deg": 112.5,
+      "small_tooth_relative_modulo_15_deg": 7.5,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 15,
+      "large_delta_from_F65_deg": -50,
+      "small_required_delta_same_signed_axis_deg": 125.0,
+      "small_tooth_relative_modulo_15_deg": 5.0,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 10,
+      "large_delta_from_F65_deg": -55,
+      "small_required_delta_same_signed_axis_deg": 137.5,
+      "small_tooth_relative_modulo_15_deg": 2.5,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 5,
+      "large_delta_from_F65_deg": -60,
+      "small_required_delta_same_signed_axis_deg": 150.0,
+      "small_tooth_relative_modulo_15_deg": 0.0,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    },
+    {
+      "F_nominal_deg": 0,
+      "large_delta_from_F65_deg": -65,
+      "small_required_delta_same_signed_axis_deg": 162.5,
+      "small_tooth_relative_modulo_15_deg": 12.5,
+      "counterfactual_old_model_keeps_small_angle_deg": 0
+    }
+  ],
+  "old_frozen_small_gear_raw_only": {
+    "F_angle_deg": 0.0,
+    "strict_intersection_xyz_mm": [
+      -29.9853,
+      6.5863,
+      102.6309
+    ],
+    "interpretation": "nominal model does not propagate drive angle. This sole fixed-tooth point is incompatible as CAD, not an installed gear collision or a calibrated phi. Set no index from this."
+  },
+  "missing": [
+    "installed absolute engaged phase and both signed backlash at the original 40 mm mount",
+    "positive bidirectional load path and full applicable external-flank and own supports certification"
+  ],
+  "servo_or_motor_commands": 0
+}

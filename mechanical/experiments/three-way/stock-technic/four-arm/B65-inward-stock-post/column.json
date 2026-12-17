@@ -1,0 +1,421 @@
+{
+  "status": "COLUMN ASSEMBLY AND LOCAL NOMINAL GEOMETRY POSITIVE; FULL >=1MM SCREEN FAILS; NO PHYSICAL ACCEPTANCE",
+  "base_source": "9b1bc6115f4940d5227bad8dd282f9b5c32c9e27 plus independently pinned work-lock report",
+  "scope": "Same OEM 32523 with old 15100 and two 2780; +X front post turned inward. Original top 3 decks, dual 32054 keys, base and lower lever unchanged.",
+  "registry": {
+    "old_32523_XYZ_mm": [
+      16,
+      56,
+      16
+    ],
+    "candidate_32523_XYZ_mm": [
+      16,
+      56,
+      0
+    ],
+    "unchanged_upper_axis_anchor": {
+      "native": "6558",
+      "base_index0": 266,
+      "positionXYZ_mm": [
+        16,
+        40,
+        8
+      ],
+      "axis": "Y"
+    },
+    "reversed_existing_15100": {
+      "base_index0": 255,
+      "positionXYZ_mm": [
+        16,
+        48,
+        8
+      ],
+      "rotation_change_world_Y_deg": 180
+    },
+    "lower_retained_lock_axes": [
+      {
+        "native": "2780",
+        "base_index0": 256,
+        "positionXYZ_mm": [
+          16,
+          56,
+          4
+        ],
+        "into_old_L_chord_index0": 217
+      },
+      {
+        "native": "2780",
+        "base_index0": 257,
+        "positionXYZ_mm": [
+          16,
+          64,
+          4
+        ],
+        "into_old_L_chord_index0": 220
+      }
+    ]
+  },
+  "candidate_order_only_in_isolated_CAD": [
+    {
+      "part_index0": 254,
+      "name": "seat_column_16_16",
+      "full_translation_deltaXYZ_mm": [
+        0,
+        -32,
+        0
+      ],
+      "strict_matching_pairs": [],
+      "unmatched_real_crossing_count": 0
+    },
+    {
+      "part_index0": 255,
+      "name": "seat_support15100_16_16",
+      "full_translation_deltaXYZ_mm": [
+        0,
+        0,
+        -32
+      ],
+      "strict_matching_pairs": [
+        [
+          0.7750049999999998,
+          [
+            "BASE",
+            254,
+            "32523.dat",
+            "seat_column_16_16"
+          ],
+          true,
+          [
+            14.84,
+            45.8,
+            3.2
+          ]
+        ]
+      ],
+      "unmatched_real_crossing_count": 0
+    },
+    {
+      "part_index0": 256,
+      "name": "seat_column_pin_16_16_56",
+      "full_translation_deltaXYZ_mm": [
+        0,
+        0,
+        -32
+      ],
+      "strict_matching_pairs": [
+        [
+          0.5250049999999998,
+          [
+            "BASE",
+            217,
+            "32525.dat",
+            "L_bridge_chord56"
+          ],
+          true,
+          [
+            18.5204,
+            56.4,
+            11.2
+          ]
+        ],
+        [
+          0.7750049999999997,
+          [
+            "BASE",
+            254,
+            "32523.dat",
+            "seat_column_16_16"
+          ],
+          true,
+          [
+            15.005252,
+            58.40216,
+            3.2
+          ]
+        ]
+      ],
+      "unmatched_real_crossing_count": 0
+    },
+    {
+      "part_index0": 257,
+      "name": "seat_column_pin_16_16_64",
+      "full_translation_deltaXYZ_mm": [
+        0,
+        0,
+        -32
+      ],
+      "strict_matching_pairs": [
+        [
+          0.5250049999999998,
+          [
+            "BASE",
+            220,
+            "32525.dat",
+            "L_bridge_chord64"
+          ],
+          true,
+          [
+            18.5204,
+            64.4,
+            11.2
+          ]
+        ],
+        [
+          0.7750049999999997,
+          [
+            "BASE",
+            254,
+            "32523.dat",
+            "seat_column_16_16"
+          ],
+          true,
+          [
+            15.005252,
+            66.40216,
+            3.2
+          ]
+        ]
+      ],
+      "unmatched_real_crossing_count": 0
+    },
+    {
+      "part_index0": 266,
+      "name": "seat_corner_longpin_16_8",
+      "full_translation_deltaXYZ_mm": [
+        0,
+        32,
+        0
+      ],
+      "strict_matching_pairs": [
+        [
+          0.27500499999999994,
+          [
+            "BASE",
+            261,
+            "32524.dat",
+            "seat_deck_8"
+          ],
+          true,
+          [
+            17.838711,
+            28.8,
+            6.161655
+          ]
+        ],
+        [
+          0.5250049999999999,
+          [
+            "BASE",
+            258,
+            "14720.dat",
+            "seat_H"
+          ],
+          true,
+          [
+            17.838711,
+            36.8,
+            6.161655
+          ]
+        ],
+        [
+          0.7750049999999999,
+          [
+            "BASE",
+            255,
+            "15100.dat",
+            "seat_support15100_16_16"
+          ],
+          true,
+          [
+            15.6,
+            44.8,
+            10.5204
+          ]
+        ]
+      ],
+      "unmatched_real_crossing_count": 0
+    }
+  ],
+  "wrong_route_back_to_R_chord_original_pins_real_overlap": [
+    {
+      "new_pin_index0": 256,
+      "old_blocking_pin_index0": 252,
+      "strict_native_witness_world_mm": [
+        17.4877,
+        54.1631,
+        -6.9935
+      ]
+    },
+    {
+      "new_pin_index0": 257,
+      "old_blocking_pin_index0": 253,
+      "strict_native_witness_world_mm": [
+        17.4877,
+        62.1631,
+        -6.9935
+      ]
+    }
+  ],
+  "conservative_all_13_return_intervals_for_new_four_only": {
+    "lowest": {
+      "lower_bound_mm": 8.154727842127915,
+      "moving": {
+        "group": "F",
+        "original_index0_or_id": 144,
+        "native": "50951.dat"
+      },
+      "fixed": {
+        "group": "BASE",
+        "original_index0_or_id": 256,
+        "native": "2780.dat"
+      },
+      "xyz_axis_gap_mm": [
+        -0.1634261130565986,
+        -5.968225502370313,
+        8.154727842127915
+      ],
+      "interval_angle_deg": [
+        5,
+        10
+      ],
+      "angular_mid_to_end_bound_mm": 2.4680065979340964
+    },
+    "ties": [
+      [
+        5,
+        10
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        15,
+        20
+      ],
+      [
+        20,
+        25
+      ],
+      [
+        25,
+        30
+      ]
+    ]
+  },
+  "conservative_all_13_return_intervals_same_machine": {
+    "lowest": {
+      "lower_bound_mm": 0.5547278421279138,
+      "moving": {
+        "group": "F",
+        "original_index0_or_id": 144,
+        "native": "50951.dat"
+      },
+      "fixed": {
+        "group": "BASE",
+        "original_index0_or_id": 283,
+        "native": "32316.dat"
+      },
+      "xyz_axis_gap_mm": [
+        -12.7520548426867,
+        -1.6062469756769033,
+        0.5547278421279138
+      ],
+      "interval_angle_deg": [
+        40,
+        45
+      ],
+      "angular_mid_to_end_bound_mm": 2.4680065979340964
+    },
+    "ties": [
+      [
+        40,
+        45
+      ],
+      [
+        45,
+        50
+      ],
+      [
+        50,
+        55
+      ],
+      [
+        55,
+        60
+      ],
+      [
+        60,
+        65
+      ]
+    ]
+  },
+  "independent_actual_mesh_distance_upper_witness_below_1mm": {
+    "angle_deg": 59.53553478213573,
+    "new_scene_moving_F144_OEM_tire_vertex_world_mm": [
+      43.85843759181239,
+      22.549496717375114,
+      20.154727842127915
+    ],
+    "fixed_existing_BASE284_18654_vertex_world_mm": [
+      44.0,
+      22.622280000000003,
+      19.326040000000003
+    ],
+    "distance_mm": 0.8438369874164954,
+    "not_claimed_exact_global_distance": true
+  },
+  "candidate_four_linear_down_continuous_against_static_and_assumed_arms": [
+    {
+      "part_index0": 254,
+      "checked_fixed_and_other_arms_count": 880,
+      "strict_continuous_hits": []
+    },
+    {
+      "part_index0": 255,
+      "checked_fixed_and_other_arms_count": 880,
+      "strict_continuous_hits": []
+    },
+    {
+      "part_index0": 256,
+      "checked_fixed_and_other_arms_count": 880,
+      "strict_continuous_hits": []
+    },
+    {
+      "part_index0": 257,
+      "checked_fixed_and_other_arms_count": 880,
+      "strict_continuous_hits": []
+    }
+  ],
+  "candidate_four_relative_short_lever_continuous": {
+    "lower_bound_mm": 1.6530427454154952,
+    "tray_drop_interval_mm": [
+      40.4,
+      40.8
+    ],
+    "base_piece_to_lever": [
+      [
+        "BASE",
+        254
+      ],
+      "32523.dat",
+      "nose bush -8"
+    ],
+    "box_alone_lower_bound_mm": 0.22562584220406912,
+    "cylinder_assisted_lower_bound_mm": 1.6530427454154952,
+    "covered_segments": 102,
+    "scope": "nominal; arm check assumes F/B0 closed, R/L open65. Keys retained in high CAD but not assumed to move during down model. No loaded acceptance or extraction approval."
+  },
+  "source_mesh_native_update_hashes": {
+    "50951.dat": "8f97782a8af019882df7c439b4d6bcd703b9f1157a37e65929efc89811adf05d",
+    "4-4ring7.dat": "5599c51cfd4e26ca17174bec38de75403cee7d66387d6585aa05f6aebffca40f",
+    "t01o0556.dat": "c783993d34a4658f4a4fdee94cff3e04e92c36403209841953017f61395420e2"
+  },
+  "physical_hold": [
+    "actual seating, old pin friction/retention, real loads, stiffness, sag and pressure path remain separate.",
+    "1mm screen concerns whole F return; not achieved, no shifting unchanged X locator or averaging away tire error"
+  ],
+  "original_ideal_cube_clearance_reused_neither_as_post_nor_drive_check": true,
+  "hardware_commands": 0,
+  "remote_changes": 0
+}
