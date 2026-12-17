@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none';">
+<title>QuadCuber · 外置50原厂姿态与故障</title>
+<style>{{CSS}}</style></head>
+<body><header><span class="brand">QUADCUBER</span><span class="chip">原厂机构审阅</span><span class="offline">离线候选</span></header>
+<main><section class="intro"><div><p class="eyebrow">单臂转台 · 外置50局部件</p><h1>退出姿态与硬碰</h1></div>
+<p>选择一个同版原生检查点。红态独立打开，不能从正常姿态自动前往。没有连续动画、驱动或解方；这不是实机验证。</p></section>
+<div class="workspace">
+<section class="viewport" aria-labelledby="model-title">
+<div class="stage-head"><div><h2 id="model-title">选择一个检查点</h2><span id="pose-line">活动16件同一 +Y 位移，固定34件保留</span></div><span id="status-badge" class="hold">未放行</span></div>
+<div id="view" tabindex="0" aria-label="原厂3D视图：拖动旋转，滚轮或双指缩放"></div>
+<div class="navtool" aria-label="视角工具"><button data-camera="iso">等轴</button><button data-camera="front">正视</button><button data-camera="side">侧视</button><button data-camera="top">俯视</button><button id="zoom-out" aria-label="缩小">−</button><button id="zoom-in" aria-label="放大">+</button><button id="reset">重置视角</button><button id="full">全屏</button></div>
+<p class="render" id="render-status" role="status" aria-live="polite">先选一个检查点。</p>
+</section>
+<aside class="review" aria-label="原生证据控制">
+<div class="select"><label for="sample">同版检查点</label><select id="sample"></select></div>
+<div class="pose-controls"><button id="prev">前一个检查点</button><button id="next">后一个检查点</button></div>
+<div class="sample-note"><p id="sample-note"></p><p id="model-stats"></p></div>
+<div class="fault-panel">
+<button class="fault-opening" id="inspect-fault">单独查看 +40.25 mm 硬碰</button>
+<button id="acknowledge-fault" hidden>返回此前选过的正常证据</button>
+</div>
+<p id="evidence-feedback" role="status" aria-live="polite"></p>
+<details><summary>动作无匹配的例子</summary><button id="missing-b">B 整方</button> <button id="missing-d">D 底层</button></details>
+<button class="export" id="download" disabled>导出本姿态 MPD</button>
+<details><summary>冻结来源及 SHA</summary><p id="source-note"></p><code id="source-hash"></code></details>
+</aside></div>
+<details class="notices"><summary>原厂零件来源与许可</summary>
+<p>只含冻结 LDraw 六种真实件号及69个署名闭包段。本候选仅本地验证；历史 11478 的 CCAL 2.0 分发条件须独立复核，不能发布。本页不含 88738 raw、近似舵机、旧600模型或其他构型。各部件作者和许可证见导出头部及对应依赖清单。LEGO 商标归 LEGO Group。</p><pre>{{LICENSE}}</pre></details>
+</main><footer>数字刚体局部证据 · 无控制接口 · 非装机许可</footer>
+<script id="payload" type="application/json">{{PAYLOAD}}</script>
+<script id="pose-review-gate">{{GATE}}</script>
+<script id="native-renderer">{{RENDERER}}</script>
+</body></html>

@@ -1,0 +1,46 @@
+# DRAFT ONLY: do not copy to .github/workflows until repo owner provisions and approves this runner.
+name: QuadCuber native assets browser acceptance
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-local-browser:
+    if: github.repository == 'gonewx/quadcuber' && github.ref == 'refs/heads/feat/stock-technic-mechanics'
+    runs-on: [self-hosted, linux, quadcuber-native-browser]
+    timeout-minutes: 20
+    steps:
+      - name: Verify authorized checkout and preprovisioned offline tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          for name in QC_APPROVED_CHECKOUT QC_REAL_CHROMIUM QC_APPROVED_DD9887 QC_APPROVED_STOCK_FOUR_ARM QC_APPROVED_R8_SOURCE; do
+            test -n "$(printenv "$name")"
+          done
+          test "$(git -C "$QC_APPROVED_CHECKOUT" rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git -C "$QC_APPROVED_CHECKOUT" status --porcelain --untracked-files=no)"
+          python -B -c 'import playwright, numpy, scipy'
+          "$QC_REAL_CHROMIUM" --version
+      - name: Rebuild exact authorized same-repo inputs and test Chromium offline
+        shell: bash
+        run: |
+          set -euo pipefail
+          d="$QC_APPROVED_CHECKOUT/mechanical/experiments/three-way/stock-technic/native-viewer"
+          t=$(mktemp -d)
+          trap 'rm -rf "$t"' EXIT
+          # Existing revision-frozen prepare command, pending owner review and check-in.
+          # Source git must already contain approved object data. Do not fetch privately held input.
+          # Keep this helper a sibling, so the strict source-only self-hash list is not widened.
+          prep="$d/preflight/prepare_pinned_inputs.py"
+          printf '%s  %s\n' '3cb67a249fe67522c460e59023e2f9ed34b75d3aa5a011205e66ecb2a56ed5f9' "$prep" | sha256sum -c -
+          python -B "$prep" --repo "$QC_APPROVED_CHECKOUT" --output "$t/prepared"
+          python -B "$d/local-action-source/replay.py" --repo-dd9887 "$QC_APPROVED_DD9887" \
+            --stock-four-arm "$QC_APPROVED_STOCK_FOUR_ARM" --r8-source "$QC_APPROVED_R8_SOURCE" \
+            --repo-c5835d "$t/prepared/c5835d" --palm-zip "$t/prepared/OPEN-ROOF-CASSETTE-EVIDENCE.zip" \
+            --palm-licensed-mpd "$t/prepared/cassette-three-local-poses-embedded.mpd" --output "$t/build"
+          python -B "$d/browser-ci/real-browser-smoke.py" --chromium "$QC_REAL_CHROMIUM" \
+            --r8 "$t/build/R8-R3706-ORIGINAL-FEED-LOCAL-HOLD.html" \
+            --palm "$t/build/PALM-CASSETTE-14-SOURCE-STEPS-HOLD.html" \
+            --table "$t/build/QuadCuber-outboard50-shaft-fault-5-LOCAL-HOLD.html" \
+            --report "$t/qa.json" || { test ! -f "$t/qa.json" || cat "$t/qa.json"; exit 1; }
+          cat "$t/qa.json"
