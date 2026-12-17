@@ -1,0 +1,466 @@
+{
+  "scope": "invented samples only",
+  "checks": {
+    "complete synthetic structure": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "SYNTHETIC_SHAPE_ONLY",
+      "retained_geometry_and_observation_bridges": {
+        "manual->F": [
+          125,
+          130
+        ],
+        "F->transfer": [
+          215,
+          220
+        ]
+      },
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER",
+        "TRANSFER_DOSSIER"
+      ]
+    },
+    "reverse order of independent torque windows": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "SYNTHETIC_SHAPE_ONLY",
+      "retained_geometry_and_observation_bridges": {
+        "manual->F": [
+          125,
+          130
+        ],
+        "F->transfer": [
+          215,
+          220
+        ]
+      },
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER",
+        "TRANSFER_DOSSIER"
+      ]
+    },
+    "legacy grip flag as real load": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "WRONG_OR_PROXY_EVIDENCE",
+      "structural_dossiers": []
+    },
+    "old CAD sampled angles masquerading as full sweep": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "WRONG_OR_PROXY_EVIDENCE",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "continuous geometry replaced by false interval assertion": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "WHOLE_RIG_CERTIFICATE_INCOMPLETE",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "same torque wrench raw reused on two loads": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RAW_REPLAY",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "re-label synthetic as external": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "SOURCE_CLASS_MISMATCH",
+      "structural_dossiers": []
+    },
+    "manual load material received after first decision": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RECEIPT_UNAVAILABLE_AT_FIRST_DECISION",
+      "structural_dossiers": []
+    },
+    "comfortable data after original transfer decision": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RECEIPT_UNAVAILABLE_AT_FIRST_DECISION",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "late torque proof after first transfer decision": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RECEIPT_UNAVAILABLE_AT_FIRST_DECISION",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "modified immutable observation payload": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "SEALED_PAYLOAD_CHANGED",
+      "structural_dossiers": []
+    },
+    "lost action timestamp": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "MISSING_OR_BAD_ANCHOR",
+      "structural_dossiers": []
+    },
+    "negative torque missing": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RECEIPT_MISSING",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "two asynchronous source clocks": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "IDENTITY_PATH_OR_CLOCK_MISMATCH",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "windows merely separated": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "NO_ADJACENT_OBSERVATION_BRIDGE",
+      "structural_dossiers": []
+    },
+    "uncertainty collapses authored bridge": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "NO_ADJACENT_OBSERVATION_BRIDGE",
+      "structural_dossiers": []
+    },
+    "F begins before proven manual first decision": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "ACTION_BEFORE_PRIOR_DECISION",
+      "structural_dossiers": []
+    },
+    "historical cube trial replayed": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RUN_OR_PLAN_UNBOUND",
+      "structural_dossiers": []
+    },
+    "missing individual timestamp": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "GAP_OR_BAD_TIME",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "handoff evidence with a continuity gap": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "GAP_OR_BAD_TIME",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "B reads 180 as if zero": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "B_ZERO_OR_180_AMBIGUOUS",
+      "structural_dossiers": []
+    },
+    "B lock angle but no physical axial stop": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "B_PHYSICAL_LOCK_INCOMPLETE",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "misidentified right key copied from left": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "EITHER_KEY_NOT_PHYSICALLY_RETAINED",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "hands clear in view, but outside camera is occluded": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "OCCLUSION_OR_HAND_NOT_CLEARED",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "seal-time uncertainty reaches past first decision": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RECEIPT_UNAVAILABLE_AT_FIRST_DECISION",
+      "structural_dossiers": []
+    },
+    "F command zero ambiguously reads detent": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "F_ZERO_UNPROVEN",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "missing first irreversible decision timestamp": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "MISSING_OR_BAD_ANCHOR",
+      "structural_dossiers": []
+    },
+    "F certificate arriving after motion began": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "RECEIPT_UNAVAILABLE_AT_FIRST_DECISION",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "overlapping incompatible signed torque intervals": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "SIGN_WINDOWS_OVERLAP_OR_BEFORE_FULL_SUPPORT",
+      "structural_dossiers": []
+    },
+    "external-looking labels still not authenticated": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "INDEPENDENT_RAW_PHYSICAL_REVIEW_REQUIRED",
+      "retained_geometry_and_observation_bridges": {
+        "manual->F": [
+          125,
+          130
+        ],
+        "F->transfer": [
+          215,
+          220
+        ]
+      },
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER",
+        "TRANSFER_DOSSIER"
+      ]
+    },
+    "hole in F actual observations": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "GAP_OR_BAD_TIME",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "frame at F0 does not cover final transfer": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "CERTIFIED_WINDOW_NOT_COVERED",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    },
+    "separate actual returns cannot be backdated before seal": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "CERTIFIED_WINDOW_NOT_COVERED",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER"
+      ]
+    },
+    "second signed force malformed": {
+      "state": "HOLD",
+      "physical_acceptance": false,
+      "may_run_F": false,
+      "may_lower_tray": false,
+      "may_remove_either_key": false,
+      "hardware_commands": 0,
+      "layer_commits": 0,
+      "reason": "SIGNED_TORQUE_INVALID",
+      "structural_dossiers": [
+        "MANUAL_DOSSIER",
+        "F_TRACE_DOSSIER"
+      ]
+    }
+  }
+}
