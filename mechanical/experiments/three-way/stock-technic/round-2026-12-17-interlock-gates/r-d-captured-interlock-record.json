@@ -1,0 +1,888 @@
+{
+  "status": "HOLD_TWO_INDEPENDENT_GEOMETRIC_REJECTIONS_NO_CAPTURED_INTERLOCK_ASSEMBLED",
+  "original_frozen": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "coordinate": "+V is downward; +W insertion distance; R world +U rotation",
+  "old_D_low_mm": 40.8,
+  "original_D_body_count": 100,
+  "original_W_round_guide": {
+    "id": "original-tray-fixed-fixture-139:mount bridge N-96",
+    "part_id": "32316.dat",
+    "origin_UVW_mm": [
+      80.0,
+      96.0,
+      -40.0
+    ],
+    "placement_matrix": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "native_bbox_mm": [
+      [
+        60.400000000000006,
+        92.4,
+        -44.0
+      ],
+      [
+        99.60000000000001,
+        99.60000000000001,
+        -36.0
+      ]
+    ]
+  },
+  "original_W_round_guide_native_radius_mm": [
+    2.353926323000501,
+    2.4000570300770523
+  ],
+  "independent_detent_backstop_not_modelled": true,
+  "native_W_tongue_low_and_return": [
+    {
+      "tip_W_mm": -24.1,
+      "part": {
+        "id": "stock-4519-D-vertical-rise-veto",
+        "part_id": "4519.dat",
+        "origin_UVW_mm": [
+          80.0,
+          96.0,
+          -36.1
+        ],
+        "placement_matrix": [
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "native_bbox_mm": [
+          [
+            77.6,
+            93.6,
+            -48.1
+          ],
+          [
+            82.4,
+            98.4,
+            -24.1
+          ]
+        ]
+      },
+      "W_insert_length_mm": 24.0,
+      "low_insert_surface_events": [],
+      "low_at_rest_strict": [],
+      "D_full_rise_surface_events": [],
+      "swept_AABB_original_D_W_min_mm": [],
+      "low_005_cap_contact_W_plane_area_mm2": 0
+    },
+    {
+      "tip_W_mm": -24.0,
+      "part": {
+        "id": "stock-4519-D-vertical-rise-veto",
+        "part_id": "4519.dat",
+        "origin_UVW_mm": [
+          80.0,
+          96.0,
+          -36.0
+        ],
+        "placement_matrix": [
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "native_bbox_mm": [
+          [
+            77.6,
+            93.6,
+            -48.0
+          ],
+          [
+            82.4,
+            98.4,
+            -24.0
+          ]
+        ]
+      },
+      "W_insert_length_mm": 24.0,
+      "low_insert_surface_events": [
+        {
+          "ids": [
+            "stock-4519-D-vertical-rise-veto",
+            "original-tray-moving-fixture-004:R_axle56"
+          ],
+          "ldraw": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 454,
+          "encountering_native_triangle_pairs": 174,
+          "first_exact_encounter": {
+            "s_enter_mm": 23.99999999999643,
+            "s_exit_mm": 24.0,
+            "actual_mesh_triangles": [
+              23,
+              15
+            ]
+          }
+        },
+        {
+          "ids": [
+            "stock-4519-D-vertical-rise-veto",
+            "original-tray-moving-fixture-005:R_bush56_-18"
+          ],
+          "ldraw": [
+            "4519.dat",
+            "32123a.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 368,
+          "encountering_native_triangle_pairs": 157,
+          "first_exact_encounter": {
+            "s_enter_mm": 23.999999999999996,
+            "s_exit_mm": 24.0,
+            "actual_mesh_triangles": [
+              11,
+              176
+            ]
+          }
+        }
+      ],
+      "low_at_rest_strict": [],
+      "D_full_rise_surface_events": [
+        {
+          "ids": [
+            "original-tray-moving-fixture-004:R_axle56",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32073.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 964,
+          "encountering_native_triangle_pairs": 742,
+          "first_exact_encounter": {
+            "s_enter_mm": 0.0,
+            "s_exit_mm": 0.7999999999999972,
+            "actual_mesh_triangles": [
+              2,
+              16
+            ]
+          }
+        },
+        {
+          "ids": [
+            "original-tray-moving-fixture-005:R_bush56_-18",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 1276,
+          "encountering_native_triangle_pairs": 970,
+          "first_exact_encounter": {
+            "s_enter_mm": 0.0,
+            "s_exit_mm": 0.8000000000000924,
+            "actual_mesh_triangles": [
+              28,
+              23
+            ]
+          }
+        },
+        {
+          "ids": [
+            "original-tray-moving-fixture-008:R_bush64_-22",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 1824,
+          "encountering_native_triangle_pairs": 1432,
+          "first_exact_encounter": {
+            "s_enter_mm": 2.799999999999997,
+            "s_exit_mm": 2.799999999999997,
+            "actual_mesh_triangles": [
+              118,
+              0
+            ]
+          }
+        },
+        {
+          "ids": [
+            "original-tray-moving-fixture-007:R_axle64",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32073.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 1160,
+          "encountering_native_triangle_pairs": 960,
+          "first_exact_encounter": {
+            "s_enter_mm": 4.0,
+            "s_exit_mm": 4.0,
+            "actual_mesh_triangles": [
+              9,
+              0
+            ]
+          }
+        }
+      ],
+      "swept_AABB_original_D_W_min_mm": [
+        [
+          "original-tray-moving-fixture-004:R_axle56",
+          -24.0
+        ],
+        [
+          "original-tray-moving-fixture-005:R_bush56_-18",
+          -24.0
+        ],
+        [
+          "original-tray-moving-fixture-007:R_axle64",
+          -24.0
+        ],
+        [
+          "original-tray-moving-fixture-008:R_bush64_-22",
+          -24.0
+        ]
+      ],
+      "low_005_cap_contact_W_plane_area_mm2": 3.033305899006791
+    },
+    {
+      "tip_W_mm": -23.9,
+      "part": {
+        "id": "stock-4519-D-vertical-rise-veto",
+        "part_id": "4519.dat",
+        "origin_UVW_mm": [
+          80.0,
+          96.0,
+          -35.9
+        ],
+        "placement_matrix": [
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "native_bbox_mm": [
+          [
+            77.6,
+            93.6,
+            -47.9
+          ],
+          [
+            82.4,
+            98.4,
+            -23.9
+          ]
+        ]
+      },
+      "W_insert_length_mm": 24.0,
+      "low_insert_surface_events": [
+        {
+          "ids": [
+            "stock-4519-D-vertical-rise-veto",
+            "original-tray-moving-fixture-004:R_axle56"
+          ],
+          "ldraw": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 454,
+          "encountering_native_triangle_pairs": 174,
+          "first_exact_encounter": {
+            "s_enter_mm": 23.899999999996425,
+            "s_exit_mm": 24.0,
+            "actual_mesh_triangles": [
+              23,
+              15
+            ]
+          }
+        },
+        {
+          "ids": [
+            "stock-4519-D-vertical-rise-veto",
+            "original-tray-moving-fixture-005:R_bush56_-18"
+          ],
+          "ldraw": [
+            "4519.dat",
+            "32123a.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 368,
+          "encountering_native_triangle_pairs": 158,
+          "first_exact_encounter": {
+            "s_enter_mm": 23.89999999999999,
+            "s_exit_mm": 24.0,
+            "actual_mesh_triangles": [
+              27,
+              70
+            ]
+          }
+        }
+      ],
+      "low_at_rest_strict": [
+        {
+          "ids": [
+            "stock-4519-D-vertical-rise-veto",
+            "original-tray-moving-fixture-004:R_axle56"
+          ],
+          "ldraw": [
+            "4519.dat",
+            "32073.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            80.79666666666667,
+            98.24146333333334,
+            -24.0
+          ]
+        },
+        {
+          "ids": [
+            "stock-4519-D-vertical-rise-veto",
+            "original-tray-moving-fixture-005:R_bush56_-18"
+          ],
+          "ldraw": [
+            "4519.dat",
+            "32123a.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "witness_world_mm": [
+            82.32042995639618,
+            96.39984946534584,
+            -23.9
+          ]
+        }
+      ],
+      "D_full_rise_surface_events": [
+        {
+          "ids": [
+            "original-tray-moving-fixture-004:R_axle56",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32073.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 768,
+          "encountering_native_triangle_pairs": 558,
+          "first_exact_encounter": {
+            "s_enter_mm": 0.0,
+            "s_exit_mm": 0.7999999999999972,
+            "actual_mesh_triangles": [
+              2,
+              16
+            ]
+          }
+        },
+        {
+          "ids": [
+            "original-tray-moving-fixture-005:R_bush56_-18",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 1056,
+          "encountering_native_triangle_pairs": 736,
+          "first_exact_encounter": {
+            "s_enter_mm": 0.0,
+            "s_exit_mm": 0.8000000000000688,
+            "actual_mesh_triangles": [
+              28,
+              23
+            ]
+          }
+        },
+        {
+          "ids": [
+            "original-tray-moving-fixture-008:R_bush64_-22",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32123a.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 1520,
+          "encountering_native_triangle_pairs": 1096,
+          "first_exact_encounter": {
+            "s_enter_mm": 2.7999999999999967,
+            "s_exit_mm": 2.799999999999997,
+            "actual_mesh_triangles": [
+              119,
+              0
+            ]
+          }
+        },
+        {
+          "ids": [
+            "original-tray-moving-fixture-007:R_axle64",
+            "stock-4519-D-vertical-rise-veto"
+          ],
+          "ldraw": [
+            "32073.dat",
+            "4519.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 960,
+          "encountering_native_triangle_pairs": 744,
+          "first_exact_encounter": {
+            "s_enter_mm": 3.9999999999999996,
+            "s_exit_mm": 4.3179025,
+            "actual_mesh_triangles": [
+              24,
+              0
+            ]
+          }
+        }
+      ],
+      "swept_AABB_original_D_W_min_mm": [
+        [
+          "original-tray-moving-fixture-004:R_axle56",
+          -24.0
+        ],
+        [
+          "original-tray-moving-fixture-005:R_bush56_-18",
+          -24.0
+        ],
+        [
+          "original-tray-moving-fixture-007:R_axle64",
+          -24.0
+        ],
+        [
+          "original-tray-moving-fixture-008:R_bush64_-22",
+          -24.0
+        ]
+      ],
+      "low_005_cap_contact_W_plane_area_mm2": 0
+    }
+  ],
+  "at_W_minus24_contact_cap_normal": [
+    0,
+    0,
+    1
+  ],
+  "up_axis": [
+    0,
+    -1,
+    0
+  ],
+  "cap_normal_dot_D_up": 0.0,
+  "no_friction_or_elastic_capture_counted": true,
+  "low_veto_has_no_valid_depth": true,
+  "physical_ring_original_id": "original-R-115:",
+  "original_park_key_fixture": [
+    {
+      "id": "one-negative-W-3707-direct-index",
+      "part_id": "3707.dat",
+      "origin_UVW_mm": [
+        96.0,
+        0.0,
+        -44.0
+      ],
+      "placement_matrix": [
+        [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "native_bbox_mm": [
+        [
+          93.6,
+          -2.4000000000000004,
+          -76.0
+        ],
+        [
+          98.4,
+          2.4000000000000004,
+          -12.0
+        ]
+      ]
+    },
+    {
+      "id": "fixed-independent-32278-spine-negative-W",
+      "part_id": "32278.dat",
+      "origin_UVW_mm": [
+        96.0,
+        48.0,
+        -48.0
+      ],
+      "placement_matrix": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "native_bbox_mm": [
+        [
+          92.4,
+          -11.600000000000001,
+          -52.0
+        ],
+        [
+          99.6,
+          107.6,
+          -44.0
+        ]
+      ]
+    },
+    {
+      "id": "inner-32316-round-guide",
+      "part_id": "32316.dat",
+      "origin_UVW_mm": [
+        96.0,
+        0.0,
+        -40.0
+      ],
+      "placement_matrix": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "native_bbox_mm": [
+        [
+          92.4,
+          -19.6,
+          -44.0
+        ],
+        [
+          99.6,
+          19.6,
+          -36.0
+        ]
+      ]
+    },
+    {
+      "id": "capture-repeat-tie-2780-v-8",
+      "part_id": "2780.dat",
+      "origin_UVW_mm": [
+        96.0,
+        -8.0,
+        -44.0
+      ],
+      "placement_matrix": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "native_bbox_mm": [
+        [
+          92.79978768,
+          -11.1204,
+          -52.0
+        ],
+        [
+          99.20021232,
+          -4.8796,
+          -36.0
+        ]
+      ]
+    },
+    {
+      "id": "capture-repeat-tie-2780-v8",
+      "part_id": "2780.dat",
+      "origin_UVW_mm": [
+        96.0,
+        8.0,
+        -44.0
+      ],
+      "placement_matrix": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "native_bbox_mm": [
+        [
+          92.79978768,
+          4.8796,
+          -52.0
+        ],
+        [
+          99.20021232,
+          11.1204,
+          -36.0
+        ]
+      ]
+    },
+    {
+      "id": "capture-repeat-tie-2780-v80",
+      "part_id": "2780.dat",
+      "origin_UVW_mm": [
+        96.0,
+        80.0,
+        -44.0
+      ],
+      "placement_matrix": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "native_bbox_mm": [
+        [
+          92.79978768,
+          76.8796,
+          -52.0
+        ],
+        [
+          99.20021232,
+          83.1204,
+          -36.0
+        ]
+      ]
+    },
+    {
+      "id": "capture-repeat-tie-2780-v96",
+      "part_id": "2780.dat",
+      "origin_UVW_mm": [
+        96.0,
+        96.0,
+        -44.0
+      ],
+      "placement_matrix": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "native_bbox_mm": [
+        [
+          92.79978768,
+          92.8796,
+          -52.0
+        ],
+        [
+          99.20021232,
+          99.1204,
+          -36.0
+        ]
+      ]
+    }
+  ],
+  "original_key_W_insertion_48mm_contact_test_ignores_only_guides": [
+    "fixed-independent-32278-spine-negative-W",
+    "inner-32316-round-guide"
+  ],
+  "key_insertion_roll_comparison": [
+    {
+      "world_R_roll_deg": -90.0,
+      "withdrawn_then_insert_W_plus_48mm_surface_events": [],
+      "fully_inserted_strict": []
+    },
+    {
+      "world_R_roll_deg": 0.0,
+      "withdrawn_then_insert_W_plus_48mm_surface_events": [
+        {
+          "ids": [
+            "one-negative-W-3707-direct-index",
+            "original-R-115:"
+          ],
+          "ldraw": [
+            "3707.dat",
+            "18938.dat"
+          ],
+          "material": [
+            "hard",
+            "hard"
+          ],
+          "swept_box_triangle_pairs": 484,
+          "encountering_native_triangle_pairs": 280,
+          "first_exact_encounter": {
+            "s_enter_mm": 40.79999999990205,
+            "s_exit_mm": 40.80000000075933,
+            "actual_mesh_triangles": [
+              62,
+              8
+            ]
+          }
+        }
+      ],
+      "fully_inserted_strict": []
+    },
+    {
+      "world_R_roll_deg": 90.0,
+      "withdrawn_then_insert_W_plus_48mm_surface_events": [],
+      "fully_inserted_strict": []
+    }
+  ],
+  "same_axial_key_depth_false_at_both_ordinary_quarters_even_if_rigidly_linked": true,
+  "no_retention_return_force_motor_or_physical_release_certified": true
+}

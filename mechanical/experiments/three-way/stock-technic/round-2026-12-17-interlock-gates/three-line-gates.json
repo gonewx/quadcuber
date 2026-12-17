@@ -1,0 +1,267 @@
+{
+  "status": "HOLD_THREE_SEPARATE_GATES_NOT_DEVICE_AUTHORIZATION",
+  "inputIdentitySHA256": {
+    "dd9887f:mechanical/experiments/three-way/four-arm/build.py": "3a694d83966e61914265a09652c120293c828bbc552818889a21f73a5c2a7ec0",
+    "dd9887f:mechanical/experiments/three-way/four-arm/fixtures-validation.json": "4637fc728dabe76aba3c6dc9f9401c39083cc55491a72c0e366d5b8f8f5f470e",
+    "dd9887f:mechanical/experiments/three-way/four-arm/runtime.js": "1838cafc3331f48a4ca154876544dac205473be2e1bbce0297cb7273f7b41730",
+    "recent-report-id:55013-shaft-draft.json": "361e17df52f85bfe86c41dee5e1ba202501ea59ee73046f7f77940be7c910ec9",
+    "recent-report-id:32054-cap-draft.json": "859971b5e514c6095625f0f044a4153891d146dad8ab62caafc14d704b36aecf",
+    "recent-report-id:evidence-alternate-fixed-path.json": "768b97854eaf8027adcf6d3f5e43c0160c88c9f9c776d0bf6b31e358b9104fdc",
+    "recent-report-id:evidence-two-elbows.json": "bb35455cb5a8fdd2c9f3e6db2baa5340afc0ccadf6aebfe5b4cc86b9ac088cf9"
+  },
+  "fourArm": {
+    "caseTags": [
+      "FB_CLOSED_COMMAND_ONLY",
+      "FB_FULLY_OPEN_NO_HANDOFF"
+    ],
+    "keyMotion": [
+      {
+        "case": "FB_CLOSED_COMMAND_ONLY",
+        "key": "R_working_key",
+        "originalNativePart": "32054.dat",
+        "movingAxisW": 1,
+        "actuatorTravelMm": 24,
+        "sameNamedHoleHostsExcluded": [
+          "R_inner9L",
+          "R_rear_nativeL"
+        ],
+        "sweptWholeBBoxUVWmm": [
+          [
+            68.4,
+            52.4,
+            -4.0
+          ],
+          [
+            75.6,
+            59.6,
+            44.0
+          ]
+        ],
+        "nearestFBWholeSweepBBoxGapMm": 32.4,
+        "nearestNamedNonHostOriginalPartBBoxGapMm": 0.8,
+        "separateGroupProof": {
+          "FB": {
+            "count": 334,
+            "lowerBoundMm": 32.4,
+            "limitingPart": "\u4fa7\u677f\u4e09\u5c42\u9500",
+            "limitingPartType": "6558.dat",
+            "notSeparatedByAABB": 0
+          },
+          "RL": {
+            "count": 334,
+            "lowerBoundMm": 2.92521581,
+            "limitingPart": "60483\u6839\u8f74\u652f\u67b6\uff08\u65e0\u5f00\u6321\u8f74\uff09",
+            "limitingPartType": "60483.dat",
+            "notSeparatedByAABB": 0
+          },
+          "originalStillNonHost": {
+            "count": 307,
+            "lowerBoundMm": 0.8,
+            "limitingPart": "R_bridge_chord56",
+            "limitingPartType": "32525.dat",
+            "notSeparatedByAABB": 0
+          }
+        },
+        "distanceToCentered56CubeByXmm": 40.4,
+        "distanceToOtherKeyFullSweepEnvelopeMm": 136.8
+      },
+      {
+        "case": "FB_CLOSED_COMMAND_ONLY",
+        "key": "L_working_key",
+        "originalNativePart": "32054.dat",
+        "movingAxisW": -1,
+        "actuatorTravelMm": 24,
+        "sameNamedHoleHostsExcluded": [
+          "L_inner9L",
+          "L_rear_nativeL"
+        ],
+        "sweptWholeBBoxUVWmm": [
+          [
+            -75.6,
+            52.4,
+            -44.0
+          ],
+          [
+            -68.4,
+            59.6,
+            4.0
+          ]
+        ],
+        "nearestFBWholeSweepBBoxGapMm": 32.4,
+        "nearestNamedNonHostOriginalPartBBoxGapMm": 0.8,
+        "separateGroupProof": {
+          "FB": {
+            "count": 334,
+            "lowerBoundMm": 32.4,
+            "limitingPart": "\u4fa7\u677f\u4e09\u5c42\u9500",
+            "limitingPartType": "6558.dat",
+            "notSeparatedByAABB": 0
+          },
+          "RL": {
+            "count": 334,
+            "lowerBoundMm": 2.92521581,
+            "limitingPart": "60483\u6839\u8f74\u652f\u67b6\uff08\u65e0\u5f00\u6321\u8f74\uff09",
+            "limitingPartType": "60483.dat",
+            "notSeparatedByAABB": 0
+          },
+          "originalStillNonHost": {
+            "count": 307,
+            "lowerBoundMm": 0.8,
+            "limitingPart": "L_bridge_chord56",
+            "limitingPartType": "32525.dat",
+            "notSeparatedByAABB": 0
+          }
+        },
+        "distanceToCentered56CubeByXmm": 40.4,
+        "distanceToOtherKeyFullSweepEnvelopeMm": 136.8
+      },
+      {
+        "case": "FB_FULLY_OPEN_NO_HANDOFF",
+        "key": "R_working_key",
+        "originalNativePart": "32054.dat",
+        "movingAxisW": 1,
+        "actuatorTravelMm": 24,
+        "sameNamedHoleHostsExcluded": [
+          "R_inner9L",
+          "R_rear_nativeL"
+        ],
+        "sweptWholeBBoxUVWmm": [
+          [
+            68.4,
+            52.4,
+            -4.0
+          ],
+          [
+            75.6,
+            59.6,
+            44.0
+          ]
+        ],
+        "nearestFBWholeSweepBBoxGapMm": 32.4,
+        "nearestNamedNonHostOriginalPartBBoxGapMm": 0.8,
+        "separateGroupProof": {
+          "FB": {
+            "count": 334,
+            "lowerBoundMm": 32.4,
+            "limitingPart": "\u4fa7\u677f\u4e09\u5c42\u9500",
+            "limitingPartType": "6558.dat",
+            "notSeparatedByAABB": 0
+          },
+          "RL": {
+            "count": 334,
+            "lowerBoundMm": 2.92521581,
+            "limitingPart": "60483\u6839\u8f74\u652f\u67b6\uff08\u65e0\u5f00\u6321\u8f74\uff09",
+            "limitingPartType": "60483.dat",
+            "notSeparatedByAABB": 0
+          },
+          "originalStillNonHost": {
+            "count": 307,
+            "lowerBoundMm": 0.8,
+            "limitingPart": "R_bridge_chord56",
+            "limitingPartType": "32525.dat",
+            "notSeparatedByAABB": 0
+          }
+        },
+        "distanceToCentered56CubeByXmm": 40.4,
+        "distanceToOtherKeyFullSweepEnvelopeMm": 136.8
+      },
+      {
+        "case": "FB_FULLY_OPEN_NO_HANDOFF",
+        "key": "L_working_key",
+        "originalNativePart": "32054.dat",
+        "movingAxisW": -1,
+        "actuatorTravelMm": 24,
+        "sameNamedHoleHostsExcluded": [
+          "L_inner9L",
+          "L_rear_nativeL"
+        ],
+        "sweptWholeBBoxUVWmm": [
+          [
+            -75.6,
+            52.4,
+            -44.0
+          ],
+          [
+            -68.4,
+            59.6,
+            4.0
+          ]
+        ],
+        "nearestFBWholeSweepBBoxGapMm": 32.4,
+        "nearestNamedNonHostOriginalPartBBoxGapMm": 0.8,
+        "separateGroupProof": {
+          "FB": {
+            "count": 334,
+            "lowerBoundMm": 32.4,
+            "limitingPart": "\u4fa7\u677f\u4e09\u5c42\u9500",
+            "limitingPartType": "6558.dat",
+            "notSeparatedByAABB": 0
+          },
+          "RL": {
+            "count": 334,
+            "lowerBoundMm": 2.92521581,
+            "limitingPart": "60483\u6839\u8f74\u652f\u67b6\uff08\u65e0\u5f00\u6321\u8f74\uff09",
+            "limitingPartType": "60483.dat",
+            "notSeparatedByAABB": 0
+          },
+          "originalStillNonHost": {
+            "count": 307,
+            "lowerBoundMm": 0.8,
+            "limitingPart": "L_bridge_chord56",
+            "limitingPartType": "32525.dat",
+            "notSeparatedByAABB": 0
+          }
+        },
+        "distanceToCentered56CubeByXmm": 40.4,
+        "distanceToOtherKeyFullSweepEnvelopeMm": 136.8
+      }
+    ],
+    "nominalJS": {
+      "openJawCommandRejected": true,
+      "closedCommandAcceptedRegardlessOfUnconsumedHoldSidecar": true,
+      "noSensorAttachedOrTested": true
+    },
+    "passiveExclusionOfWrongHandoffProved": false,
+    "partFamilyNotInTest": "U96 3707 index; separate proposal",
+    "falseState": "tray high with both upper 32054 keys and nominal cube still seated; F/B is not a proven support",
+    "unsafeStateNotSelectivelyObstructedInCurrentRigidGeometry": true,
+    "caveat": "no mating escape friction, force, hands or loaded play simulated; selective latch must act on actually acquired support, not jaw command"
+  },
+  "turntable": {
+    "positiveXShoulderFirstHardSampleMm": 0.85,
+    "positiveXNativeWitnessMm": [
+      -19.15,
+      -2.2188,
+      -11.0887
+    ],
+    "negativeXNativeShoulderWitnessInReport": null,
+    "negativeXProjectedEscapeIndependentOfFrictionMm": -66.0,
+    "negativeXTrueCapNominalConflictMm": [
+      -20.7281,
+      18.8,
+      -10.5412
+    ],
+    "bothSignsHaveBuildableHardStop": false,
+    "passNecessary": "same-version stops in both signs plus closed reaction into a fixed frame, assembly/service path and separate actual margin before lost axial key or mesh"
+  },
+  "palm": {
+    "bottomColumnCenterlineWitnessMm": [
+      48.0,
+      -87.6,
+      -48.0
+    ],
+    "bottomBaseBeamAxesClear": true,
+    "actualBottomColumnPinStrictCrossMm": [
+      48.1869,
+      -87.5628,
+      -50.3628
+    ],
+    "originalFourPillarCount": 4,
+    "recordedLayerMoves": 0,
+    "independentSamePalmReturn": false,
+    "passNecessary": "same original palm with two real independently anchored signed reaction paths, true service and retained joint, four columns kept and no external object contact"
+  },
+  "hardwareOperated": false,
+  "physicalReleaseAllowed": false,
+  "originalReportSHA256": "904f33c5f61d29a7fd545d3dadee2ef871b745ab1b959a2512f9d8ff1c41de2d"
+}
