@@ -1,0 +1,1282 @@
+{
+  "no_hardware_operation_or_remote_update": true,
+  "no_original_wing_gear_drive_or_software_change_done": true,
+  "old_39790_quantities": [
+    4,
+    4
+  ],
+  "optional_stages_as_geometry_only": {
+    "closed": {
+      "continuous_full_signed_0to90_180_bounds_not_measured": {
+        "-1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+          "axial_bound_mm": -5.811621178245762,
+          "id": "top-pad-key-1",
+          "oem": "24316.dat",
+          "radial_bound_mm": -4.94475888899953,
+          "sufficient_lower_bound_mm": -4.94475888899953,
+          "triangle": 134
+        },
+        "-1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 2.470051731303638,
+          "id": "bottom-two-eye-pad",
+          "oem": "45590.dat",
+          "radial_bound_mm": 1.853011122316481,
+          "sufficient_lower_bound_mm": 2.470051731303638,
+          "triangle": 340
+        },
+        "1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+          "axial_bound_mm": -5.811621178245762,
+          "id": "bottom-pad-key-1",
+          "oem": "24316.dat",
+          "radial_bound_mm": -4.94475888899953,
+          "sufficient_lower_bound_mm": -4.94475888899953,
+          "triangle": 134
+        },
+        "1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 2.470051731303638,
+          "id": "bottom-two-eye-pad",
+          "oem": "45590.dat",
+          "radial_bound_mm": 1.853011122316481,
+          "sufficient_lower_bound_mm": 2.470051731303638,
+          "triangle": 340
+        }
+      },
+      "exact_signed_neighbor_mesh_witnesses": {
+        "-1": {
+          "recorded_rail_opening_transition_bracket_NOT_entire_sweep": {
+            "hard_witness_close_side_fraction": 0.0694122314453125,
+            "no_incursion_open_side_fraction": 0.06941986083984375
+          },
+          "signed_null_angle_hard_counterexample": {
+            "dVdW_roll": [
+              -0.12,
+              -1.25,
+              -2.0
+            ],
+            "witness": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": 0.0,
+              "id": "bottom-pad-side-rail-1",
+              "layer_point_mm": [
+                27.896306236747208,
+                27.74172871674637,
+                -12.625171236026919
+              ],
+              "minimum_strict_interior_depth_mm": 0.10369376325279234,
+              "part": "32523.dat",
+              "triangle": 1107,
+              "world_point_mm": [
+                27.896306236747208,
+                27.74172871674637,
+                -12.625171236026919
+              ]
+            }
+          },
+          "zero_error_zero_angle": null
+        },
+        "1": {
+          "recorded_rail_opening_transition_bracket_NOT_entire_sweep": {
+            "hard_witness_close_side_fraction": 0.03987884521484375,
+            "no_incursion_open_side_fraction": 0.039886474609375
+          },
+          "signed_null_angle_hard_counterexample": {
+            "dVdW_roll": [
+              -0.12,
+              1.25,
+              -2.0
+            ],
+            "witness": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": 0.0,
+              "id": "top-pad-side-rail-1",
+              "layer_point_mm": [
+                27.944172027681084,
+                -27.86172871674637,
+                12.927838462787149
+              ],
+              "minimum_strict_interior_depth_mm": 0.0558279723189159,
+              "part": "32523.dat",
+              "triangle": 1107,
+              "world_point_mm": [
+                27.944172027681084,
+                -27.86172871674637,
+                12.927838462787149
+              ]
+            }
+          },
+          "zero_error_zero_angle": null
+        }
+      },
+      "input_mm": [
+        71.75071600531359,
+        0.0,
+        0.0
+      ],
+      "ratio_nominal_mm": [
+        24.0,
+        32.0
+      ],
+      "rocker_beta_deg": -10.11747510106286,
+      "sides": {
+        "bottom": {
+          "original_pivot_and_input_world_mm_unchanged": true,
+          "retain": {
+            "original_rail_hole_X_stations_verified_in_native_assembly": [
+              16,
+              24,
+              32
+            ],
+            "output_witnesses_by_pad_eye": {
+              "0": {
+                "actual_nominal_one_sided_seat_probes": [
+                  {
+                    "displacement_inward_mm": 0.0,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 12.0,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.4,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 11.6,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.8,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 11.2,
+                      "largest_patch_and_ids": [
+                        0.4898560000000316,
+                        115,
+                        887
+                      ],
+                      "triangle_patch_area_sum_mm2": 13.71565475840002
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 1.2,
+                    "true_crossing": {
+                      "new_triangle": 104,
+                      "old_triangle": 968,
+                      "rail_local_MM": [
+                        32.057404999999996,
+                        -5.611414999999997,
+                        10.800000000000002
+                      ]
+                    },
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 10.8,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  }
+                ],
+                "axis_unopposed_extraction_direction_local_W": 1,
+                "local_front_rail_connectable_U_real_MM": [
+                  16,
+                  24,
+                  32
+                ],
+                "min_axial_sweep_U_gap_between_front_whole_axis_and_rail_MM": null,
+                "molded_head_direction_local_W": 1,
+                "pad_axis_interval_MM": [
+                  -4.0,
+                  4.0
+                ],
+                "pad_rail_face_overlap_only": {
+                  "axial_W_face_plane_mm": 4.0,
+                  "largest_patch_and_ids": [
+                    0.23379490909094613,
+                    215,
+                    1007
+                  ],
+                  "triangle_patch_area_sum_mm2": 8.328766920985856
+                },
+                "right_angle_mount_is_not_axial_anti_pull": true,
+                "shaft_part": "24316.dat"
+              },
+              "1": {
+                "actual_nominal_one_sided_seat_probes": [
+                  {
+                    "displacement_inward_mm": 0.0,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -12.0,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.4,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -11.6,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.8,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -11.2,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 1.2,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -10.8,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  }
+                ],
+                "axis_unopposed_extraction_direction_local_W": -1,
+                "local_front_rail_connectable_U_real_MM": [
+                  16,
+                  24,
+                  32
+                ],
+                "min_axial_sweep_U_gap_between_front_whole_axis_and_rail_MM": 1.1999999999999957,
+                "molded_head_direction_local_W": -1,
+                "pad_axis_interval_MM": [
+                  -4.0,
+                  4.0
+                ],
+                "pad_rail_face_overlap_only": {
+                  "axial_W_face_plane_mm": -4.0,
+                  "largest_patch_and_ids": [
+                    0.27554400000001067,
+                    247,
+                    960
+                  ],
+                  "triangle_patch_area_sum_mm2": 8.328766920985828
+                },
+                "right_angle_mount_is_not_axial_anti_pull": true,
+                "shaft_part": "24316.dat"
+              }
+            },
+            "untrimmed_thick_rails_original_geometry_global_local_U_end_MM": 35.599999999999994
+          },
+          "retention_escapes_local_4mm_samples": {
+            "0": {
+              "continuous_swept_box_has_no_unrelated_part_overlap": true,
+              "continuous_swept_box_possible_unrelated_part_AABB_candidates": [],
+              "local_axial_samples": [
+                {
+                  "displacement_mm": 0.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 4.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 8.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 7.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 12.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 3.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 16.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 20.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 24.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                }
+              ],
+              "no_claim_about_required_physical_force_inside_coaxial_mates": true
+            },
+            "1": {
+              "continuous_swept_box_has_no_unrelated_part_overlap": true,
+              "continuous_swept_box_possible_unrelated_part_AABB_candidates": [],
+              "local_axial_samples": [
+                {
+                  "displacement_mm": 0.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 4.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 8.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 7.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 12.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 3.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 16.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 20.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 24.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                }
+              ],
+              "no_claim_about_required_physical_force_inside_coaxial_mates": true
+            }
+          },
+          "roots": {
+            "arm_local_XYZ_matrix_to_world_R": [
+              [
+                -0.9844496476745377,
+                0.17566698948145754,
+                0.0
+              ],
+              [
+                0.17566698948145754,
+                0.9844496476745377,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "input_R156_MM": [
+              71.75071600531359,
+              0.0,
+              0.0
+            ],
+            "original_front_root_local_x_mm": [
+              16,
+              24
+            ],
+            "original_pivot_id": 122,
+            "physical_rail_holes_local_X_mm": [
+              16,
+              24,
+              32
+            ],
+            "pivot_MM": [
+              64.0,
+              32.0,
+              0.0
+            ],
+            "rails_axis_and_pad_eye_direction_local": [
+              0,
+              0,
+              1
+            ],
+            "root_strut_W_faces_outboard_mm": [
+              -16,
+              -12,
+              12,
+              16
+            ],
+            "swing_link_axis_MM": [
+              87.6267915441889,
+              27.783992252445017,
+              0.0
+            ],
+            "two_pad_eyes_local_MM": [
+              [
+                32,
+                -8,
+                0
+              ],
+              [
+                40,
+                -8,
+                0
+              ]
+            ]
+          },
+          "signed_keys_nominal_target_face_gap": {
+            "0": null,
+            "1": [
+              0.7884032434431063,
+              89,
+              [
+                22.795077402411337,
+                28.788403243443106,
+                -9.333333333333334
+              ]
+            ]
+          },
+          "signed_pad_nominal_target_face_gap": [
+            -0.39303211292675044,
+            356,
+            [
+              22.584288244011383,
+              27.60696788707325,
+              -4.0
+            ]
+          ],
+          "signed_rails_nominal_target_face_gap": {
+            "-1": [
+              0.004823898398552018,
+              956,
+              [
+                28.0,
+                28.004823898398552,
+                4.0
+              ]
+            ],
+            "1": [
+              0.004823898398552018,
+              1010,
+              [
+                28.0,
+                28.004823898398552,
+                -4.0
+              ]
+            ]
+          }
+        },
+        "top": {
+          "original_pivot_and_input_world_mm_unchanged": true,
+          "retain": {
+            "original_rail_hole_X_stations_verified_in_native_assembly": [
+              16,
+              24,
+              32
+            ],
+            "output_witnesses_by_pad_eye": {
+              "0": {
+                "actual_nominal_one_sided_seat_probes": [
+                  {
+                    "displacement_inward_mm": 0.0,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 12.0,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.4,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 11.6,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.8,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 11.2,
+                      "largest_patch_and_ids": [
+                        0.4898560000000316,
+                        115,
+                        887
+                      ],
+                      "triangle_patch_area_sum_mm2": 13.71565475840002
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 1.2,
+                    "true_crossing": {
+                      "new_triangle": 104,
+                      "old_triangle": 968,
+                      "rail_local_MM": [
+                        32.057404999999996,
+                        -5.611414999999997,
+                        10.800000000000002
+                      ]
+                    },
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": 10.8,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  }
+                ],
+                "axis_unopposed_extraction_direction_local_W": 1,
+                "local_front_rail_connectable_U_real_MM": [
+                  16,
+                  24,
+                  32
+                ],
+                "min_axial_sweep_U_gap_between_front_whole_axis_and_rail_MM": null,
+                "molded_head_direction_local_W": 1,
+                "pad_axis_interval_MM": [
+                  -4.0,
+                  4.0
+                ],
+                "pad_rail_face_overlap_only": {
+                  "axial_W_face_plane_mm": 4.0,
+                  "largest_patch_and_ids": [
+                    0.23379490909094613,
+                    215,
+                    1007
+                  ],
+                  "triangle_patch_area_sum_mm2": 8.328766920985856
+                },
+                "right_angle_mount_is_not_axial_anti_pull": true,
+                "shaft_part": "24316.dat"
+              },
+              "1": {
+                "actual_nominal_one_sided_seat_probes": [
+                  {
+                    "displacement_inward_mm": 0.0,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -12.0,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.4,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -11.6,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 0.8,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -11.2,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  },
+                  {
+                    "displacement_inward_mm": 1.2,
+                    "true_crossing": null,
+                    "true_outer_rail_shaft_shoulder_overlap": {
+                      "axial_W_face_plane_mm": -10.8,
+                      "largest_patch_and_ids": null,
+                      "triangle_patch_area_sum_mm2": 0
+                    }
+                  }
+                ],
+                "axis_unopposed_extraction_direction_local_W": -1,
+                "local_front_rail_connectable_U_real_MM": [
+                  16,
+                  24,
+                  32
+                ],
+                "min_axial_sweep_U_gap_between_front_whole_axis_and_rail_MM": 1.1999999999999957,
+                "molded_head_direction_local_W": -1,
+                "pad_axis_interval_MM": [
+                  -4.0,
+                  4.0
+                ],
+                "pad_rail_face_overlap_only": {
+                  "axial_W_face_plane_mm": -4.0,
+                  "largest_patch_and_ids": [
+                    0.27554400000001067,
+                    247,
+                    960
+                  ],
+                  "triangle_patch_area_sum_mm2": 8.328766920985828
+                },
+                "right_angle_mount_is_not_axial_anti_pull": true,
+                "shaft_part": "24316.dat"
+              }
+            },
+            "untrimmed_thick_rails_original_geometry_global_local_U_end_MM": 35.599999999999994
+          },
+          "retention_escapes_local_4mm_samples": {
+            "0": {
+              "continuous_swept_box_has_no_unrelated_part_overlap": true,
+              "continuous_swept_box_possible_unrelated_part_AABB_candidates": [],
+              "local_axial_samples": [
+                {
+                  "displacement_mm": 0.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 4.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 8.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 7.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 12.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 3.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 16.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 20.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 24.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                }
+              ],
+              "no_claim_about_required_physical_force_inside_coaxial_mates": true
+            },
+            "1": {
+              "continuous_swept_box_has_no_unrelated_part_overlap": true,
+              "continuous_swept_box_possible_unrelated_part_AABB_candidates": [],
+              "local_axial_samples": [
+                {
+                  "displacement_mm": 0.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 4.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 8.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 8.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 7.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 12.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 3.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 16.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 20.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                },
+                {
+                  "displacement_mm": 24.0,
+                  "nominal_axial_mesh_overlap_with_pad_NOT_radial_binding_mm": 0.0,
+                  "unintended_same_fixture_crossings": []
+                }
+              ],
+              "no_claim_about_required_physical_force_inside_coaxial_mates": true
+            }
+          },
+          "roots": {
+            "arm_local_XYZ_matrix_to_world_R": [
+              [
+                -0.9844496476745377,
+                0.17566698948145754,
+                0.0
+              ],
+              [
+                -0.17566698948145754,
+                -0.9844496476745377,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "input_R156_MM": [
+              71.75071600531359,
+              0.0,
+              0.0
+            ],
+            "original_front_root_local_x_mm": [
+              16,
+              24
+            ],
+            "original_pivot_id": 130,
+            "physical_rail_holes_local_X_mm": [
+              16,
+              24,
+              32
+            ],
+            "pivot_MM": [
+              64.0,
+              -32.0,
+              0.0
+            ],
+            "rails_axis_and_pad_eye_direction_local": [
+              0,
+              0,
+              1
+            ],
+            "root_strut_W_faces_outboard_mm": [
+              -16,
+              -12,
+              12,
+              16
+            ],
+            "swing_link_axis_MM": [
+              87.6267915441889,
+              -27.783992252445017,
+              0.0
+            ],
+            "two_pad_eyes_local_MM": [
+              [
+                32,
+                -8,
+                0
+              ],
+              [
+                40,
+                -8,
+                0
+              ]
+            ]
+          },
+          "signed_keys_nominal_target_face_gap": {
+            "0": null,
+            "1": [
+              0.7884032434431063,
+              89,
+              [
+                22.795077402411337,
+                -28.788403243443106,
+                9.333333333333334
+              ]
+            ]
+          },
+          "signed_pad_nominal_target_face_gap": [
+            -0.39303211292675044,
+            356,
+            [
+              22.584288244011383,
+              -27.60696788707325,
+              4.0
+            ]
+          ],
+          "signed_rails_nominal_target_face_gap": {
+            "-1": [
+              0.004823898398552018,
+              956,
+              [
+                28.0,
+                -28.004823898398552,
+                -4.0
+              ]
+            ],
+            "1": [
+              0.004823898398552018,
+              1010,
+              [
+                28.0,
+                -28.004823898398552,
+                4.0
+              ]
+            ]
+          }
+        }
+      },
+      "unchanged_R_bodies_strict_hits_with_candidate_support_at_close": {}
+    },
+    "middle": {
+      "input_mm": [
+        65.28918070427191,
+        0.0,
+        0.0
+      ],
+      "ratio_nominal_mm": [
+        24.0,
+        32.0
+      ],
+      "rocker_beta_deg": -19.765334900658154,
+      "sides": {
+        "bottom": {
+          "roots": {
+            "arm_local_XYZ_matrix_to_world_R": [
+              [
+                -0.9410855399941654,
+                0.3381686064877846,
+                0.0
+              ],
+              [
+                0.3381686064877846,
+                0.9410855399941654,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "input_R156_MM": [
+              65.28918070427191,
+              0.0,
+              0.0
+            ],
+            "original_front_root_local_x_mm": [
+              16,
+              24
+            ],
+            "original_pivot_id": 122,
+            "physical_rail_holes_local_X_mm": [
+              16,
+              24,
+              32
+            ],
+            "pivot_MM": [
+              64.0,
+              32.0,
+              0.0
+            ],
+            "rails_axis_and_pad_eye_direction_local": [
+              0,
+              0,
+              1
+            ],
+            "root_strut_W_faces_outboard_mm": [
+              -16,
+              -12,
+              12,
+              16
+            ],
+            "swing_link_axis_MM": [
+              86.58605295985997,
+              23.88395344429317,
+              0.0
+            ],
+            "two_pad_eyes_local_MM": [
+              [
+                32,
+                -8,
+                0
+              ],
+              [
+                40,
+                -8,
+                0
+              ]
+            ]
+          },
+          "signed_keys_nominal_target_face_gap": {
+            "0": null,
+            "1": [
+              7.618627646084107,
+              75,
+              [
+                23.64628918667583,
+                35.61862764608411,
+                -9.333333333333334
+              ]
+            ]
+          },
+          "signed_pad_nominal_target_face_gap": [
+            5.594532467503633,
+            364,
+            [
+              28.0,
+              33.59453246750363,
+              -4.0
+            ]
+          ],
+          "signed_rails_nominal_target_face_gap": {
+            "-1": [
+              5.654482553803888,
+              954,
+              [
+                28.0,
+                33.65448255380389,
+                4.0
+              ]
+            ],
+            "1": [
+              5.654482553803888,
+              1012,
+              [
+                28.0,
+                33.65448255380389,
+                -4.0
+              ]
+            ]
+          }
+        },
+        "top": {
+          "roots": {
+            "arm_local_XYZ_matrix_to_world_R": [
+              [
+                -0.9410855399941654,
+                0.3381686064877846,
+                0.0
+              ],
+              [
+                -0.3381686064877846,
+                -0.9410855399941654,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "input_R156_MM": [
+              65.28918070427191,
+              0.0,
+              0.0
+            ],
+            "original_front_root_local_x_mm": [
+              16,
+              24
+            ],
+            "original_pivot_id": 130,
+            "physical_rail_holes_local_X_mm": [
+              16,
+              24,
+              32
+            ],
+            "pivot_MM": [
+              64.0,
+              -32.0,
+              0.0
+            ],
+            "rails_axis_and_pad_eye_direction_local": [
+              0,
+              0,
+              1
+            ],
+            "root_strut_W_faces_outboard_mm": [
+              -16,
+              -12,
+              12,
+              16
+            ],
+            "swing_link_axis_MM": [
+              86.58605295985997,
+              -23.88395344429317,
+              0.0
+            ],
+            "two_pad_eyes_local_MM": [
+              [
+                32,
+                -8,
+                0
+              ],
+              [
+                40,
+                -8,
+                0
+              ]
+            ]
+          },
+          "signed_keys_nominal_target_face_gap": {
+            "0": null,
+            "1": [
+              7.618627646084107,
+              75,
+              [
+                23.64628918667583,
+                -35.61862764608411,
+                9.333333333333334
+              ]
+            ]
+          },
+          "signed_pad_nominal_target_face_gap": [
+            5.594532467503633,
+            364,
+            [
+              28.0,
+              -33.59453246750363,
+              4.0
+            ]
+          ],
+          "signed_rails_nominal_target_face_gap": {
+            "-1": [
+              5.654482553803888,
+              954,
+              [
+                28.0,
+                -33.65448255380389,
+                -4.0
+              ]
+            ],
+            "1": [
+              5.654482553803888,
+              1012,
+              [
+                28.0,
+                -33.65448255380389,
+                4.0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "open": {
+      "input_mm": [
+        58.827645403230264,
+        0.0,
+        0.0
+      ],
+      "ratio_nominal_mm": [
+        24.0,
+        32.0
+      ],
+      "rocker_beta_deg": -31.973823888859616,
+      "sides": {
+        "bottom": {
+          "roots": {
+            "arm_local_XYZ_matrix_to_world_R": [
+              [
+                -0.8482901062027577,
+                0.5295317702636114,
+                0.0
+              ],
+              [
+                0.5295317702636114,
+                0.8482901062027577,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "input_R156_MM": [
+              58.827645403230264,
+              0.0,
+              0.0
+            ],
+            "original_front_root_local_x_mm": [
+              16,
+              24
+            ],
+            "original_pivot_id": 122,
+            "physical_rail_holes_local_X_mm": [
+              16,
+              24,
+              32
+            ],
+            "pivot_MM": [
+              64.0,
+              32.0,
+              0.0
+            ],
+            "rails_axis_and_pad_eye_direction_local": [
+              0,
+              0,
+              1
+            ],
+            "root_strut_W_faces_outboard_mm": [
+              -16,
+              -12,
+              12,
+              16
+            ],
+            "swing_link_axis_MM": [
+              84.35896254886619,
+              19.291237513673327,
+              0.0
+            ],
+            "two_pad_eyes_local_MM": [
+              [
+                32,
+                -8,
+                0
+              ],
+              [
+                40,
+                -8,
+                0
+              ]
+            ]
+          },
+          "signed_keys_nominal_target_face_gap": {
+            "0": null,
+            "1": [
+              16.070374279919626,
+              75,
+              [
+                25.324135340123878,
+                44.070374279919626,
+                -9.333333333333334
+              ]
+            ]
+          },
+          "signed_pad_nominal_target_face_gap": [
+            14.358330181592095,
+            390,
+            [
+              28.0,
+              42.358330181592095,
+              -4.0
+            ]
+          ],
+          "signed_rails_nominal_target_face_gap": {
+            "-1": null,
+            "1": null
+          }
+        },
+        "top": {
+          "roots": {
+            "arm_local_XYZ_matrix_to_world_R": [
+              [
+                -0.8482901062027577,
+                0.5295317702636114,
+                0.0
+              ],
+              [
+                -0.5295317702636114,
+                -0.8482901062027577,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "input_R156_MM": [
+              58.827645403230264,
+              0.0,
+              0.0
+            ],
+            "original_front_root_local_x_mm": [
+              16,
+              24
+            ],
+            "original_pivot_id": 130,
+            "physical_rail_holes_local_X_mm": [
+              16,
+              24,
+              32
+            ],
+            "pivot_MM": [
+              64.0,
+              -32.0,
+              0.0
+            ],
+            "rails_axis_and_pad_eye_direction_local": [
+              0,
+              0,
+              1
+            ],
+            "root_strut_W_faces_outboard_mm": [
+              -16,
+              -12,
+              12,
+              16
+            ],
+            "swing_link_axis_MM": [
+              84.35896254886619,
+              -19.291237513673327,
+              0.0
+            ],
+            "two_pad_eyes_local_MM": [
+              [
+                32,
+                -8,
+                0
+              ],
+              [
+                40,
+                -8,
+                0
+              ]
+            ]
+          },
+          "signed_keys_nominal_target_face_gap": {
+            "0": null,
+            "1": [
+              16.070374279919626,
+              75,
+              [
+                25.324135340123878,
+                -44.070374279919626,
+                9.333333333333334
+              ]
+            ]
+          },
+          "signed_pad_nominal_target_face_gap": [
+            14.358330181592095,
+            390,
+            [
+              28.0,
+              -42.358330181592095,
+              4.0
+            ]
+          ],
+          "signed_rails_nominal_target_face_gap": {
+            "-1": null,
+            "1": null
+          }
+        }
+      }
+    }
+  },
+  "original_cad": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "same_ideal_56_model_and_original_stroke": true,
+  "situation": "HOLD: U40 rubber reaches target but short stock rails/keys do not establish load-safe capture",
+  "source_assets": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/b2/ldraw/24316.dat": "9dc8ccbeff15c6a7ef20e9109d8d5eac17a4ef9e9a7ff229cec58a56880062f0",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/10197.dat": "ed06af4f9bec012825203451fb90384a3add359a5db29e12d2b8ba4d89b54a78",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/32039.dat": "f94bfde40e6aa5d5b9c000bc8bb1cb7e616a9c133aded834b72ead9c4d5a4299",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/4-4con35.dat": "0f8b462412cc3cea5f0bf6048a37efa839737603a85f4fa50acf8c2e61808565",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/4-4con4.dat": "7c49737dec9819a49e43d7af5926c05d8a1a1226bc0f2cb15cbe7cddb035f00b",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/4-4ering.dat": "115b0158afebc9307ba47cb35673b26d97a1fa1a2d362f9b389d89aea703b72d",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/4-4ring15.dat": "d0eafd1cabc3eaf0d254f590d1ab5dfa9eaafed9719f6257d1ab3fb181f2bd8f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/4-4ring6.dat": "d47607450c3e7c3efb472d11ab9a4fc0941982c7eacd152a3f1988fa536574c8",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/45590.dat": "c8b77d3b96d3646cb0f63b10e543f445f59545f152acbc64b3892153b8d28aa9",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/5-16cyli.dat": "3a46e175cd13f2343645b5ba1be54f1f2fdf446cf28392383d511d85eaa7665a",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/5-16edge.dat": "17a9ae47e68e98286d27fc7be4a48e1110d1cae0d3abff658f3378a552857fc3",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/5-16ring12.dat": "4d2c7ff2fc41935488a01d42a5e40a6a3210070e87c9f8f1e2d83eae18c1df30",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/5-8cyli.dat": "91679da1ed677f4273989f784e212d4a3f332cb4bee317617682b216f6aaf284",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/5-8edge.dat": "ecac980b3e5486dda1363611cd2cbba5e3309b2fccc255363b6d9858f00ce583",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/59895.dat": "a217a55d58296c623196f117ac822e7830e8aea21b5d2963bdf4a1164d67ad77",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/axl5end.dat": "bcfcb15a7ed768ff4c6746f5ed319c8a6d92d0e720b51e9fd973391987403af2",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/axl5hol8.dat": "95b2d384c0697cd5dd4ebcc9fd4ab2d005307af5aa611bea20ce832a91f8bc68",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/axleconnect.dat": "383214365a830fe4f7fa50a2319fe10657645cefa0dfd73d6051e676f7e3fead",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/axleend20.dat": "ab1e77729fa281549ece68f4ba918b7a673ab4b4678df930969ef1cd016f86c8",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/axlehole.dat": "8dfcdd5058a66fba2ea4f59ddc7fd4510118baca9f745e5dfe341ccf0e24b49e",
+    "mechanical/experiments/three-way/stock-technic/four-arm/ldraw/s/32039s01.dat": "35ba3e48aa94b3c4717af31263112a14ab4884f136451dc222e9614b813decd1"
+  },
+  "stock_snapshot": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f"
+}
