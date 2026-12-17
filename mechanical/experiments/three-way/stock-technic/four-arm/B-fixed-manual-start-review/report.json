@@ -1,0 +1,103 @@
+{
+  "disposition": "HOLD before any actuator and before any layer",
+  "robot": "three existing EV3 route candidate; R,L independent and F driven, B physically fixed but still grips",
+  "report_digests": {
+    "runtime": {
+      "path": "mechanical/experiments/three-way/four-arm/runtime.js",
+      "sha256": "1838cafc3331f48a4ca154876544dac205473be2e1bbce0297cb7273f7b41730"
+    },
+    "loading": {
+      "path": "mechanical/experiments/three-way/stock-technic/four-arm/B-fixed-side-infeed/report.json",
+      "sha256": "d90e8ab6b3d7ddeccca874ff81de382d1e3a53ae6a18324494123dcc06878fe6"
+    },
+    "tray": {
+      "path": "mechanical/experiments/three-way/stock-technic/four-arm/B-fixed-65-load-custody/path-support.json",
+      "sha256": "14f01eccf634ff961fca2b2c611fb9c024218f21dc7892590bfad60e257360d9"
+    },
+    "work": {
+      "path": "mechanical/experiments/three-way/stock-technic/four-arm/fixed-B-three-drive/report.json",
+      "sha256": "6ff3b3ef5403f00076c7e4ee562261ec623766beb6dd015e7d67ed0fa6273fce"
+    }
+  },
+  "evidence": {
+    "manual_polyline_nominal_mm": [
+      [
+        0,
+        -115,
+        8
+      ],
+      [
+        0,
+        -16,
+        8
+      ],
+      [
+        0,
+        -8,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "original_high_deck_Y_mm": 28,
+    "ideal_cube_bottom_at_four_stations_Y_mm": [
+      -87,
+      12,
+      20,
+      28
+    ],
+    "ideal_support_margin_middle_mm": 3.6,
+    "ideal_support_margin_three_mm": 11.600000000000001,
+    "F65_to_0_clearance_to_nominal_cube_only_mm": 2.313501336859389,
+    "F65_to_0_machine_snapshots": 14,
+    "F_B_grip_samples": 9,
+    "tray_support_observed_in_actual_machine": false,
+    "actual_hands_and_aids_clear_receipt": false,
+    "empirical_hub_fixture_and_holding_evidence": false
+  },
+  "first_real_hold": "SEATED tray must independently support actual cube and hands/aids must be completely clear; real dual high keys and B0/index-lock separately known. No such receipt in the frozen inputs.",
+  "after_that_original_runtime_hold": "F65 to zero is not a legal legacy high-tray stage. Geometric replay cannot substitute for updating and validating a new protocol, which is not done here.",
+  "legacy_runtime_negative": [
+    {
+      "tag": "original insert with candidate fixed B0 and F/R/L65",
+      "error": "装方需要托盘上位及四爪开在装料角",
+      "simulated_input_unchanged": true,
+      "layer_commit": 0
+    },
+    {
+      "tag": "hypothetical actual tray stable and hands absent; original F65→0 stage",
+      "error": "上位仅允许 F/B 50°↔0°装卸轨迹",
+      "simulated_input_unchanged": true,
+      "layer_commit": 0
+    },
+    {
+      "tag": "hypothetically move R/L to legacy50 only: old still rejects F65",
+      "error": "上位仅允许 F/B 50°↔0°装卸轨迹",
+      "simulated_input_unchanged": true,
+      "layer_commit": 0
+    },
+    {
+      "tag": "hypothetical F already at zero: original tray grip still rejects R/L65",
+      "error": "托盘上位只允许 F/B 零位交接，R/L 必须张开停在50°",
+      "simulated_input_unchanged": true,
+      "layer_commit": 0
+    }
+  ],
+  "legacy_nominal_control_counterexample": {
+    "scope": "OLD ALL50, NOT THE FIXED B0 ROUTE OR ACTUAL MACHINE",
+    "toy_logic_lowered": 40.8,
+    "confirms_that_loaded_closed_and_keys_are_nominal_flags_without_independent_force_or_clearance": true
+  },
+  "solver_from_actual_candidate_snapshot": {
+    "success": false,
+    "error": "上一段未回到四爪工作基准，不能续编",
+    "events": 0
+  },
+  "future_after_valid_start": "Before removing either 32054 or lowering tray, both F and B must demonstrably take real weight continuously while tray remains retained; B true stop/anti-extraction and reaction torques both signs separate. This cannot be inferred from sampled tire geometry or command state.",
+  "external_support_during_solve_allowed": false,
+  "hardware_commands_issued": 0,
+  "physical_layers_committed": 0
+}
