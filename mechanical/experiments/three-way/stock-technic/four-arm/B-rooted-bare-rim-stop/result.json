@@ -1,0 +1,147 @@
+{
+  "status": "HOLD: THE OEM BARE RIM CAN BLOCK THE OUTER HEAD IN ISOLATION, BUT NO X POSITION OR WHEEL CLOCK ON THIS EXISTING SPARE ROOT CAN CLEAR THE FIXED 6536",
+  "no_added_root": true,
+  "scope": "Only the real far32526 X-axis spare hole, unmodified original high-tray B0 and both original work shoes. Existing one-piece shaft and rails retained. No F141 work, state change or hardware.",
+  "fixed_existing_axis_YZ_mm": [
+    16.0,
+    -96.0
+  ],
+  "precise_reference_positions": {
+    "native_rim_center_XYZ_mm": [
+      -80.0,
+      16.0,
+      -96.0
+    ],
+    "stock_3705_X_span_mm": [
+      -104.0,
+      -72.0
+    ],
+    "old_far32526_X_span_mm": [
+      -100.0,
+      -92.0
+    ],
+    "if_32054_integral_stop_pin_shoulder_is_at_X_minus100_its_tip_X_mm": -84.0,
+    "rim_X_start_mm": -84.0,
+    "OEM_32054_at_nominal_rim_overlaps_its_hole_mm": 0.0,
+    "bare_3705_not_a_positively_captured_axis": true
+  },
+  "on_original_axle_existing_plus_Z_hard_stop": [
+    {
+      "other": "far6536",
+      "part": "6536.dat",
+      "true_strict_point_mm": [
+        -79.2,
+        22.0687,
+        -91.95
+      ]
+    }
+  ],
+  "isolated_opposing_stop_sampled_head_vs_rim": [
+    {
+      "negative_Z_mm": 0.85,
+      "head_vs_bare_42610_only": []
+    },
+    {
+      "negative_Z_mm": 0.9,
+      "head_vs_bare_42610_only": [
+        {
+          "other": "bare-wheel-42610",
+          "part": "42610.dat",
+          "true_strict_point_mm": [
+            -78.7859,
+            21.069,
+            -93.7
+          ]
+        }
+      ]
+    }
+  ],
+  "original_B_open_and_closed": [
+    {
+      "B_jaw_opening_native_LDU": 0.0,
+      "nominal_stop_hard_conflict": [
+        {
+          "other": "far6536",
+          "part": "6536.dat",
+          "true_strict_point_mm": [
+            -78.8,
+            19.301,
+            -91.6
+          ]
+        }
+      ],
+      "straight_stock_axle_nominal_geometry_clear_in_known_engagements": true
+    },
+    {
+      "B_jaw_opening_native_LDU": 32.30767650520832,
+      "nominal_stop_hard_conflict": [
+        {
+          "other": "far6536",
+          "part": "6536.dat",
+          "true_strict_point_mm": [
+            -78.8,
+            19.301,
+            -91.6
+          ]
+        }
+      ],
+      "straight_stock_axle_nominal_geometry_clear_in_known_engagements": true
+    }
+  ],
+  "continuous_mount_impossibility": {
+    "native_rim_radius_mm": 5.600141398214872,
+    "existing_head_radius_mm": 3.200080798979928,
+    "rim_axial_halfwidth_mm": 4.0,
+    "closest_possible_rim_Y_to_axle_center_mm": 2.3998586017851284,
+    "maximum_head_X_exposure_at_that_Y_mm": 2.1168835139038573,
+    "any_rim_center_X_touching_the_molded_head_must_land_in_mm": [
+      -86.11688351390386,
+      -73.88311648609614
+    ],
+    "rim_bands": [
+      {
+        "native_axial_range_mm": [
+          -3.15,
+          -1.25
+        ],
+        "no_ring_boundary_intersection_in_any_clock_at_radius_mm": 4.9,
+        "min_boundary_projection_radial_separation_mm": 0.09987880153011197,
+        "three_odd_rays_from_one_true_internal_point": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "native_axial_range_mm": [
+          1.25,
+          3.15
+        ],
+        "no_ring_boundary_intersection_in_any_clock_at_radius_mm": 4.9,
+        "min_boundary_projection_radial_separation_mm": 0.09987880153011197,
+        "three_odd_rays_from_one_true_internal_point": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "native_fixed_far_6536_interior_line_YZ_mm": [
+      16.0,
+      -91.1
+    ],
+    "fixed_6536_line_interval_X_mm": [
+      -83.2,
+      -76.8
+    ],
+    "far_6536_internal_point_confirmations": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "proof": "Both native 42610 cylindrical interior bands are continuous without any crossing triangle. A rigid clock around X preserves r. For centerX<=-80 its positive band intersects the native 6536 interior line; for centerX>=-80 use the negative band. Each interval intersection length as a function of X is piecewise concave on its nonnegative segment; both endpoints of each half interval have at least the stated overlap, hence every seat able to reach the old collar interferes.",
+    "guaranteed_minimum_axial_overlap_along_occupied_line_mm": 0.23311648609615077,
+    "limit": "Only this coaxial rim position and old face; no proof for different radius parts, displaced axes or real tolerances. Manufacturing and force unmeasured."
+  }
+}
