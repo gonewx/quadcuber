@@ -1,0 +1,2292 @@
+{
+  "TOL": {
+    "V_mm": 0.12,
+    "W_mm": 1.25,
+    "per_tire_independent_W_walk_mm": 0.4,
+    "world_U_roll_degrees": 2.0
+  },
+  "added_oem_budget": {},
+  "axis": "U=X positive toward R, V=Y positive down, W=Z toward F; both neighboring outer slabs rotate about axis W",
+  "comparison": "unchanged stock tire 50945/42610, stock 32449 double cheeks, 32062, 32054, 4519, 32123a, unchanged carrier 32524 and same initial factory poses",
+  "degree_domain": "neighboring F/B nominal ideal solid 56 cube layer at every signed angle in 0 to 90 or 180; workhead parked roll 0 with stress",
+  "frames_39790_after": 4,
+  "frames_39790_before": 4,
+  "native_snapshot": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "no_actual_lego_tolerances_or_force_proven": true,
+  "no_tray_subject_no_first_bite_replay_no_hardware_command": true,
+  "results": {
+    "L": {
+      "carrier_positions": [
+        {
+          "carrier": 288,
+          "native_physical_stations": [
+            {
+              "id": 309,
+              "new_local_Z_LDU": 40,
+              "new_world_axis_point_mm": [
+                -48.03595239295498,
+                33.071999999999996,
+                0.0
+              ],
+              "old_local_Z_LDU": 60,
+              "old_world_axis_point_mm": [
+                -40.053928589432466,
+                33.608,
+                0.0
+              ]
+            },
+            {
+              "id": 306,
+              "new_local_Z_LDU": 20,
+              "new_world_axis_point_mm": [
+                -56.01797619647749,
+                32.535999999999994,
+                0.0
+              ],
+              "old_local_Z_LDU": 40,
+              "old_world_axis_point_mm": [
+                -48.03595239295498,
+                33.071999999999996,
+                0.0
+              ]
+            }
+          ],
+          "shift_mm": [
+            -7.982023803522512,
+            -0.5359999999999998,
+            -0.0
+          ],
+          "station_local_z_LDU": [
+            -60,
+            -40,
+            -20,
+            0,
+            20,
+            40,
+            60
+          ]
+        },
+        {
+          "carrier": 296,
+          "native_physical_stations": [
+            {
+              "id": 318,
+              "new_local_Z_LDU": 40,
+              "new_world_axis_point_mm": [
+                -48.03595239295498,
+                -33.071999999999996,
+                0.0
+              ],
+              "old_local_Z_LDU": 60,
+              "old_world_axis_point_mm": [
+                -40.053928589432466,
+                -33.608,
+                0.0
+              ]
+            },
+            {
+              "id": 315,
+              "new_local_Z_LDU": 20,
+              "new_world_axis_point_mm": [
+                -56.01797619647749,
+                -32.535999999999994,
+                0.0
+              ],
+              "old_local_Z_LDU": 40,
+              "old_world_axis_point_mm": [
+                -48.03595239295498,
+                -33.071999999999996,
+                0.0
+              ]
+            }
+          ],
+          "shift_mm": [
+            -7.982023803522512,
+            0.5359999999999998,
+            -0.0
+          ],
+          "station_local_z_LDU": [
+            -60,
+            -40,
+            -20,
+            0,
+            20,
+            40,
+            60
+          ]
+        }
+      ],
+      "exact_old_witnesses": [
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": -5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -5.75,
+                "id": 304,
+                "layer_point_mm": [
+                  -27.781316197283665,
+                  27.963685226732792,
+                  -10.244471361781656
+                ],
+                "minimum_strict_interior_depth_mm": 0.036314773267207556,
+                "part": "32449.dat",
+                "triangle": 1247,
+                "world_point_mm": [
+                  -24.83990759347477,
+                  30.606342673715265,
+                  -10.244471361781656
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": 76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.25,
+                "id": 304,
+                "layer_point_mm": [
+                  27.441415454006574,
+                  27.980163019543483,
+                  -9.877751318382076
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  -20.65587214223705,
+                  33.30549130043235,
+                  -9.877751318382076
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": -76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.5,
+                "id": 313,
+                "layer_point_mm": [
+                  27.8090623628953,
+                  -27.918701562962106,
+                  -9.61631364766784
+                ],
+                "minimum_strict_interior_depth_mm": 0.08129843703789419,
+                "part": "32449.dat",
+                "triangle": 115,
+                "world_point_mm": [
+                  -20.65540893458629,
+                  -33.558187200892654,
+                  -9.61631364766784
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": 6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 6.25,
+                "id": 313,
+                "layer_point_mm": [
+                  -27.934025781082273,
+                  -27.988260017369218,
+                  -10.328445478506477
+                ],
+                "minimum_strict_interior_depth_mm": 0.011739982630782464,
+                "part": "32449.dat",
+                "triangle": 1066,
+                "world_point_mm": [
+                  -24.72100097911534,
+                  -30.862997354900838,
+                  -10.328445478506477
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": -76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.5,
+                "id": 314,
+                "layer_point_mm": [
+                  27.8090623628953,
+                  -27.917518844983952,
+                  9.877774167150116
+                ],
+                "minimum_strict_interior_depth_mm": 0.08248115501604758,
+                "part": "32449.dat",
+                "triangle": 115,
+                "world_point_mm": [
+                  -20.65425889520002,
+                  -33.557911100863905,
+                  9.877774167150116
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": 6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 6.25,
+                "id": 314,
+                "layer_point_mm": [
+                  -27.907390316290602,
+                  -27.983778679143214,
+                  10.256944183552429
+                ],
+                "minimum_strict_interior_depth_mm": 0.016221320856786292,
+                "part": "32449.dat",
+                "triangle": 1244,
+                "world_point_mm": [
+                  -24.6950116958055,
+                  -30.85564293242146,
+                  10.256944183552429
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": -5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -5.75,
+                "id": 305,
+                "layer_point_mm": [
+                  -27.826476954952767,
+                  27.970677989913177,
+                  9.83055608884213
+                ],
+                "minimum_strict_interior_depth_mm": 0.02932201008682256,
+                "part": "32449.dat",
+                "triangle": 1246,
+                "world_point_mm": [
+                  -24.884140534227527,
+                  30.61782482170713,
+                  9.83055608884213
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": 76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.25,
+                "id": 305,
+                "layer_point_mm": [
+                  27.431854078950522,
+                  27.980163019543483,
+                  9.642656068280484
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  -20.658144746199117,
+                  33.29620393459514,
+                  9.642656068280484
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": -6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -6.25,
+                "id": 304,
+                "layer_point_mm": [
+                  -27.907390316290602,
+                  27.983778679143217,
+                  -10.256944183552429
+                ],
+                "minimum_strict_interior_depth_mm": 0.01622132085678274,
+                "part": "32449.dat",
+                "triangle": 1247,
+                "world_point_mm": [
+                  -24.6950116958055,
+                  30.855642932421464,
+                  -10.256944183552429
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": 76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.5,
+                "id": 304,
+                "layer_point_mm": [
+                  27.8090623628953,
+                  27.917518844983952,
+                  -9.877774167150116
+                ],
+                "minimum_strict_interior_depth_mm": 0.08248115501604758,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  -20.65425889520002,
+                  33.557911100863905,
+                  -9.877774167150116
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": -76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.25,
+                "id": 313,
+                "layer_point_mm": [
+                  27.194586062480763,
+                  -27.980163019543483,
+                  -9.873090309601167
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 112,
+                "world_point_mm": [
+                  -20.71454000641419,
+                  -33.06573552837692,
+                  -9.873090309601167
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": 5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 5.75,
+                "id": 313,
+                "layer_point_mm": [
+                  -27.826476954952767,
+                  -27.970677989913177,
+                  -9.83055608884213
+                ],
+                "minimum_strict_interior_depth_mm": 0.02932201008682256,
+                "part": "32449.dat",
+                "triangle": 1245,
+                "world_point_mm": [
+                  -24.884140534227527,
+                  -30.61782482170713,
+                  -9.83055608884213
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": -76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.25,
+                "id": 314,
+                "layer_point_mm": [
+                  27.20108905357344,
+                  -27.980163019543483,
+                  9.769184836603124
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 112,
+                "world_point_mm": [
+                  -20.71299433717354,
+                  -33.07205215720486,
+                  9.769184836603124
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": 5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 5.75,
+                "id": 314,
+                "layer_point_mm": [
+                  -27.781316197283665,
+                  -27.963685226732792,
+                  10.244471361781656
+                ],
+                "minimum_strict_interior_depth_mm": 0.036314773267207556,
+                "part": "32449.dat",
+                "triangle": 1244,
+                "world_point_mm": [
+                  -24.83990759347477,
+                  -30.606342673715265,
+                  10.244471361781656
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": -6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -6.25,
+                "id": 305,
+                "layer_point_mm": [
+                  -27.934025781082273,
+                  27.988260017369218,
+                  10.328445478506477
+                ],
+                "minimum_strict_interior_depth_mm": 0.011739982630782464,
+                "part": "32449.dat",
+                "triangle": 1076,
+                "world_point_mm": [
+                  -24.72100097911534,
+                  30.862997354900838,
+                  10.328445478506477
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": 76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.5,
+                "id": 305,
+                "layer_point_mm": [
+                  27.8090623628953,
+                  27.918701562962106,
+                  9.616313647667837
+                ],
+                "minimum_strict_interior_depth_mm": 0.08129843703789419,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  -20.65540893458629,
+                  33.558187200892654,
+                  9.616313647667837
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        }
+      ],
+      "new_position_full_shared_error_box_target_contact": {
+        "all_71_hard_against_static_own_expanded_box_clear": true,
+        "hard_expanded_box_candidates": [],
+        "tire": [
+          {
+            "eroded_target_real_mesh_witness": null,
+            "expanded_target_real_mesh_witness": null,
+            "full_bounded_motion_from_box_UVW_mm": [
+              0.0,
+              0.24975272144728253,
+              3.0871834710869344
+            ],
+            "id": 312
+          },
+          {
+            "eroded_target_real_mesh_witness": null,
+            "expanded_target_real_mesh_witness": null,
+            "full_bounded_motion_from_box_UVW_mm": [
+              0.0,
+              0.24975272144728253,
+              3.0871834710869344
+            ],
+            "id": 321
+          }
+        ]
+      },
+      "nominal_target_faces_after_one_true_hole": [
+        {
+          "id": 312,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            0.614564864949326,
+            239,
+            [
+              -28.0,
+              28.614564864949326,
+              -2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": null
+        },
+        {
+          "id": 321,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            0.614564864949326,
+            279,
+            [
+              -28.0,
+              -28.614564864949326,
+              -2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": null
+        }
+      ],
+      "nominal_target_faces_unchanged": [
+        {
+          "id": 312,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            -0.3042708280821955,
+            222,
+            [
+              -23.62088098238744,
+              27.695729171917804,
+              -2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": [
+            0.15202416570785005,
+            454,
+            [
+              -23.057049585178326,
+              27.84797583429215,
+              0.5612053397405082
+            ]
+          ]
+        },
+        {
+          "id": 321,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            -0.3042708280821955,
+            286,
+            [
+              -23.62088098238744,
+              -27.695729171917804,
+              -2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": [
+            0.15202416570785005,
+            470,
+            [
+              -24.79048485315267,
+              -27.84797583429215,
+              1.133428980409905
+            ]
+          ]
+        }
+      ],
+      "original_whole_73_robust_lower": {
+        "-1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+          "axial_bound_mm": -1.105056911767548,
+          "id": 313,
+          "oem": "32449.dat",
+          "radial_bound_mm": -1.5886334837191214,
+          "sufficient_lower_bound_mm": -1.105056911767548,
+          "triangle": 492
+        },
+        "-1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.294625083398583,
+          "id": 312,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 1.9503708280567764,
+          "sufficient_lower_bound_mm": 3.294625083398583,
+          "triangle": 264
+        },
+        "1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+          "axial_bound_mm": -1.105056911767548,
+          "id": 305,
+          "oem": "32449.dat",
+          "radial_bound_mm": -1.5886334837191214,
+          "sufficient_lower_bound_mm": -1.105056911767548,
+          "triangle": 476
+        },
+        "1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.294625083398583,
+          "id": 312,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 1.9087900459685798,
+          "sufficient_lower_bound_mm": 3.294625083398583,
+          "triangle": 432
+        }
+      },
+      "reposition_whole_73_robust_lower": {
+        "-1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": -1.0304615230893397,
+          "id": 304,
+          "oem": "32449.dat",
+          "radial_bound_mm": 2.7379476913334386,
+          "sufficient_lower_bound_mm": 2.7379476913334386,
+          "triangle": 120
+        },
+        "-1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.3858325272150527,
+          "id": 312,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 3.102259649762331,
+          "sufficient_lower_bound_mm": 3.3858325272150527,
+          "triangle": 256
+        },
+        "1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": -1.0005536482736836,
+          "id": 305,
+          "oem": "32449.dat",
+          "radial_bound_mm": 2.7379476913334386,
+          "sufficient_lower_bound_mm": 2.7379476913334386,
+          "triangle": 120
+        },
+        "1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.3858325272150527,
+          "id": 312,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 3.038724230729258,
+          "sufficient_lower_bound_mm": 3.3858325272150527,
+          "triangle": 440
+        }
+      },
+      "unbuilt_intermediate_diagnostics": {
+        "2.0": {
+          "conservative_nearest_W_clearance": -0.8514837675142175,
+          "finite_nominal_face_tire_gaps": {
+            "312": -0.43827082808219586,
+            "321": -0.43827082808219586
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.09402536121504923,
+                  454,
+                  [
+                    -25.26767023431842,
+                    27.655977029799345,
+                    0.34709824212567364
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    -25.139001551515623,
+                    28.113758272849296,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24999760898560605,
+                  3.1012130687613397
+                ],
+                "id": 312
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.09402536121504923,
+                  470,
+                  [
+                    -26.33977752152054,
+                    -27.655977029799345,
+                    0.7010111608283677
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  118,
+                  [
+                    -26.9422954479208,
+                    -28.137888800393046,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24999760898560605,
+                  3.1012130687613397
+                ],
+                "id": 321
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "3.0": {
+          "conservative_nearest_W_clearance": -0.2940663084084676,
+          "finite_nominal_face_tire_gaps": {
+            "312": -0.505270828082196,
+            "321": -0.505270828082196
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.16502452689152847,
+                  457,
+                  [
+                    -27.307076958354187,
+                    27.585018678712586,
+                    -0.6714991465542092
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    -26.055470371495502,
+                    28.09139772978948,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24995679439588545,
+                  3.098874802482272
+                ],
+                "id": 312
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.16502452689152847,
+                  470,
+                  [
+                    -27.307076958354187,
+                    -27.585018678712586,
+                    0.6714991465542092
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  118,
+                  [
+                    -27.386337651314285,
+                    -28.08891954141439,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24995679439588545,
+                  3.098874802482272
+                ],
+                "id": 321
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "4.0": {
+          "conservative_nearest_W_clearance": 0.2806393558892779,
+          "finite_nominal_face_tire_gaps": {
+            "312": -0.5722708280821962,
+            "321": -0.5722708280821962
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.19404655392565218,
+                  457,
+                  [
+                    -27.805953446074348,
+                    27.453174710567126,
+                    -0.18804629672946516
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    -26.971939191475382,
+                    28.069037186729663,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24991597980616487,
+                  3.096536536203205
+                ],
+                "id": 312
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.19404655392565218,
+                  470,
+                  [
+                    -27.805953446074348,
+                    -27.453174710567126,
+                    0.1880462967294651
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  118,
+                  [
+                    -27.83037985470777,
+                    -28.039950282435733,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24991597980616487,
+                  3.096536536203205
+                ],
+                "id": 321
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "5.0": {
+          "conservative_nearest_W_clearance": 0.8718967117117913,
+          "finite_nominal_face_tire_gaps": {
+            "312": -0.47481958281142767,
+            "321": -0.47481958281142767
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.11239866253652053,
+                  454,
+                  [
+                    -27.58312162687047,
+                    27.637726172247035,
+                    1.0217309146996423
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    -27.494288721968893,
+                    28.135128020962085,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498751652164443,
+                  3.094198269924137
+                ],
+                "id": 312
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.11239866253652053,
+                  472,
+                  [
+                    -27.58312162687047,
+                    -27.637726172247035,
+                    1.6030050853003581
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  120,
+                  [
+                    -27.455176942832704,
+                    -28.068930706853163,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498751652164443,
+                  3.094198269924137
+                ],
+                "id": 321
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "6.0": {
+          "conservative_nearest_W_clearance": 1.4789910356478302,
+          "finite_nominal_face_tire_gaps": {
+            "312": -0.27267690480752904,
+            "321": -0.27267690480752904
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.011412966290105686,
+                  454,
+                  [
+                    -27.957672581265832,
+                    27.73875268308317,
+                    1.6420138476338262
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    -27.584020624500827,
+                    28.180891805362617,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498343506267237,
+                  3.0918600036450696
+                ],
+                "id": 312
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.011412966290105686,
+                  472,
+                  [
+                    -27.957672581265832,
+                    -27.73875268308317,
+                    0.9827221523661743
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  120,
+                  [
+                    -27.705619150283752,
+                    -28.170464129795448,
+                    -2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498343506267237,
+                  3.0918600036450696
+                ],
+                "id": 321
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "7.0": {
+          "conservative_nearest_W_clearance": 2.10123062728227,
+          "finite_nominal_face_tire_gaps": {
+            "312": -0.07064734574244014,
+            "321": -0.07064734574244014
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": null,
+                "expanded_target_real_mesh_witness": [
+                  228,
+                  [
+                    -27.992601486637778,
+                    27.97023357611253,
+                    -2.8022808385925675
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24979353603700313,
+                  3.0895217373660016
+                ],
+                "id": 312
+              },
+              {
+                "eroded_target_real_mesh_witness": null,
+                "expanded_target_real_mesh_witness": [
+                  272,
+                  [
+                    -27.952423067690614,
+                    -28.21006044800093,
+                    -2.98101870474705
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24979353603700313,
+                  3.0895217373660016
+                ],
+                "id": 321
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        }
+      }
+    },
+    "R": {
+      "carrier_positions": [
+        {
+          "carrier": 121,
+          "native_physical_stations": [
+            {
+              "id": 142,
+              "new_local_Z_LDU": 40,
+              "new_world_axis_point_mm": [
+                48.03595239295498,
+                33.071999999999996,
+                0.0
+              ],
+              "old_local_Z_LDU": 60,
+              "old_world_axis_point_mm": [
+                40.053928589432466,
+                33.608,
+                0.0
+              ]
+            },
+            {
+              "id": 139,
+              "new_local_Z_LDU": 20,
+              "new_world_axis_point_mm": [
+                56.01797619647749,
+                32.535999999999994,
+                0.0
+              ],
+              "old_local_Z_LDU": 40,
+              "old_world_axis_point_mm": [
+                48.03595239295498,
+                33.071999999999996,
+                0.0
+              ]
+            }
+          ],
+          "shift_mm": [
+            7.982023803522512,
+            -0.5359999999999998,
+            -0.0
+          ],
+          "station_local_z_LDU": [
+            -60,
+            -40,
+            -20,
+            0,
+            20,
+            40,
+            60
+          ]
+        },
+        {
+          "carrier": 129,
+          "native_physical_stations": [
+            {
+              "id": 151,
+              "new_local_Z_LDU": 40,
+              "new_world_axis_point_mm": [
+                48.03595239295498,
+                -33.071999999999996,
+                0.0
+              ],
+              "old_local_Z_LDU": 60,
+              "old_world_axis_point_mm": [
+                40.053928589432466,
+                -33.608,
+                0.0
+              ]
+            },
+            {
+              "id": 148,
+              "new_local_Z_LDU": 20,
+              "new_world_axis_point_mm": [
+                56.01797619647749,
+                -32.535999999999994,
+                0.0
+              ],
+              "old_local_Z_LDU": 40,
+              "old_world_axis_point_mm": [
+                48.03595239295498,
+                -33.071999999999996,
+                0.0
+              ]
+            }
+          ],
+          "shift_mm": [
+            7.982023803522512,
+            0.5359999999999998,
+            -0.0
+          ],
+          "station_local_z_LDU": [
+            -60,
+            -40,
+            -20,
+            0,
+            20,
+            40,
+            60
+          ]
+        }
+      ],
+      "exact_old_witnesses": [
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": -76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.25,
+                "id": 138,
+                "layer_point_mm": [
+                  -27.431854078950522,
+                  27.980163019543483,
+                  -9.642656068280484
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  20.658144746199117,
+                  33.29620393459514,
+                  -9.642656068280484
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": 5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 5.75,
+                "id": 138,
+                "layer_point_mm": [
+                  27.826476954952767,
+                  27.970677989913177,
+                  -9.83055608884213
+                ],
+                "minimum_strict_interior_depth_mm": 0.02932201008682256,
+                "part": "32449.dat",
+                "triangle": 1246,
+                "world_point_mm": [
+                  24.884140534227527,
+                  30.61782482170713,
+                  -9.83055608884213
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": -6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -6.25,
+                "id": 147,
+                "layer_point_mm": [
+                  27.907390316290602,
+                  -27.983778679143214,
+                  -10.256944183552429
+                ],
+                "minimum_strict_interior_depth_mm": 0.016221320856786292,
+                "part": "32449.dat",
+                "triangle": 1244,
+                "world_point_mm": [
+                  24.6950116958055,
+                  -30.85564293242146,
+                  -10.256944183552429
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": 76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.5,
+                "id": 147,
+                "layer_point_mm": [
+                  -27.8090623628953,
+                  -27.917518844983952,
+                  -9.877774167150116
+                ],
+                "minimum_strict_interior_depth_mm": 0.08248115501604758,
+                "part": "32449.dat",
+                "triangle": 115,
+                "world_point_mm": [
+                  20.65425889520002,
+                  -33.557911100863905,
+                  -9.877774167150116
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": -6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -6.25,
+                "id": 146,
+                "layer_point_mm": [
+                  27.934025781082273,
+                  -27.988260017369218,
+                  10.328445478506477
+                ],
+                "minimum_strict_interior_depth_mm": 0.011739982630782464,
+                "part": "32449.dat",
+                "triangle": 1066,
+                "world_point_mm": [
+                  24.72100097911534,
+                  -30.862997354900838,
+                  10.328445478506477
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": 76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.5,
+                "id": 146,
+                "layer_point_mm": [
+                  -27.8090623628953,
+                  -27.918701562962106,
+                  9.61631364766784
+                ],
+                "minimum_strict_interior_depth_mm": 0.08129843703789419,
+                "part": "32449.dat",
+                "triangle": 115,
+                "world_point_mm": [
+                  20.65540893458629,
+                  -33.558187200892654,
+                  9.61631364766784
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            -0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": -76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.25,
+                "id": 137,
+                "layer_point_mm": [
+                  -27.441415454006574,
+                  27.980163019543483,
+                  9.877751318382076
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  20.65587214223705,
+                  33.30549130043235,
+                  9.877751318382076
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": 5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 5.75,
+                "id": 137,
+                "layer_point_mm": [
+                  27.781316197283665,
+                  27.963685226732792,
+                  10.244471361781656
+                ],
+                "minimum_strict_interior_depth_mm": 0.036314773267207556,
+                "part": "32449.dat",
+                "triangle": 1247,
+                "world_point_mm": [
+                  24.83990759347477,
+                  30.606342673715265,
+                  10.244471361781656
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": -76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.5,
+                "id": 138,
+                "layer_point_mm": [
+                  -27.8090623628953,
+                  27.918701562962106,
+                  -9.616313647667837
+                ],
+                "minimum_strict_interior_depth_mm": 0.08129843703789419,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  20.65540893458629,
+                  33.558187200892654,
+                  -9.616313647667837
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": 6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 6.25,
+                "id": 138,
+                "layer_point_mm": [
+                  27.934025781082273,
+                  27.988260017369218,
+                  -10.328445478506477
+                ],
+                "minimum_strict_interior_depth_mm": 0.011739982630782464,
+                "part": "32449.dat",
+                "triangle": 1076,
+                "world_point_mm": [
+                  24.72100097911534,
+                  30.862997354900838,
+                  -10.328445478506477
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            -1.25
+          ],
+          "neighbor_W_sign": -1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": -5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -5.75,
+                "id": 147,
+                "layer_point_mm": [
+                  27.781316197283665,
+                  -27.963685226732792,
+                  -10.244471361781656
+                ],
+                "minimum_strict_interior_depth_mm": 0.036314773267207556,
+                "part": "32449.dat",
+                "triangle": 1244,
+                "world_point_mm": [
+                  24.83990759347477,
+                  -30.606342673715265,
+                  -10.244471361781656
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": 76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.25,
+                "id": 147,
+                "layer_point_mm": [
+                  -27.20108905357344,
+                  -27.980163019543483,
+                  -9.769184836603124
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 112,
+                "world_point_mm": [
+                  20.71299433717354,
+                  -33.07205215720486,
+                  -9.769184836603124
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": -2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 5.5625,
+              "first_strict_sample_deg": -5.75,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -5.75,
+                "id": 146,
+                "layer_point_mm": [
+                  27.826476954952767,
+                  -27.970677989913177,
+                  9.83055608884213
+                ],
+                "minimum_strict_interior_depth_mm": 0.02932201008682256,
+                "part": "32449.dat",
+                "triangle": 1245,
+                "world_point_mm": [
+                  24.884140534227527,
+                  -30.61782482170713,
+                  9.83055608884213
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 76.156982421875,
+              "first_strict_sample_deg": 76.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 76.25,
+                "id": 146,
+                "layer_point_mm": [
+                  -27.194586062480763,
+                  -27.980163019543483,
+                  9.873090309601167
+                ],
+                "minimum_strict_interior_depth_mm": 0.019836980456517495,
+                "part": "32449.dat",
+                "triangle": 112,
+                "world_point_mm": [
+                  20.71454000641419,
+                  -33.06573552837692,
+                  9.873090309601167
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        },
+        {
+          "delta_V_W_mm": [
+            0.12,
+            1.25
+          ],
+          "neighbor_W_sign": 1,
+          "roll_about_U_deg": 2.0,
+          "same_error_reposition_robust_verified_using_whole_box": true,
+          "turn_paths": {
+            "-1": {
+              "continuous_true_clear_before_abs_deg": 76.276611328125,
+              "first_strict_sample_deg": -76.5,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": -76.5,
+                "id": 137,
+                "layer_point_mm": [
+                  -27.8090623628953,
+                  27.917518844983952,
+                  9.877774167150116
+                ],
+                "minimum_strict_interior_depth_mm": 0.08248115501604758,
+                "part": "32449.dat",
+                "triangle": 116,
+                "world_point_mm": [
+                  20.65425889520002,
+                  33.557911100863905,
+                  9.877774167150116
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            },
+            "1": {
+              "continuous_true_clear_before_abs_deg": 6.162109375,
+              "first_strict_sample_deg": 6.25,
+              "native_witness": {
+                "angle_applied_about_W": true,
+                "cube_angle_deg": 6.25,
+                "id": 137,
+                "layer_point_mm": [
+                  27.907390316290602,
+                  27.983778679143217,
+                  10.256944183552429
+                ],
+                "minimum_strict_interior_depth_mm": 0.01622132085678274,
+                "part": "32449.dat",
+                "triangle": 1247,
+                "world_point_mm": [
+                  24.6950116958055,
+                  30.855642932421464,
+                  10.256944183552429
+                ]
+              },
+              "range_scope": "same sequence for first signed 90 and 180 due to the ideal solid square",
+              "sampled_interval_deg": 0.25
+            }
+          }
+        }
+      ],
+      "new_position_full_shared_error_box_target_contact": {
+        "all_71_hard_against_static_own_expanded_box_clear": true,
+        "hard_expanded_box_candidates": [],
+        "tire": [
+          {
+            "eroded_target_real_mesh_witness": null,
+            "expanded_target_real_mesh_witness": null,
+            "full_bounded_motion_from_box_UVW_mm": [
+              0.0,
+              0.24975272144728253,
+              3.0871834710869344
+            ],
+            "id": 145
+          },
+          {
+            "eroded_target_real_mesh_witness": null,
+            "expanded_target_real_mesh_witness": null,
+            "full_bounded_motion_from_box_UVW_mm": [
+              0.0,
+              0.24975272144728253,
+              3.0871834710869344
+            ],
+            "id": 154
+          }
+        ]
+      },
+      "nominal_target_faces_after_one_true_hole": [
+        {
+          "id": 145,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            0.614564864949326,
+            239,
+            [
+              28.0,
+              28.614564864949326,
+              2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": null
+        },
+        {
+          "id": 154,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            0.614564864949326,
+            279,
+            [
+              28.0,
+              -28.614564864949326,
+              2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": null
+        }
+      ],
+      "nominal_target_faces_unchanged": [
+        {
+          "id": 145,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            -0.3042708280821955,
+            222,
+            [
+              23.62088098238744,
+              27.695729171917804,
+              2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": [
+            0.15202416570785005,
+            454,
+            [
+              23.057049585178326,
+              27.84797583429215,
+              -0.5612053397405082
+            ]
+          ]
+        },
+        {
+          "id": 154,
+          "part": "50945_nominal.dat",
+          "signed_normal_gap_within_finite_UW_footprint": [
+            -0.3042708280821955,
+            286,
+            [
+              23.62088098238744,
+              -27.695729171917804,
+              2.6247360000000004
+            ]
+          ],
+          "strict_target_contact_model_intersection": [
+            0.15202416570785005,
+            470,
+            [
+              24.79048485315267,
+              -27.84797583429215,
+              -1.133428980409905
+            ]
+          ]
+        }
+      ],
+      "original_whole_73_robust_lower": {
+        "-1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+          "axial_bound_mm": -1.105056911767548,
+          "id": 138,
+          "oem": "32449.dat",
+          "radial_bound_mm": -1.5886334837191214,
+          "sufficient_lower_bound_mm": -1.105056911767548,
+          "triangle": 476
+        },
+        "-1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.294625083398583,
+          "id": 145,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 1.9087900459685798,
+          "sufficient_lower_bound_mm": 3.294625083398583,
+          "triangle": 432
+        },
+        "1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+          "axial_bound_mm": -1.105056911767548,
+          "id": 146,
+          "oem": "32449.dat",
+          "radial_bound_mm": -1.5886334837191214,
+          "sufficient_lower_bound_mm": -1.105056911767548,
+          "triangle": 492
+        },
+        "1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.294625083398583,
+          "id": 145,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 1.9503708280567764,
+          "sufficient_lower_bound_mm": 3.294625083398583,
+          "triangle": 264
+        }
+      },
+      "reposition_whole_73_robust_lower": {
+        "-1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": -1.0005536482736836,
+          "id": 138,
+          "oem": "32449.dat",
+          "radial_bound_mm": 2.7379476913334386,
+          "sufficient_lower_bound_mm": 2.7379476913334386,
+          "triangle": 120
+        },
+        "-1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.3858325272150527,
+          "id": 145,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 3.038724230729258,
+          "sufficient_lower_bound_mm": 3.3858325272150527,
+          "triangle": 440
+        },
+        "1:hard": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": -1.0304615230893397,
+          "id": 137,
+          "oem": "32449.dat",
+          "radial_bound_mm": 2.7379476913334386,
+          "sufficient_lower_bound_mm": 2.7379476913334386,
+          "triangle": 120
+        },
+        "1:soft": {
+          "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+          "axial_bound_mm": 3.3858325272150527,
+          "id": 145,
+          "oem": "50945_nominal.dat",
+          "radial_bound_mm": 3.102259649762331,
+          "sufficient_lower_bound_mm": 3.3858325272150527,
+          "triangle": 256
+        }
+      },
+      "unbuilt_intermediate_diagnostics": {
+        "2.0": {
+          "conservative_nearest_W_clearance": -0.8514837675142175,
+          "finite_nominal_face_tire_gaps": {
+            "145": -0.43827082808219586,
+            "154": -0.43827082808219586
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.09402536121504923,
+                  454,
+                  [
+                    25.26767023431842,
+                    27.655977029799345,
+                    -0.34709824212567364
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    25.139001551515623,
+                    28.113758272849296,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24999760898560605,
+                  3.1012130687613397
+                ],
+                "id": 145
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.09402536121504923,
+                  470,
+                  [
+                    26.33977752152054,
+                    -27.655977029799345,
+                    -0.7010111608283677
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  118,
+                  [
+                    26.9422954479208,
+                    -28.137888800393046,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24999760898560605,
+                  3.1012130687613397
+                ],
+                "id": 154
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "3.0": {
+          "conservative_nearest_W_clearance": -0.2940663084084676,
+          "finite_nominal_face_tire_gaps": {
+            "145": -0.505270828082196,
+            "154": -0.505270828082196
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.16502452689152847,
+                  457,
+                  [
+                    27.307076958354187,
+                    27.585018678712586,
+                    0.6714991465542092
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    26.055470371495502,
+                    28.09139772978948,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24995679439588545,
+                  3.098874802482272
+                ],
+                "id": 145
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.16502452689152847,
+                  470,
+                  [
+                    27.307076958354187,
+                    -27.585018678712586,
+                    -0.6714991465542092
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  118,
+                  [
+                    27.386337651314285,
+                    -28.08891954141439,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24995679439588545,
+                  3.098874802482272
+                ],
+                "id": 154
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "4.0": {
+          "conservative_nearest_W_clearance": 0.2806393558892779,
+          "finite_nominal_face_tire_gaps": {
+            "145": -0.5722708280821962,
+            "154": -0.5722708280821962
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.19404655392565218,
+                  457,
+                  [
+                    27.805953446074348,
+                    27.453174710567126,
+                    0.18804629672946516
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    26.971939191475382,
+                    28.069037186729663,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24991597980616487,
+                  3.096536536203205
+                ],
+                "id": 145
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.19404655392565218,
+                  470,
+                  [
+                    27.805953446074348,
+                    -27.453174710567126,
+                    -0.1880462967294651
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  118,
+                  [
+                    27.83037985470777,
+                    -28.039950282435733,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24991597980616487,
+                  3.096536536203205
+                ],
+                "id": 154
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "5.0": {
+          "conservative_nearest_W_clearance": 0.8718967117117913,
+          "finite_nominal_face_tire_gaps": {
+            "145": -0.47481958281142767,
+            "154": -0.47481958281142767
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.11239866253652053,
+                  454,
+                  [
+                    27.58312162687047,
+                    27.637726172247035,
+                    -1.0217309146996423
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    27.494288721968893,
+                    28.135128020962085,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498751652164443,
+                  3.094198269924137
+                ],
+                "id": 145
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.11239866253652053,
+                  472,
+                  [
+                    27.58312162687047,
+                    -27.637726172247035,
+                    -1.6030050853003581
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  120,
+                  [
+                    27.455176942832704,
+                    -28.068930706853163,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498751652164443,
+                  3.094198269924137
+                ],
+                "id": 154
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "6.0": {
+          "conservative_nearest_W_clearance": 1.4789910356478302,
+          "finite_nominal_face_tire_gaps": {
+            "145": -0.27267690480752904,
+            "154": -0.27267690480752904
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.011412966290105686,
+                  454,
+                  [
+                    27.957672581265832,
+                    27.73875268308317,
+                    -1.6420138476338262
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  102,
+                  [
+                    27.584020624500827,
+                    28.180891805362617,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498343506267237,
+                  3.0918600036450696
+                ],
+                "id": 145
+              },
+              {
+                "eroded_target_real_mesh_witness": [
+                  0.011412966290105686,
+                  472,
+                  [
+                    27.957672581265832,
+                    -27.73875268308317,
+                    -0.9827221523661743
+                  ]
+                ],
+                "expanded_target_real_mesh_witness": [
+                  120,
+                  [
+                    27.705619150283752,
+                    -28.170464129795448,
+                    2.9997000000000003
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.2498343506267237,
+                  3.0918600036450696
+                ],
+                "id": 154
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        },
+        "7.0": {
+          "conservative_nearest_W_clearance": 2.10123062728227,
+          "finite_nominal_face_tire_gaps": {
+            "145": -0.07064734574244014,
+            "154": -0.07064734574244014
+          },
+          "full_box_target_contact": {
+            "all_71_hard_against_static_own_expanded_box_clear": true,
+            "hard_expanded_box_candidates": [],
+            "tire": [
+              {
+                "eroded_target_real_mesh_witness": null,
+                "expanded_target_real_mesh_witness": [
+                  228,
+                  [
+                    27.992601486637778,
+                    27.97023357611253,
+                    2.8022808385925675
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24979353603700313,
+                  3.0895217373660016
+                ],
+                "id": 145
+              },
+              {
+                "eroded_target_real_mesh_witness": null,
+                "expanded_target_real_mesh_witness": [
+                  272,
+                  [
+                    27.952423067690614,
+                    -28.21006044800093,
+                    2.98101870474705
+                  ]
+                ],
+                "full_bounded_motion_from_box_UVW_mm": [
+                  0.0,
+                  0.24979353603700313,
+                  3.0895217373660016
+                ],
+                "id": 154
+              }
+            ]
+          },
+          "no_nominal_mount_on_direct_old_carrier": true
+        }
+      }
+    }
+  },
+  "retained_original_39790_centers_mm": [
+    [
+      168.0,
+      104.0,
+      8.0
+    ],
+    [
+      -168.0,
+      104.0,
+      -8.0
+    ],
+    [
+      -8.0,
+      104.0,
+      168.0
+    ],
+    [
+      8.0,
+      104.0,
+      -168.0
+    ]
+  ],
+  "same_stock_actuator_and_same_model_jaw_q0_fixed": true,
+  "source_geometry_proof_only": true,
+  "status": "HOLD_one_oem_hole_improves_neighbor_clearance_but_loses_both_tire_contacts"
+}
