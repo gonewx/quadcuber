@@ -1,0 +1,405 @@
+{
+  "status": "HOLD: TWO TRUE KEYS AND THREE NEAR READBACKS CANNOT PROVE CUSTODY",
+  "fixed_git_reference": "0a0a0fba221b335f88fe62a96f172432de038706",
+  "actual_native_original_moving_count": 100,
+  "gravity_axis": "original +Y",
+  "nominal": {
+    "cube_bottom_plane_Y_mm": 28.0,
+    "native_contact_bodies": [
+      "seat_corner_longpin_-16_-8",
+      "seat_corner_longpin_-16_8",
+      "seat_corner_longpin_16_-8",
+      "seat_corner_longpin_16_8",
+      "seat_deck_-8",
+      "seat_deck_0",
+      "seat_deck_8",
+      "seat_middle_deck_pin_-16",
+      "seat_middle_deck_pin_16",
+      "x_locator_deck_root_-8",
+      "x_locator_deck_root_8"
+    ],
+    "contact_hull_XZ_mm": [
+      [
+        27.6,
+        -8.0
+      ],
+      [
+        27.6,
+        8.0
+      ],
+      [
+        27.326040000000003,
+        9.37772
+      ],
+      [
+        26.545560000000002,
+        10.545560000000002
+      ],
+      [
+        25.37772,
+        11.32604
+      ],
+      [
+        24.0,
+        11.600000000000001
+      ],
+      [
+        -24.0,
+        11.600000000000001
+      ],
+      [
+        -25.37772,
+        11.32604
+      ],
+      [
+        -26.545560000000002,
+        10.545560000000002
+      ],
+      [
+        -27.326040000000003,
+        9.37772
+      ],
+      [
+        -27.6,
+        8.0
+      ],
+      [
+        -27.6,
+        -8.0
+      ],
+      [
+        -27.326040000000003,
+        -9.37772
+      ],
+      [
+        -26.545560000000002,
+        -10.545560000000002
+      ],
+      [
+        -25.37772,
+        -11.32604
+      ],
+      [
+        -24.0,
+        -11.600000000000001
+      ],
+      [
+        24.0,
+        -11.600000000000001
+      ],
+      [
+        25.37772,
+        -11.32604
+      ],
+      [
+        26.545560000000002,
+        -10.545560000000002
+      ],
+      [
+        27.326040000000003,
+        -9.37772
+      ]
+    ],
+    "contact_hull_area_not_contact_area_mm2": 1268.4774298368002,
+    "geometric_gravity_projection_margin_mm": 11.600000000000001,
+    "centered_cube_gravity_projection_XZ_mm": [
+      0.0,
+      0.0
+    ],
+    "hypothetical_normal_support_only": true
+  },
+  "keys": [
+    {
+      "role": "R_working_key",
+      "part": "32054.dat",
+      "center_XYZ_old_mm": [
+        72.0,
+        56.0,
+        8.0
+      ],
+      "common_translation_center_XYZ_mm": [
+        72.0,
+        56.8,
+        8.0
+      ],
+      "differential_case_key_center_XYZ_mm": [
+        72.0,
+        56.0,
+        8.0
+      ]
+    },
+    {
+      "role": "L_working_key",
+      "part": "32054.dat",
+      "center_XYZ_old_mm": [
+        -72.0,
+        56.0,
+        -8.0
+      ],
+      "common_translation_center_XYZ_mm": [
+        -72.0,
+        56.8,
+        -8.0
+      ],
+      "differential_case_key_center_XYZ_mm": [
+        -72.0,
+        56.0,
+        -8.0
+      ]
+    }
+  ],
+  "common_vertical_motion": {
+    "physical_hypothesis": "all support/frame/keys and cube +Y0.8; relative geometry invariant",
+    "old_base_plane_Y_mm": 28.0,
+    "moved_base_plane_Y_mm": 28.8,
+    "relative_differential_at_every_X_mm": 0.0,
+    "not_an_observed_table_plane": true
+  },
+  "differential_settlement": {
+    "physical_hypothesis": "prescribe affine actual pad-face deflection with keys unchanged, held cube stays horizontal at Y28; no stiffness or on-machine measurement",
+    "plus_X_edge_drop_mm": 0.8,
+    "minus_X_edge_drop_mm": 0.0,
+    "center_gap_mm": 0.4,
+    "equivalent_slope_angle_deg": 0.8303154862580109,
+    "ideal_zero_gap_is_collinear_X": -27.6,
+    "true_left_end_contact_surface_vertices_XZ_mm": [
+      [
+        -27.6,
+        -8.0
+      ],
+      [
+        -27.6,
+        -8.0
+      ],
+      [
+        -27.6,
+        -8.0
+      ],
+      [
+        -27.6,
+        0.0
+      ],
+      [
+        -27.6,
+        0.0
+      ],
+      [
+        -27.6,
+        0.0
+      ],
+      [
+        -27.6,
+        8.0
+      ],
+      [
+        -27.6,
+        8.0
+      ],
+      [
+        -27.6,
+        8.0
+      ]
+    ],
+    "vertical_normal_projection_miss_X_mm": 27.6,
+    "left_side_near_read_tolerance_example_only_mm": 0.1,
+    "all_true_candidate_near_point_X_no_more_than_mm": -20.700000000000003,
+    "three_noncollinear_apparent_points_area_mm2": 1.5899999999999963,
+    "three_near_actual_triangle_witnesses": [
+      {
+        "old_body": "seat_deck_-8",
+        "part": "32524.dat",
+        "native_triangle": 2862,
+        "native_Y28_triangle_XZ_mm": [
+          [
+            -25.37772,
+            -4.67396
+          ],
+          [
+            -26.545560000000002,
+            -5.45444
+          ],
+          [
+            -26.26272,
+            -5.73728
+          ]
+        ],
+        "positive_barycentric_weights": [
+          0.3079576250307958,
+          0.3882848895214767,
+          0.30375748544772746
+        ],
+        "pinned_model_point_XYZ_mm": [
+          -26.1,
+          28.0,
+          -5.3
+        ],
+        "relative_Y_gap_common_0p8_translation_mm": 0.0,
+        "relative_Y_gap_differential_mm": 0.02173913043478261
+      },
+      {
+        "old_body": "seat_deck_8",
+        "part": "32524.dat",
+        "native_triangle": 2872,
+        "native_Y28_triangle_XZ_mm": [
+          [
+            -26.545560000000002,
+            5.45444
+          ],
+          [
+            -25.37772,
+            4.67396
+          ],
+          [
+            -25.22464,
+            5.04352
+          ]
+        ],
+        "positive_barycentric_weights": [
+          0.6582915432527899,
+          0.03795097129948207,
+          0.303757485447728
+        ],
+        "pinned_model_point_XYZ_mm": [
+          -26.1,
+          28.0,
+          5.3
+        ],
+        "relative_Y_gap_common_0p8_translation_mm": 0.0,
+        "relative_Y_gap_differential_mm": 0.02173913043478261
+      },
+      {
+        "old_body": "seat_deck_0",
+        "part": "32524.dat",
+        "native_triangle": 2863,
+        "native_Y28_triangle_XZ_mm": [
+          [
+            -25.37772,
+            3.32604
+          ],
+          [
+            -26.26272,
+            2.26272
+          ],
+          [
+            -25.22464,
+            2.9564800000000004
+          ]
+        ],
+        "positive_barycentric_weights": [
+          0.2713472253710465,
+          0.5142399109319127,
+          0.21441286369704085
+        ],
+        "pinned_model_point_XYZ_mm": [
+          -25.8,
+          28.0,
+          2.7
+        ],
+        "relative_Y_gap_common_0p8_translation_mm": 0.0,
+        "relative_Y_gap_differential_mm": 0.02608695652173914
+      }
+    ],
+    "three_spread_probe_example": [
+      {
+        "old_body": "seat_deck_-8",
+        "part": "32524.dat",
+        "native_triangle": 2862,
+        "native_Y28_triangle_XZ_mm": [
+          [
+            -25.37772,
+            -4.67396
+          ],
+          [
+            -26.545560000000002,
+            -5.45444
+          ],
+          [
+            -26.26272,
+            -5.73728
+          ]
+        ],
+        "positive_barycentric_weights": [
+          0.3079576250307958,
+          0.3882848895214767,
+          0.30375748544772746
+        ],
+        "pinned_model_point_XYZ_mm": [
+          -26.1,
+          28.0,
+          -5.3
+        ],
+        "relative_Y_gap_common_0p8_translation_mm": 0.0,
+        "relative_Y_gap_differential_mm": 0.02173913043478261
+      },
+      {
+        "old_body": "seat_deck_8",
+        "part": "32524.dat",
+        "native_triangle": 2872,
+        "native_Y28_triangle_XZ_mm": [
+          [
+            -26.545560000000002,
+            5.45444
+          ],
+          [
+            -25.37772,
+            4.67396
+          ],
+          [
+            -25.22464,
+            5.04352
+          ]
+        ],
+        "positive_barycentric_weights": [
+          0.6582915432527899,
+          0.03795097129948207,
+          0.303757485447728
+        ],
+        "pinned_model_point_XYZ_mm": [
+          -26.1,
+          28.0,
+          5.3
+        ],
+        "relative_Y_gap_common_0p8_translation_mm": 0.0,
+        "relative_Y_gap_differential_mm": 0.02173913043478261
+      },
+      {
+        "old_body": "seat_deck_0",
+        "part": "32524.dat",
+        "native_triangle": 80,
+        "native_Y28_triangle_XZ_mm": [
+          [
+            26.545560000000002,
+            2.54556
+          ],
+          [
+            25.37772,
+            3.32604
+          ],
+          [
+            25.22464,
+            2.9564800000000004
+          ]
+        ],
+        "positive_barycentric_weights": [
+          0.6582915432527899,
+          0.03795097129948176,
+          0.3037574854477283
+        ],
+        "pinned_model_point_XYZ_mm": [
+          26.1,
+          28.0,
+          2.7
+        ],
+        "relative_Y_gap_common_0p8_translation_mm": 0.0,
+        "relative_Y_gap_differential_mm": 0.7782608695652175
+      }
+    ]
+  },
+  "fail_closed_readback_criteria": [
+    "Set the observation datum with the same fixed frame each time; separate common offset from differential left/right seat, and preserve actual key membership separately.",
+    "Track cube bottom to the real pad face with spatially separated independent points spanning projected load, not three nearby witnesses; stated geometrical bounds alone are not load proof.",
+    "Require independently verified genuine weight transfer and sustained reaction plus correct key capture before removing prior custody. Even a zero gap does not imply positive normal reaction.",
+    "Empty identical keys, prior arms still holding all the load, unknown/occluded support, or either key retaining condition undecided => HOLD; retain last proven support.",
+    "Current new B both-end work shaft retention remains independently HOLD; no hardware commands or field test prescribed."
+  ]
+}

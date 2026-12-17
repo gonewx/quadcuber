@@ -1,0 +1,324 @@
+{
+  "status": "HOLD BEFORE LOWERING: B DOUBLE BRIDGE CAN APPROACH BUT IS NOT A TRUE END BLOCK OR LOAD HANDOFF",
+  "fixed_git_source_commit": "0a0a0fba221b335f88fe62a96f172432de038706",
+  "source_SHA256": {
+    "cad_manifest": "65b548d1d9361180552192c1f0e0b84b29ad72a9ee19e824bdf9d997647db4aa",
+    "B_high_report": "382ec511ea5987b94840ad5c98299cd179b14595aef50ad9643f841cc12fe60a",
+    "new_B_double_bridge_report": "8e0317d5b2b7c512717ac53134ad1dec2d13d5eaa146b5f0e532d79f41751810"
+  },
+  "nominal": {
+    "old_high_fixture_count": 311,
+    "old_upper_keys": [
+      {
+        "original_mesh": "32054.dat",
+        "original_role": "R_working_key",
+        "native_center_XYZ_mm": [
+          72.0,
+          56.0,
+          8.0
+        ]
+      },
+      {
+        "original_mesh": "32054.dat",
+        "original_role": "L_working_key",
+        "native_center_XYZ_mm": [
+          -72.0,
+          56.0,
+          -8.0
+        ]
+      }
+    ],
+    "old_full_open_stroke_mm": 12.923070602083328,
+    "native_axis": "Y physically down",
+    "ideal_cube_mm": 56,
+    "all_open_park_deg": 50,
+    "in_center_Y_mm": [
+      -100.0,
+      0.0
+    ],
+    "out_center_Y_mm": [
+      0.0,
+      -100.0
+    ],
+    "interior_clip_mm": 1e-05,
+    "physical_clearance_margin_proven": false,
+    "strict_mesh_contacts": [],
+    "only_continuous_static_vertical_union": true
+  },
+  "rejected_F0_shortcut": {
+    "state": {
+      "R": 50,
+      "L": 50,
+      "F": 0,
+      "B": 50
+    },
+    "change_to_tray_or_parts": false,
+    "removes_F_reindex_nominally_but_blocks_entrance_and_exit": true,
+    "contacts": [
+      {
+        "id": "F153",
+        "part": "50945_nominal.dat",
+        "note": "橡胶胎",
+        "material": "nominal rubber",
+        "tri_index": 239,
+        "native_triangle": [
+          [
+            -2.7685,
+            -55.87650189262075,
+            28.052240596742646
+          ],
+          [
+            -2.6247360000000004,
+            -55.482430681994096,
+            25.353601431306252
+          ],
+          [
+            -2.6247360000000004,
+            -55.89793916746278,
+            28.05265522832319
+          ]
+        ],
+        "earliest_vertex_in_interior_sweep_XYZ_mm": [
+          -2.6247360000000004,
+          -55.88983156720612,
+          27.99999
+        ],
+        "cube_Y_center_at_first_entry_contact_mm": -83.88983156720613,
+        "clipping_contour_mm": [
+          [
+            -2.765716465659315,
+            -55.86887195225004,
+            27.99999
+          ],
+          [
+            -2.6247360000000004,
+            -55.482430681994096,
+            25.353601431306252
+          ],
+          [
+            -2.6247360000000004,
+            -55.88983156720612,
+            27.99999
+          ]
+        ]
+      },
+      {
+        "id": "F152",
+        "part": "42610.dat",
+        "note": "轮毂",
+        "material": "hard plastic model",
+        "tri_index": 248,
+        "native_triangle": [
+          [
+            1.2000000000000002,
+            -53.98005407703321,
+            30.114350784281914
+          ],
+          [
+            1.2000000000000002,
+            -54.4995435996114,
+            27.991921441304516
+          ],
+          [
+            3.2,
+            -54.4995435996114,
+            27.991921441304516
+          ]
+        ],
+        "earliest_vertex_in_interior_sweep_XYZ_mm": [
+          1.2000000000000002,
+          -54.4995435996114,
+          27.991921441304516
+        ],
+        "cube_Y_center_at_first_entry_contact_mm": -82.4995435996114,
+        "clipping_contour_mm": [
+          [
+            1.2000000000000002,
+            -54.49756872505622,
+            27.99999
+          ],
+          [
+            1.2000000000000002,
+            -54.4995435996114,
+            27.991921441304516
+          ],
+          [
+            3.2,
+            -54.4995435996114,
+            27.991921441304516
+          ],
+          [
+            3.1923968647322174,
+            -54.49756872505622,
+            27.99999
+          ]
+        ]
+      },
+      {
+        "id": "F145",
+        "part": "32449.dat",
+        "note": "压头支承薄梁",
+        "material": "hard plastic model",
+        "tri_index": 120,
+        "native_triangle": [
+          [
+            -4.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            -8.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            -8.0,
+            -52.28759146235364,
+            26.516427810521634
+          ]
+        ],
+        "earliest_vertex_in_interior_sweep_XYZ_mm": [
+          -4.0,
+          -52.501396053188756,
+          27.9046953974579
+        ],
+        "cube_Y_center_at_first_entry_contact_mm": -80.50139605318876,
+        "clipping_contour_mm": [
+          [
+            -4.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            -8.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            -8.0,
+            -52.28759146235364,
+            26.516427810521634
+          ]
+        ]
+      },
+      {
+        "id": "F146",
+        "part": "32449.dat",
+        "note": "压头支承薄梁",
+        "material": "hard plastic model",
+        "tri_index": 120,
+        "native_triangle": [
+          [
+            8.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            4.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            4.0,
+            -52.28759146235364,
+            26.516427810521634
+          ]
+        ],
+        "earliest_vertex_in_interior_sweep_XYZ_mm": [
+          8.0,
+          -52.501396053188756,
+          27.9046953974579
+        ],
+        "cube_Y_center_at_first_entry_contact_mm": -80.50139605318876,
+        "clipping_contour_mm": [
+          [
+            8.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            4.0,
+            -52.501396053188756,
+            27.9046953974579
+          ],
+          [
+            4.0,
+            -52.28759146235364,
+            26.516427810521634
+          ]
+        ]
+      },
+      {
+        "id": "F151",
+        "part": "32062.dat",
+        "note": "轮毂贯穿轴",
+        "material": "hard plastic model",
+        "tri_index": 14,
+        "native_triangle": [
+          [
+            3.2,
+            -51.273788325146704,
+            27.969696004004646
+          ],
+          [
+            3.2,
+            -49.96787130864985,
+            27.36073689829724
+          ],
+          [
+            -3.2,
+            -49.96787130864985,
+            27.36073689829724
+          ]
+        ],
+        "earliest_vertex_in_interior_sweep_XYZ_mm": [
+          3.2,
+          -51.273788325146704,
+          27.969696004004646
+        ],
+        "cube_Y_center_at_first_entry_contact_mm": -79.27378832514671,
+        "clipping_contour_mm": [
+          [
+            3.2,
+            -51.273788325146704,
+            27.969696004004646
+          ],
+          [
+            3.2,
+            -49.96787130864985,
+            27.36073689829724
+          ],
+          [
+            -3.2,
+            -49.96787130864985,
+            27.36073689829724
+          ]
+        ]
+      }
+    ]
+  },
+  "transfer_context": {
+    "old_B_then_F_empty_samples_each": 26,
+    "samples_omit_cube_and_working_lock": true,
+    "current_B_double_bridge_cannot_borrow_old_cassette_clearance": true,
+    "outward_first_zero_phase_guide_overlap_mm": 0.0,
+    "inward_24mm_guide_overlap_mm": 0.0,
+    "claims_actual_machine_or_automatic_rollback": false
+  },
+  "custody_contract": {
+    "forward": [
+      "HIGH CUSTODY: actual high pressure support, both true upper retentions, and stable actual load. An open route alone is not a retainer.",
+      "RETURN WHILE HIGH: moving B/F free of any external work lock, independent B50 to true0 then F50 to0 with tray still holding. Empty sample sweep cannot authorize loaded return.",
+      "OVERLAP: B true0 independently read, both independent response stops and static root verified, F/B actual load acceptance while D still holds.",
+      "LOWER: only after overlap, and verified actual tray path with all remaining locks, may release high retentions for any lowering. Current stop is before this event."
+    ],
+    "reverse": [
+      "KEEP WORK CUSTODY until loaded rise is cleared and tray actually returns to high; do not release work lock or grip based on command.",
+      "HIGH RECEIVES: true seat and both physical retentions, real supported load, overlap verified before the working grips or stop can release.",
+      "Only then unloaded-of-load grip/lock release under verified clearance; F0 to50 then B0 to50 would still need real allowed sweep. D remains load carrier.",
+      "EXIT remains supervised by actual independent support acceptance in the recipient. A reverse geometric corridor does not certify real handoff."
+    ],
+    "uncertain": "HOLD at last independently proven mechanical support. No action to guess where the load is, no freeing restraints, no inference that software stop keeps load."
+  },
+  "scope": "No physical experiment, machine command, R clamp error sweep, altered latch, or repository change."
+}
