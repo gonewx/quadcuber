@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('node:fs'), path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto'),a=require('node:assert/strict');
+const f=path.join(process.argv[2],'mechanical/experiments/three-way/in-hand/model.js');
+const s=fs.readFileSync(f,'utf8');
+const sha=crypto.createHash('sha256').update(s).digest('hex');
+a.equal(sha,'839c13b20781fe0957757dce6ef35bb2628720456091ea3df83e546b8b431c86');
+const o={QUADCUBER_3D:{register:x=>o.scene=x}};vm.runInNewContext(s,o);
+const target=(id,index)=>{const g=o.scene.actions.find(k=>k.id===id);return {actionId:id,slot:index,pose:g.frames[index].pose}};
+const w=target('palm-seat',1),x=target('x-handoff',2);
+a.equal(w.pose['upper-slide'],0);a.equal(w.pose['lower-slide'],0);a.equal(w.pose['x-p-slide'],48);a.equal(w.pose['x-n-slide'],48);
+a.equal(x.pose['upper-slide'],64);a.equal(x.pose['lower-slide'],-64);a.equal(x.pose['x-p-slide'],0);a.equal(x.pose['x-n-slide'],0);
+a.equal(w.pose['center-palm-slide'],0);a.equal(x.pose['center-palm-slide'],0);
+a.equal(w.pose['layer-roll'],0);a.equal(x.pose['layer-roll'],0);
+process.stdout.write(JSON.stringify({sha,U_work:w,X_handoff:x})+'\n');
