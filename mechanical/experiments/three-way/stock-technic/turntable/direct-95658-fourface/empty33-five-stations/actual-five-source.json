@@ -1,0 +1,785 @@
+{
+  "publishedEvidenceCommit": "cf5fb014d18c52c87482ef2fedfe6d5c5ab24800",
+  "scope": "unpowered-empty-local-coupon",
+  "sourcePins": {
+    "refs-only.py": "10503e39b9c85c64877c24d2ab56ffe4335002604079fe48d314edf24d9fee1e",
+    "zero33.json": "74e8f2d59ef0953e2aea71e17291f1abcbfdcc20514e8f882ce044399a5a257e",
+    "mpd_geometry.py": "f47c714668412db6377c6e6eb7f6ea85ad6f5470e037bcd10202d76b83251c42",
+    "native_fast.py": "44227eb31171cc2f146a9ddaa2535dda1b907d354bc1386b0fa5f6fdc07b7695"
+  },
+  "originalStockObject": {
+    "commit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+    "path": "generated/mechanical/models/support-raised.mpd",
+    "blob": "2df8a60383ab355d5f1e6cfbd3e36cb1dc670424",
+    "sha256": "4b33aedabad790a9c929600d30ef1b74761721d0c1d8d6568db6ca5c8f94b8c1",
+    "closureNamesSha256": "123ee2c33abbd4d1ba0da5701ccc6f5927d729dd30f0c4ac7df43c5c49be26a2"
+  },
+  "matrixBasis": "row-major, fixed motor case parent, fixture axis +Y = motor-parent local +X, origin 0",
+  "fixedRows": [
+    {
+      "id": "99550c01-case",
+      "part": "99550c01.dat",
+      "color": 16,
+      "posLdu": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationRowMajor": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "statorSill",
+      "part": "40490.dat",
+      "color": 4,
+      "posLdu": [
+        -60.0,
+        20.0,
+        0.0
+      ],
+      "rotationRowMajor": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ear:16.0",
+      "part": "2780.dat",
+      "color": 1,
+      "posLdu": [
+        -60.0,
+        10.0,
+        40.0
+      ],
+      "rotationRowMajor": [
+        0.0,
+        -1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ear:32.0",
+      "part": "2780.dat",
+      "color": 1,
+      "posLdu": [
+        -60.0,
+        10.0,
+        80.0
+      ],
+      "rotationRowMajor": [
+        0.0,
+        -1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+  "rotatingBodies": 30,
+  "uniqueAnglesTested": 9,
+  "pairedNativeBroadScreens": 1080,
+  "signed": [
+    {
+      "sign": -1,
+      "orderedSampleDigest": "b7d5d4f3ef8321434a8ff10b711ab9da9f7bce9249659a688ec9e0fd32ddc50f",
+      "officialEndpointSHA256": "18febcc8013d11be44a67da3ffed671856662f1a60a4e121bba26f8641a627b8",
+      "points": [
+        {
+          "angle": 0,
+          "posePlacementSHA256": "1670c2cfd0c70c0dba8c04f476d282b9e8d0b8f65120f7a7100cf98c37dfb2ba",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            32.0,
+            48.0,
+            0.0
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                -11.2691,
+                6.2,
+                -2.6766
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": -22.5,
+          "posePlacementSHA256": "982e204b6b19bd1df51496314d6bcda2abddaabaa805aaf122526c3860fac96a",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            29.56414504,
+            48.0,
+            12.245869836
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.923879533,
+            0.382683432,
+            0.0,
+            0.0,
+            -0.382683432,
+            0.923879533,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                11.1126,
+                6.0,
+                1.3291
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": -45,
+          "posePlacementSHA256": "c68539033f0cd005a0886f2ec3f2e0990ab3462696a00484f548e891fb07edc2",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            22.627416998,
+            48.0,
+            22.627416998
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.707106781,
+            0.707106781,
+            0.0,
+            0.0,
+            -0.707106781,
+            0.707106781,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                10.8442,
+                6.0,
+                2.768
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": -67.5,
+          "posePlacementSHA256": "f98ae5fa5cbfdadc937b2e5c473a1d0518e154885eb299f3c3a92d2f86fd4fef",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            12.245869836,
+            48.0,
+            29.56414504
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.382683432,
+            0.923879533,
+            0.0,
+            0.0,
+            -0.923879533,
+            0.382683432,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                8.0076,
+                6.0,
+                7.8196
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": -90,
+          "posePlacementSHA256": "754528de936b3aeb7466ed9001c8e8e4805297cbf1e507d7fd4c0d7f90e5262f",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            0.0,
+            48.0,
+            32.0
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                2.6766,
+                6.2,
+                11.2691
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        }
+      ]
+    },
+    {
+      "sign": 1,
+      "orderedSampleDigest": "477588e0172e1efb4850016216d9f52859aad169a3fae606af4bc8577b03c115",
+      "officialEndpointSHA256": "a73881eaccf9a093ea1a375e9eaaff9b5e382001fd08c964710cf3b3989a69e0",
+      "points": [
+        {
+          "angle": 0,
+          "posePlacementSHA256": "1670c2cfd0c70c0dba8c04f476d282b9e8d0b8f65120f7a7100cf98c37dfb2ba",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            32.0,
+            48.0,
+            0.0
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                -11.2691,
+                6.2,
+                -2.6766
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": 22.5,
+          "posePlacementSHA256": "896081c7aabfcc1b33302cc18427539e2c8ded28a55036f5a88db6417dc34da1",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            29.56414504,
+            48.0,
+            -12.245869836
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.923879533,
+            -0.382683432,
+            0.0,
+            0.0,
+            0.382683432,
+            0.923879533,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                7.8196,
+                6.0,
+                -8.0076
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": 45,
+          "posePlacementSHA256": "4c8ce0fe71d709ffd67e1a6441b988ea7d400d040379316bb9bb73cb1a98b9c1",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            22.627416998,
+            48.0,
+            -22.627416998
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.707106781,
+            -0.707106781,
+            0.0,
+            0.0,
+            0.707106781,
+            0.707106781,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                2.768,
+                6.0,
+                -10.8442
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": 67.5,
+          "posePlacementSHA256": "2f45f8076f8963bcde8642adbc888185548f239d7d6863412658b706630c8045",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            12.245869836,
+            48.0,
+            -29.56414504
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.382683432,
+            -0.923879533,
+            0.0,
+            0.0,
+            0.923879533,
+            0.382683432,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                1.3291,
+                6.0,
+                -11.1126
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        },
+        {
+          "angle": 90,
+          "posePlacementSHA256": "9b985406a5b6fd0e3df423470178906d215225356e9025d67ca466e7828a474a",
+          "fixedRowsSHA256": "0487a04dafe071fc6bfcb53a2b69c015d90a7e3b39bdb5461e8c9e45b74cd708",
+          "rightRailOriginMm": [
+            0.0,
+            48.0,
+            -32.0
+          ],
+          "fixedEarOriginsMm": [
+            [
+              -24.0,
+              4.0,
+              16.0
+            ],
+            [
+              -24.0,
+              4.0,
+              32.0
+            ]
+          ],
+          "jointMatrixInFixedOemCaseRowMajor": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "nativeCaseRotorNamedStrict": [
+            [
+              "99617c01-rotor",
+              "99550c01-case",
+              [
+                -11.2691,
+                6.2,
+                -2.6766
+              ]
+            ]
+          ],
+          "strictNonMating": []
+        }
+      ]
+    }
+  ],
+  "projectionOnly": {
+    "obliqueSeedsNotCalibrated": [
+      {
+        "viewerDirectionUnnormalized": [
+          0.65,
+          0,
+          1
+        ],
+        "rightRailProjectedX0Negative90Positive90mm": [
+          26.830196,
+          -17.439627,
+          17.439627
+        ],
+        "fixedEarsProjectedXmm": [
+          -28.84246,
+          -37.562274
+        ]
+      },
+      {
+        "viewerDirectionUnnormalized": [
+          -0.65,
+          0,
+          1
+        ],
+        "rightRailProjectedX0Negative90Positive90mm": [
+          26.830196,
+          17.439627,
+          -17.439627
+        ],
+        "fixedEarsProjectedXmm": [
+          -11.402833,
+          -2.68302
+        ]
+      }
+    ],
+    "obliqueSeedSeparationDeg": 66.047735,
+    "frontXYPositiveZ": {
+      "meaning": "math only, selected authored part origin (not a surface)",
+      "negative": [
+        [
+          32.0,
+          48.0
+        ],
+        [
+          29.56414504,
+          48.0
+        ],
+        [
+          22.627416998,
+          48.0
+        ],
+        [
+          12.245869836,
+          48.0
+        ],
+        [
+          0.0,
+          48.0
+        ]
+      ],
+      "positive": [
+        [
+          32.0,
+          48.0
+        ],
+        [
+          29.56414504,
+          48.0
+        ],
+        [
+          22.627416998,
+          48.0
+        ],
+        [
+          12.245869836,
+          48.0
+        ],
+        [
+          0.0,
+          48.0
+        ]
+      ]
+    },
+    "sideZYPositiveX": {
+      "meaning": "math only, see opposite Z signs, never pixel visibility",
+      "negative": [
+        [
+          0.0,
+          48.0
+        ],
+        [
+          12.245869836,
+          48.0
+        ],
+        [
+          22.627416998,
+          48.0
+        ],
+        [
+          29.56414504,
+          48.0
+        ],
+        [
+          32.0,
+          48.0
+        ]
+      ],
+      "positive": [
+        [
+          0.0,
+          48.0
+        ],
+        [
+          -12.245869836,
+          48.0
+        ],
+        [
+          -22.627416998,
+          48.0
+        ],
+        [
+          -29.56414504,
+          48.0
+        ],
+        [
+          -32.0,
+          48.0
+        ]
+      ]
+    },
+    "frontCollapsesTwoFixedEars": true,
+    "frontRailCannotSeparateSigns": true,
+    "realVisiblePixelsVerified": false,
+    "actualTwoCamerasEstablished": false
+  },
+  "discretelyScreenedOnly": true,
+  "fullActionGateEligible": false,
+  "DLayerActionBound": false,
+  "upperTwoLayersHeld": false,
+  "browserOrHardwareObserved": false,
+  "countsTowardCompleteAction32": false
+}
