@@ -1,0 +1,239 @@
+{
+  "schema": "quadcuber.four-arm-three-motor-readonly-review/v1",
+  "sourceReference": "9b1bc6115f4940d5227bad8dd282f9b5c32c9e27",
+  "inputSha256": {
+    "mechanical/experiments/three-way/core/cube3.js": "9d90915f3bf67b3b73110c589447ad88a79f11657b4234d8952a686c585ffbc4",
+    "mechanical/experiments/three-way/core/vendor/cube.js": "450a53a9acf5033fde7ca23be8fd08ac37d30f04c58aac63f053a1c05a7f5802",
+    "mechanical/experiments/three-way/core/vendor/solve.js": "faa0ccffca78f80a5fe7a197a9676af02d79d8ddece9cf3506154fea616fc445",
+    "mechanical/experiments/three-way/four-arm/runtime.js": "1838cafc3331f48a4ca154876544dac205473be2e1bbce0297cb7273f7b41730",
+    "mechanical/experiments/three-way/stock-technic/turntable/offline-trace/evidence/legal-a.facelets": "adab19aecbab63a773e2027d06d0c23be2c297fb708be6b4170d931799c22a89",
+    "mechanical/experiments/three-way/stock-technic/turntable/offline-trace/evidence/legal-b.facelets": "99b4b88c1abca1704cb602f9bd81f0b626d4e33619a244743b49ca390005b945",
+    "quadcuber/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "quadcuber/cube.py": "d576f0811d71b3939ddfea599f566eb21a9b02a09493fa9c4a5d973363ba09e4",
+    "quadcuber/machine.py": "e1ee2842be7a8424df0103589b6ca803e822370c9d284fa63966ddfdf7278dd6",
+    "quadcuber/planner.py": "b9d4c6b0ec3d2e0da96dfaf906784117cb6b1be6244d814771bbe6e5889f7406",
+    "quadcuber/simulate.py": "817251a8a4cfeead02ed008ff589b70b76376d539ccdd6ca618bb4b1e7e6bb06"
+  },
+  "cases": {
+    "legal-a": {
+      "layerCommands": 22,
+      "faceletsSha256": "d437beb6d344370f1bb5a4ec84f8c239f50483db7c3cd7c9b63a7437fbad533b",
+      "jsRuntime": {
+        "stages": 183,
+        "turnsByArm": {
+          "R": 6,
+          "L": 6,
+          "F": 2,
+          "B": 8
+        },
+        "turnAnchors": {
+          "LR": 10,
+          "BF": 12
+        },
+        "wholeFlips": {
+          "LR": 7,
+          "BF": 6
+        },
+        "pairedEmpty": {
+          "LR": 11,
+          "BF": 8
+        },
+        "pairedEmptyInLoadUnload": 6,
+        "pairedEmptyAfterFlip": 13,
+        "singleEmpty": 22,
+        "simultaneousLayerTurns": 0,
+        "maximumConcurrentRotation": 2,
+        "requiredAnchorLossRejected": 44,
+        "extraOppositeOpenStillAccepted": 22,
+        "splitFlipCandidatesRejected": 78,
+        "flipSignedDelta": {
+          "LR": {
+            "R": -90,
+            "L": 90
+          },
+          "BF": {
+            "F": 90,
+            "B": -90
+          }
+        },
+        "sharedPairs": {
+          "LR": {
+            "stage": 11,
+            "moverPair": "LR",
+            "blockedBy": "requires_both_outputs_to_rotate_together"
+          },
+          "BR": {
+            "stage": 16,
+            "drive": "B",
+            "stationaryAnchor": "R",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          },
+          "BL": {
+            "stage": 16,
+            "drive": "B",
+            "stationaryAnchor": "L",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          },
+          "FL": {
+            "stage": 20,
+            "drive": "L",
+            "stationaryAnchor": "F",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          },
+          "BF": {
+            "stage": 25,
+            "moverPair": "BF",
+            "blockedBy": "requires_both_outputs_to_rotate_together"
+          },
+          "FR": {
+            "stage": 30,
+            "drive": "R",
+            "stationaryAnchor": "F",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          }
+        }
+      }
+    },
+    "legal-b": {
+      "layerCommands": 22,
+      "faceletsSha256": "4afc221add18778b8cfb968332f537f0070cdae321742f1a79526633f7ab1a9a",
+      "jsRuntime": {
+        "stages": 177,
+        "turnsByArm": {
+          "R": 3,
+          "L": 9,
+          "F": 3,
+          "B": 7
+        },
+        "turnAnchors": {
+          "LR": 10,
+          "BF": 12
+        },
+        "wholeFlips": {
+          "LR": 6,
+          "BF": 6
+        },
+        "pairedEmpty": {
+          "LR": 10,
+          "BF": 8
+        },
+        "pairedEmptyInLoadUnload": 6,
+        "pairedEmptyAfterFlip": 12,
+        "singleEmpty": 22,
+        "simultaneousLayerTurns": 0,
+        "maximumConcurrentRotation": 2,
+        "requiredAnchorLossRejected": 44,
+        "extraOppositeOpenStillAccepted": 22,
+        "splitFlipCandidatesRejected": 72,
+        "flipSignedDelta": {
+          "LR": {
+            "R": -90,
+            "L": 90
+          },
+          "BF": {
+            "F": 90,
+            "B": -90
+          }
+        },
+        "sharedPairs": {
+          "BR": {
+            "stage": 10,
+            "drive": "R",
+            "stationaryAnchor": "B",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          },
+          "FR": {
+            "stage": 10,
+            "drive": "R",
+            "stationaryAnchor": "F",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          },
+          "BL": {
+            "stage": 14,
+            "drive": "B",
+            "stationaryAnchor": "L",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          },
+          "FL": {
+            "stage": 18,
+            "drive": "L",
+            "stationaryAnchor": "F",
+            "blockedBy": "same_motor_cannot_drive_and_secure_detached_anchor"
+          },
+          "LR": {
+            "stage": 23,
+            "moverPair": "LR",
+            "blockedBy": "requires_both_outputs_to_rotate_together"
+          },
+          "BF": {
+            "stage": 37,
+            "moverPair": "BF",
+            "blockedBy": "requires_both_outputs_to_rotate_together"
+          }
+        }
+      }
+    }
+  },
+  "plannerContrast": {
+    "legal-a": {
+      "default": {
+        "invalid_split_flip_probes": 54,
+        "optional_double_layers": 2,
+        "steps_with_0_rotation_outputs": 32,
+        "steps_with_1_rotation_outputs": 22,
+        "steps_with_2_rotation_outputs": 18,
+        "whole_flips_FB": 3,
+        "whole_flips_RL": 6
+      },
+      "parallel_empty_and_double_layers_disabled": {
+        "invalid_split_flip_probes": 54,
+        "steps_with_0_rotation_outputs": 32,
+        "steps_with_1_rotation_outputs": 40,
+        "steps_with_2_rotation_outputs": 9,
+        "whole_flips_FB": 3,
+        "whole_flips_RL": 6
+      }
+    },
+    "legal-b": {
+      "default": {
+        "invalid_split_flip_probes": 48,
+        "steps_with_0_rotation_outputs": 38,
+        "steps_with_1_rotation_outputs": 24,
+        "steps_with_2_rotation_outputs": 16,
+        "whole_flips_FB": 1,
+        "whole_flips_RL": 7
+      },
+      "parallel_empty_and_double_layers_disabled": {
+        "invalid_split_flip_probes": 48,
+        "steps_with_0_rotation_outputs": 37,
+        "steps_with_1_rotation_outputs": 42,
+        "steps_with_2_rotation_outputs": 8,
+        "whole_flips_FB": 3,
+        "whole_flips_RL": 5
+      }
+    },
+    "opposite_face_contrast": {
+      "default": {
+        "invalid_split_flip_probes": 12,
+        "optional_double_layers": 3,
+        "steps_with_0_rotation_outputs": 4,
+        "steps_with_1_rotation_outputs": 1,
+        "steps_with_2_rotation_outputs": 5,
+        "whole_flips_FB": 1,
+        "whole_flips_RL": 1
+      },
+      "parallel_empty_and_double_layers_disabled": {
+        "invalid_split_flip_probes": 12,
+        "steps_with_0_rotation_outputs": 4,
+        "steps_with_1_rotation_outputs": 7,
+        "steps_with_2_rotation_outputs": 2,
+        "whole_flips_FB": 1,
+        "whole_flips_RL": 1
+      }
+    }
+  },
+  "decision": "HOLD_ORIGINAL_THREE_MOTOR_TIME_SHARE_UNPROVEN",
+  "globalActuatorLowerBoundProved": false,
+  "physicalAcceptance": false,
+  "hardwareCommandsIssued": 0
+}
