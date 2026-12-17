@@ -1,0 +1,1017 @@
+{
+  "additional_differential_reading_error_bound_per_margin_mm": 0.05,
+  "assumed_each_point_known_independent_V_depth_halfwidth_mm": 0.1,
+  "assumed_independent_each_image_coordinate_halfwidth_px": 0.25,
+  "base": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "eyes_UVW_mm": {
+    "-1": [
+      0.0,
+      -180.0,
+      -50.0
+    ],
+    "1": [
+      0.0,
+      -180.0,
+      50.0
+    ]
+  },
+  "finite_corners_not_RSS_for_projective_ratio_depth_model": "Within positive ray denominators, each reconstructed W is linear-fractional in the bounded image coordinates and affine in its V plane; extrema over this rectangular interval at corners.",
+  "focal_px_synthetic": 900.0,
+  "look_UVW_mm": [
+    0.0,
+    -27.0,
+    0.0
+  ],
+  "no_camera_no_equipment_purchase_no_machine_or_remote_write": true,
+  "old_alt_real_B_not_created_or_proven": true,
+  "original_model_979_plus_mathematical_56_box": true,
+  "predictable_common_camera_datum_translation_cancels_only_if_same_reference_not_blanket_cancellation": true,
+  "readout": [
+    {
+      "B_software_only_comparison_examples": [
+        {
+          "delta_interval_mm": [
+            -0.18876185279417834,
+            0.5887619132998183
+          ],
+          "distinguishable_in_this_numeric_budget": false,
+          "pixel_displacement_at_same_view_only": 1.1695771212248827,
+          "pure_synthetic_point_change_mm": 0.2
+        },
+        {
+          "delta_interval_mm": [
+            0.06101677982119602,
+            0.8389833563579985
+          ],
+          "distinguishable_in_this_numeric_budget": true,
+          "pixel_displacement_at_same_view_only": 2.63016680738075,
+          "pure_synthetic_point_change_mm": 0.45
+        }
+      ],
+      "W_side": -1,
+      "correct_geometry_hard_fork_vs_ideal_seam_signed_mm": 1.333333333333334,
+      "far_eye_proof_of_projective_plane_error_with_seam_potentially_occluded": {
+        "fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -8.086680351370013,
+            -7.913392669882384
+          ],
+          "distance_eye_to_point_mm": 155.0575789670289,
+          "pixel_synthetic": [
+            -143.37375741063724,
+            65.44134227722815
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -38.27191071158513,
+            -8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -12.203618522363278,
+          "view": {
+            "clear": true
+          }
+        },
+        "ideal_exact_matching_seam": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -9.420906519790911,
+            -9.245832935825952
+          ],
+          "distance_eye_to_point_mm": 164.97407658846265,
+          "pixel_synthetic": [
+            -134.41643869247198,
+            50.72710632023189
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -28.0,
+            -9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -9.333333333333343,
+          "view": {
+            "blocker": "arm-147",
+            "blocker_oem": "32449.dat",
+            "clear": false,
+            "native_triangle_zero_based": 120,
+            "point_UVW_mm": [
+              22.734551756639906,
+              -37.97376329022492,
+              -5.440066084078872
+            ]
+          }
+        }
+      },
+      "hard_A_seam_margin_unknown_real_calibration_except_numeric_conditional_interval_mm": [
+        1.1390412876622562,
+        1.5276260635526768
+      ],
+      "native_extreme_tire_edges_in_cube_top_cross_section_visibility": [
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-147",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                22.304950294458557,
+                -37.72659641584053,
+                -6.007565997003326
+              ]
+            },
+            "1": {
+              "blocker": "arm-154",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                21.75174520307897,
+                -41.25524679127824,
+                1.6218952627483318
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 408,
+          "point_UVW_mm": [
+            23.829840007673635,
+            -28.0,
+            -3.0
+          ]
+        },
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-147",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                22.062705517169892,
+                -37.58722332308068,
+                -5.964470369636793
+              ]
+            },
+            "1": {
+              "blocker": "arm-154",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                21.515507631154268,
+                -41.11933638503402,
+                1.5745054500447537
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 416,
+          "point_UVW_mm": [
+            23.547966108530535,
+            -28.0,
+            -3.0
+          ]
+        }
+      ],
+      "near_eye_number": -1,
+      "original_fork_id": 147,
+      "original_tire_id": 154,
+      "points_in_one_local_near_eye": {
+        "hard_fork_side_boundary": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -8.072393415770541,
+            -7.927538496991723
+          ],
+          "distance_eye_to_point_mm": 149.80938820753656,
+          "pixel_synthetic": [
+            148.1962047798204,
+            -24.989660299452574
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -38.27191071158513,
+            -8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -4.956000380357622,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_match_U_of_fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -9.4051645605444,
+            -9.261434703432798
+          ],
+          "distance_eye_to_point_mm": 159.21614013519255,
+          "pixel_synthetic": [
+            139.37723940342946,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -28.0,
+            -9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_second_station": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -9.4051645605444,
+            -9.261434703432798
+          ],
+          "distance_eye_to_point_mm": 158.3722759127297,
+          "pixel_synthetic": [
+            103.11051576696366,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            18.0,
+            -28.0,
+            -9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "visible_tire_crown_outer_width_only": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -3.076797647656427,
+            -2.9231325957074716
+          ],
+          "distance_eye_to_point_mm": 148.40961116002117,
+          "pixel_synthetic": [
+            150.9049075329881,
+            9.941890151603644
+          ],
+          "point_UVW_mm": [
+            24.54010892238744,
+            -41.38472039942334,
+            -3.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 1.5383298333748812,
+          "view": {
+            "clear": true
+          }
+        }
+      },
+      "true_fork_native_vertex": {
+        "triangle0_based": 122,
+        "vertex0_based": 0
+      },
+      "true_tire_crown_native_vertex": {
+        "triangle0_based": 344,
+        "vertex0_based": 1
+      },
+      "visible_crown_vs_seam_numeric_interval_not_pressure": [
+        6.134637055776371,
+        6.532031964836928
+      ],
+      "wing": "R",
+      "wrong_top_plane_hard_margins_mm": {
+        "far_eye": -2.8702851890299446,
+        "near_eye": 4.377332952975712
+      }
+    },
+    {
+      "B_software_only_comparison_examples": [
+        {
+          "delta_interval_mm": [
+            -0.18876185279417834,
+            0.5887619132998183
+          ],
+          "distinguishable_in_this_numeric_budget": false,
+          "pixel_displacement_at_same_view_only": 1.1695771212248827,
+          "pure_synthetic_point_change_mm": 0.2
+        },
+        {
+          "delta_interval_mm": [
+            0.06101677982119602,
+            0.8389833563579985
+          ],
+          "distinguishable_in_this_numeric_budget": true,
+          "pixel_displacement_at_same_view_only": 2.63016680738075,
+          "pure_synthetic_point_change_mm": 0.45
+        }
+      ],
+      "W_side": 1,
+      "correct_geometry_hard_fork_vs_ideal_seam_signed_mm": 1.333333333333334,
+      "far_eye_proof_of_projective_plane_error_with_seam_potentially_occluded": {
+        "fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            7.913392669882384,
+            8.086680351370013
+          ],
+          "distance_eye_to_point_mm": 155.0575789670289,
+          "pixel_synthetic": [
+            143.37375741063724,
+            65.44134227722815
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -38.27191071158513,
+            8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 12.203618522363278,
+          "view": {
+            "clear": true
+          }
+        },
+        "ideal_exact_matching_seam": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            9.245832935825952,
+            9.420906519790911
+          ],
+          "distance_eye_to_point_mm": 164.97407658846265,
+          "pixel_synthetic": [
+            134.41643869247198,
+            50.72710632023189
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -28.0,
+            9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 9.333333333333343,
+          "view": {
+            "blocker": "arm-146",
+            "blocker_oem": "32449.dat",
+            "clear": false,
+            "native_triangle_zero_based": 120,
+            "point_UVW_mm": [
+              22.734551756639906,
+              -37.97376329022492,
+              5.440066084078872
+            ]
+          }
+        }
+      },
+      "hard_A_seam_margin_unknown_real_calibration_except_numeric_conditional_interval_mm": [
+        1.1390412876622562,
+        1.5276260635526768
+      ],
+      "native_extreme_tire_edges_in_cube_top_cross_section_visibility": [
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-154",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                21.515507631154264,
+                -41.119336385034046,
+                -1.574505450044768
+              ]
+            },
+            "1": {
+              "blocker": "arm-146",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                22.062705517169892,
+                -37.58722332308071,
+                5.964470369636793
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 280,
+          "point_UVW_mm": [
+            23.547966108530535,
+            -28.0,
+            3.0
+          ]
+        },
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-154",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                21.75174520307896,
+                -41.25524679127827,
+                -1.621895262748339
+              ]
+            },
+            "1": {
+              "blocker": "arm-146",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                22.304950294458553,
+                -37.72659641584056,
+                6.007565997003333
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 288,
+          "point_UVW_mm": [
+            23.829840007673635,
+            -28.0,
+            3.0
+          ]
+        }
+      ],
+      "near_eye_number": 1,
+      "original_fork_id": 146,
+      "original_tire_id": 154,
+      "points_in_one_local_near_eye": {
+        "hard_fork_side_boundary": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            7.927538496991723,
+            8.072393415770541
+          ],
+          "distance_eye_to_point_mm": 149.80938820753656,
+          "pixel_synthetic": [
+            -148.1962047798204,
+            -24.989660299452574
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -38.27191071158513,
+            8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 4.956000380357622,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_match_U_of_fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            9.261434703432798,
+            9.4051645605444
+          ],
+          "distance_eye_to_point_mm": 159.21614013519255,
+          "pixel_synthetic": [
+            -139.37723940342946,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            24.33108098238744,
+            -28.0,
+            9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_second_station": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            9.261434703432798,
+            9.4051645605444
+          ],
+          "distance_eye_to_point_mm": 158.3722759127297,
+          "pixel_synthetic": [
+            -103.11051576696366,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            18.0,
+            -28.0,
+            9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "visible_tire_crown_outer_width_only": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            2.9231325957074716,
+            3.076797647656427
+          ],
+          "distance_eye_to_point_mm": 148.40961116002117,
+          "pixel_synthetic": [
+            -150.9049075329881,
+            9.941890151603644
+          ],
+          "point_UVW_mm": [
+            24.54010892238744,
+            -41.38472039942334,
+            3.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -1.5383298333748812,
+          "view": {
+            "clear": true
+          }
+        }
+      },
+      "true_fork_native_vertex": {
+        "triangle0_based": 122,
+        "vertex0_based": 1
+      },
+      "true_tire_crown_native_vertex": {
+        "triangle0_based": 216,
+        "vertex0_based": 1
+      },
+      "visible_crown_vs_seam_numeric_interval_not_pressure": [
+        6.134637055776371,
+        6.532031964836928
+      ],
+      "wing": "R",
+      "wrong_top_plane_hard_margins_mm": {
+        "far_eye": -2.8702851890299446,
+        "near_eye": 4.377332952975712
+      }
+    },
+    {
+      "B_software_only_comparison_examples": [
+        {
+          "delta_interval_mm": [
+            -0.18876185279417834,
+            0.5887619132998183
+          ],
+          "distinguishable_in_this_numeric_budget": false,
+          "pixel_displacement_at_same_view_only": 1.1695771212248827,
+          "pure_synthetic_point_change_mm": 0.2
+        },
+        {
+          "delta_interval_mm": [
+            0.06101677982119602,
+            0.8389833563579985
+          ],
+          "distinguishable_in_this_numeric_budget": true,
+          "pixel_displacement_at_same_view_only": 2.63016680738075,
+          "pure_synthetic_point_change_mm": 0.45
+        }
+      ],
+      "W_side": -1,
+      "correct_geometry_hard_fork_vs_ideal_seam_signed_mm": 1.333333333333334,
+      "far_eye_proof_of_projective_plane_error_with_seam_potentially_occluded": {
+        "fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -8.086680351370013,
+            -7.913392669882384
+          ],
+          "distance_eye_to_point_mm": 155.0575789670289,
+          "pixel_synthetic": [
+            143.37375741063724,
+            65.44134227722815
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -38.27191071158513,
+            -8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -12.203618522363278,
+          "view": {
+            "clear": true
+          }
+        },
+        "ideal_exact_matching_seam": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -9.420906519790911,
+            -9.245832935825952
+          ],
+          "distance_eye_to_point_mm": 164.97407658846265,
+          "pixel_synthetic": [
+            134.41643869247198,
+            50.72710632023189
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -28.0,
+            -9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -9.333333333333343,
+          "view": {
+            "blocker": "arm-313",
+            "blocker_oem": "32449.dat",
+            "clear": false,
+            "native_triangle_zero_based": 120,
+            "point_UVW_mm": [
+              -22.734551756639906,
+              -37.97376329022492,
+              -5.440066084078872
+            ]
+          }
+        }
+      },
+      "hard_A_seam_margin_unknown_real_calibration_except_numeric_conditional_interval_mm": [
+        1.1390412876622562,
+        1.5276260635526768
+      ],
+      "native_extreme_tire_edges_in_cube_top_cross_section_visibility": [
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-313",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                -22.062705517169892,
+                -37.58722332308071,
+                -5.964470369636793
+              ]
+            },
+            "1": {
+              "blocker": "arm-321",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                -21.515507631154264,
+                -41.119336385034046,
+                1.574505450044768
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 280,
+          "point_UVW_mm": [
+            -23.547966108530535,
+            -28.0,
+            -3.0
+          ]
+        },
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-313",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                -22.304950294458553,
+                -37.72659641584056,
+                -6.007565997003333
+              ]
+            },
+            "1": {
+              "blocker": "arm-321",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                -21.75174520307896,
+                -41.25524679127827,
+                1.621895262748339
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 288,
+          "point_UVW_mm": [
+            -23.829840007673635,
+            -28.0,
+            -3.0
+          ]
+        }
+      ],
+      "near_eye_number": -1,
+      "original_fork_id": 313,
+      "original_tire_id": 321,
+      "points_in_one_local_near_eye": {
+        "hard_fork_side_boundary": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -8.072393415770541,
+            -7.927538496991723
+          ],
+          "distance_eye_to_point_mm": 149.80938820753656,
+          "pixel_synthetic": [
+            -148.1962047798204,
+            -24.989660299452574
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -38.27191071158513,
+            -8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -4.956000380357622,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_match_U_of_fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -9.4051645605444,
+            -9.261434703432798
+          ],
+          "distance_eye_to_point_mm": 159.21614013519255,
+          "pixel_synthetic": [
+            -139.37723940342946,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -28.0,
+            -9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_second_station": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -9.4051645605444,
+            -9.261434703432798
+          ],
+          "distance_eye_to_point_mm": 158.3722759127297,
+          "pixel_synthetic": [
+            -103.11051576696366,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            -18.0,
+            -28.0,
+            -9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "visible_tire_crown_outer_width_only": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            -3.076797647656427,
+            -2.9231325957074716
+          ],
+          "distance_eye_to_point_mm": 148.40961116002117,
+          "pixel_synthetic": [
+            -150.9049075329881,
+            9.941890151603644
+          ],
+          "point_UVW_mm": [
+            -24.54010892238744,
+            -41.38472039942334,
+            -3.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 1.5383298333748812,
+          "view": {
+            "clear": true
+          }
+        }
+      },
+      "true_fork_native_vertex": {
+        "triangle0_based": 122,
+        "vertex0_based": 1
+      },
+      "true_tire_crown_native_vertex": {
+        "triangle0_based": 216,
+        "vertex0_based": 1
+      },
+      "visible_crown_vs_seam_numeric_interval_not_pressure": [
+        6.134637055776371,
+        6.532031964836928
+      ],
+      "wing": "L",
+      "wrong_top_plane_hard_margins_mm": {
+        "far_eye": -2.8702851890299446,
+        "near_eye": 4.377332952975712
+      }
+    },
+    {
+      "B_software_only_comparison_examples": [
+        {
+          "delta_interval_mm": [
+            -0.18876185279417834,
+            0.5887619132998183
+          ],
+          "distinguishable_in_this_numeric_budget": false,
+          "pixel_displacement_at_same_view_only": 1.1695771212248827,
+          "pure_synthetic_point_change_mm": 0.2
+        },
+        {
+          "delta_interval_mm": [
+            0.06101677982119602,
+            0.8389833563579985
+          ],
+          "distinguishable_in_this_numeric_budget": true,
+          "pixel_displacement_at_same_view_only": 2.63016680738075,
+          "pure_synthetic_point_change_mm": 0.45
+        }
+      ],
+      "W_side": 1,
+      "correct_geometry_hard_fork_vs_ideal_seam_signed_mm": 1.333333333333334,
+      "far_eye_proof_of_projective_plane_error_with_seam_potentially_occluded": {
+        "fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            7.913392669882384,
+            8.086680351370013
+          ],
+          "distance_eye_to_point_mm": 155.0575789670289,
+          "pixel_synthetic": [
+            -143.37375741063724,
+            65.44134227722815
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -38.27191071158513,
+            8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 12.203618522363278,
+          "view": {
+            "clear": true
+          }
+        },
+        "ideal_exact_matching_seam": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            9.245832935825952,
+            9.420906519790911
+          ],
+          "distance_eye_to_point_mm": 164.97407658846265,
+          "pixel_synthetic": [
+            -134.41643869247198,
+            50.72710632023189
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -28.0,
+            9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 9.333333333333343,
+          "view": {
+            "blocker": "arm-314",
+            "blocker_oem": "32449.dat",
+            "clear": false,
+            "native_triangle_zero_based": 120,
+            "point_UVW_mm": [
+              -22.734551756639906,
+              -37.97376329022492,
+              5.440066084078872
+            ]
+          }
+        }
+      },
+      "hard_A_seam_margin_unknown_real_calibration_except_numeric_conditional_interval_mm": [
+        1.1390412876622562,
+        1.5276260635526768
+      ],
+      "native_extreme_tire_edges_in_cube_top_cross_section_visibility": [
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-321",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                -21.75174520307897,
+                -41.25524679127824,
+                -1.6218952627483318
+              ]
+            },
+            "1": {
+              "blocker": "arm-314",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                -22.304950294458557,
+                -37.72659641584053,
+                6.007565997003326
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 408,
+          "point_UVW_mm": [
+            -23.829840007673635,
+            -28.0,
+            3.0
+          ]
+        },
+        {
+          "both_view_results": {
+            "-1": {
+              "blocker": "arm-321",
+              "blocker_oem": "50945_nominal.dat",
+              "clear": false,
+              "native_triangle_zero_based": 452,
+              "point_UVW_mm": [
+                -21.515507631154268,
+                -41.11933638503402,
+                -1.5745054500447537
+              ]
+            },
+            "1": {
+              "blocker": "arm-314",
+              "blocker_oem": "32449.dat",
+              "clear": false,
+              "native_triangle_zero_based": 121,
+              "point_UVW_mm": [
+                -22.062705517169892,
+                -37.58722332308068,
+                5.964470369636793
+              ]
+            }
+          },
+          "native_tire_triangle0_based": 416,
+          "point_UVW_mm": [
+            -23.547966108530535,
+            -28.0,
+            3.0
+          ]
+        }
+      ],
+      "near_eye_number": 1,
+      "original_fork_id": 314,
+      "original_tire_id": 321,
+      "points_in_one_local_near_eye": {
+        "hard_fork_side_boundary": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            7.927538496991723,
+            8.072393415770541
+          ],
+          "distance_eye_to_point_mm": 149.80938820753656,
+          "pixel_synthetic": [
+            148.1962047798204,
+            -24.989660299452574
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -38.27191071158513,
+            8.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 4.956000380357622,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_match_U_of_fork": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            9.261434703432798,
+            9.4051645605444
+          ],
+          "distance_eye_to_point_mm": 159.21614013519255,
+          "pixel_synthetic": [
+            139.37723940342946,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            -24.33108098238744,
+            -28.0,
+            9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "virtual_seam_second_station": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            9.261434703432798,
+            9.4051645605444
+          ],
+          "distance_eye_to_point_mm": 158.3722759127297,
+          "pixel_synthetic": [
+            103.11051576696366,
+            -49.04043865661413
+          ],
+          "point_UVW_mm": [
+            -18.0,
+            -28.0,
+            9.333333333333334
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": 9.333333333333329,
+          "view": {
+            "clear": true
+          }
+        },
+        "visible_tire_crown_outer_width_only": {
+          "W_interval_correct_independent_V_depth_budget_mm": [
+            2.9231325957074716,
+            3.076797647656427
+          ],
+          "distance_eye_to_point_mm": 148.40961116002117,
+          "pixel_synthetic": [
+            150.9049075329881,
+            9.941890151603644
+          ],
+          "point_UVW_mm": [
+            -24.54010892238744,
+            -41.38472039942334,
+            3.0
+          ],
+          "point_W_assuming_wrong_cube_top_depth_mm": -1.5383298333748812,
+          "view": {
+            "clear": true
+          }
+        }
+      },
+      "true_fork_native_vertex": {
+        "triangle0_based": 122,
+        "vertex0_based": 0
+      },
+      "true_tire_crown_native_vertex": {
+        "triangle0_based": 344,
+        "vertex0_based": 1
+      },
+      "visible_crown_vs_seam_numeric_interval_not_pressure": [
+        6.134637055776371,
+        6.532031964836928
+      ],
+      "wing": "L",
+      "wrong_top_plane_hard_margins_mm": {
+        "far_eye": -2.8702851890299446,
+        "near_eye": 4.377332952975712
+      }
+    }
+  ],
+  "source_manifest_sha256": "4f90486dcb49d01a98e0fb0bd9666b0fb1b8778dc2097290a228b3e40b2e2637",
+  "status": "HOLD_SAME_VIEW_REFERENCE_IS_NOT_A_LOADED_TIRE_OR_ACTIVE_LAYER_VALIDATION"
+}
