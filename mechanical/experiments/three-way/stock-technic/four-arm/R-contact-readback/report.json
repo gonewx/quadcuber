@@ -1,0 +1,183 @@
+{
+  "base": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "decision_counterexamples": {
+    "hypothetical_only_normal_floor_and_angular_reject_scale_not_the_machine": {
+      "angular_residual_reject_threshold_example_deg": 0.2,
+      "each_of_two_synchrony_offsets_example_s": 0.003,
+      "max_angular_rate_example_deg_per_s": 20.0,
+      "per_tire_normal_floor_normalized": 0.2,
+      "per_tire_normal_halfwidth_normalized": 0.05,
+      "phase_four_individual_reading_halfwidth_deg": 0.07,
+      "phase_independent_relative_axis_registration_halfwidth_deg": 0.03
+    },
+    "same_crown_observation_same_old_control_commands_and_zero_residual_not_a_pass": {
+      "control_both_load": {
+        "angle_change_signed_layer_minus_postgear_head_deg": 0.0,
+        "definitely_above_normal_floor_tire_indices": [
+          0,
+          1
+        ],
+        "definitely_below_hypothetical_normal_floor_tire_indices": [],
+        "independent_phase_detection_not_direct_tire_slip_or_contact": true,
+        "normalized_force_interval_for_demo_only": [
+          [
+            0.95,
+            1.05
+          ],
+          [
+            0.95,
+            1.05
+          ]
+        ],
+        "phase_gate": "indeterminate",
+        "signed_residual_absolute_interval_deg": [
+          0.0,
+          0.43000000000000005
+        ]
+      },
+      "hidden_top_loses_load": {
+        "angle_change_signed_layer_minus_postgear_head_deg": 0.0,
+        "definitely_above_normal_floor_tire_indices": [
+          0
+        ],
+        "definitely_below_hypothetical_normal_floor_tire_indices": [
+          1
+        ],
+        "independent_phase_detection_not_direct_tire_slip_or_contact": true,
+        "normalized_force_interval_for_demo_only": [
+          [
+            1.95,
+            2.05
+          ],
+          [
+            0.0,
+            0.05
+          ]
+        ],
+        "phase_gate": "indeterminate",
+        "signed_residual_absolute_interval_deg": [
+          0.0,
+          0.43000000000000005
+        ]
+      },
+      "identical_force_sum_normalized": 2.0,
+      "other_support_may_supply_unaudited_vertical_and_moment_reactions": true,
+      "vertical_only_example_for_unit_weight4_N_lower_minus_N_upper_then_remaining_support": [
+        4.0,
+        2.0
+      ]
+    },
+    "two_pads_still_carry_demo_load_with_detected_phase_disagreement": {
+      "angle_change_signed_layer_minus_postgear_head_deg": -0.6999999999999993,
+      "definitely_above_normal_floor_tire_indices": [
+        0,
+        1
+      ],
+      "definitely_below_hypothetical_normal_floor_tire_indices": [],
+      "independent_phase_detection_not_direct_tire_slip_or_contact": true,
+      "normalized_force_interval_for_demo_only": [
+        [
+          0.95,
+          1.05
+        ],
+        [
+          0.95,
+          1.05
+        ]
+      ],
+      "phase_gate": "reject-relative-motion",
+      "signed_residual_absolute_interval_deg": [
+        0.26999999999999924,
+        1.1299999999999994
+      ]
+    }
+  },
+  "explicit_frozen_source_channel_receipts": {
+    "R_arm_uses_PWM_signal": {
+      "original_line_number": 15,
+      "repo_file": "firmware/pico/config.py"
+    },
+    "four_arm_AB_PIO_and_PWM_mapping_not_contact": {
+      "original_line_number": 7,
+      "repo_file": "wiring/spec.py"
+    },
+    "four_arm_BOM_scope_excludes_grip_force_sensor": {
+      "original_line_number": 26,
+      "repo_file": "mechanical/experiments/three-way/four-arm/README.md"
+    },
+    "four_arm_numerical_force_not_verified": {
+      "original_line_number": 158,
+      "repo_file": "mechanical/experiments/three-way/four-arm/runtime.js"
+    },
+    "physical_EV3_Bench_input_counts_converted_to_degrees": {
+      "original_line_number": 110,
+      "repo_file": "firmware/pico/arm_test.py"
+    }
+  },
+  "native_truth_counterexample": {
+    "candidate_is_not_a_measured_elastic_shape_or_complete_camera_image_equivalence": true,
+    "geometric_plane_gap_control_mm": [
+      -0.3042708280821955,
+      -0.3042708280821955
+    ],
+    "geometric_plane_gap_hidden_upper_off_mm": [
+      -0.3042708280821955,
+      0.11572917191780618
+    ],
+    "identical_original_tire_visible_crown_proxies": [
+      {
+        "actual_old_tire_native_triangle_zero_based": 344,
+        "both_counterfactual_true_UVW_mm": [
+          24.54010892238744,
+          -41.38472039942334,
+          -3.0
+        ],
+        "same_visibility_observable_at_selected_old_proxy_point_only": true,
+        "side_W": -1,
+        "vertex": 1
+      },
+      {
+        "actual_old_tire_native_triangle_zero_based": 216,
+        "both_counterfactual_true_UVW_mm": [
+          24.54010892238744,
+          -41.38472039942334,
+          3.0
+        ],
+        "same_visibility_observable_at_selected_old_proxy_point_only": true,
+        "side_W": 1,
+        "vertex": 1
+      }
+    ],
+    "left_model_input_is_unchanged": true,
+    "old_wheel_ids": [
+      145,
+      154
+    ],
+    "potentially_hidden_tread_only_modified_when_original_V_above_minus34_mm_in_synthetic_foil": true,
+    "quarter_spin_triangle_count": 576,
+    "roll_of_tire_material_about_its_OEM_axle_is_not_original_head_world_U_roll": true,
+    "strict_ideal_box_witness_control_lower": {
+      "i_native_triangle_zero_based": 102,
+      "strict_native_triangle_point": [
+        23.60964418476705,
+        27.991759800192224,
+        2.9997000000000003
+      ]
+    },
+    "strict_ideal_box_witness_control_upper": {
+      "i_native_triangle_zero_based": 118,
+      "strict_native_triangle_point": [
+        23.703601771065355,
+        -27.991759800192224,
+        2.9997000000000003
+      ]
+    },
+    "strict_ideal_box_witness_upper_off": null,
+    "unlabeled_stock_tire_true_mesh_quarter_rotation_about_local_tire_axis_has_the_same_unordered_triangle_geometry_at_nine_decimals": true
+  },
+  "no_force_sensor_calibration_camera_device_pressure_record_or_hardware_actions_asserted": true,
+  "optical_readable_actual_arm_feature_and_asymmetric_actual_layer_feature_and_non_target_cube_reference_required": true,
+  "same_camera_means_shared_uncertainties_even_if_distinct_physical_quantities": true,
+  "source_manifest_sha256": "841478847dba3c98ab1590da94321bb72a01ce96bfbeb3270f5c6c81705b2f81",
+  "status": "HOLD_USE_ACTUAL_LAYER_AND_POST_GEAR_HEAD_RELATIVE_PHASE_TO_REJECT_TRANSFER_NOT_TO_CERTIFY_CONTACT"
+}
