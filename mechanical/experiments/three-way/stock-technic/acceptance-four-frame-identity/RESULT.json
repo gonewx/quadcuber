@@ -1,0 +1,169 @@
+{
+  "physical": {
+    "status": "HOLD",
+    "commands": 0,
+    "physicalFaceletsCommitted": 0
+  },
+  "dataClass": "FROZEN_CAD_METADATA_AND_IN_MEMORY_MISMATCHES_ONLY",
+  "exactLocalReference": {
+    "membership": "MATCHED_LOCAL_SOURCE_REFERENCE_ONLY",
+    "config": "relocated-18938-18939-11L-new-four-arm-fixture",
+    "bundleAggregateSHA256": "9e1e5af0b26c7631095be8511495c694323e12d73b997873624fd25940665e4e",
+    "pinnedFiles": {
+      "OEM-relocated-ring-empty-V-stage.mpd": "6bd55b5de19a5f83251ccfc3babcbf990df5fddbd84f628104a1eb1b2d466dcc",
+      "report.json": "859fb19fa8c60c48e35c1aa415dc3f902f58bb893bb4f0130af153c5ce1d957d",
+      "SOURCE-SHA256SUMS": "55dc37ef67b38b8a75197df26c61935add9338478d262e99edb14d28aeb02362",
+      "SHA256SUMS": "4c005f7e3a2dae3a42e6c765984f0cb87b8c5c281d2ceb1b1d1254ee8369163a"
+    },
+    "scope": [
+      "EMPTY_NO_CUBE",
+      "ZERO_ROTOR_ANGLE",
+      "R_L_GROSS_STRAIGHT_NO_LAYER",
+      "CAD_ONLY"
+    ],
+    "stations": [
+      {
+        "name": "zero-all-closed",
+        "instances": 988,
+        "stationaryForThisStroke": 292,
+        "nonrotating18939": 4,
+        "displacedFromZero": 0,
+        "rootsDigest": "c8bf9060b29ae0b659aabf836fe27dc641dddc92e626fa81843772f4438dae8f"
+      },
+      {
+        "name": "R-lower-only",
+        "instances": 988,
+        "stationaryForThisStroke": 292,
+        "nonrotating18939": 4,
+        "displacedFromZero": 87,
+        "rootsDigest": "2c84e865d792ee3e9c8b809a598180d8acf49fdd220154ca8bc022c13e544135"
+      },
+      {
+        "name": "R-upper-only",
+        "instances": 988,
+        "stationaryForThisStroke": 292,
+        "nonrotating18939": 4,
+        "displacedFromZero": 87,
+        "rootsDigest": "402f7520d00adb4aef78d21af65c3b2b0ab26d9f9112920543cb10847e15b834"
+      },
+      {
+        "name": "R-both-halves",
+        "instances": 988,
+        "stationaryForThisStroke": 292,
+        "nonrotating18939": 4,
+        "displacedFromZero": 174,
+        "rootsDigest": "b1e560d2606b8117a91cd00b0e2bbe64a67d724b668e9172e528b0c9047debcd"
+      },
+      {
+        "name": "both-R-and-L",
+        "instances": 988,
+        "stationaryForThisStroke": 292,
+        "nonrotating18939": 4,
+        "displacedFromZero": 348,
+        "rootsDigest": "58bc28d2f1030189cb4bb4a6ed82d2cebb989812f2f05a1b5c7b75d62fb60fe2"
+      },
+      {
+        "name": "both-R-and-L-mid",
+        "instances": 988,
+        "stationaryForThisStroke": 292,
+        "nonrotating18939": 4,
+        "displacedFromZero": 348,
+        "rootsDigest": "4283cced511e1137eb618b146117971e0b5e5cbc7f33c94f46deee1e7a14b2c7"
+      }
+    ]
+  },
+  "negative": {
+    "report_only_with_wrong_bundle": {
+      "reasons": [
+        "DIFFERENT_FROZEN_BUNDLE"
+      ],
+      "displayedInstances": [
+        988,
+        988,
+        988,
+        988,
+        988,
+        988
+      ]
+    },
+    "same_exact_mpd_relabeled_as_old_loaded_layer": {
+      "reasons": [
+        "DIFFERENT_CONFIG_ID",
+        "DIFFERENT_OPERATION_SCOPE"
+      ],
+      "displayedInstances": [
+        988,
+        988,
+        988,
+        988,
+        988,
+        988
+      ]
+    },
+    "loaded_with_same_fixture_id": {
+      "reasons": [
+        "DIFFERENT_OPERATION_SCOPE"
+      ],
+      "displayedInstances": [
+        988,
+        988,
+        988,
+        988,
+        988,
+        988
+      ]
+    },
+    "same_fixture_nonzero_rotor": {
+      "reasons": [
+        "DIFFERENT_OPERATION_SCOPE"
+      ],
+      "displayedInstances": [
+        988,
+        988,
+        988,
+        988,
+        988,
+        988
+      ]
+    },
+    "omit_48_static_62462": {
+      "reasons": [
+        "DIFFERENT_COMPLETE_INSTANCE_SET"
+      ],
+      "displayedInstances": [
+        940,
+        940,
+        940,
+        940,
+        940,
+        940
+      ]
+    },
+    "delete_one_shared_nonrotating_18939": {
+      "reasons": [
+        "DIFFERENT_COMPLETE_INSTANCE_SET"
+      ],
+      "displayedInstances": [
+        984,
+        984,
+        984,
+        984,
+        984,
+        984
+      ]
+    },
+    "replace_18939_with_rotor_18938": {
+      "reasons": [
+        "DIFFERENT_COMPLETE_INSTANCE_SET"
+      ],
+      "displayedInstances": [
+        988,
+        988,
+        988,
+        988,
+        988,
+        988
+      ]
+    }
+  }
+}
