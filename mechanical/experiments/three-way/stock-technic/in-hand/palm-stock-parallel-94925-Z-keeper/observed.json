@@ -1,0 +1,109 @@
+{
+  "status": "CAD_Z_KEEPER_SERVICE_CHECKED_NO_HARDWARE_RELEASE",
+  "revisionBase": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "pulseOrMotorActuated": false,
+  "oldBridgesUntouched": true,
+  "fourColumnsUntouched": true,
+  "oldInput3706InPlace": true,
+  "independent3706XRetentionProven": false,
+  "reratingOld2p149ToLoadResult": false,
+  "pairGeometry": {
+    "originalFramesX_mm": [
+      72,
+      104
+    ],
+    "Y_mm": -72,
+    "gearZ0": {
+      "outwardZSign": -1,
+      "newShieldCenterZ_mm": -32,
+      "outerWall_mm": [
+        86.8136,
+        -69.0359,
+        -28.4
+      ],
+      "innerWall_mm": [
+        86.5853,
+        -90.8294,
+        -19.975
+      ]
+    },
+    "gearZ16": {
+      "outwardZSign": 1,
+      "newShieldCenterZ_mm": 48,
+      "outerWall_mm": [
+        83.326,
+        -70.6223,
+        44.4
+      ],
+      "innerWall_mm": [
+        86.5853,
+        -90.8294,
+        35.975
+      ]
+    },
+    "lastUncrossedZ_mm": 0.4,
+    "firstStrictZ_mm": 0.425,
+    "nativeFaceApproachZ_mm": 0.4,
+    "guardedAngleAbs_deg": 5.125,
+    "closestStationaryFaceBoundaryAtEachSample_deg0125MarginMm": {
+      "outer": 0.6121159298499989,
+      "inner": 0.19675977167174888
+    },
+    "intervalMovementBoundMm": {
+      "outer": 0.04686447065484598,
+      "inner": 0.02842529481821244
+    }
+  },
+  "shapeService": {
+    "oldSupportsUnchanged": true,
+    "nonnativeMeshAdded": false,
+    "inspectionGridMm": 0.125,
+    "gearZ0": {
+      "blockedStraightShieldOuterZ": {
+        "remainingMm": 15.5,
+        "witness": [
+          70.6223,
+          -76.674,
+          -43.6
+        ]
+      },
+      "blockedContinuedStraightLift": {
+        "movingMm": 24.875,
+        "witness": [
+          71.6228,
+          -35.6,
+          -32
+        ]
+      },
+      "removePins": {
+        "direction": "Z+",
+        "strokeEachMm": 26,
+        "strictNonMate": false
+      },
+      "removeShield": [
+        {
+          "direction": "Y+",
+          "strokeMm": 24,
+          "strictNonMate": false
+        },
+        {
+          "direction": "Z-",
+          "strokeMm": 40,
+          "strictNonMate": false
+        },
+        {
+          "direction": "Y+",
+          "strokeMm": 40,
+          "strictNonMate": false
+        }
+      ]
+    },
+    "gearZ16": {
+      "pinsAndShield": {
+        "direction": "Z+",
+        "strokeEachMm": 26,
+        "strictNonMate": false
+      }
+    }
+  }
+}
