@@ -10,6 +10,8 @@
 
 ## 预览与实机的边界
 
+[一条命令生成三种局部 3D 的统一入口](native-viewer/three-local-previews/)。
+
 - [239 转台只读 3D](native-viewer/orthogonal239-bound-preview/)绑定 73 个已取样位置，可生成局部查看器。离线核对了实际 Three CPU 实例，**真实 WebGL、拖动及整机交互未算通过**。未验的开位保持、夹方、D 层和完整复原全部禁用。
 - 四臂：[薄夹五态 3D 源](native-viewer/four-arm-11478-local-preview/)和[原厂夹头 MPD](four-arm/11478-flat-jaw/)已复跑，数字方三轴 56 mm；旧四臂整机只作独立参照。没有把薄夹头装回旧机或播放未经核验的动作。
 - 真单手：[16／16T＋24T 齿条局部 3D 源](native-viewer/palm-16-24-drive-local-preview/)列出 193 个已核姿态。可生成独立双窗，分开看齿面传动和轴孔争议；没有完整掌架或舵机运行，也未验证真实浏览器。
