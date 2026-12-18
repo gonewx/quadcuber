@@ -1,0 +1,349 @@
+{
+  "OEM_candidate": {
+    "V28_triangle_planar_area_mm2": 322.1822002912934,
+    "V36_triangle_planar_area_mm2": 365.53999936281934,
+    "fixed_datum": "V28 ideal seat plane, V36 lower reaction interface only; no fixed high/low stop or guide claimed",
+    "generated_two_explicit_V_hole_positions_mm": [
+      [
+        -16.0,
+        32.0,
+        8.0
+      ],
+      [
+        16.0,
+        32.0,
+        8.0
+      ]
+    ],
+    "inventory_confirmed": false,
+    "manufacturer_native_local_symmetry_reused": true,
+    "native_bounding_mm": [
+      [
+        -20.0,
+        28.0,
+        -28.0
+      ],
+      [
+        20.0,
+        36.0,
+        28.0
+      ]
+    ],
+    "native_patches_are_not_load_pressure_or_static_custody": true,
+    "other_V_pair_mm": [
+      [
+        -16.0,
+        32.0,
+        24.0
+      ],
+      [
+        16.0,
+        32.0,
+        24.0
+      ]
+    ],
+    "part_id": "64179.dat",
+    "pose_UVW": [
+      0,
+      32,
+      0
+    ],
+    "quantity": 1
+  },
+  "geometry_sources_sha": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a",
+    "mechanical/experiments/three-way/stock-technic/four-arm/wing-r8/oem/50451.zip": "7acbf989cdc75bc1d2d76edeed4e99bc9837558d018107bd97269ed9d1fa061d",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/geekservo-male-datum-proof.json": "1c7d851f96e82995fa784c5880039783f153d515904f81f26a2891e58a55f459",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/wide-full-fit/turntable-wide-reaction-candidate.mpd": "04838bdac2e8a1159a3dcffa6c4fd85ff173adc55c266d1371aa6e8979b10d61"
+  },
+  "hardware_commands": 0,
+  "ideal_F_layer_rotation_with_held_up_tray_q0_sharp_56_not_real_load": {
+    "-0.1": {
+      "point_in_rotated_cube_coordinates_mm": [
+        -19.94737222038677,
+        27.96522787890562,
+        22.1564
+      ],
+      "source_tray_triangle": 3203,
+      "sufficient_positive_depth_in_ideal_single_F_lane_mm": 0.03477212109438099
+    },
+    "-1.0": {
+      "point_in_rotated_cube_coordinates_mm": [
+        -20.384170070569898,
+        27.648458173139787,
+        22.1564
+      ],
+      "source_tray_triangle": 3203,
+      "sufficient_positive_depth_in_ideal_single_F_lane_mm": 0.3515418268602133
+    },
+    "-2.0": {
+      "point_in_rotated_cube_coordinates_mm": [
+        -20.863597592137072,
+        27.28849435808341,
+        22.1564
+      ],
+      "source_tray_triangle": 3203,
+      "sufficient_positive_depth_in_ideal_single_F_lane_mm": 0.7115056419165917
+    },
+    "0.0": null,
+    "0.1": {
+      "point_in_rotated_cube_coordinates_mm": [
+        19.94737222038677,
+        27.96522787890562,
+        22.1564
+      ],
+      "source_tray_triangle": 1495,
+      "sufficient_positive_depth_in_ideal_single_F_lane_mm": 0.03477212109438099
+    },
+    "1.0": {
+      "point_in_rotated_cube_coordinates_mm": [
+        20.384170070569898,
+        27.648458173139787,
+        22.1564
+      ],
+      "source_tray_triangle": 1495,
+      "sufficient_positive_depth_in_ideal_single_F_lane_mm": 0.3515418268602133
+    },
+    "2.0": {
+      "point_in_rotated_cube_coordinates_mm": [
+        20.863597592137072,
+        27.28849435808341,
+        22.1564
+      ],
+      "source_tray_triangle": 1495,
+      "sufficient_positive_depth_in_ideal_single_F_lane_mm": 0.7115056419165917
+    }
+  },
+  "next_hard_geometric_requirement": "Distinct profile/clear corridors for actual lower 11478 and pressure liner near R/L and F/B centre lines, or independently verified nonvertical motion. Retain measurement of support height and actual hard-stop faces; do not choose from a bounding-box pass alone.",
+  "no_continuous_coordination_bypass_at_zero_deg": {
+    "both_relevant_jaws_translation_identity": {
+      "B:+1:back-liner": {
+        "exact_translation_verified_to_mm": 0.0,
+        "triangle_count": 1684
+      },
+      "B:+1:contact": {
+        "exact_translation_verified_to_mm": 3.552713678800501e-15,
+        "triangle_count": 1684
+      },
+      "F:+1:back-liner": {
+        "exact_translation_verified_to_mm": 0.0,
+        "triangle_count": 1684
+      },
+      "F:+1:contact": {
+        "exact_translation_verified_to_mm": 3.552713678800501e-15,
+        "triangle_count": 1684
+      }
+    },
+    "conditional_on_same_tray_orientation_and_vertical_d_and_q_zero": true,
+    "d_minus_h_final_range": [
+      27.549999999999997,
+      40.8
+    ],
+    "d_minus_h_start": -13.25,
+    "moved_drum_stop_sideways_or_new_geometry_not_excluded": true,
+    "proof": "By continuity d-h=0 at some point, so OEM rim and each true lower jaw have the identical relative pose as the strict h0/d0 collision.",
+    "q_fixed_zero_only": true
+  },
+  "old_tray_or_existing_external_holder_reused": false,
+  "physical_acceptance": false,
+  "same_parent_report": "e75836dab1882fd690e08aa5ca6ad78d6a5a281ba6d314ca731c90fc13c94a06",
+  "same_parent_source_manifest": "cba573710acd884025b8db4a76abece1e93ce5ebe37a9e7773d0beaa5b1ef6b0",
+  "status": "REJECT one 64179 centered original Technic ring in the retained zero-angle pure-V workspace",
+  "support_and_exit_grade": {
+    "all_closed_h0_at_d0_strict": {
+      "B:+1:back-liner": {
+        "new_triangle": 4066,
+        "old_triangle": 1683,
+        "part": "11478.dat",
+        "world_mm": [
+          3.6,
+          34.54556,
+          -28.0
+        ]
+      },
+      "B:+1:contact": {
+        "new_triangle": 4083,
+        "old_triangle": 1683,
+        "part": "11478.dat",
+        "world_mm": [
+          3.6,
+          29.454439999999998,
+          -28.0
+        ]
+      },
+      "F:+1:back-liner": {
+        "new_triangle": 650,
+        "old_triangle": 1680,
+        "part": "11478.dat",
+        "world_mm": [
+          3.6,
+          34.54556,
+          28.0
+        ]
+      },
+      "F:+1:contact": {
+        "new_triangle": 667,
+        "old_triangle": 1680,
+        "part": "11478.dat",
+        "world_mm": [
+          3.6,
+          29.454439999999998,
+          28.0
+        ]
+      }
+    },
+    "both_open_jaw_0p_sample_mesh_screen_after_5p25_mm": {
+      "5.25": {},
+      "5.31": {},
+      "5.35": {},
+      "5.45": {},
+      "5.5": {},
+      "5.55": {},
+      "5.6": {},
+      "5.7": {
+        "B:+1:contact": {
+          "new_triangle": 4107,
+          "old_triangle": 1562,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            41.300000000000004,
+            -28.0
+          ]
+        },
+        "F:+1:contact": {
+          "new_triangle": 691,
+          "old_triangle": 1560,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            41.300000000000004,
+            28.0
+          ]
+        }
+      },
+      "5.75": {
+        "B:+1:contact": {
+          "new_triangle": 4107,
+          "old_triangle": 1562,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            41.35,
+            -28.0
+          ]
+        },
+        "F:+1:contact": {
+          "new_triangle": 691,
+          "old_triangle": 1560,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            41.35,
+            28.0
+          ]
+        }
+      },
+      "6.0": {
+        "B:+1:contact": {
+          "new_triangle": 4107,
+          "old_triangle": 1562,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            41.6,
+            -28.0
+          ]
+        },
+        "F:+1:contact": {
+          "new_triangle": 691,
+          "old_triangle": 1560,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            41.6,
+            28.0
+          ]
+        }
+      }
+    },
+    "empty_open_h13p25_at_d0_strict": {},
+    "endpoint_down_clear_but_connected_only_through_rejected_sweep": {
+      "13.25": {
+        "B:+1:back-liner": {
+          "new_triangle": 4066,
+          "old_triangle": 1683,
+          "part": "11478.dat",
+          "world_mm": [
+            3.6,
+            47.79556,
+            -28.0
+          ]
+        },
+        "B:+1:contact": {
+          "new_triangle": 4083,
+          "old_triangle": 1683,
+          "part": "11478.dat",
+          "world_mm": [
+            3.6,
+            42.70444,
+            -28.0
+          ]
+        },
+        "F:+1:back-liner": {
+          "new_triangle": 650,
+          "old_triangle": 1680,
+          "part": "11478.dat",
+          "world_mm": [
+            3.6,
+            47.79556,
+            28.0
+          ]
+        },
+        "F:+1:contact": {
+          "new_triangle": 667,
+          "old_triangle": 1680,
+          "part": "11478.dat",
+          "world_mm": [
+            3.6,
+            42.70444,
+            28.0
+          ]
+        }
+      },
+      "20.0": {
+        "B:+1:back-liner": {
+          "new_triangle": 4109,
+          "old_triangle": 1563,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            48.4,
+            -28.0
+          ]
+        },
+        "F:+1:back-liner": {
+          "new_triangle": 693,
+          "old_triangle": 1561,
+          "part": "11478.dat",
+          "world_mm": [
+            2.54556,
+            48.4,
+            28.0
+          ]
+        }
+      },
+      "40.8": {}
+    },
+    "event_may_be_between_samples": true,
+    "first_interval_separation_derived_linear_bound_on_d0_to5p25_mm": 0.0,
+    "first_positive_reported_sample_mm": 5.7,
+    "last_negative_reported_sample_before_it_mm": 5.6,
+    "no_report_of_positive_clearance_at_5p25_boundary": true,
+    "qualifying_drawer_roll_or_horizontal_route_checked": false,
+    "same_rule_applies_to_ideal_reverse_empty_path": true
+  },
+  "whole_four_common_native_parts_each_pose": 1152
+}

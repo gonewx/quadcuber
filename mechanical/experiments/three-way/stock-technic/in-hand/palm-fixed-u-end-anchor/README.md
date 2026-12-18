@@ -8,4 +8,9 @@
 
 装好后禁止直接沿原插入路线拔任一长销。举例：内销向−Y移0.875 mm撞已在位下梁；外销向+Y移0.5 mm就撞撤出端点上的原+X杯40490。维修按逆序先去底拼接及四销，再外长销／中销／下梁，最后内长销。这个逆过程只继承离散几何，未测真实压配强度或夹具。
 
-此处是本轮团队结果的**机器/人读摘要**；原始复跑与冻结哈希齐全后再补入。下套本体上下层如何保持和端锚−Y的防拔仍是独立阻断。不进行供电、转层、中央柱卸载或任何物理操作。
+目录中 audit.py 读取固定仓对象与原撤 48 mm 模型的真三角。我复跑 25 段，区分 28 项指名配合与其它外碰，report.json 保留每步与维修受阻的第一点。下套本体上下层如何保持和端锚−Y的防拔仍是独立阻断。不进行供电、转层、中央柱卸载或任何物理操作。
+
+在能读取本仓 c5835d 冻结输入的检出中：
+
+    d=mechanical/experiments/three-way/stock-technic/in-hand
+    OPENBLAS_NUM_THREADS=1 python -B "$d/palm-fixed-u-end-anchor/audit.py" /path/to/frozen-c5835d "$d/palm-64781-slide-sweep/extract.cjs" | cmp - "$d/palm-fixed-u-end-anchor/report.json"
