@@ -1,0 +1,57 @@
+{
+  "scope": "same independent 51 lowered by 16 mm; no borrowed 600/239 hardware evidence",
+  "phases": {
+    "evaluated_carrier_D_degrees": [
+      -45,
+      0,
+      45
+    ],
+    "pinion_phase_degrees_formula": "-9 - 3*D"
+  },
+  "geometry": {
+    "pinion_part": 32269,
+    "shaft_part": 55013,
+    "offset_Z_mm": 40,
+    "nominal_pinion_clearance_to_older_bowl_collar_Y_mm": 0.8,
+    "force_limit_or_preload_measured": false,
+    "release": false
+  },
+  "assembly": {
+    "unit_order": [
+      "independent stand/rings and cup",
+      "side offset pinion plus shaft",
+      "95658 motor body plus rotor"
+    ],
+    "index_scope_note": "Each CAD stage approaches from below (64 mm), independently. Shaft profile match not demonstrated in physical part.",
+    "no_unexpected_strict_intersection_by_sampled_index": [
+      -45,
+      0,
+      45
+    ]
+  },
+  "disassembly": {
+    "order": [
+      "remove motor/rotor",
+      "remove offset pinion/shaft"
+    ],
+    "counterexample_leave_motor_in_place": {
+      "min_witness_travel_sample_or_sweep_mm": 23.20004,
+      "pinion_vs_native_rotor_point_mm": [
+        4.552509,
+        -96.00644,
+        34.26942
+      ]
+    }
+  },
+  "unresolved": [
+    "true fixed motor mounting",
+    "independent two-axial-direction shaft retention and running support",
+    "measured gear key insertion and axial force",
+    "M and U real hold",
+    "actual loaded clearance"
+  ],
+  "raw_summary_hashes": {
+    "assembly": "e6597ccf799c35fa6b0d07a962e81a21fd2f6ffa5ac914c3f08b95cbdc40050e",
+    "disassembly": "ccafcbd08cdc7815c2ede091f2806ee1739b5c82432088e51199d4b461b3b7cf"
+  }
+}
