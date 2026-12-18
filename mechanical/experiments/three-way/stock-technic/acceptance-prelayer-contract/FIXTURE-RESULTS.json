@@ -1,0 +1,458 @@
+{
+  "schema": "quadcuber-synthetic-prelayer-contract/v1",
+  "routeSource": "6355660c9ac522601f246b16bd1cc6e07ef62844",
+  "physical": {
+    "status": "HOLD",
+    "commands": 0,
+    "stickersCommitted": 0
+  },
+  "contracts": [
+    {
+      "caseId": "legal-a",
+      "firstMove": "U'",
+      "variant": "fourArm",
+      "action": "fourFB-before-tray",
+      "nominalModel": "旧四臂 runtime（不是11478或固定B整机）",
+      "nativePreview": "11478 十件薄夹头",
+      "viewerBlocker": {
+        "at": "before-first-step",
+        "code": "NEW_HEAD_NOT_INTEGRATED_AND_CUSTODY_MISSING",
+        "why": "11478只有独立夹头；没有装回四翼的驱动、可达退让及双向保持。三驱固定B另在高托时缺B50→B0真驱动/定位与工作锁；不能用原四驱的同名B动作。",
+        "sourceKeys": [
+          "checkpoint",
+          "fourPreview",
+          "fourLoad",
+          "gate"
+        ]
+      },
+      "firstNominalStage": "F/B 接管，早于退托",
+      "sourceScope": "旧四臂F/B尚在原高托上接管、降托前；不代表11478已装、固定B会动或已经降托",
+      "canExampleRelease": true,
+      "roles": {
+        "optical": {
+          "datum": "同一底架坐标：原托高位实面、方心、层缝与F/B实际抓带；首步不转层",
+          "noSlip": "两轮为正确带位且方位稳定；分辨误咬邻层、悬空和双钥假接重"
+        },
+        "mechanical": {
+          "trayLoad": "卸载前原托实测支反力来源和方向",
+          "holdF": "F 独立承托/抗滑下界，按已批准载荷与力向",
+          "holdB": "B 独立承托/抗滑下界，按已批准载荷与力向",
+          "holdPair": "合成载荷平衡和持续接管的原始依据；由独立F、B读值及载荷需求核算，不重复计入第二个传感源",
+          "lock": "原高托正止和B真零双向工作锁的实体读回，不以钥到位代替；之后才可考虑释放"
+        },
+        "priorQualification": {}
+      },
+      "observations": {
+        "datum": "optical",
+        "noSlip": "optical",
+        "trayLoad": "mechanical",
+        "holdF": "mechanical",
+        "holdB": "mechanical",
+        "holdPair": "mechanical",
+        "lock": "mechanical"
+      }
+    },
+    {
+      "caseId": "legal-a",
+      "firstMove": "U'",
+      "variant": "turntable",
+      "action": "cup-close-on-seat",
+      "nominalModel": "600",
+      "nativePreview": "239",
+      "viewerBlocker": {
+        "at": "before-first-step",
+        "code": "239_ACTUATION_AND_INDEPENDENT_OPEN_HOLD_MISSING",
+        "why": "239局部只核提销与等退。两侧独立保持开位和真实A联动未闭合，不能启动B换向、接重或D。600的D碰轴负例也不直接迁移到239。",
+        "sourceKeys": [
+          "checkpoint",
+          "tablePreview",
+          "tableD",
+          "gate"
+        ]
+      },
+      "firstNominalStage": "close_on_cup",
+      "sourceScope": "600的第0段合夹；杯始终承重，没有提升、翻方或放杯；不能作为239证据",
+      "canExampleRelease": false,
+      "roles": {
+        "optical": {
+          "seated": "实际方在杯座稳定，杯角不动",
+          "jawPath": "左右爪分别接到指定保持带，不掀方或夹到将来D层"
+        },
+        "mechanical": {
+          "cupLoad": "杯实际持续支反力",
+          "holdL": "左有效夹力/接触压力独立读回",
+          "holdR": "右有效夹力/接触压力独立读回",
+          "stop": "真实杯座与闭合止面，真实执行器已接合；限位不能用PWM代替"
+        },
+        "priorQualification": {}
+      },
+      "observations": {
+        "seated": "optical",
+        "jawPath": "optical",
+        "cupLoad": "mechanical",
+        "holdL": "mechanical",
+        "holdR": "mechanical",
+        "stop": "mechanical"
+      }
+    },
+    {
+      "caseId": "legal-a",
+      "firstMove": "U'",
+      "variant": "inHand",
+      "action": "palm-engage-U",
+      "nominalModel": "旧同掌数学/名义动作映射（不是16/16+24整掌）",
+      "nativePreview": "16/16+24 齿条",
+      "viewerBlocker": {
+        "at": "before-first-step",
+        "code": "PALM_DRIVE_NOT_CAPTIVE_AND_CUSTODY_MISSING",
+        "why": "16/16+24只绑定局部齿条和独立轴孔对照，主动输入止拔、静架及中心柱→双杯实体承托均缺；未做整掌转层。",
+        "sourceKeys": [
+          "checkpoint",
+          "palmPreview",
+          "palmLoad",
+          "gate"
+        ]
+      },
+      "firstNominalStage": "上层正啮合及下两层反扭矩",
+      "sourceScope": "旧单掌 A 顶U前的空动作见证窗，不执行U或撤中央柱，现16/16+24齿链不等于整掌",
+      "canExampleRelease": false,
+      "roles": {
+        "optical": {
+          "layers": "顶套只入世界U目标层，基准、缝与中央柱可见；下套不会跟目标一起动",
+          "pose": "方与掌不滑、顶/下套相对位置可见；未转层，未从动画读贴纸"
+        },
+        "mechanical": {
+          "columnLoad": "中央柱在基准位置有真实支反力",
+          "upperSeat": "顶套真实在位/轴向保持；不靠马达角度",
+          "stop": "顶套输入防拔与下套实际锁定的实体见证"
+        },
+        "priorQualification": {
+          "lowerReturnPlus": "下两层到同一掌架正向反扭的独立量测或预先批准的同版台架实证",
+          "lowerReturnMinus": "下两层到同一掌架负向反扭的独立量测或预先批准的同版台架实证"
+        }
+      },
+      "observations": {
+        "layers": "optical",
+        "pose": "optical",
+        "columnLoad": "mechanical",
+        "upperSeat": "mechanical",
+        "stop": "mechanical",
+        "lowerReturnPlus": "qualification",
+        "lowerReturnMinus": "qualification"
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "firstMove": "R2",
+      "variant": "fourArm",
+      "action": "fourFB-before-tray",
+      "nominalModel": "旧四臂 runtime（不是11478或固定B整机）",
+      "nativePreview": "11478 十件薄夹头",
+      "viewerBlocker": {
+        "at": "before-first-step",
+        "code": "NEW_HEAD_NOT_INTEGRATED_AND_CUSTODY_MISSING",
+        "why": "11478只有独立夹头；没有装回四翼的驱动、可达退让及双向保持。三驱固定B另在高托时缺B50→B0真驱动/定位与工作锁；不能用原四驱的同名B动作。",
+        "sourceKeys": [
+          "checkpoint",
+          "fourPreview",
+          "fourLoad",
+          "gate"
+        ]
+      },
+      "firstNominalStage": "F/B 接管，早于退托",
+      "sourceScope": "旧四臂F/B尚在原高托上接管、降托前；不代表11478已装、固定B会动或已经降托",
+      "canExampleRelease": true,
+      "roles": {
+        "optical": {
+          "datum": "同一底架坐标：原托高位实面、方心、层缝与F/B实际抓带；首步不转层",
+          "noSlip": "两轮为正确带位且方位稳定；分辨误咬邻层、悬空和双钥假接重"
+        },
+        "mechanical": {
+          "trayLoad": "卸载前原托实测支反力来源和方向",
+          "holdF": "F 独立承托/抗滑下界，按已批准载荷与力向",
+          "holdB": "B 独立承托/抗滑下界，按已批准载荷与力向",
+          "holdPair": "合成载荷平衡和持续接管的原始依据；由独立F、B读值及载荷需求核算，不重复计入第二个传感源",
+          "lock": "原高托正止和B真零双向工作锁的实体读回，不以钥到位代替；之后才可考虑释放"
+        },
+        "priorQualification": {}
+      },
+      "observations": {
+        "datum": "optical",
+        "noSlip": "optical",
+        "trayLoad": "mechanical",
+        "holdF": "mechanical",
+        "holdB": "mechanical",
+        "holdPair": "mechanical",
+        "lock": "mechanical"
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "firstMove": "R2",
+      "variant": "turntable",
+      "action": "cup-yaw-jaws-open",
+      "nominalModel": "600",
+      "nativePreview": "239",
+      "viewerBlocker": {
+        "at": "before-first-step",
+        "code": "239_ACTUATION_AND_INDEPENDENT_OPEN_HOLD_MISSING",
+        "why": "239局部只核提销与等退。两侧独立保持开位和真实A联动未闭合，不能启动B换向、接重或D。600的D碰轴负例也不直接迁移到239。",
+        "sourceKeys": [
+          "checkpoint",
+          "tablePreview",
+          "tableD",
+          "gate"
+        ]
+      },
+      "firstNominalStage": "whole_yaw_y",
+      "sourceScope": "600的第0段已落杯后仅整方绕 Y；夹爪不接方，不推到239、X翻方或D层",
+      "canExampleRelease": false,
+      "roles": {
+        "optical": {
+          "yaw": "杯与方相对实际角的连续、有符号整方偏航；夹/方净空，两侧或盲区覆盖",
+          "rigid": "同一实际中心方向定义；只变空间朝向，内部54格不变，禁止错把底层跟转当整翻"
+        },
+        "mechanical": {
+          "cupLoad": "杯真实持续承方，不靠可见接触角",
+          "openL": "左真开位保持，残余夹力上界须在开位限内",
+          "openR": "右真开位保持，不能拿左力代签",
+          "stop": "本段必须留在停位的止挡/开口保持实读，不要求活动杯全程顶在一个角限位"
+        },
+        "priorQualification": {}
+      },
+      "observations": {
+        "yaw": "optical",
+        "rigid": "optical",
+        "cupLoad": "mechanical",
+        "openL": "mechanical",
+        "openR": "mechanical",
+        "stop": "mechanical"
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "firstMove": "R2",
+      "variant": "inHand",
+      "action": "palm-z-plus-handoff",
+      "nominalModel": "旧同掌数学/名义动作映射（不是16/16+24整掌）",
+      "nativePreview": "16/16+24 齿条",
+      "viewerBlocker": {
+        "at": "before-first-step",
+        "code": "PALM_DRIVE_NOT_CAPTIVE_AND_CUSTODY_MISSING",
+        "why": "16/16+24只绑定局部齿条和独立轴孔对照，主动输入止拔、静架及中心柱→双杯实体承托均缺；未做整掌转层。",
+        "sourceKeys": [
+          "checkpoint",
+          "palmPreview",
+          "palmLoad",
+          "gate"
+        ]
+      },
+      "firstNominalStage": "首个正交套爪亮相，尚不能接走中央柱",
+      "sourceScope": "旧单掌 B 的Z+双杯先接中央柱，还没有撤柱或翻方；不借桌面/第二只手",
+      "canExampleRelease": true,
+      "roles": {
+        "optical": {
+          "alignment": "两杯确在同掌中层，实方对掌基准无滑移，未绕Z或拧U",
+          "columnPose": "两杯接住前柱未降；看得到两侧和旧柱，停站驱动退出不等于两杯夹住"
+        },
+        "mechanical": {
+          "columnLoad": "旧柱的承重和卸载实际时序",
+          "cupL": "左杯真实支反力与允许抗滑下界",
+          "cupR": "右杯独立支反力与允许抗滑下界",
+          "holdPair": "两杯分载合力能接住方，合计值不能冒充两个通道",
+          "stop": "各杯真实正锁/轴向止拔，反力回同一掌架"
+        },
+        "priorQualification": {}
+      },
+      "observations": {
+        "alignment": "optical",
+        "columnPose": "optical",
+        "columnLoad": "mechanical",
+        "cupL": "mechanical",
+        "cupR": "mechanical",
+        "holdPair": "mechanical",
+        "stop": "mechanical"
+      }
+    }
+  ],
+  "syntheticPositive": [
+    {
+      "caseId": "legal-a",
+      "variant": "fourArm",
+      "scenario": "nominal synthetic complete",
+      "reason": "STRUCTURE_ONLY_SYNTHETIC",
+      "structurallyComplete": true,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-a",
+      "variant": "turntable",
+      "scenario": "nominal synthetic complete",
+      "reason": "STRUCTURE_ONLY_SYNTHETIC",
+      "structurallyComplete": true,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-a",
+      "variant": "inHand",
+      "scenario": "nominal synthetic complete",
+      "reason": "STRUCTURE_ONLY_SYNTHETIC",
+      "structurallyComplete": true,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "variant": "fourArm",
+      "scenario": "nominal synthetic complete",
+      "reason": "STRUCTURE_ONLY_SYNTHETIC",
+      "structurallyComplete": true,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "variant": "turntable",
+      "scenario": "nominal synthetic complete",
+      "reason": "STRUCTURE_ONLY_SYNTHETIC",
+      "structurallyComplete": true,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "variant": "inHand",
+      "scenario": "nominal synthetic complete",
+      "reason": "STRUCTURE_ONLY_SYNTHETIC",
+      "structurallyComplete": true,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    }
+  ],
+  "syntheticNegative": [
+    {
+      "caseId": "legal-a",
+      "variant": "fourArm",
+      "scenario": "F/B左侧仍有一点接触，但F安全方向余量下界低于条件",
+      "reason": "OUTSIDE_SYNTHETIC_BOUND",
+      "at": "holdF",
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-a",
+      "variant": "turntable",
+      "scenario": "600 A闭合时杯卸载趋势；爪在位也不能补证",
+      "reason": "OUTSIDE_SYNTHETIC_BOUND",
+      "at": "cupLoad",
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-a",
+      "variant": "inHand",
+      "scenario": "掌 A负向反扭未被观察，不能复制正向",
+      "reason": "OBSERVATION_UNAVAILABLE",
+      "at": "lowerReturnMinus",
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "variant": "fourArm",
+      "scenario": "F/B最后一个读回晚1合成毫秒，安全重叠不成立",
+      "reason": "WITNESS_WINDOW_NOT_GUARANTEED",
+      "at": "holdB",
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "variant": "turntable",
+      "scenario": "600 B右开净空/残力接近上限，计误差不能确认开",
+      "reason": "OUTSIDE_SYNTHETIC_BOUND",
+      "at": "openR",
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "variant": "inHand",
+      "scenario": "掌B双杯读数齐但拟撤柱的最早时刻仍与确认边界重叠",
+      "reason": "RELEASE_BEFORE_CONFIRMED_OVERLAP",
+      "at": null,
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-a",
+      "variant": "fourArm",
+      "scenario": "F/B共用同一源ID但标签分别填写",
+      "reason": "SOURCE_ID_NOT_INDEPENDENT",
+      "at": "holdB",
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    },
+    {
+      "caseId": "legal-b",
+      "variant": "inHand",
+      "scenario": "把左杯原始编号复用于右杯",
+      "reason": "RAW_REUSED",
+      "at": "cupR",
+      "structurallyComplete": false,
+      "physical": {
+        "status": "HOLD",
+        "commands": 0,
+        "stickersCommitted": 0
+      }
+    }
+  ]
+}
