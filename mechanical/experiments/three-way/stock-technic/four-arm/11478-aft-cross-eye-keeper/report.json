@@ -1,0 +1,7483 @@
+{
+  "OEM_asset_archive_shas": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a"
+  },
+  "actuator_contract": {
+    "alternative_new_carrier_nominal_normal_then_U_mm": [
+      8.0,
+      10.0
+    ],
+    "alternative_normal_required_with_minus_0p75_residual_q_mm": 8.75,
+    "gates": "loaded contact direction, pressure balance, two-mode position/retention, full-machine retreat collision, torque/motion, material friction and surface protection",
+    "gross_stage_normal_only_lower_required_with_minus_0p75_residual_q_mm": 13.25,
+    "gross_stage_normal_only_nominal_mm": 12.5,
+    "independent_V_sample_scope_mm": [
+      -0.75,
+      0.0,
+      1.0
+    ],
+    "local_compensation_each_side": "independent q_V on separate pair of parallel V bores, not a software PWM surrogate; weak compliance only in V, two native U separation stations carry W reactions",
+    "nominal_endpoints_are_not_operating_travel": "Apply gross action to stiff carrier together with local guide, pressure shock and all exposed structures; derive load/handoff independently. No new motor or actuator physically modeled. Only return to turn after separate carrier limit and separate pressure/pad layer motion validation."
+  },
+  "cube_only_nominal_hold_shape_interval": {
+    "adjacent_W+1": {
+      "instance": "-1:back-liner",
+      "sufficient_lower_mm": 3.214516946453376,
+      "triangle_index": 1
+    },
+    "adjacent_W-1": {
+      "instance": "-1:back-liner",
+      "sufficient_lower_mm": 3.214516946453376,
+      "triangle_index": 14
+    },
+    "own_empty_return_clear_for_arbitrary_signed_phi": {
+      "instance": "-1:back-liner",
+      "sufficient_lower_mm": -7.732508121060732,
+      "triangle_index": 6
+    }
+  },
+  "frozen_native_input_commits": [
+    "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+    "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f"
+  ],
+  "local_new_crosshole_fit_surface_crossings_at_nominal": {
+    "+1:41677-aft-keeper-U56|+1:fixed-wall-V-short-tie-U48": {
+      "new_triangle": 316,
+      "old_triangle": 153,
+      "world_mm": [
+        48.8,
+        88.0,
+        -2.2407665505226486
+      ]
+    },
+    "+1:41677-aft-keeper-U56|+1:guide-V-55013-U56": {
+      "new_triangle": 326,
+      "old_triangle": 81,
+      "world_mm": [
+        55.2,
+        88.0,
+        2.2407665505226486
+      ]
+    },
+    "+1:41677-aft-keeper-U88|+1:fixed-wall-V-short-tie-U96": {
+      "new_triangle": 326,
+      "old_triangle": 145,
+      "world_mm": [
+        95.2,
+        88.0,
+        2.2407665505226495
+      ]
+    },
+    "+1:41677-aft-keeper-U88|+1:guide-V-55013-U88": {
+      "new_triangle": 316,
+      "old_triangle": 73,
+      "world_mm": [
+        88.8,
+        88.0,
+        -2.2407665505226495
+      ]
+    },
+    "-1:41677-aft-keeper-U56|-1:fixed-wall-V-short-tie-U48": {
+      "new_triangle": 316,
+      "old_triangle": 145,
+      "world_mm": [
+        48.8,
+        -88.0,
+        2.2407665505226486
+      ]
+    },
+    "-1:41677-aft-keeper-U56|-1:guide-V-55013-U56": {
+      "new_triangle": 326,
+      "old_triangle": 81,
+      "world_mm": [
+        55.2,
+        -88.0,
+        -2.2407665505226486
+      ]
+    },
+    "-1:41677-aft-keeper-U88|-1:fixed-wall-V-short-tie-U96": {
+      "new_triangle": 326,
+      "old_triangle": 153,
+      "world_mm": [
+        95.2,
+        -88.0,
+        -2.2407665505226495
+      ]
+    },
+    "-1:41677-aft-keeper-U88|-1:guide-V-55013-U88": {
+      "new_triangle": 316,
+      "old_triangle": 73,
+      "world_mm": [
+        88.8,
+        -88.0,
+        2.2407665505226495
+      ]
+    }
+  },
+  "new_isolated_keeper_guided_order": {
+    "+1:guide-V-55013-U56": {
+      "later_rear_beam_only_feed_toward_seat_excluding_uninstalled_outer_retainer_plate_and_spring_fittings": {
+        "first_witness": null,
+        "hard_pair_hits": 0,
+        "poses": 33
+      },
+      "shaft_and_plate_feeding_lattice_mechanical_order": {
+        "False": {
+          "first_witness": null,
+          "hard_pair_hits": 0,
+          "poses": 73
+        },
+        "True": {
+          "first_witness": [
+            15.5,
+            "key-plate",
+            "+1:rear-V100",
+            {
+              "new_triangle": 4,
+              "old_triangle": 364,
+              "world_mm": [
+                59.32604,
+                104.0,
+                -1.37772
+              ]
+            }
+          ],
+          "hard_pair_hits": 37,
+          "poses": 73
+        }
+      }
+    },
+    "+1:guide-V-55013-U88": {
+      "later_rear_beam_only_feed_toward_seat_excluding_uninstalled_outer_retainer_plate_and_spring_fittings": {
+        "first_witness": null,
+        "hard_pair_hits": 0,
+        "poses": 33
+      },
+      "shaft_and_plate_feeding_lattice_mechanical_order": {
+        "False": {
+          "first_witness": null,
+          "hard_pair_hits": 0,
+          "poses": 73
+        },
+        "True": {
+          "first_witness": [
+            15.5,
+            "key-plate",
+            "+1:rear-V100",
+            {
+              "new_triangle": 20,
+              "old_triangle": 765,
+              "world_mm": [
+                84.67396,
+                104.0,
+                1.37772
+              ]
+            }
+          ],
+          "hard_pair_hits": 37,
+          "poses": 73
+        }
+      }
+    },
+    "-1:guide-V-55013-U56": {
+      "later_rear_beam_only_feed_toward_seat_excluding_uninstalled_outer_retainer_plate_and_spring_fittings": {
+        "first_witness": null,
+        "hard_pair_hits": 0,
+        "poses": 33
+      },
+      "shaft_and_plate_feeding_lattice_mechanical_order": {
+        "False": {
+          "first_witness": null,
+          "hard_pair_hits": 0,
+          "poses": 73
+        },
+        "True": {
+          "first_witness": [
+            15.5,
+            "key-plate",
+            "-1:rear-V100",
+            {
+              "new_triangle": 4,
+              "old_triangle": 364,
+              "world_mm": [
+                59.32604,
+                -104.0,
+                1.37772
+              ]
+            }
+          ],
+          "hard_pair_hits": 37,
+          "poses": 73
+        }
+      }
+    },
+    "-1:guide-V-55013-U88": {
+      "later_rear_beam_only_feed_toward_seat_excluding_uninstalled_outer_retainer_plate_and_spring_fittings": {
+        "first_witness": null,
+        "hard_pair_hits": 0,
+        "poses": 33
+      },
+      "shaft_and_plate_feeding_lattice_mechanical_order": {
+        "False": {
+          "first_witness": null,
+          "hard_pair_hits": 0,
+          "poses": 73
+        },
+        "True": {
+          "first_witness": [
+            15.5,
+            "key-plate",
+            "-1:rear-V100",
+            {
+              "new_triangle": 20,
+              "old_triangle": 765,
+              "world_mm": [
+                84.67396,
+                -104.0,
+                -1.37772
+              ]
+            }
+          ],
+          "hard_pair_hits": 37,
+          "poses": 73
+        }
+      }
+    }
+  },
+  "no_front_end_gate_revision_was_reused": true,
+  "no_operated_hardware_or_remote_changes": true,
+  "replacement_per_two_v_sides": {
+    "32123a_spacing_only_add": 4,
+    "3713_spacer_remove": 4,
+    "41677_dual_cross_eye_add": 4
+  },
+  "signed_axial_stop_and_true_pressure_independence": {
+    "+1:guide-V-55013-U56": {
+      "axis_U_mm": 56,
+      "both_real_mouth_axes_V_given_U_mm": [
+        48,
+        56
+      ],
+      "combined_local_q_vs_safe_side_of_each_axial_sample_no_binding": {
+        "-0.75": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "0.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "1.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        }
+      },
+      "first_strict_inboard_displacement_then_witness": [
+        3.25,
+        {
+          "new_triangle": 104,
+          "old_triangle": 115,
+          "world_mm": [
+            57.93133002351711,
+            91.95,
+            -0.8
+          ]
+        }
+      ],
+      "first_strict_outboard_displacement_then_witness": [
+        0.85,
+        {
+          "new_triangle": 123,
+          "old_triangle": 202,
+          "world_mm": [
+            56.91130437500001,
+            96.84999999999998,
+            -2.2187868749999997
+          ]
+        }
+      ],
+      "keeper_V_to_V84_bearing_plane_patch": {
+        "largest_patch_and_ids": [
+          0.9602446481533065,
+          284,
+          286
+        ],
+        "plane_abs_V_mm": 88.0,
+        "triangle_patch_area_sum_mm2": 26.32770318931462
+      },
+      "native_axle_head_flange_pos_stop_patch_at_minus3p20_mm": {
+        "largest_patch_and_ids": [
+          0.766463722913727,
+          11,
+          286
+        ],
+        "plane_abs_V_mm": 92.0,
+        "triangle_patch_area_sum_mm2": 17.139369434486188
+      },
+      "near_surface_compared_shared_interior_local_signed_grid": {
+        "OEM_3706_tie": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        },
+        "OEM_55013_stem": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        }
+      },
+      "no_axial_retention_credit_from_original_32123a_bush_on_tie": true,
+      "nominal_unshifted_guide_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 77,
+        "old_triangle": 335,
+        "world_mm": [
+          55.2,
+          88.0,
+          -2.24092
+        ]
+      },
+      "nominal_unshifted_tie_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 149,
+        "old_triangle": 325,
+        "world_mm": [
+          48.8,
+          88.0,
+          2.24092
+        ]
+      },
+      "rigid_axial_collision_samples": {
+        "-0.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-0.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              87.99999999999999,
+              -2.24092
+            ]
+          }
+        },
+        "-1.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              87.99999999999999,
+              -2.24092
+            ]
+          }
+        },
+        "-1.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-2.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              87.99999999999999,
+              -2.24092
+            ]
+          }
+        },
+        "-2.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              87.99999999999999,
+              -2.24092
+            ]
+          }
+        },
+        "-2.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.95,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.9,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.85,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.8,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.75,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.7,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.55": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.65,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.6": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.6,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.65": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.55,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.7": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.5,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.75": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.45,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.8": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.4,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.85": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.35,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-3.9": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.3,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.95": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.25,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.0": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.2,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.05": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.15,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.1": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.1,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-4.15": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.05,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.2": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              91.0,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              90.95,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              90.9,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              90.85000000000001,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              90.8,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-4.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              90.75,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              90.7,
+              -0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.85": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.91130437500001,
+              96.84999999999998,
+              -2.2187868749999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.9": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.904128750000005,
+              96.89999999999998,
+              -2.2202137499999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.95": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.896953125,
+              96.94999999999997,
+              -2.2216406249999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.0": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.8897775,
+              96.99999999999999,
+              -2.2230675
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.05": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.882601875000006,
+              97.04999999999998,
+              -2.224494375
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.1": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.875426250000004,
+              97.09999999999998,
+              -2.22592125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.15": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.868250625,
+              97.14999999999998,
+              -2.227348125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.2": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.86107500000001,
+              97.19999999999997,
+              -2.2287749999999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "1.25": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.853899375000005,
+              97.24999999999999,
+              -2.230201875
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.3": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.84672375,
+              97.29999999999998,
+              -2.2316287499999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.35": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.83954812500001,
+              97.34999999999998,
+              -2.2330556249999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.4": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.832372500000005,
+              97.39999999999998,
+              -2.2344824999999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.45": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.825196875,
+              97.44999999999997,
+              -2.2359093749999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "1.5": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.81802125000001,
+              97.49999999999997,
+              -2.2373362499999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              88.0,
+              -2.24092
+            ]
+          }
+        }
+      }
+    },
+    "+1:guide-V-55013-U88": {
+      "axis_U_mm": 88,
+      "both_real_mouth_axes_V_given_U_mm": [
+        96,
+        88
+      ],
+      "combined_local_q_vs_safe_side_of_each_axial_sample_no_binding": {
+        "-0.75": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "0.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "1.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        }
+      },
+      "first_strict_inboard_displacement_then_witness": [
+        3.25,
+        {
+          "new_triangle": 104,
+          "old_triangle": 298,
+          "world_mm": [
+            91.04091978050693,
+            91.95,
+            -0.8000000000000002
+          ]
+        }
+      ],
+      "first_strict_outboard_displacement_then_witness": [
+        0.85,
+        {
+          "new_triangle": 123,
+          "old_triangle": 202,
+          "world_mm": [
+            88.911304375,
+            96.84999999999998,
+            -2.2187868749999997
+          ]
+        }
+      ],
+      "keeper_V_to_V84_bearing_plane_patch": {
+        "largest_patch_and_ids": [
+          0.9602446481533349,
+          281,
+          337
+        ],
+        "plane_abs_V_mm": 88.0,
+        "triangle_patch_area_sum_mm2": 26.32770318931484
+      },
+      "native_axle_head_flange_pos_stop_patch_at_minus3p20_mm": {
+        "largest_patch_and_ids": [
+          0.7664637229137554,
+          3,
+          283
+        ],
+        "plane_abs_V_mm": 92.0,
+        "triangle_patch_area_sum_mm2": 17.139369434486145
+      },
+      "near_surface_compared_shared_interior_local_signed_grid": {
+        "OEM_3706_tie": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        },
+        "OEM_55013_stem": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        }
+      },
+      "no_axial_retention_credit_from_original_32123a_bush_on_tie": true,
+      "nominal_unshifted_guide_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 73,
+        "old_triangle": 316,
+        "world_mm": [
+          88.8,
+          88.0,
+          -2.24092
+        ]
+      },
+      "nominal_unshifted_tie_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 145,
+        "old_triangle": 326,
+        "world_mm": [
+          95.2,
+          88.0,
+          2.24092
+        ]
+      },
+      "rigid_axial_collision_samples": {
+        "-0.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-0.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-1.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-1.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-2.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-2.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-2.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-2.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-2.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.95,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-3.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.9,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.85,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.8,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.75,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.7,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.55": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.65,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.6": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.6,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.65": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.55,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-3.7": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.5,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.75": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.45,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.8": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.4,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.85": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.35,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-3.9": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.3,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-3.95": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.25,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.0": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.2,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.05": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.15,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.1": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.1,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.15": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.05,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-4.2": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              91.0,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              90.95,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              90.9,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              90.85000000000001,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "-4.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              90.8,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              90.75,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "-4.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              90.7,
+              -0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.85": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.911304375,
+              96.84999999999998,
+              -2.2187868749999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "0.9": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.90412875,
+              96.89999999999998,
+              -2.2202137499999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        },
+        "0.95": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.89695312500001,
+              96.94999999999997,
+              -2.2216406249999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.0": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.88977750000001,
+              96.99999999999999,
+              -2.2230675
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.05": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.882601875,
+              97.04999999999998,
+              -2.224494375
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.1": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.87542625,
+              97.09999999999998,
+              -2.22592125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.15": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.868250625,
+              97.14999999999998,
+              -2.227348125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.2": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.861075,
+              97.19999999999997,
+              -2.2287749999999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.25": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.853899375,
+              97.24999999999999,
+              -2.230201875
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.3": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.84672375000001,
+              97.29999999999998,
+              -2.2316287499999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.35": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.83954812500001,
+              97.34999999999998,
+              -2.2330556249999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.4": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.8323725,
+              97.39999999999998,
+              -2.2344824999999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.45": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.825196875,
+              97.44999999999997,
+              -2.2359093749999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.0,
+              -2.24092
+            ]
+          }
+        },
+        "1.5": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.81802125,
+              97.49999999999997,
+              -2.2373362499999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              88.00000000000001,
+              -2.24092
+            ]
+          }
+        }
+      }
+    },
+    "-1:guide-V-55013-U56": {
+      "axis_U_mm": 56,
+      "both_real_mouth_axes_V_given_U_mm": [
+        48,
+        56
+      ],
+      "combined_local_q_vs_safe_side_of_each_axial_sample_no_binding": {
+        "-0.75": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "0.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "1.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        }
+      },
+      "first_strict_inboard_displacement_then_witness": [
+        3.25,
+        {
+          "new_triangle": 104,
+          "old_triangle": 115,
+          "world_mm": [
+            57.93133002351711,
+            -91.95,
+            0.8
+          ]
+        }
+      ],
+      "first_strict_outboard_displacement_then_witness": [
+        0.85,
+        {
+          "new_triangle": 123,
+          "old_triangle": 202,
+          "world_mm": [
+            56.91130437500001,
+            -96.84999999999998,
+            2.2187868749999997
+          ]
+        }
+      ],
+      "keeper_V_to_V84_bearing_plane_patch": {
+        "largest_patch_and_ids": [
+          0.9602446481533065,
+          284,
+          286
+        ],
+        "plane_abs_V_mm": 88.0,
+        "triangle_patch_area_sum_mm2": 26.32770318931467
+      },
+      "native_axle_head_flange_pos_stop_patch_at_minus3p20_mm": {
+        "largest_patch_and_ids": [
+          0.766463722913727,
+          11,
+          286
+        ],
+        "plane_abs_V_mm": 92.0,
+        "triangle_patch_area_sum_mm2": 17.139369434486138
+      },
+      "near_surface_compared_shared_interior_local_signed_grid": {
+        "OEM_3706_tie": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        },
+        "OEM_55013_stem": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        }
+      },
+      "no_axial_retention_credit_from_original_32123a_bush_on_tie": true,
+      "nominal_unshifted_guide_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 77,
+        "old_triangle": 335,
+        "world_mm": [
+          55.2,
+          -88.0,
+          2.24092
+        ]
+      },
+      "nominal_unshifted_tie_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 145,
+        "old_triangle": 316,
+        "world_mm": [
+          48.8,
+          -88.0,
+          2.24092
+        ]
+      },
+      "rigid_axial_collision_samples": {
+        "-0.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-0.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -87.99999999999999,
+              2.24092
+            ]
+          }
+        },
+        "-1.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -87.99999999999999,
+              2.24092
+            ]
+          }
+        },
+        "-1.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-2.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -87.99999999999999,
+              2.24092
+            ]
+          }
+        },
+        "-2.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -87.99999999999999,
+              2.24092
+            ]
+          }
+        },
+        "-2.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.95,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.9,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.85,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.8,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.75,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.7,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.55": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.65,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.6": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.6,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.65": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.55,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.7": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.5,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.75": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.45,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.8": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.4,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.85": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.35,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-3.9": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.3,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.95": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.25,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.0": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.2,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.05": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.15,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.1": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.1,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-4.15": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.05,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.2": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -91.0,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -90.95,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -90.9,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -90.85000000000001,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -90.8,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-4.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -90.75,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 115,
+            "world_mm": [
+              57.93133002351711,
+              -90.7,
+              0.8
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.85": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.91130437500001,
+              -96.84999999999998,
+              2.2187868749999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.9": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.904128750000005,
+              -96.89999999999998,
+              2.2202137499999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.95": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.896953125,
+              -96.94999999999997,
+              2.2216406249999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.0": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.8897775,
+              -96.99999999999999,
+              2.2230675
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.05": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.882601875000006,
+              -97.04999999999998,
+              2.224494375
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.1": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.875426250000004,
+              -97.09999999999998,
+              2.22592125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.15": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.868250625,
+              -97.14999999999998,
+              2.227348125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.2": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.86107500000001,
+              -97.19999999999997,
+              2.2287749999999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "1.25": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.853899375000005,
+              -97.24999999999999,
+              2.230201875
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.3": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.84672375,
+              -97.29999999999998,
+              2.2316287499999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.35": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.83954812500001,
+              -97.34999999999998,
+              2.2330556249999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.4": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.832372500000005,
+              -97.39999999999998,
+              2.2344824999999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.45": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.825196875,
+              -97.44999999999997,
+              2.2359093749999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "1.5": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              56.81802125000001,
+              -97.49999999999997,
+              2.2373362499999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 77,
+            "old_triangle": 335,
+            "world_mm": [
+              55.2,
+              -88.0,
+              2.24092
+            ]
+          }
+        }
+      }
+    },
+    "-1:guide-V-55013-U88": {
+      "axis_U_mm": 88,
+      "both_real_mouth_axes_V_given_U_mm": [
+        96,
+        88
+      ],
+      "combined_local_q_vs_safe_side_of_each_axial_sample_no_binding": {
+        "-0.75": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "0.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        },
+        "1.0": {
+          "-3.2": {},
+          "0.0": {},
+          "0.8": {}
+        }
+      },
+      "first_strict_inboard_displacement_then_witness": [
+        3.25,
+        {
+          "new_triangle": 104,
+          "old_triangle": 298,
+          "world_mm": [
+            91.04091978050693,
+            -91.95,
+            0.8000000000000002
+          ]
+        }
+      ],
+      "first_strict_outboard_displacement_then_witness": [
+        0.85,
+        {
+          "new_triangle": 123,
+          "old_triangle": 202,
+          "world_mm": [
+            88.911304375,
+            -96.84999999999998,
+            2.2187868749999997
+          ]
+        }
+      ],
+      "keeper_V_to_V84_bearing_plane_patch": {
+        "largest_patch_and_ids": [
+          0.9602446481533349,
+          281,
+          337
+        ],
+        "plane_abs_V_mm": 88.0,
+        "triangle_patch_area_sum_mm2": 26.327703189314796
+      },
+      "native_axle_head_flange_pos_stop_patch_at_minus3p20_mm": {
+        "largest_patch_and_ids": [
+          0.7664637229137554,
+          3,
+          283
+        ],
+        "plane_abs_V_mm": 92.0,
+        "triangle_patch_area_sum_mm2": 17.139369434486046
+      },
+      "near_surface_compared_shared_interior_local_signed_grid": {
+        "OEM_3706_tie": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        },
+        "OEM_55013_stem": {
+          "finite_grid_only_counts": 36,
+          "offsets_mm": [
+            -0.02,
+            -0.008,
+            -0.002,
+            0.002,
+            0.008,
+            0.02
+          ],
+          "sampled_shared_interior_world_mm": null,
+          "signed_forward_V_probe_mm": 0.3
+        }
+      },
+      "no_axial_retention_credit_from_original_32123a_bush_on_tie": true,
+      "nominal_unshifted_guide_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 73,
+        "old_triangle": 316,
+        "world_mm": [
+          88.8,
+          -88.0,
+          2.24092
+        ]
+      },
+      "nominal_unshifted_tie_through_keeper_cross_flank_surface_result": {
+        "new_triangle": 149,
+        "old_triangle": 335,
+        "world_mm": [
+          95.2,
+          -88.0,
+          2.24092
+        ]
+      },
+      "rigid_axial_collision_samples": {
+        "-0.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-0.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-1.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-1.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-2.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-2.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-2.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-2.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.85": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.9": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-2.95": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.0": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.95,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-3.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.9,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.85,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.8,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.75,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.7,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.55": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.65,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.6": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.6,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.65": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.55,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-3.7": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.5,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.75": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.45,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.8": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.4,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.85": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.35,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-3.9": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.3,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-3.95": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.25,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.0": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.2,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.05": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.15,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.1": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.1,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.15": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.05,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-4.2": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -91.0,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.25": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -90.95,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.3": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -90.9,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.35": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -90.85000000000001,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "-4.4": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -90.8,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.45": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -90.75,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "-4.5": {
+          "OEM_head_flange_only_at_keeper": {
+            "new_triangle": 104,
+            "old_triangle": 298,
+            "world_mm": [
+              91.04091978050693,
+              -90.7,
+              0.8000000000000002
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.05": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.1": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.15": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.2": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.25": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.3": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.35": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.4": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.45": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.5": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.55": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "0.6": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.65": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.7": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.75": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.8": {
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.85": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.911304375,
+              -96.84999999999998,
+              2.2187868749999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "0.9": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.90412875,
+              -96.89999999999998,
+              2.2202137499999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        },
+        "0.95": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.89695312500001,
+              -96.94999999999997,
+              2.2216406249999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.0": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.88977750000001,
+              -96.99999999999999,
+              2.2230675
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.05": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.882601875,
+              -97.04999999999998,
+              2.224494375
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.1": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.87542625,
+              -97.09999999999998,
+              2.22592125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.15": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.868250625,
+              -97.14999999999998,
+              2.227348125
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.2": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.861075,
+              -97.19999999999997,
+              2.2287749999999997
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.25": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.853899375,
+              -97.24999999999999,
+              2.230201875
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.3": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.84672375000001,
+              -97.29999999999998,
+              2.2316287499999996
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.35": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.83954812500001,
+              -97.34999999999998,
+              2.2330556249999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.4": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.8323725,
+              -97.39999999999998,
+              2.2344824999999995
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.45": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.825196875,
+              -97.44999999999997,
+              2.2359093749999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.0,
+              2.24092
+            ]
+          }
+        },
+        "1.5": {
+          "OEM_head_flange_only_at_V100": {
+            "new_triangle": 123,
+            "old_triangle": 202,
+            "world_mm": [
+              88.81802125,
+              -97.49999999999997,
+              2.2373362499999994
+            ]
+          },
+          "plain_stem_or_head_at_keeper": {
+            "new_triangle": 73,
+            "old_triangle": 316,
+            "world_mm": [
+              88.8,
+              -88.00000000000001,
+              2.24092
+            ]
+          }
+        }
+      }
+    }
+  },
+  "status": "HOLD: OEM aft bilateral shoulder end-stop candidate; localized staged assembly and true geometry, not machine release"
+}
