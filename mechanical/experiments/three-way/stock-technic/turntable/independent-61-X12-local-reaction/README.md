@@ -7,7 +7,7 @@
 ## 重放
 
 `QC_NATIVE_MPD` 指向 c5835d 中固定的 `mechanical/inputs/baseline-machine-899.mpd`。
-`QC_NATIVE_PARSER` 指向实验树固定的 `native-viewer/late-static-fragments/static-fragments.py`（已有签名的本机原件读取器）。需 Python 3 与 NumPy，两个文件的完整哈希由脚本验证。
+`QC_NATIVE_PARSER` 指向实验树固定的 `native-viewer/late-static-fragments/static-fragments.py`（已有签名的本机原件读取器）。需 Python 3、NumPy 和 SciPy，两个文件的完整哈希由脚本验证。
 
 ```bash
 set -euo pipefail

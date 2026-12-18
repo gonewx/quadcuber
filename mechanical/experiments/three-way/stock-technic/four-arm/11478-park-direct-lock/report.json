@@ -1,0 +1,1904 @@
+{
+  "existing_key_24316_and_roof_kept": true,
+  "frozen_parent_manifest": "17fb1fe475e6b934456e849712d245ff27ed34223c9231504dcdd588161953b7",
+  "hardware_commands": 0,
+  "lower_rail_geometry_used": false,
+  "native_sources": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a",
+    "mechanical/experiments/three-way/stock-technic/four-arm/recovery/native/p1/parts/24316.dat": "9dc8ccbeff15c6a7ef20e9109d8d5eac17a4ef9e9a7ff229cec58a56880062f0",
+    "mechanical/experiments/three-way/stock-technic/four-arm/recovery/native/parts/43093.dat": "6ff7c720e1492cf27e8a10a79ffb2eda93608ffea43dc3f40670f399141311b2",
+    "mechanical/experiments/three-way/stock-technic/four-arm/wing-r8/oem/50451.zip": "7acbf989cdc75bc1d2d76edeed4e99bc9837558d018107bd97269ed9d1fa061d",
+    "mechanical/experiments/three-way/stock-technic/in-hand/five-89953-soft-shock-source.zip": "0096b9018805a26555380f1a3564a1b4c026262cc78f245826478ee6a3d4ba19",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/geekservo-male-datum-proof.json": "1c7d851f96e82995fa784c5880039783f153d515904f81f26a2891e58a55f459",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/wide-full-fit/turntable-wide-reaction-candidate.mpd": "04838bdac2e8a1159a3dcffa6c4fd85ff173adc55c266d1371aa6e8979b10d61"
+  },
+  "per_height_and_side": {
+    "0.0": {
+      "-1": {
+        "direct_clear_at_10": 206,
+        "direct_hold_in_existing_short_keeper": {
+          "fixed_U24_coax_error_mm": 1.3944918839625287,
+          "nominal_fixed_rows_summary": {
+            "-24.0,52.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-24.0,60.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-24.0,68.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-24.0,76.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,52.0": {
+              "candidates": 56,
+              "clear": 6,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,60.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,68.0": {
+              "candidates": 56,
+              "clear": 32,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,76.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            }
+          },
+          "sampled_functional_band_from10": {
+            "approaches": {
+              "-1": [
+                9.75,
+                6.25,
+                15
+              ],
+              "1": [
+                10.25,
+                14.75,
+                19
+              ]
+            },
+            "candidate_count": 206,
+            "one_sign_count": 0,
+            "one_sign_examples": [],
+            "scope": "only keeper relative to nominal seated, 0.25 degree sampling; finite mesh sample not exact swept bound",
+            "two_sign_count": 0,
+            "two_sign_witnesses": []
+          },
+          "target_noncoaxial_free_lug_UV": [
+            -24.121537975902335,
+            58.61081457866456
+          ],
+          "two_43093_actual_feed_witnesses": [
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                -24.0,
+                60.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 220,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          -22.454378129457158,
+                          60.27346268256576,
+                          14.49708354087713
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "keeper-1",
+                        "new_triangle": 224,
+                        "old_triangle": 602,
+                        "parts": [
+                          "43093.dat",
+                          "32316.dat"
+                        ],
+                        "world_mm": [
+                          -23.6,
+                          57.4796,
+                          -4.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": -23.8
+                  },
+                  "number_hard_poses": 120,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 220,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          -22.454378129457158,
+                          60.27346268256576,
+                          14.49708354087713
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:carrier-U-43857",
+                        "new_triangle": 673,
+                        "old_triangle": 1128,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          -22.93474,
+                          60.68957,
+                          27.6
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 23.2
+                  },
+                  "number_hard_poses": 117,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [
+                {
+                  "a": "direct-pin",
+                  "b": "-1:parkkeeper",
+                  "new_triangle": 24,
+                  "old_triangle": 220,
+                  "parts": [
+                    "43093.dat",
+                    "43857.dat"
+                  ],
+                  "world_mm": [
+                    -22.454378129457158,
+                    60.27346268256576,
+                    14.49708354087713
+                  ]
+                }
+              ],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower-1",
+              "sample_rocker_hard_if_clear_at_10": null,
+              "sign_X_axis_to_W": -1
+            },
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                -24.0,
+                68.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": null,
+                  "first_from_service": null,
+                  "number_hard_poses": 0,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:lower-32523",
+                        "new_triangle": 224,
+                        "old_triangle": 144,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          -23.6,
+                          65.4796,
+                          36.8
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 17.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:lower-32523",
+                        "new_triangle": 636,
+                        "old_triangle": 202,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          -23.9712975,
+                          70.3942925,
+                          43.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 31.0
+                  },
+                  "number_hard_poses": 71,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower-1",
+              "sample_rocker_hard_if_clear_at_10": [
+                [],
+                [],
+                []
+              ],
+              "sign_X_axis_to_W": -1
+            }
+          ]
+        },
+        "direct_holds_both_ends": [],
+        "direct_pin_count": 448,
+        "grounded_two_key_block_both_ends": [],
+        "grounded_two_key_clear_at_10": 0,
+        "grounded_two_key_clear_path_screen": [],
+        "grounded_two_key_count": 32,
+        "sampled_grounded_two_key_32056_witnesses": [
+          {
+            "clip_origin_UVW": [
+              -32.0,
+              52.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0
+              ],
+              [
+                -0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper-hinge",
+                "new_triangle": 1042,
+                "old_triangle": 752,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  -34.95641140551323,
+                  61.22474263861397,
+                  12.799920901191456
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper",
+                "new_triangle": 378,
+                "old_triangle": 680,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  -33.64014107614852,
+                  56.849337178039484,
+                  16.0
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "key-1",
+                "new_triangle": 1,
+                "old_triangle": 85,
+                "parts": [
+                  "43093.dat",
+                  "24316.dat"
+                ],
+                "world_mm": [
+                  -31.2,
+                  50.64718855733662,
+                  12.8
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                -32,
+                52.0
+              ],
+              [
+                -32,
+                68.0
+              ]
+            ]
+          },
+          {
+            "clip_origin_UVW": [
+              -32.0,
+              52.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                1.0,
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                -0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper-hinge",
+                "new_triangle": 1328,
+                "old_triangle": 758,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  -32.16033062681754,
+                  63.16811821086801,
+                  12.695263504822618
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper",
+                "new_triangle": 19,
+                "old_triangle": 452,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  -29.454439999999998,
+                  55.89561328819908,
+                  16.0
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "key-1",
+                "new_triangle": 1,
+                "old_triangle": 85,
+                "parts": [
+                  "43093.dat",
+                  "24316.dat"
+                ],
+                "world_mm": [
+                  -31.2,
+                  50.64718855733662,
+                  12.8
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                -32,
+                52.0
+              ],
+              [
+                -32,
+                68.0
+              ]
+            ]
+          }
+        ]
+      },
+      "1": {
+        "direct_clear_at_10": 206,
+        "direct_hold_in_existing_short_keeper": {
+          "fixed_U24_coax_error_mm": 1.3944918839625287,
+          "nominal_fixed_rows_summary": {
+            "24.0,52.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "24.0,60.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "24.0,68.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "24.0,76.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,52.0": {
+              "candidates": 56,
+              "clear": 6,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,60.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,68.0": {
+              "candidates": 56,
+              "clear": 32,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,76.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            }
+          },
+          "sampled_functional_band_from10": {
+            "approaches": {
+              "-1": [
+                9.75,
+                6.25,
+                15
+              ],
+              "1": [
+                10.25,
+                14.75,
+                19
+              ]
+            },
+            "candidate_count": 206,
+            "one_sign_count": 0,
+            "one_sign_examples": [],
+            "scope": "only keeper relative to nominal seated, 0.25 degree sampling; finite mesh sample not exact swept bound",
+            "two_sign_count": 0,
+            "two_sign_witnesses": []
+          },
+          "target_noncoaxial_free_lug_UV": [
+            24.121537975902335,
+            58.61081457866456
+          ],
+          "two_43093_actual_feed_witnesses": [
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                24.0,
+                60.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 677,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          25.484083583507292,
+                          60.58293314838053,
+                          16.417627978583145
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "keeper+1",
+                        "new_triangle": 224,
+                        "old_triangle": 953,
+                        "parts": [
+                          "43093.dat",
+                          "32316.dat"
+                        ],
+                        "world_mm": [
+                          24.4,
+                          57.4796,
+                          -4.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": -23.8
+                  },
+                  "number_hard_poses": 120,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 677,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          25.484083583507292,
+                          60.58293314838053,
+                          16.417627978583145
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:carrier-U-43857",
+                        "new_triangle": 674,
+                        "old_triangle": 1111,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          24.746818712230848,
+                          60.74681871223085,
+                          27.451494894170978
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 23.2
+                  },
+                  "number_hard_poses": 117,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [
+                {
+                  "a": "direct-pin",
+                  "b": "+1:parkkeeper",
+                  "new_triangle": 24,
+                  "old_triangle": 677,
+                  "parts": [
+                    "43093.dat",
+                    "43857.dat"
+                  ],
+                  "world_mm": [
+                    25.484083583507292,
+                    60.58293314838053,
+                    16.417627978583145
+                  ]
+                }
+              ],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower+1",
+              "sample_rocker_hard_if_clear_at_10": null,
+              "sign_X_axis_to_W": -1
+            },
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                24.0,
+                68.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": null,
+                  "first_from_service": null,
+                  "number_hard_poses": 0,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:lower-32523",
+                        "new_triangle": 224,
+                        "old_triangle": 144,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          24.4,
+                          65.4796,
+                          36.8
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 17.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:lower-32523",
+                        "new_triangle": 636,
+                        "old_triangle": 202,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          24.0287025,
+                          70.3942925,
+                          43.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 31.0
+                  },
+                  "number_hard_poses": 71,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower+1",
+              "sample_rocker_hard_if_clear_at_10": [
+                [],
+                [],
+                []
+              ],
+              "sign_X_axis_to_W": -1
+            }
+          ]
+        },
+        "direct_holds_both_ends": [],
+        "direct_pin_count": 448,
+        "grounded_two_key_block_both_ends": [],
+        "grounded_two_key_clear_at_10": 0,
+        "grounded_two_key_clear_path_screen": [],
+        "grounded_two_key_count": 32,
+        "sampled_grounded_two_key_32056_witnesses": [
+          {
+            "clip_origin_UVW": [
+              24.0,
+              60.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper-hinge",
+                "new_triangle": 1330,
+                "old_triangle": 766,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  34.95641140551323,
+                  61.22474263861397,
+                  12.799920901191456
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper",
+                "new_triangle": 0,
+                "old_triangle": 382,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  27.32604,
+                  61.37772,
+                  15.2
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "+1:parkkeeper",
+                "new_triangle": 24,
+                "old_triangle": 677,
+                "parts": [
+                  "43093.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  25.484083583507292,
+                  60.58293314838053,
+                  16.417627978583145
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                24,
+                60.0
+              ],
+              [
+                24,
+                76.0
+              ]
+            ]
+          },
+          {
+            "clip_origin_UVW": [
+              24.0,
+              60.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper-hinge",
+                "new_triangle": 1042,
+                "old_triangle": 762,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  34.04191587053054,
+                  62.41028576840006,
+                  12.170163478321104
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper",
+                "new_triangle": 99,
+                "old_triangle": 454,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  26.4196094211961,
+                  62.671562380854226,
+                  16.0
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "+1:parkkeeper",
+                "new_triangle": 24,
+                "old_triangle": 677,
+                "parts": [
+                  "43093.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  25.484083583507292,
+                  60.58293314838053,
+                  16.417627978583145
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                24,
+                60.0
+              ],
+              [
+                24,
+                76.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "13.25": {
+      "-1": {
+        "direct_clear_at_10": 206,
+        "direct_hold_in_existing_short_keeper": {
+          "fixed_U24_coax_error_mm": 1.3944918839625287,
+          "nominal_fixed_rows_summary": {
+            "-24.0,64.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-24.0,72.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-24.0,80.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-24.0,88.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,64.0": {
+              "candidates": 56,
+              "clear": 6,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,72.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,80.0": {
+              "candidates": 56,
+              "clear": 32,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "-32.0,88.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            }
+          },
+          "sampled_functional_band_from10": {
+            "approaches": {
+              "-1": [
+                9.75,
+                6.25,
+                15
+              ],
+              "1": [
+                10.25,
+                14.75,
+                19
+              ]
+            },
+            "candidate_count": 206,
+            "one_sign_count": 0,
+            "one_sign_examples": [],
+            "scope": "only keeper relative to nominal seated, 0.25 degree sampling; finite mesh sample not exact swept bound",
+            "two_sign_count": 0,
+            "two_sign_witnesses": []
+          },
+          "target_noncoaxial_free_lug_UV": [
+            -24.121537975902335,
+            70.61081457866456
+          ],
+          "two_43093_actual_feed_witnesses": [
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                -24.0,
+                72.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 220,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          -22.454378129457158,
+                          72.27346268256575,
+                          14.497083540877107
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "keeper-1",
+                        "new_triangle": 224,
+                        "old_triangle": 602,
+                        "parts": [
+                          "43093.dat",
+                          "32316.dat"
+                        ],
+                        "world_mm": [
+                          -23.6,
+                          69.4796,
+                          -4.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": -23.8
+                  },
+                  "number_hard_poses": 120,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 220,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          -22.454378129457158,
+                          72.27346268256575,
+                          14.497083540877107
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:carrier-U-43857",
+                        "new_triangle": 673,
+                        "old_triangle": 1128,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          -22.93474,
+                          72.68957,
+                          27.6
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 23.2
+                  },
+                  "number_hard_poses": 117,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [
+                {
+                  "a": "direct-pin",
+                  "b": "-1:parkkeeper",
+                  "new_triangle": 24,
+                  "old_triangle": 220,
+                  "parts": [
+                    "43093.dat",
+                    "43857.dat"
+                  ],
+                  "world_mm": [
+                    -22.454378129457158,
+                    72.27346268256575,
+                    14.497083540877107
+                  ]
+                }
+              ],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower-1",
+              "sample_rocker_hard_if_clear_at_10": null,
+              "sign_X_axis_to_W": -1
+            },
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                -24.0,
+                80.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": null,
+                  "first_from_service": null,
+                  "number_hard_poses": 0,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:lower-32523",
+                        "new_triangle": 224,
+                        "old_triangle": 144,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          -23.6,
+                          77.4796,
+                          36.8
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 17.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "-1:lower-32523",
+                        "new_triangle": 636,
+                        "old_triangle": 202,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          -23.9712975,
+                          82.3942925,
+                          43.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 31.0
+                  },
+                  "number_hard_poses": 71,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower-1",
+              "sample_rocker_hard_if_clear_at_10": [
+                [],
+                [],
+                []
+              ],
+              "sign_X_axis_to_W": -1
+            }
+          ]
+        },
+        "direct_holds_both_ends": [],
+        "direct_pin_count": 448,
+        "grounded_two_key_block_both_ends": [],
+        "grounded_two_key_clear_at_10": 0,
+        "grounded_two_key_clear_path_screen": [],
+        "grounded_two_key_count": 32,
+        "sampled_grounded_two_key_32056_witnesses": [
+          {
+            "clip_origin_UVW": [
+              -32.0,
+              64.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0
+              ],
+              [
+                -0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper-hinge",
+                "new_triangle": 1042,
+                "old_triangle": 752,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  -34.95641140551323,
+                  73.22474263861396,
+                  12.799920901191458
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper",
+                "new_triangle": 378,
+                "old_triangle": 680,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  -33.64014107614849,
+                  68.84933717803946,
+                  16.0
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "key-1",
+                "new_triangle": 1,
+                "old_triangle": 85,
+                "parts": [
+                  "43093.dat",
+                  "24316.dat"
+                ],
+                "world_mm": [
+                  -31.2,
+                  62.64718855733662,
+                  12.8
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                -32,
+                64.0
+              ],
+              [
+                -32,
+                80.0
+              ]
+            ]
+          },
+          {
+            "clip_origin_UVW": [
+              -32.0,
+              64.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                1.0,
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                -0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper-hinge",
+                "new_triangle": 1328,
+                "old_triangle": 758,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  -32.16033062681754,
+                  75.168118210868,
+                  12.695263504822618
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "-1:parkkeeper",
+                "new_triangle": 19,
+                "old_triangle": 452,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  -29.454439999999998,
+                  67.89561328819909,
+                  16.0
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "key-1",
+                "new_triangle": 1,
+                "old_triangle": 85,
+                "parts": [
+                  "43093.dat",
+                  "24316.dat"
+                ],
+                "world_mm": [
+                  -31.2,
+                  62.64718855733662,
+                  12.8
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "key-tower-32-W8",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                -32,
+                64.0
+              ],
+              [
+                -32,
+                80.0
+              ]
+            ]
+          }
+        ]
+      },
+      "1": {
+        "direct_clear_at_10": 206,
+        "direct_hold_in_existing_short_keeper": {
+          "fixed_U24_coax_error_mm": 1.3944918839625287,
+          "nominal_fixed_rows_summary": {
+            "24.0,64.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "24.0,72.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "24.0,80.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "24.0,88.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,64.0": {
+              "candidates": 56,
+              "clear": 6,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,72.0": {
+              "candidates": 56,
+              "clear": 0,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,80.0": {
+              "candidates": 56,
+              "clear": 32,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            },
+            "32.0,88.0": {
+              "candidates": 56,
+              "clear": 56,
+              "more_closed_side_14_75": 0,
+              "opening_side_6_25": 0
+            }
+          },
+          "sampled_functional_band_from10": {
+            "approaches": {
+              "-1": [
+                9.75,
+                6.25,
+                15
+              ],
+              "1": [
+                10.25,
+                14.75,
+                19
+              ]
+            },
+            "candidate_count": 206,
+            "one_sign_count": 0,
+            "one_sign_examples": [],
+            "scope": "only keeper relative to nominal seated, 0.25 degree sampling; finite mesh sample not exact swept bound",
+            "two_sign_count": 0,
+            "two_sign_witnesses": []
+          },
+          "target_noncoaxial_free_lug_UV": [
+            24.121537975902335,
+            70.61081457866456
+          ],
+          "two_43093_actual_feed_witnesses": [
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                24.0,
+                72.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 677,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          25.484083583507296,
+                          72.58293314838052,
+                          16.417627978583095
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "keeper+1",
+                        "new_triangle": 224,
+                        "old_triangle": 953,
+                        "parts": [
+                          "43093.dat",
+                          "32316.dat"
+                        ],
+                        "world_mm": [
+                          24.4,
+                          69.4796,
+                          -4.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": -23.8
+                  },
+                  "number_hard_poses": 120,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:parkkeeper",
+                        "new_triangle": 24,
+                        "old_triangle": 677,
+                        "parts": [
+                          "43093.dat",
+                          "43857.dat"
+                        ],
+                        "world_mm": [
+                          25.484083583507296,
+                          72.58293314838052,
+                          16.417627978583095
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 0.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:carrier-U-43857",
+                        "new_triangle": 674,
+                        "old_triangle": 1111,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          24.746818712230848,
+                          72.74681871223085,
+                          27.451494894170978
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 23.2
+                  },
+                  "number_hard_poses": 117,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [
+                {
+                  "a": "direct-pin",
+                  "b": "+1:parkkeeper",
+                  "new_triangle": 24,
+                  "old_triangle": 677,
+                  "parts": [
+                    "43093.dat",
+                    "43857.dat"
+                  ],
+                  "world_mm": [
+                    25.484083583507296,
+                    72.58293314838052,
+                    16.417627978583095
+                  ]
+                }
+              ],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower+1",
+              "sample_rocker_hard_if_clear_at_10": null,
+              "sign_X_axis_to_W": -1
+            },
+            {
+              "W_shoulder": 12.0,
+              "axis_UV": [
+                24.0,
+                80.0
+              ],
+              "bidirectional_W_feed_from_both_service_sides": {
+                "-1": {
+                  "first_from_seated": null,
+                  "first_from_service": null,
+                  "number_hard_poses": 0,
+                  "samples": 161
+                },
+                "1": {
+                  "first_from_seated": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:lower-32523",
+                        "new_triangle": 224,
+                        "old_triangle": 144,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          24.4,
+                          77.4796,
+                          36.8
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 17.0
+                  },
+                  "first_from_service": {
+                    "hard": [
+                      {
+                        "a": "direct-pin",
+                        "b": "+1:lower-32523",
+                        "new_triangle": 636,
+                        "old_triangle": 202,
+                        "parts": [
+                          "43093.dat",
+                          "32523.dat"
+                        ],
+                        "world_mm": [
+                          24.0287025,
+                          82.3942925,
+                          43.0
+                        ]
+                      }
+                    ],
+                    "offset_W_mm": 31.0
+                  },
+                  "number_hard_poses": 71,
+                  "samples": 161
+                }
+              },
+              "clock_deg": 0.0,
+              "first_nominal_10deg_hard": [],
+              "part": "43093",
+              "rocker_only_sample_angles": [
+                -90.0,
+                6.25,
+                14.75
+              ],
+              "same_authored_fixed_round_host": "keeper-tower+1",
+              "sample_rocker_hard_if_clear_at_10": [
+                [],
+                [],
+                []
+              ],
+              "sign_X_axis_to_W": -1
+            }
+          ]
+        },
+        "direct_holds_both_ends": [],
+        "direct_pin_count": 448,
+        "grounded_two_key_block_both_ends": [],
+        "grounded_two_key_clear_at_10": 0,
+        "grounded_two_key_clear_path_screen": [],
+        "grounded_two_key_count": 32,
+        "sampled_grounded_two_key_32056_witnesses": [
+          {
+            "clip_origin_UVW": [
+              24.0,
+              72.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper-hinge",
+                "new_triangle": 1330,
+                "old_triangle": 766,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  34.95641140551323,
+                  73.22474263861396,
+                  12.799920901191458
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper",
+                "new_triangle": 0,
+                "old_triangle": 382,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  27.32604,
+                  73.37772,
+                  15.2
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "+1:parkkeeper",
+                "new_triangle": 24,
+                "old_triangle": 677,
+                "parts": [
+                  "43093.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  25.484083583507296,
+                  72.58293314838052,
+                  16.417627978583095
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                24,
+                72.0
+              ],
+              [
+                24,
+                88.0
+              ]
+            ]
+          },
+          {
+            "clip_origin_UVW": [
+              24.0,
+              72.0,
+              14.0
+            ],
+            "clip_rotation": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "first_10deg_hard": [
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper-hinge",
+                "new_triangle": 1042,
+                "old_triangle": 762,
+                "parts": [
+                  "32056.dat",
+                  "2780.dat"
+                ],
+                "world_mm": [
+                  34.04191587053054,
+                  74.41028576840006,
+                  12.170163478321104
+                ]
+              },
+              {
+                "a": "keyed-removable-32056-clasp",
+                "b": "+1:parkkeeper",
+                "new_triangle": 99,
+                "old_triangle": 454,
+                "parts": [
+                  "32056.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  26.419609421196096,
+                  74.67156238085423,
+                  16.0
+                ]
+              },
+              {
+                "a": "clasp-key-0",
+                "b": "+1:parkkeeper",
+                "new_triangle": 24,
+                "old_triangle": 677,
+                "parts": [
+                  "43093.dat",
+                  "43857.dat"
+                ],
+                "world_mm": [
+                  25.484083583507296,
+                  72.58293314838052,
+                  16.417627978583095
+                ]
+              }
+            ],
+            "intended_connections": {
+              "clasp-key-0": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ],
+              "clasp-key-1": [
+                "keeper-tower+1",
+                "keyed-removable-32056-clasp"
+              ]
+            },
+            "two_true_root_axes_UV": [
+              [
+                24,
+                72.0
+              ],
+              [
+                24,
+                88.0
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "status": "geometry spike; nominal 10-degree immobilization and installation distinct; no physical load or release permission"
+}
