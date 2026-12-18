@@ -21,9 +21,15 @@ Each true radial guide and both true stator stations have nominal non-crossing c
 One original `dd9887f89cb694b91a218a5c93368be3f4a5aa34` checkout (input manifest), and the same-repository `c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f` Git object (only three native LDraw asset archives, exact archive SHA in report) are required. Python 3 + NumPy, no downloads required. `flat.py` is the previous source reproduced verbatim to avoid arbitrary cross-package paths; its non-audit shells remain evidence, not a new drive. No external zip asset duplicated into this report.
 
 ```bash
+# Run from this leaf in a checkout containing the two original Git objects.
+REPO=$(git rev-parse --show-toplevel)
+BASE=$(mktemp -d)
+trap 'rm -rf -- "$BASE"' EXIT
 set -o pipefail
+git -C "$REPO" archive dd9887f89cb694b91a218a5c93368be3f4a5aa34 | tar -xf - -C "$BASE"
+git -C "$REPO" cat-file -e 'c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f^{commit}'
 sha256sum -c SHA256SUMS
 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python -B audit.py \
-  --base ../root-quadcuber-qa/frozen-dd9887 \
-  --stock ../five-cad-next/baseline-c5835d | cmp - report.json
+  --base "$BASE" \
+  --stock "$REPO" | cmp - report.json
 ```

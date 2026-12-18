@@ -15,9 +15,14 @@ A ten-part, wheel-free local geometry study. Each side is two native 11478 (mixe
 The sole frozen input is same-repository original mechanical checkout **dd9887f89cb694b91a218a5c93368be3f4a5aa34**. `SOURCE-SHA256SUMS` pins its native input files; use Python 3 + NumPy, no downloads to run. The MPD uses standard LDraw .dat references; load a normal parts library to render. It contains selectable local poses and translucent sharp-edged cube overlays, not manufacturing instructions. Outputs deterministic:
 
 ```bash
+# Run from this leaf. Set REPO to the absolute path to this complete Git checkout.
+# No checkout-switch is needed to obtain the frozen original input.
+REPO=$(git rev-parse --show-toplevel)
+BASE=$(mktemp -d)
+trap 'rm -rf -- "$BASE"' EXIT
 set -o pipefail
+git -C "$REPO" archive dd9887f89cb694b91a218a5c93368be3f4a5aa34 | tar -xf - -C "$BASE"
 sha256sum -c SHA256SUMS
-BASE=../root-quadcuber-qa/frozen-dd9887
 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python -B audit.py --base "$BASE" | cmp - report.json
 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python -B audit.py --base "$BASE" --mpd all | cmp - OEM-11478-jaw-local-poses.mpd
 ```
