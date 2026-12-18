@@ -30,5 +30,6 @@ for rr in rows:
       "nativeMoldedHeadPose":axle,
     }
 print(json.dumps({"independentSpacer":spacer,"bothYSignsProven":False,"cases":table,
+ "spacerStaticAgainstDiagonal":strict(A1,bridge["diagonal"]),
  "spacerIfInstalledAfterDiagonal":sweep_static(A1,24*Y,{"diagonal":bridge["diagonal"]}),
  "realLoadedLock":False,"hardware":False},indent=2))
