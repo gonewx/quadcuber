@@ -1,0 +1,1910 @@
+{
+  "fingerprinted_parent": "e24453a73b9e5b93614d05f5332081f84d1ebdf613903eac19aad5839b98110b",
+  "no_lower_rail_preserved_frame_and_keys": true,
+  "remaining_prior_inputs": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a",
+    "mechanical/experiments/three-way/stock-technic/four-arm/recovery/native/p1/parts/24316.dat": "9dc8ccbeff15c6a7ef20e9109d8d5eac17a4ef9e9a7ff229cec58a56880062f0",
+    "mechanical/experiments/three-way/stock-technic/four-arm/recovery/native/parts/43093.dat": "6ff7c720e1492cf27e8a10a79ffb2eda93608ffea43dc3f40670f399141311b2",
+    "mechanical/experiments/three-way/stock-technic/four-arm/wing-r8/oem/50451.zip": "7acbf989cdc75bc1d2d76edeed4e99bc9837558d018107bd97269ed9d1fa061d",
+    "mechanical/experiments/three-way/stock-technic/in-hand/five-89953-soft-shock-source.zip": "0096b9018805a26555380f1a3564a1b4c026262cc78f245826478ee6a3d4ba19",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/geekservo-male-datum-proof.json": "1c7d851f96e82995fa784c5880039783f153d515904f81f26a2891e58a55f459",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/wide-full-fit/turntable-wide-reaction-candidate.mpd": "04838bdac2e8a1159a3dcffa6c4fd85ff173adc55c266d1371aa6e8979b10d61"
+  },
+  "status": "HOLD; only one distinct real secondary shelf design tested against the mechanically incomplete A",
+  "tested_native_packing_AB": {
+    "0.0": {
+      "-1": {
+        "A_B_9_deg_fit_and_fallback_and_original_service": {
+          "A_original_no_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          },
+          "B_W24_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": {
+                "hard": [
+                  {
+                    "a": "fixed-offset-block-6536",
+                    "b": "inboard-spacer",
+                    "new_triangle": 302,
+                    "old_triangle": 53,
+                    "parts": [
+                      "6536.dat",
+                      "3713.dat"
+                    ],
+                    "world_mm": [
+                      -31.361817812604535,
+                      80.52800747363456,
+                      19.931693106985414
+                    ]
+                  }
+                ],
+                "offset_mm": 1.0
+              },
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          }
+        },
+        "B_own_candidate_service": {
+          "5L_axle_minus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "5L_axle_plus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "end-collar-2.0": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "end-collar-38.0": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_down_after_rod_removed": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_up_after_rod_removed": {
+            "first": {
+              "hard": [
+                {
+                  "a": "inboard-spacer",
+                  "b": "fixed-offset-block-6536",
+                  "new_triangle": 18,
+                  "old_triangle": 620,
+                  "parts": [
+                    "3713.dat",
+                    "6536.dat"
+                  ],
+                  "world_mm": [
+                    -32.077857537796504,
+                    79.47349983978552,
+                    18.77094867992668
+                  ]
+                }
+              ],
+              "offset_mm": 1.0
+            },
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          }
+        },
+        "no_friction_counted_and_stock_end_bush_anti_walk_not_load_certified": true,
+        "non_coaxial_offset_positive_V_from_A_spindle_mm": 8.0,
+        "real_new_spindle_origin_UVW": [
+          -32,
+          84.0,
+          20.0
+        ],
+        "real_packing_cases": [
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower-32-W8",
+              "key-tower-32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer",
+              "key-tower-32-W32",
+              "key-tower-32-W8",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer": {
+                "part": "3713.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  16.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  24.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 24.0
+          },
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower-32-W8",
+              "key-tower-32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer-14",
+              "key-tower-32-W32",
+              "key-tower-32-W8",
+              "outboard-spacer-26",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [
+              {
+                "a": "stationary-support-42610",
+                "b": "fixed-offset-block-6536",
+                "new_triangle": 276,
+                "old_triangle": 616,
+                "parts": [
+                  "42610.dat",
+                  "6536.dat"
+                ],
+                "world_mm": [
+                  -29.85688,
+                  78.82616,
+                  18.79957973083357
+                ]
+              }
+            ],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer-14": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  14.0
+                ]
+              },
+              "outboard-spacer-26": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  26.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  84.0,
+                  20.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 20.0
+          }
+        ]
+      },
+      "1": {
+        "A_B_9_deg_fit_and_fallback_and_original_service": {
+          "A_original_no_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          },
+          "B_W24_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": {
+                "hard": [
+                  {
+                    "a": "fixed-offset-block-6536",
+                    "b": "inboard-spacer",
+                    "new_triangle": 318,
+                    "old_triangle": 52,
+                    "parts": [
+                      "6536.dat",
+                      "3713.dat"
+                    ],
+                    "world_mm": [
+                      32.55704100561575,
+                      80.51173206217292,
+                      19.04229698372031
+                    ]
+                  }
+                ],
+                "offset_mm": 1.0
+              },
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          }
+        },
+        "B_own_candidate_service": {
+          "5L_axle_minus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "5L_axle_plus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "end-collar-2.0": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "end-collar-38.0": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_down_after_rod_removed": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_up_after_rod_removed": {
+            "first": {
+              "hard": [
+                {
+                  "a": "inboard-spacer",
+                  "b": "fixed-offset-block-6536",
+                  "new_triangle": 18,
+                  "old_triangle": 634,
+                  "parts": [
+                    "3713.dat",
+                    "6536.dat"
+                  ],
+                  "world_mm": [
+                    31.918411475509846,
+                    79.47702200259705,
+                    18.76955652071263
+                  ]
+                }
+              ],
+              "offset_mm": 1.0
+            },
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          }
+        },
+        "no_friction_counted_and_stock_end_bush_anti_walk_not_load_certified": true,
+        "non_coaxial_offset_positive_V_from_A_spindle_mm": 8.0,
+        "real_new_spindle_origin_UVW": [
+          32,
+          84.0,
+          20.0
+        ],
+        "real_packing_cases": [
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower+32-W8",
+              "key-tower+32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer",
+              "key-tower+32-W32",
+              "key-tower+32-W8",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer": {
+                "part": "3713.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  16.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  24.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 24.0
+          },
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower+32-W8",
+              "key-tower+32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer-14",
+              "key-tower+32-W32",
+              "key-tower+32-W8",
+              "outboard-spacer-26",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [
+              {
+                "a": "stationary-support-42610",
+                "b": "fixed-offset-block-6536",
+                "new_triangle": 276,
+                "old_triangle": 630,
+                "parts": [
+                  "42610.dat",
+                  "6536.dat"
+                ],
+                "world_mm": [
+                  34.14312,
+                  78.82616,
+                  18.780291552038992
+                ]
+              }
+            ],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer-14": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  14.0
+                ]
+              },
+              "outboard-spacer-26": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  26.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  84.0,
+                  20.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 20.0
+          }
+        ]
+      }
+    },
+    "13.25": {
+      "-1": {
+        "A_B_9_deg_fit_and_fallback_and_original_service": {
+          "A_original_no_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          },
+          "B_W24_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": {
+                "hard": [
+                  {
+                    "a": "fixed-offset-block-6536",
+                    "b": "inboard-spacer",
+                    "new_triangle": 302,
+                    "old_triangle": 53,
+                    "parts": [
+                      "6536.dat",
+                      "3713.dat"
+                    ],
+                    "world_mm": [
+                      -31.361817812604535,
+                      92.52800747363456,
+                      19.931693106985414
+                    ]
+                  }
+                ],
+                "offset_mm": 1.0
+              },
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          }
+        },
+        "B_own_candidate_service": {
+          "5L_axle_minus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "5L_axle_plus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "end-collar-2.0": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "end-collar-38.0": {
+            "first": {
+              "hard": [
+                {
+                  "a": "end-collar-38.0",
+                  "b": "F:+1:main-inboard-half-U40-W30",
+                  "new_triangle": 152,
+                  "old_triangle": 319,
+                  "parts": [
+                    "32123a.dat",
+                    "32123a.dat"
+                  ],
+                  "world_mm": [
+                    -30.978090175500242,
+                    92.60320704897944,
+                    39.258260151192
+                  ]
+                }
+              ],
+              "offset_mm": 0.0
+            },
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_down_after_rod_removed": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_up_after_rod_removed": {
+            "first": {
+              "hard": [
+                {
+                  "a": "inboard-spacer",
+                  "b": "fixed-offset-block-6536",
+                  "new_triangle": 18,
+                  "old_triangle": 620,
+                  "parts": [
+                    "3713.dat",
+                    "6536.dat"
+                  ],
+                  "world_mm": [
+                    -32.077857537796504,
+                    91.47349983978552,
+                    18.77094867992668
+                  ]
+                }
+              ],
+              "offset_mm": 1.0
+            },
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          }
+        },
+        "no_friction_counted_and_stock_end_bush_anti_walk_not_load_certified": true,
+        "non_coaxial_offset_positive_V_from_A_spindle_mm": 8.0,
+        "real_new_spindle_origin_UVW": [
+          -32,
+          96.0,
+          20.0
+        ],
+        "real_packing_cases": [
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower-32-W8",
+              "key-tower-32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer",
+              "key-tower-32-W32",
+              "key-tower-32-W8",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [
+              {
+                "a": "end-collar-38.0",
+                "b": "F:+1:main-inboard-half-U40-W30",
+                "new_triangle": 152,
+                "old_triangle": 319,
+                "parts": [
+                  "32123a.dat",
+                  "32123a.dat"
+                ],
+                "world_mm": [
+                  -30.978090175500242,
+                  92.60320704897944,
+                  39.258260151192
+                ]
+              }
+            ],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer": {
+                "part": "3713.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  16.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  24.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 24.0
+          },
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower-32-W8",
+              "key-tower-32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer-14",
+              "key-tower-32-W32",
+              "key-tower-32-W8",
+              "outboard-spacer-26",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [
+              {
+                "a": "stationary-support-42610",
+                "b": "fixed-offset-block-6536",
+                "new_triangle": 276,
+                "old_triangle": 616,
+                "parts": [
+                  "42610.dat",
+                  "6536.dat"
+                ],
+                "world_mm": [
+                  -29.85688,
+                  90.82616,
+                  18.79957973083357
+                ]
+              },
+              {
+                "a": "end-collar-38.0",
+                "b": "F:+1:main-inboard-half-U40-W30",
+                "new_triangle": 152,
+                "old_triangle": 319,
+                "parts": [
+                  "32123a.dat",
+                  "32123a.dat"
+                ],
+                "world_mm": [
+                  -30.978090175500242,
+                  92.60320704897944,
+                  39.258260151192
+                ]
+              }
+            ],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer-14": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  14.0
+                ]
+              },
+              "outboard-spacer-26": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  26.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  -32.0,
+                  96.0,
+                  20.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 20.0
+          }
+        ]
+      },
+      "1": {
+        "A_B_9_deg_fit_and_fallback_and_original_service": {
+          "A_original_no_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          },
+          "B_W24_shelf": {
+            "first_decrease_clock_hard_9_to_0": [],
+            "old_keeper_close_path_after_stop_is_removed": {
+              "first": [],
+              "no_actual_keeper_actuation": true,
+              "phase_stop_removed_service_precondition": true
+            },
+            "primary_43093_withdraw_minus_W_holding_its_body": {
+              "first": null,
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.2
+            },
+            "primary_stop_body_down_after_primary_43093_removed": {
+              "first": {
+                "hard": [
+                  {
+                    "a": "fixed-offset-block-6536",
+                    "b": "inboard-spacer",
+                    "new_triangle": 318,
+                    "old_triangle": 52,
+                    "parts": [
+                      "6536.dat",
+                      "3713.dat"
+                    ],
+                    "world_mm": [
+                      32.55704100561575,
+                      92.51173206217292,
+                      19.04229698372031
+                    ]
+                  }
+                ],
+                "offset_mm": 1.0
+              },
+              "last_sample_if_clear": 32.0,
+              "step_mm": 0.5
+            }
+          }
+        },
+        "B_own_candidate_service": {
+          "5L_axle_minus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "5L_axle_plus_W_after_two_caps_removed": {
+            "first": null,
+            "last_sample_if_clear": 40.0,
+            "step_mm": 0.5
+          },
+          "end-collar-2.0": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "end-collar-38.0": {
+            "first": {
+              "hard": [
+                {
+                  "a": "end-collar-38.0",
+                  "b": "F:+1:main-inboard-half-U40-W-30",
+                  "new_triangle": 150,
+                  "old_triangle": 455,
+                  "parts": [
+                    "32123a.dat",
+                    "32123a.dat"
+                  ],
+                  "world_mm": [
+                    30.9571390076827,
+                    92.60737319444824,
+                    39.756946979297176
+                  ]
+                }
+              ],
+              "offset_mm": 0.0
+            },
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_down_after_rod_removed": {
+            "first": null,
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          },
+          "holders_up_after_rod_removed": {
+            "first": {
+              "hard": [
+                {
+                  "a": "inboard-spacer",
+                  "b": "fixed-offset-block-6536",
+                  "new_triangle": 18,
+                  "old_triangle": 634,
+                  "parts": [
+                    "3713.dat",
+                    "6536.dat"
+                  ],
+                  "world_mm": [
+                    31.918411475509846,
+                    91.47702200259705,
+                    18.76955652071263
+                  ]
+                }
+              ],
+              "offset_mm": 1.0
+            },
+            "last_sample_if_clear": 24.0,
+            "step_mm": 0.5
+          }
+        },
+        "no_friction_counted_and_stock_end_bush_anti_walk_not_load_certified": true,
+        "non_coaxial_offset_positive_V_from_A_spindle_mm": 8.0,
+        "real_new_spindle_origin_UVW": [
+          32,
+          96.0,
+          20.0
+        ],
+        "real_packing_cases": [
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower+32-W8",
+              "key-tower+32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer",
+              "key-tower+32-W32",
+              "key-tower+32-W8",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [
+              {
+                "a": "end-collar-38.0",
+                "b": "F:+1:main-inboard-half-U40-W-30",
+                "new_triangle": 150,
+                "old_triangle": 455,
+                "parts": [
+                  "32123a.dat",
+                  "32123a.dat"
+                ],
+                "world_mm": [
+                  30.9571390076827,
+                  92.60737319444824,
+                  39.756946979297176
+                ]
+              }
+            ],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer": {
+                "part": "3713.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  16.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  24.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 24.0
+          },
+          {
+            "independently_located_original_anchor_bores": [
+              "key-tower+32-W8",
+              "key-tower+32-W32"
+            ],
+            "mask_only_candidate_axle_to_axial_bores_or_sleeves": [
+              "end-collar-2.0",
+              "end-collar-38.0",
+              "inboard-spacer-14",
+              "key-tower+32-W32",
+              "key-tower+32-W8",
+              "outboard-spacer-26",
+              "stationary-support-42610"
+            ],
+            "new_parts_against_preserved_frame_clock9_keeper10_strict": [
+              {
+                "a": "stationary-support-42610",
+                "b": "fixed-offset-block-6536",
+                "new_triangle": 276,
+                "old_triangle": 630,
+                "parts": [
+                  "42610.dat",
+                  "6536.dat"
+                ],
+                "world_mm": [
+                  34.14312,
+                  90.82616,
+                  18.780291552038992
+                ]
+              },
+              {
+                "a": "end-collar-38.0",
+                "b": "F:+1:main-inboard-half-U40-W-30",
+                "new_triangle": 150,
+                "old_triangle": 455,
+                "parts": [
+                  "32123a.dat",
+                  "32123a.dat"
+                ],
+                "world_mm": [
+                  30.9571390076827,
+                  92.60737319444824,
+                  39.756946979297176
+                ]
+              }
+            ],
+            "parts": {
+              "end-collar-2.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  2.0
+                ]
+              },
+              "end-collar-38.0": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  38.0
+                ]
+              },
+              "inboard-spacer-14": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  14.0
+                ]
+              },
+              "outboard-spacer-26": {
+                "part": "32123a.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  26.0
+                ]
+              },
+              "secondary-support-32073": {
+                "part": "32073.dat",
+                "rot": [
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  20.0
+                ]
+              },
+              "stationary-support-42610": {
+                "part": "42610.dat",
+                "rot": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "xyz": [
+                  32.0,
+                  96.0,
+                  20.0
+                ]
+              }
+            },
+            "stock_axial_center_W": 20.0
+          }
+        ]
+      }
+    }
+  }
+}
