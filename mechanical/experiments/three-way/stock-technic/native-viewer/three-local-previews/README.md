@@ -17,5 +17,6 @@ sh "$v/three-local-previews/build-all.sh" . ./quadcuber-local-preview
 
 - [一份 Linux 工作树复跑三案、四翼无方六态与 R 双开接口核验](REPLAY-NATIVE-LINUX.md)。
 - [18 件同足的三个原生诊断快照](../four-arm-common-foot-local-review/README.md)。它的 1152 件四翼背景不是上述 988 件六态，不能混用；不在三案索引或一键验收里，不演示接重、带方或解方。
+- [三张原厂静态引用](../late-static-fragments/README.md)：开放托床（无门扣）、低 61 右拆耳（无驱动）和单掌移动笼侧偏红态。按同版原厂库分别查看，只导 Type 1；不纳入一键生成，动作按钮仍禁用，不加下一步或插值。
 
 这些局部页的 CPU／CAD 检查不能替代真实浏览器交互或实机验收。实机仍沿用[原有实物放行标准](../../acceptance-mechanical-review-v1/THREE-PHYSICAL-RELEASE-CRITERIA-HOLD.md)，本节不修改任何门槛。
