@@ -20,6 +20,13 @@
 - **单臂＋转台：** 同低杯的[右侧闭框](turntable/independent-61-right-stock-return/)和[独立三角副支路](turntable/independent-61-right-triangle/)分版复算。没有副支路时，失去一根上销可导致指定虚拟摆角下高孔约 1.955 mm 位移；补强约束该摆动，但补强销自身防拔、带载、左侧、整机都没证。另一套 74 高杯的[人工 L 规](turntable/independent-74-manual-L-alignment-shoes/)不作为自动化；[六只原厂鞋](turntable/independent-74-opposed-keyed-guides/)不能用原键径向开合或在底下停车，不能把换规当自动定心。
 - **真单手：** [X40 右侧局部返力](in-hand/palm-fixed-u-x40-local-return/)已验证停在 q48 时与 U 旋转组分离，左右两个局部止退有独立真件证据。该低止挡没有独立捕获上销，本身也仍依赖弹性扣；D 板回同一静掌和上方真实电机固定尚未闭合。没有用它替旧全掌补证。
 
+## 05:32 后新增的独立证据（依旧未放行）
+
+- **四臂：** [开放托床](four-arm/11478-open-seat-keeper/)采用两片可撤扣，不再把托孔套进横轴。两侧有真实压合面，但**没有托也能闭扣**，浮托也不能用锁位识别；持方、托接重与转层许可是三项不同的门。
+- **单臂＋转台：** [低 61 左右基架](turntable/independent-61-opposed-stock-base/)保留真正锚点，[固定八鼻](turntable/independent-61-upper-hard-nose/)不夹方。右侧[拆耳架](turntable/independent-61-right-split-drive-seat/)只给原厂曲柄局部净空。另一台 [74 的外撤回程鞋](turntable/independent-74-Z-outboard-return-shoe/)只压一只 Z 套，退出不证明套回位；两版证据不互借。
+- **真单手：** [G2 两路底脚](in-hand/palm-g2-dual-stock-seats/)能形成真实支撑域，但旧柱仍承重时不能推断新脚各自分载。[独立移动笼](in-hand/palm-g2-candidate-moving-cage/)只是数字随动，横偏约 2.125 mm 的故障对照能失去两个支点，仍不能撤柱。
+- **演示：** [七份静态原厂引用索引](native-viewer/static-native-source-index.json)不启用动作键；[两组合法乱方附表](acceptance-route-debug/STATIC-NATIVE-APPENDIX.md)保留六条机械路线均停在首步。数字复原没有冒充实机。
+
 ## 预览与实机的边界
 
 [一条命令生成三种局部 3D 的统一入口](native-viewer/three-local-previews/)。[五份现有局部页的实浏览器检查](native-viewer/three-local-previews/FIVE-LOCAL-CHROMIUM-HOLD.md)只通过精确输入预检，未启动浏览器。新增的[原腕足与独立空杯两份静态原件引用](native-viewer/first-same-revision-diagnostics/)没有动作键，不能与旧页动作合并。
