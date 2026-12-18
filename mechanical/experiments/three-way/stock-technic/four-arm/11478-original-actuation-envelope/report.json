@@ -1,0 +1,846 @@
+{
+  "OEM_libraries": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a"
+  },
+  "actuator_input_span": {
+    "actual_current_PWM_to_travel_and_loaded_observation_not_given": true,
+    "calculated_original_crank_extent_to_forward_dead_center_mm_not_approved_travel": 15.41948375758052,
+    "forward_open_direction_world_axis_R_tip": "-U (toward cube), not outward +U",
+    "native_R156_cross_pin_U_world_start_stop_mm": [
+      71.75071600531359,
+      58.827645403230264
+    ],
+    "true_nominal_stroke_about_crosshead_from_frozen_CAD_mm": 12.923070602083328
+  },
+  "fixed_inputs": [
+    "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+    "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f"
+  ],
+  "no_motors_or_repository_changes": true,
+  "one_to_one_and_coupled_requirements": {
+    "axial_sign_must_reverse_and_move_guide_stator_as_a_whole_module": true,
+    "candidate_gross_PURE_V_travel_mm": 13.25,
+    "candidate_gross_normal_then_axial_mm": [
+      8.75,
+      10.0
+    ],
+    "minimum_energy_output_input_transverse_effort_ratio_surrogate_for_equal_loads": "if lossless equal jaw forces F and constant V gain g, required total 1D input force >=2*g*F; existing torque not reported",
+    "one_DOF_with_sequential_coupling_not_generally_refuted_but_no_OEM_stage_or_dwell_interlock_exists_here": true,
+    "one_to_one_pure_V_shortcode_deficit_mm": 0.32692939791667186,
+    "one_to_one_sequential_shortage_mm": 5.826929397916672,
+    "requires_displacement_gain_for_each_equal_and_opposite_V_output": 1.025298120546054,
+    "static_13p25_mm_note": "redirection/ratio and fully retained balanced carrier needed; dead center cannot be counted as spare mechanical stroke"
+  },
+  "replay_old_actuator_points_and_new_rigid_attachment_counterfactual": {
+    "0.0": {
+      "native_actuating_12L_3708_midline_point_mm": [
+        123.7507160053136,
+        0.0,
+        0.0
+      ],
+      "old_actuator_servo_angle_deg": 149.26082952273322,
+      "old_push_out_physical_world_UVW_direction_coordinate_mm": [
+        71.75071600531359,
+        0.0,
+        0.0
+      ],
+      "old_rocker_beta_deg": 3.8416951197506384,
+      "old_rocker_counterfactual_J": {
+        "-1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 146,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            7.105427357601002e-15,
+            0.0,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.08988098238744,
+            -34.68,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            -32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": 2.850326121029203e-17,
+          "true_old_pivot_instance": 130
+        },
+        "1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 137,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            7.105427357601002e-15,
+            0.0,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.08988098238744,
+            34.68,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": -2.850326121029203e-17,
+          "true_old_pivot_instance": 122
+        }
+      },
+      "original_retained_non_head_vs_new_complete_pressure_geometry_first_pairs": []
+    },
+    "0.25": {
+      "counterfactual_nominal_mesh_static_cube_hard_witness": null,
+      "native_actuating_12L_3708_midline_point_mm": [
+        120.51994835479277,
+        0.0,
+        0.0
+      ],
+      "old_actuator_servo_angle_deg": 111.63415194971253,
+      "old_push_out_physical_world_UVW_direction_coordinate_mm": [
+        68.51994835479276,
+        0.0,
+        0.0
+      ],
+      "old_rocker_beta_deg": 7.463784533710139,
+      "old_rocker_counterfactual_J": {
+        "-1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 146,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.07840928875308606,
+            -1.52020199741035,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.338913352123196,
+            -37.19597978341026,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.2490323697357546,
+            -2.515979783410259,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            -32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": 3.6220894139595012,
+          "true_old_pivot_instance": 130
+        },
+        "1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 137,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.07840928875308606,
+            1.52020199741035,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.338913352123196,
+            37.19597978341026,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.2490323697357546,
+            2.515979783410259,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": -3.6220894139595012,
+          "true_old_pivot_instance": 122
+        }
+      }
+    },
+    "0.4": {
+      "native_actuating_12L_3708_midline_point_mm": [
+        118.58148776448024,
+        0.0,
+        0.0
+      ],
+      "old_actuator_servo_angle_deg": 96.3272073883667,
+      "old_push_out_physical_world_UVW_direction_coordinate_mm": [
+        66.58148776448026,
+        0.0,
+        0.0
+      ],
+      "old_rocker_beta_deg": 10.20157257597408,
+      "old_rocker_counterfactual_J": {
+        "-1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 146,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.07384361069105694,
+            -2.6708604981583903,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.632370111221658,
+            -39.08447012416354,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.542489128834216,
+            -4.404470124163538,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            -32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": 6.359877456223442,
+          "true_old_pivot_instance": 130
+        },
+        "1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 137,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.07384361069105694,
+            2.6708604981583903,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.632370111221658,
+            39.08447012416354,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.542489128834216,
+            4.404470124163538,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": -6.359877456223442,
+          "true_old_pivot_instance": 122
+        }
+      },
+      "original_retained_non_head_vs_new_complete_pressure_geometry_first_pairs": []
+    },
+    "0.45": {
+      "native_actuating_12L_3708_midline_point_mm": [
+        117.9353342343761,
+        0.0,
+        0.0
+      ],
+      "old_actuator_servo_angle_deg": 91.60269973329079,
+      "old_push_out_physical_world_UVW_direction_coordinate_mm": [
+        65.9353342343761,
+        0.0,
+        0.0
+      ],
+      "old_rocker_beta_deg": 11.205675443860626,
+      "old_rocker_counterfactual_J": {
+        "-1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 146,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.05839073782854598,
+            -3.092627615414159,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.762563575291825,
+            -39.77326075832943,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.6726825929043834,
+            -5.0932607583294285,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            -32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": 7.3639803241099875,
+          "true_old_pivot_instance": 130
+        },
+        "1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 137,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.05839073782854598,
+            3.092627615414159,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.762563575291825,
+            39.77326075832943,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.6726825929043834,
+            5.0932607583294285,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": -7.3639803241099875,
+          "true_old_pivot_instance": 122
+        }
+      },
+      "original_retained_non_head_vs_new_complete_pressure_geometry_first_pairs": [
+        {
+          "new_id": "+1:fixed-guide-beam-V100-U88",
+          "new_oem": "32523.dat",
+          "new_triangle": 910,
+          "old_triangle": 1194,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.10824704491434,
+            98.828428,
+            -0.10612814523097049
+          ]
+        },
+        {
+          "new_id": "+1:fixed-wall-tie-collar-U96-V106",
+          "new_oem": "32123a.dat",
+          "new_triangle": 116,
+          "old_triangle": 4770,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.0,
+            99.92063943713964,
+            1.9679976864370556
+          ]
+        }
+      ]
+    },
+    "0.5": {
+      "counterfactual_nominal_mesh_static_cube_hard_witness": null,
+      "native_actuating_12L_3708_midline_point_mm": [
+        117.28918070427193,
+        0.0,
+        0.0
+      ],
+      "old_actuator_servo_angle_deg": 86.98800992396704,
+      "old_push_out_physical_world_UVW_direction_coordinate_mm": [
+        65.28918070427191,
+        0.0,
+        0.0
+      ],
+      "old_rocker_beta_deg": 12.254480691038705,
+      "old_rocker_counterfactual_J": {
+        "-1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 146,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.034360599314780416,
+            -3.5328113328473663,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.91141957663989,
+            -40.49016374909865,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.8215385942524485,
+            -5.810163749098649,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            -32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": 8.412785571288067,
+          "true_old_pivot_instance": 130
+        },
+        "1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 137,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            -0.034360599314780416,
+            3.5328113328473663,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            24.91141957663989,
+            40.49016374909865,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            0.8215385942524485,
+            5.810163749098649,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": -8.412785571288067,
+          "true_old_pivot_instance": 122
+        }
+      },
+      "original_retained_non_head_vs_new_complete_pressure_geometry_first_pairs": [
+        {
+          "new_id": "+1:fixed-guide-beam-V100-U88",
+          "new_oem": "32523.dat",
+          "new_triangle": 872,
+          "old_triangle": 4602,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.61139934677443,
+            97.37665536415395,
+            1.0631081473137474
+          ]
+        },
+        {
+          "new_id": "+1:fixed-wall-V-short-tie-U96",
+          "new_oem": "3706.dat",
+          "new_triangle": 151,
+          "old_triangle": 4596,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.4969720481954,
+            98.828428,
+            0.7999999999999999
+          ]
+        },
+        {
+          "new_id": "+1:fixed-wall-tie-collar-U96-V106",
+          "new_oem": "32123a.dat",
+          "new_triangle": 34,
+          "old_triangle": 4527,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.02235039523381,
+            100.0,
+            0.8
+          ]
+        }
+      ]
+    },
+    "0.75": {
+      "counterfactual_nominal_mesh_static_cube_hard_witness": null,
+      "native_actuating_12L_3708_midline_point_mm": [
+        114.0584130537511,
+        0.0,
+        0.0
+      ],
+      "old_actuator_servo_angle_deg": 64.38884172744376,
+      "old_push_out_physical_world_UVW_direction_coordinate_mm": [
+        62.05841305375109,
+        0.0,
+        0.0
+      ],
+      "old_rocker_beta_deg": 18.14002644982805,
+      "old_rocker_counterfactual_J": {
+        "-1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 146,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            0.2495082285692618,
+            -5.98925314002517,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            25.98806147118927,
+            -44.45361510895188,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            1.8981804888018274,
+            -9.77361510895188,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            -32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": 14.29833133007741,
+          "true_old_pivot_instance": 130
+        },
+        "1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 137,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            0.2495082285692618,
+            5.98925314002517,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            25.98806147118927,
+            44.45361510895188,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            1.8981804888018274,
+            9.77361510895188,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": -14.29833133007741,
+          "true_old_pivot_instance": 122
+        }
+      }
+    },
+    "1.0": {
+      "counterfactual_nominal_mesh_static_cube_hard_witness": null,
+      "native_actuating_12L_3708_midline_point_mm": [
+        110.82764540323026,
+        0.0,
+        0.0
+      ],
+      "old_actuator_servo_angle_deg": 38.988135553810864,
+      "old_push_out_physical_world_UVW_direction_coordinate_mm": [
+        58.827645403230264,
+        0.0,
+        0.0
+      ],
+      "old_rocker_beta_deg": 24.99999999999999,
+      "old_rocker_counterfactual_J": {
+        "-1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 146,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            0.8960268339964159,
+            -8.797530724063428,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            27.747688518534,
+            -48.90473046962797,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            3.65780753614656,
+            -14.224730469627971,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            -32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": 21.158304880249354,
+          "true_old_pivot_instance": 130
+        },
+        "1": {
+          "moving_OEM_rocker_mount_substitute_assumed_for_counterfactual": 137,
+          "new_pad_native_mesh_centroid_delta_under_counterfactual_mm": [
+            0.8960268339964159,
+            8.797530724063428,
+            0.0
+          ],
+          "original_wheel_axle_center_path_for_direction_not_tyre_effect": [
+            27.747688518534,
+            48.90473046962797,
+            0.0
+          ],
+          "original_wheel_axle_delta_xyz_MM": [
+            3.65780753614656,
+            14.224730469627971,
+            0.0
+          ],
+          "pivot_coords_mm": [
+            64.0,
+            32.0,
+            0.0
+          ],
+          "rigid_rotation_of_new_pad_about_original_old_hinge_deg": -21.158304880249354,
+          "true_old_pivot_instance": 122
+        }
+      },
+      "original_retained_non_head_vs_new_complete_pressure_geometry_first_pairs": [
+        {
+          "new_id": "-1:root",
+          "new_oem": "40490.dat",
+          "new_triangle": 16,
+          "old_triangle": 731,
+          "original_R_id": 34,
+          "original_note": "",
+          "original_oem": "18939.dat",
+          "world_mm": [
+            105.35890324933521,
+            -24.223334668732658,
+            -3.3260400000000008
+          ]
+        },
+        {
+          "new_id": "+1:root",
+          "new_oem": "40490.dat",
+          "new_triangle": 18,
+          "old_triangle": 6477,
+          "original_R_id": 2,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.0,
+            27.81171553180451,
+            2.54556
+          ]
+        },
+        {
+          "new_id": "+1:root",
+          "new_oem": "40490.dat",
+          "new_triangle": 16,
+          "old_triangle": 2726,
+          "original_R_id": 34,
+          "original_note": "",
+          "original_oem": "18939.dat",
+          "world_mm": [
+            105.35890324933521,
+            24.223334668732658,
+            3.3260400000000008
+          ]
+        },
+        {
+          "new_id": "+1:fixed-guide-beam-V68-U92",
+          "new_oem": "43857.dat",
+          "new_triangle": 50,
+          "old_triangle": 4606,
+          "original_R_id": 2,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            110.07543700632071,
+            57.05853305739757,
+            2.960578961067598
+          ]
+        },
+        {
+          "new_id": "+1:fixed-guide-beam-V68-U92",
+          "new_oem": "43857.dat",
+          "new_triangle": 52,
+          "old_triangle": 73,
+          "original_R_id": 8,
+          "original_note": "",
+          "original_oem": "2780.dat",
+          "world_mm": [
+            110.92460772552457,
+            56.72987216720058,
+            2.112292735541732
+          ]
+        },
+        {
+          "new_id": "+1:fixed-guide-beam-V84-U92",
+          "new_oem": "43857.dat",
+          "new_triangle": 0,
+          "old_triangle": 6315,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            110.30148052174097,
+            65.54933650856923,
+            3.111646267304075
+          ]
+        },
+        {
+          "new_id": "+1:fixed-guide-beam-V84-U92",
+          "new_oem": "43857.dat",
+          "new_triangle": 20,
+          "old_triangle": 869,
+          "original_R_id": 8,
+          "original_note": "",
+          "original_oem": "2780.dat",
+          "world_mm": [
+            113.9927462066703,
+            64.12067836183063,
+            -1.2545718568088269
+          ]
+        },
+        {
+          "new_id": "+1:fixed-guide-beam-V100-U88",
+          "new_oem": "32523.dat",
+          "new_triangle": 787,
+          "old_triangle": 1353,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.0,
+            92.14133710557016,
+            -1.37772
+          ]
+        },
+        {
+          "new_id": "+1:fixed-wall-V-short-tie-U96",
+          "new_oem": "3706.dat",
+          "new_triangle": 144,
+          "old_triangle": 4526,
+          "original_R_id": 2,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.29238324675032,
+            60.0,
+            0.7999999999999999
+          ]
+        },
+        {
+          "new_id": "+1:fixed-wall-V-short-tie-U96",
+          "new_oem": "3706.dat",
+          "new_triangle": 144,
+          "old_triangle": 6234,
+          "original_R_id": 3,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            108.29238324675032,
+            60.0,
+            0.7999999999999999
+          ]
+        },
+        {
+          "new_id": "+1:fixed-wall-V-short-tie-U96",
+          "new_oem": "3706.dat",
+          "new_triangle": 144,
+          "old_triangle": 820,
+          "original_R_id": 8,
+          "original_note": "",
+          "original_oem": "2780.dat",
+          "world_mm": [
+            109.75922962962964,
+            63.789933743454014,
+            0.7999999999999999
+          ]
+        },
+        {
+          "new_id": "+1:fixed-wall-tie-spacing-U96-V76",
+          "new_oem": "3713.dat",
+          "new_triangle": 128,
+          "old_triangle": 7052,
+          "original_R_id": 2,
+          "original_note": "",
+          "original_oem": "64179.dat",
+          "world_mm": [
+            110.07544722312478,
+            57.058529103111525,
+            1.3566103652291317
+          ]
+        }
+      ]
+    }
+  },
+  "status": "HOLD: old servo pushes along U toward cube and rocks old jaws; no built straight V gross opening carrier or independent whole-head axial retreat",
+  "theoretical_isolated_new_shoe_at_old_arc_open_only_does_not_certify_entire_motion": {
+    "-0.75": {
+      "nominal_strict_own_cube_samples": {
+        "-30.0": null,
+        "-40.0": null,
+        "-45.0": null,
+        "-50.0": null,
+        "-60.0": null,
+        "30.0": null,
+        "40.0": null,
+        "45.0": null,
+        "50.0": null,
+        "60.0": null
+      },
+      "sufficient_full_box": {
+        "adjacent_W+1": {
+          "instance": "-1:contact",
+          "sufficient_lower_mm": 2.874959691564211,
+          "triangle_index": 1680
+        },
+        "adjacent_W-1": {
+          "instance": "-1:contact",
+          "sufficient_lower_mm": 2.874959691564211,
+          "triangle_index": 1682
+        },
+        "own_empty_return_clear_for_arbitrary_signed_phi": {
+          "instance": "-1:contact",
+          "sufficient_lower_mm": -3.1724600798468074,
+          "triangle_index": 1680
+        }
+      }
+    },
+    "0.0": {
+      "nominal_strict_own_cube_samples": {
+        "-30.0": null,
+        "-40.0": null,
+        "-45.0": null,
+        "-50.0": null,
+        "-60.0": null,
+        "30.0": null,
+        "40.0": null,
+        "45.0": null,
+        "50.0": null,
+        "60.0": null
+      },
+      "sufficient_full_box": {
+        "adjacent_W+1": {
+          "instance": "+1:contact",
+          "sufficient_lower_mm": 2.8505840496533246,
+          "triangle_index": 1682
+        },
+        "adjacent_W-1": {
+          "instance": "-1:contact",
+          "sufficient_lower_mm": 2.8505840496533246,
+          "triangle_index": 1682
+        },
+        "own_empty_return_clear_for_arbitrary_signed_phi": {
+          "instance": "-1:contact",
+          "sufficient_lower_mm": -2.9043123326322373,
+          "triangle_index": 1680
+        }
+      }
+    },
+    "1.0": {
+      "nominal_strict_own_cube_samples": {
+        "-30.0": null,
+        "-40.0": null,
+        "-45.0": null,
+        "-50.0": null,
+        "-60.0": null,
+        "30.0": null,
+        "40.0": null,
+        "45.0": null,
+        "50.0": null,
+        "60.0": null
+      },
+      "sufficient_full_box": {
+        "adjacent_W+1": {
+          "instance": "+1:contact",
+          "sufficient_lower_mm": 2.818083193772143,
+          "triangle_index": 1682
+        },
+        "adjacent_W-1": {
+          "instance": "-1:contact",
+          "sufficient_lower_mm": 2.818083193772143,
+          "triangle_index": 1682
+        },
+        "own_empty_return_clear_for_arbitrary_signed_phi": {
+          "instance": "-1:contact",
+          "sufficient_lower_mm": -2.546782003012808,
+          "triangle_index": 1680
+        }
+      }
+    }
+  }
+}
