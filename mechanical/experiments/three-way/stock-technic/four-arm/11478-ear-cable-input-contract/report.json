@@ -1,0 +1,352 @@
+{
+  "held_common_coordinates": {
+    "R_origins_and_all_4_as_written_not_deployed": true,
+    "input_W_axis_R_nominal_U_V": [
+      96,
+      0
+    ],
+    "rotor_angles_zero_for_joined_test": true,
+    "two_opening_signs_same_true_h_not_independent_commands": true
+  },
+  "native_source_record_sha": {
+    "common_case_base_proof": "e75836dab1882fd690e08aa5ca6ad78d6a5a281ba6d314ca731c90fc13c94a06",
+    "paired_drive_65_proof": "abeca83a16dc3750cb3403868cc478c90959db158f2621f409c12d2f8dd9edc5",
+    "six_h_proof": "859fb19fa8c60c48e35c1aa415dc3f902f58bb893bb4f0130af153c5ce1d957d",
+    "six_nominal_empty_MPD": "6bd55b5de19a5f83251ccfc3babcbf990df5fddbd84f628104a1eb1b2d466dcc"
+  },
+  "physical_no_power_reverse_requirements": {
+    "J_nonsingular_does_not_measure_unpowered_geekservo_backdrive_or_axial_grip_force": true,
+    "common_case_32140_bracing_not_a_gross_h_interlock": true,
+    "geometric_J_each_side_mm_per_rad": [
+      15.327495561074775,
+      13.914147558331724
+    ],
+    "require_independent_positive_load_lock_or_physically_verified_other_holder_before_transfer": true
+  },
+  "raw_same_project_archive_hashes": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a",
+    "mechanical/experiments/three-way/stock-technic/four-arm/wing-r8/oem/50451.zip": "7acbf989cdc75bc1d2d76edeed4e99bc9837558d018107bd97269ed9d1fa061d",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/geekservo-male-datum-proof.json": "1c7d851f96e82995fa784c5880039783f153d515904f81f26a2891e58a55f459",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/wide-full-fit/turntable-wide-reaction-candidate.mpd": "04838bdac2e8a1159a3dcffa6c4fd85ff173adc55c266d1371aa6e8979b10d61"
+  },
+  "requested_support_and_fault_interfaces": [
+    "rotor actual zero",
+    "actual per-side h and paired same-actuator condition",
+    "case ears locked and strain relief anchored",
+    "actuator command versus independent position",
+    "known cage or other holder verified before load transfer",
+    "physical wire service loop across both signs",
+    "no cube as this artifact only"
+  ],
+  "stable6_to65_zero_angle_join": [
+    {
+      "empty_only": true,
+      "exact_65_table_row": 0,
+      "marked_model_only": true,
+      "meaning": "joint_gap_envelope_only",
+      "native_state": "new-ring-empty-V-stage-zero-all-closed.ldr",
+      "primary_h_mm": 0.0,
+      "rotor_local_angle_deg_all_0": true,
+      "wings": "[]"
+    },
+    {
+      "empty_only": true,
+      "exact_65_table_row": 53,
+      "marked_model_only": true,
+      "meaning": "diagnostic_geometry_not_reachable_from_paired_U96_drive",
+      "native_state": "new-ring-empty-V-stage-R-lower-only.ldr",
+      "primary_h_mm": 13.25,
+      "rotor_local_angle_deg_all_0": true,
+      "wings": "R:+V"
+    },
+    {
+      "empty_only": true,
+      "exact_65_table_row": 53,
+      "marked_model_only": true,
+      "meaning": "diagnostic_geometry_not_reachable_from_paired_U96_drive",
+      "native_state": "new-ring-empty-V-stage-R-upper-only.ldr",
+      "primary_h_mm": 13.25,
+      "rotor_local_angle_deg_all_0": true,
+      "wings": "R:-V"
+    },
+    {
+      "empty_only": true,
+      "exact_65_table_row": 53,
+      "marked_model_only": true,
+      "meaning": "paired_kinematics_if_motor_and_measured_guards_future",
+      "native_state": "new-ring-empty-V-stage-R-both-halves.ldr",
+      "primary_h_mm": 13.25,
+      "rotor_local_angle_deg_all_0": true,
+      "wings": "R"
+    },
+    {
+      "empty_only": true,
+      "exact_65_table_row": 53,
+      "marked_model_only": true,
+      "meaning": "two_coupled_pairs_need_independent_inputs_and_sync_future",
+      "native_state": "new-ring-empty-V-stage-both-R-and-L.ldr",
+      "primary_h_mm": 13.25,
+      "rotor_local_angle_deg_all_0": true,
+      "wings": "R/L"
+    },
+    {
+      "empty_only": true,
+      "exact_65_table_row": null,
+      "marked_model_only": true,
+      "meaning": "display_interpolation_not_a_exact_sampled_65_grid_row",
+      "native_state": "new-ring-empty-V-stage-both-R-and-L-mid.ldr",
+      "primary_h_mm": 6.625,
+      "rotor_local_angle_deg_all_0": true,
+      "wings": "R/L"
+    }
+  ],
+  "status": "HOLD: OEM ear plate/axle datum limited to isolated empty CAD; candidate parked cable escape only; no unpowered holding or loaded motor authorization",
+  "unqualified_roles_not_emitted": [
+    "no issued commands",
+    "no loaded or angle-step approval",
+    "no adjustment or powered run",
+    "no remembered stock quantity"
+  ],
+  "verified_ear_record_with_known_limits": {
+    "AABB_number_actually_used_as_shell_proxy_is_not_motor_fit_done": true,
+    "manufacturer_family_datum_reference_only": "GeeKservo DongGuan JiBei DP3009-01 JM9G",
+    "manufacturer_nominal_cross_shaft_mm": 5.6,
+    "measured_locked_ears_axial_clip_and_box_strength_not_available": true,
+    "named_V16_V8_support_patches_mm2": {
+      "16": 10.903589086323336,
+      "8": 5.079447454300862
+    },
+    "nose_unit_actual_factory_ear_and_port_still_unseen": true,
+    "registered_approximate_unit_possible_engagement_reference_mm": 5.2,
+    "true_stock_case_ear_dimensions_from_two_local_pin_assemblies": {
+      "U_pin_centers_mm": [
+        76,
+        108
+      ],
+      "V_insertion_axis_world": [
+        0,
+        1,
+        0
+      ],
+      "W_seat_location_mm": 88,
+      "real_plate_outer_contact_V_plane_mm": 8,
+      "staged_pin_mating_results": {
+        "C-case-ear-long-pin-108:-1": {
+          "blocked_sample_count": 0,
+          "excluded_uninstalled_or_fitted_objects": [],
+          "first_from_outside": null,
+          "nominal_native_geometry_only": true,
+          "sample_count": 33
+        },
+        "C-case-ear-long-pin-76:-1": {
+          "blocked_sample_count": 0,
+          "excluded_uninstalled_or_fitted_objects": [],
+          "first_from_outside": null,
+          "nominal_native_geometry_only": true,
+          "sample_count": 33
+        }
+      }
+    }
+  },
+  "viewer_join_table_CSV_sha256": "f3071e3875b74f4cddde3801851f661383654c8571bf77fcc63ea04e8a32eb51",
+  "wire_conditional_corridor": {
+    "all_four_separate_65_sample_link_box_unions_not_continuous_motion": {
+      "B": {
+        "interval_index": 0,
+        "nearest_native_body": "R:shared-OEM-16L-shaft",
+        "overlapping_box_candidates_not_mesh_hits": {},
+        "sufficient_bound_mm": 19.15
+      },
+      "F": {
+        "interval_index": 0,
+        "nearest_native_body": "L:shared-OEM-16L-shaft",
+        "overlapping_box_candidates_not_mesh_hits": {},
+        "sufficient_bound_mm": 19.15
+      },
+      "L": {
+        "interval_index": 0,
+        "nearest_native_body": "B:shared-OEM-16L-shaft",
+        "overlapping_box_candidates_not_mesh_hits": {},
+        "sufficient_bound_mm": 19.15
+      },
+      "R": {
+        "interval_index": 0,
+        "nearest_native_body": "F:shared-OEM-16L-shaft",
+        "overlapping_box_candidates_not_mesh_hits": {},
+        "sufficient_bound_mm": 19.15
+      }
+    },
+    "chosen_example_centerline_contract_mm": [
+      [
+        92.0,
+        0.0,
+        102.4
+      ],
+      [
+        92.0,
+        0.0,
+        114.4
+      ],
+      [
+        92.1823069638535,
+        0.0,
+        116.48377813200317
+      ],
+      [
+        92.7236885505691,
+        0.0,
+        118.50424171990804
+      ],
+      [
+        93.60769515458674,
+        0.0,
+        120.4
+      ],
+      [
+        94.80746668257227,
+        0.0,
+        122.11345131623847
+      ],
+      [
+        96.28654868376152,
+        0.0,
+        123.59253331742775
+      ],
+      [
+        98.0,
+        0.0,
+        124.79230484541327
+      ],
+      [
+        99.89575828009197,
+        0.0,
+        125.6763114494309
+      ],
+      [
+        101.91622186799684,
+        0.0,
+        126.2176930361465
+      ],
+      [
+        104.0,
+        0.0,
+        126.4
+      ],
+      [
+        112.0,
+        0.0,
+        126.4
+      ]
+    ],
+    "drive_nearest_sample_across_65_local_rows_r5_mm": {
+      "h": 0.0,
+      "interval_index": 0,
+      "nearest_native_body": "actual-OEM-shaft-joiner",
+      "overlapping_box_candidates_not_mesh_hits": {},
+      "row": 0,
+      "sufficient_bound_mm": 24.35000000000001
+    },
+    "four_simultaneous_parked_rotor_bodies_with_main_stage_linear_swept_aabbs": {
+      "1.5": {
+        "B": {
+          "interval_index": 0,
+          "nearest_native_body": "B:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 7.8500000000000085
+        },
+        "F": {
+          "interval_index": 0,
+          "nearest_native_body": "F:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 7.8500000000000085
+        },
+        "L": {
+          "interval_index": 0,
+          "nearest_native_body": "L:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 7.8500000000000085
+        },
+        "R": {
+          "interval_index": 0,
+          "nearest_native_body": "R:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 7.8500000000000085
+        }
+      },
+      "3.0": {
+        "B": {
+          "interval_index": 0,
+          "nearest_native_body": "B:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 6.3500000000000085
+        },
+        "F": {
+          "interval_index": 0,
+          "nearest_native_body": "F:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 6.3500000000000085
+        },
+        "L": {
+          "interval_index": 0,
+          "nearest_native_body": "L:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 6.3500000000000085
+        },
+        "R": {
+          "interval_index": 0,
+          "nearest_native_body": "R:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 6.3500000000000085
+        }
+      },
+      "5.0": {
+        "B": {
+          "interval_index": 0,
+          "nearest_native_body": "B:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 4.3500000000000085
+        },
+        "F": {
+          "interval_index": 0,
+          "nearest_native_body": "F:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 4.3500000000000085
+        },
+        "L": {
+          "interval_index": 0,
+          "nearest_native_body": "L:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 4.3500000000000085
+        },
+        "R": {
+          "interval_index": 0,
+          "nearest_native_body": "R:C-case-platform",
+          "overlapping_box_candidates_not_mesh_hits": {},
+          "sufficient_bound_mm": 4.3500000000000085
+        }
+      }
+    },
+    "local_parked_clearance_does_not_approve_power_loop_or_90_180_poses": true,
+    "measured_wire_diameter_and_bend_limits_and_anchored_strain_relief_unknown": true,
+    "no_far_cable_end_attached_or_rotating_service_loop_modeled": true,
+    "nominal_bend_radius_mm_illustration_not_rating": 12,
+    "sampled_polyline_sagitta_containment_inflation_mm": 0.05,
+    "straight_from_exit_mm": 12.0,
+    "uncertain_source_patch_in_theoretical_escaping_route": {
+      "U_window_mm": [
+        88,
+        96
+      ],
+      "V_window_mm": [
+        -4,
+        4
+      ],
+      "W_window_mm": [
+        101.4,
+        103.4
+      ]
+    }
+  }
+}
