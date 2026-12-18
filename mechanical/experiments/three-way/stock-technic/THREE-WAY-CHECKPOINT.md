@@ -14,9 +14,15 @@
 - **单臂＋转台：分开看 [低杯 51 件](turntable/independent-51-static-path-summary/) 和 [高杯 74 件](turntable/independent-68-D-keyed-Z-sleeves/)。** 低杯有原厂环座和明确装序，但不等于带方双向夹持。高杯六个套件的同步几何仅是数字姿态，既无真实联动，也未证明能确认方已居中并安全锁住。不同高度及不同底架的证据不能互借。
 - **真单手：[原四柱之下的固定 U 脚反证](in-hand/palm-fixed-u-foot-conflict/)。** 局部原厂挡面可截住一个轴向行程，但旧固定脚的假共孔及实体穿入仍切断反力回路。原四柱保留；不能把局部两侧限位写成已承载，更不能外推为整掌换握。
 
+### 本轮已排除和可继续的结构
+
+- **四臂：** [两种直轴导向](four-arm/11478-grounded-guide-duty/)分别在很小的转层角就侵入方体，或不足 16 mm 即受原底脚平面限制。独立 [8 件浅托](four-arm/11478-outboard-short-swing/)在两组固定张口下分别下降 20/32 mm，再横移 39.7 mm，名义 0.80 mm 净空可退出理想方投影；不等于可装回旧机或已有导向、硬止和接重。
+- **单臂＋转台：** 同低杯的[右侧闭框](turntable/independent-61-right-stock-return/)和[独立三角副支路](turntable/independent-61-right-triangle/)分版复算。没有副支路时，失去一根上销可导致指定虚拟摆角下高孔约 1.955 mm 位移；补强约束该摆动，但补强销自身防拔、带载、左侧、整机都没证。另一套 74 高杯的[人工 L 规](turntable/independent-74-manual-L-alignment-shoes/)不作为自动化；[六只原厂鞋](turntable/independent-74-opposed-keyed-guides/)不能用原键径向开合或在底下停车，不能把换规当自动定心。
+- **真单手：** [X40 右侧局部返力](in-hand/palm-fixed-u-x40-local-return/)已验证停在 q48 时与 U 旋转组分离，左右两个局部止退有独立真件证据。该低止挡没有独立捕获上销，本身也仍依赖弹性扣；D 板回同一静掌和上方真实电机固定尚未闭合。没有用它替旧全掌补证。
+
 ## 预览与实机的边界
 
-[一条命令生成三种局部 3D 的统一入口](native-viewer/three-local-previews/)。
+[一条命令生成三种局部 3D 的统一入口](native-viewer/three-local-previews/)。[五份现有局部页的实浏览器检查](native-viewer/three-local-previews/FIVE-LOCAL-CHROMIUM-HOLD.md)只通过精确输入预检，未启动浏览器。新增的[原腕足与独立空杯两份静态原件引用](native-viewer/first-same-revision-diagnostics/)没有动作键，不能与旧页动作合并。
 
 - [239 转台只读 3D](native-viewer/orthogonal239-bound-preview/)绑定 73 个已取样位置，可生成局部查看器。离线核对了实际 Three CPU 实例，**真实 WebGL、拖动及整机交互未算通过**。未验的开位保持、夹方、D 层和完整复原全部禁用。
 - 四臂新增：[四翼新环根无方六态](native-viewer/four-arm-ring-empty-local-preview/)分别显示 R/L 开闭，静件许可未确认的 48 个仅不绘制，988 个全源件仍进入机械审计。没有底架驱动、负载夹持或旋转资格。
