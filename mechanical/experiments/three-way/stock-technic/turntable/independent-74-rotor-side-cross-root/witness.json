@@ -1,0 +1,378 @@
+{
+  "YKeySocketAngularFlankWitness_NotActualTorqueRating": {
+    "shaftIn/-1": {
+      "nativeXYZ_mm": [
+        42.4,
+        -54.0021,
+        8.0105
+      ],
+      "sample": 1,
+      "signedAngle_deg": -0.25
+    },
+    "shaftIn/1": {
+      "nativeXYZ_mm": [
+        42.4,
+        -54.0021,
+        7.9895
+      ],
+      "sample": 1,
+      "signedAngle_deg": 0.25
+    },
+    "shaftOut32/-1": null,
+    "shaftOut32/1": null
+  },
+  "basis": {
+    "allOriginalMeshesThat6558TouchesAtNominalThroughPath": {
+      "DK-rotor-true-X-axis-sill-1": {
+        "deltaXYZmm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "i": 0,
+        "strictPointXYZmm": [
+          22.557,
+          -57.9049,
+          -1.3861
+        ]
+      }
+    },
+    "noReplacedOrRemovedOldRotorPart": true,
+    "originalTrueXEye": "DK-rotor-true-X-axis-sill-1",
+    "part6536OrientationSource": "DK-cup-outboard-original-6536-1-1",
+    "part6558OrientationSource": "DK-rotor-true-X-3-stack-capture-1-1",
+    "theseAreGrossSolidGeometryAxialIntervalsNotCapture": {
+      "boundOfVerticalOutputAboveConnectorMm": 24.0,
+      "freeBridgeBetweenSocketsXmm": 8.0,
+      "keyConnectorOverlapYmm": 8.0,
+      "new6536X": [
+        36.0,
+        44.0
+      ],
+      "new6558X": [
+        20.0,
+        44.0
+      ],
+      "newLongOutputY": [
+        -60.0,
+        -28.0
+      ],
+      "pinConnectorOverlapXmm": 8.0,
+      "pinSillOverlapXmm": 8.0,
+      "sillX": [
+        20.0,
+        28.0
+      ]
+    }
+  },
+  "conclusion": "A true outboard orthogonal interface with real gross overlap and no detected foreign installation collision exists in this one nominal study. It does not make a rigid root: both signs have unrestrained roll around the single X pin, and the Y output can come out at least upwards. No far pad lock / A / no held cube. Do not merge as a working latch.",
+  "equivalentXMomentLeverArmForVerticalOutputLine_mm": 8.0,
+  "failureOfSingleRoundRootToRestrainTorqueAboutX_withoutNewAntiRoll": {
+    "negative": {
+      "firstForeignRotatingAssemblyPairs": {},
+      "samples": 41
+    },
+    "positive": {
+      "firstForeignRotatingAssemblyPairs": {},
+      "samples": 41
+    }
+  },
+  "fixedPartCountOld": 21,
+  "movingPartCountOld": 53,
+  "nominalAssemblyAndAxialWithdrawalTracks": {
+    "1_newConnectorApproachFromPositiveX": {},
+    "2_6558_intended_socket_rigid_profileContacts_NotAssemblyByForce": {
+      "DK-rotor-true-X-axis-sill-1": {
+        "deltaXYZmm": [
+          7.0,
+          0.0,
+          0.0
+        ],
+        "i": 85,
+        "strictPointXYZmm": [
+          27.2,
+          -56.4,
+          -2.5204
+        ]
+      },
+      "new-6536-true-X-in-Y-out": {
+        "deltaXYZmm": [
+          23.0,
+          0.0,
+          0.0
+        ],
+        "i": 5,
+        "strictPointXYZmm": [
+          43.2,
+          -56.4,
+          -2.5204
+        ]
+      }
+    },
+    "2_6558_positiveX_through_coaxial_nominal_wallsNotCountedForeign": {},
+    "3_Y_key_from_positiveY_own_cross_port_control": {},
+    "3_Y_key_from_positiveY_through_planned_port": {},
+    "4_Y_key_exit_minus40_allBodiesAndOwnCross": {},
+    "4_Y_key_exit_plus40_allBodiesAndOwnCross": {},
+    "5_6558_return_X_order_reverse_first_after_key_comes_out": {}
+  },
+  "onlyOriginalKnownBodiesWholeYawAnd4mmPath": {
+    "axisCadiiDoesNotIncludeAnyCouplerVaneOrMotor": true,
+    "newRootAndYKey_old21Fixed_allYaw_Ysep_mm": 2.0,
+    "onlyThreeNewBodiesNominalRadius_mm": 44.32930605,
+    "original74PlusAlreadyAdmittedLower11478Radius_mm": 68.07172688,
+    "rotorNominalRadiusOldWithoutLiftPlate_mm": 44.32930605,
+    "verticalOutputXsepToIdealCubeNominalZAxisMaxOffsetAngularCombo_mm": 8.61559716,
+    "xSepToOriginalLiftPlateForEntire4mmStroke_mm": 8.4
+  },
+  "physicalAcceptance": false,
+  "physicalNewStockNodesAsTrials": {
+    "new-3705-Y-key-unretained": {
+      "color": 14,
+      "id": "new-3705-Y-key-unretained",
+      "includeInBom": true,
+      "meshId": "3705.dat",
+      "parent": "frame",
+      "partId": "3705",
+      "position": [
+        40.0,
+        -44.0,
+        8.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "new-6536-true-X-in-Y-out": {
+      "color": 14,
+      "id": "new-6536-true-X-in-Y-out",
+      "includeInBom": true,
+      "meshId": "6536.dat",
+      "parent": "frame",
+      "partId": "6536",
+      "position": [
+        40.0,
+        -56.0,
+        8.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "new-6558-transverse-bridge": {
+      "color": 14,
+      "id": "new-6558-transverse-bridge",
+      "includeInBom": true,
+      "meshId": "6558.dat",
+      "parent": "frame",
+      "partId": "6558",
+      "position": [
+        32.0,
+        -56.0,
+        0.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "poweredRelease": false,
+  "scope": "Exact same 74 original, plus temporarily drawn outboard 6558/6536/3705 for inspection. Only the earlier 11478 lift/parked retracted shoe are included as obstacles. No new clamp, stiffness proof, elastic seating forces, motor, electrical controls, or remote operation.",
+  "trueXandYProfilesNotFalseHole": {
+    "DK-rotor-true-X-axis-sill-1": {
+      "axisIndex_xyz": 0,
+      "axisXYZ_mm": [
+        32.0,
+        -56.0,
+        0.0
+      ],
+      "core3": [
+        [],
+        [],
+        []
+      ],
+      "nearRim7": [
+        [
+          20.8,
+          27.2
+        ],
+        [
+          20.8,
+          27.2
+        ],
+        [
+          20.8,
+          27.2
+        ],
+        [
+          20.8,
+          27.2
+        ],
+        [
+          20.8,
+          27.2
+        ],
+        [
+          20.8,
+          27.2
+        ],
+        [
+          20.8,
+          27.2
+        ]
+      ],
+      "nearSquareTraces": [
+        [],
+        [],
+        [
+          20.8,
+          27.2
+        ],
+        [
+          20.8,
+          27.2
+        ]
+      ]
+    },
+    "new-6536-true-X-in-Y-out": {
+      "axisIndex_xyz": 0,
+      "axisXYZ_mm": [
+        32.0,
+        -56.0,
+        0.0
+      ],
+      "core3": [
+        [],
+        [],
+        []
+      ],
+      "nearRim7": [
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ]
+      ],
+      "nearSquareTraces": [
+        [],
+        [],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ]
+      ]
+    },
+    "new-6536-true-X-in-Y-out#output": {
+      "axisIndex_xyz": 1,
+      "axisXYZ_mm": [
+        40.0,
+        -44.0,
+        8.0
+      ],
+      "core3": [
+        [],
+        [],
+        []
+      ],
+      "nearRim7": [
+        [
+          -60.0,
+          -58.45080499,
+          -53.54919501,
+          -52.0
+        ],
+        [
+          -60.0,
+          -58.4427427,
+          -53.5572573,
+          -52.0
+        ],
+        [
+          -60.0,
+          -58.43436216,
+          -53.56563784,
+          -52.0
+        ],
+        [
+          -60.0,
+          -58.4507273,
+          -53.5492727,
+          -52.0
+        ],
+        [
+          -60.0,
+          -58.45251231,
+          -53.54748769,
+          -52.0
+        ],
+        [
+          -60.0,
+          -58.42639032,
+          -53.57360968,
+          -52.0
+        ],
+        [
+          -60.0,
+          -58.44741829,
+          -53.55258171,
+          -52.0
+        ]
+      ],
+      "nearSquareTraces": [
+        [],
+        [
+          -60.0,
+          -52.0
+        ],
+        [
+          -60.0,
+          -57.97613797,
+          -54.02386203,
+          -52.0
+        ],
+        [
+          -60.0,
+          -58.40070682,
+          -53.59929318,
+          -52.0
+        ]
+      ]
+    }
+  }
+}
