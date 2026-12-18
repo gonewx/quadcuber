@@ -1,0 +1,641 @@
+{
+  "OEM_asset_SHA": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a"
+  },
+  "base_asset_SHA": [
+    "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+    "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f"
+  ],
+  "closed_true_mount_sequence_quick_test_32525_root_beam_before_press_pins": {
+    "-1": {
+      "actual_model_port": "move 32525 alone to true forward 32526 surface before adding pressed 2780",
+      "external_insertion_approach_mm": 20.0,
+      "poses": 41,
+      "root_only_checked_hits": {}
+    },
+    "1": {
+      "actual_model_port": "move 32525 alone to true forward 32526 surface before adding pressed 2780",
+      "external_insertion_approach_mm": 20.0,
+      "poses": 41,
+      "root_only_checked_hits": {}
+    }
+  },
+  "first_empty_nominal_parallel_closed_to_gross_and_back_R_L_only": {
+    "R-both-halves": {
+      "commanded_local_halves": {
+        "R": [
+          -1,
+          1
+        ]
+      },
+      "exact_return_reverses_same_nominal_geometric_h_domain": true,
+      "no_cube": true,
+      "paths": {
+        "R-same-wing-fixed-v-moving": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 16,
+          "candidates_after_bounds_by_role": {
+            "carriage:stator": 16
+          },
+          "closest_non_candidate_witness": [
+            "-1:carriage-V-bearing-bush-V52-W-1-46",
+            "-1:fixed-stator-tie-W-1-spacer-V52"
+          ],
+          "eligible_mesh_pair_count": 19911,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 0.4000000000000057,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-B": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W-30",
+            "-1:main-inboard-half-U40-W30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-F": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W30",
+            "-1:main-inboard-half-U40-W-30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-L": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:contact",
+            "-1:contact"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 40.8,
+          "possible_contact_or_existing_hard_overlap": {}
+        }
+      },
+      "rotor_angle_world_deg": 0.0
+    },
+    "R-lower-only": {
+      "commanded_local_halves": {
+        "R": [
+          1
+        ]
+      },
+      "exact_return_reverses_same_nominal_geometric_h_domain": true,
+      "no_cube": true,
+      "paths": {
+        "R-same-wing-fixed-v-moving": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 8,
+          "candidates_after_bounds_by_role": {
+            "carriage:stator": 8
+          },
+          "closest_non_candidate_witness": [
+            "+1:carriage-V-bearing-bush-V52-W-1-46",
+            "+1:fixed-stator-tie-W-1-spacer-V52"
+          ],
+          "eligible_mesh_pair_count": 13624,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 0.4000000000000057,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-B": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W-30",
+            "-1:main-inboard-half-U40-W30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-F": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W30",
+            "-1:main-inboard-half-U40-W-30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-L": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:contact",
+            "-1:contact"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 40.8,
+          "possible_contact_or_existing_hard_overlap": {}
+        }
+      },
+      "rotor_angle_world_deg": 0.0
+    },
+    "R-upper-only": {
+      "commanded_local_halves": {
+        "R": [
+          -1
+        ]
+      },
+      "exact_return_reverses_same_nominal_geometric_h_domain": true,
+      "no_cube": true,
+      "paths": {
+        "R-same-wing-fixed-v-moving": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 8,
+          "candidates_after_bounds_by_role": {
+            "carriage:stator": 8
+          },
+          "closest_non_candidate_witness": [
+            "-1:carriage-V-bearing-bush-V52-W-1-46",
+            "-1:fixed-stator-tie-W-1-spacer-V52"
+          ],
+          "eligible_mesh_pair_count": 13624,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 0.4000000000000057,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-B": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W-30",
+            "-1:main-inboard-half-U40-W30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-F": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W30",
+            "-1:main-inboard-half-U40-W-30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-L": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:contact",
+            "-1:contact"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 40.8,
+          "possible_contact_or_existing_hard_overlap": {}
+        }
+      },
+      "rotor_angle_world_deg": 0.0
+    },
+    "both-R-and-L": {
+      "commanded_local_halves": {
+        "L": [
+          -1,
+          1
+        ],
+        "R": [
+          -1,
+          1
+        ]
+      },
+      "exact_return_reverses_same_nominal_geometric_h_domain": true,
+      "no_cube": true,
+      "paths": {
+        "L-same-wing-fixed-v-moving": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 16,
+          "candidates_after_bounds_by_role": {
+            "carriage:stator": 16
+          },
+          "closest_non_candidate_witness": [
+            "-1:carriage-V-bearing-bush-V52-W-1-46",
+            "-1:fixed-stator-tie-W-1-spacer-V52"
+          ],
+          "eligible_mesh_pair_count": 19911,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 0.4000000000000057,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "L-vs-B": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W30",
+            "-1:main-inboard-half-U40-W-30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "L-vs-F": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W-30",
+            "-1:main-inboard-half-U40-W30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "L-vs-R": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:contact",
+            "-1:contact"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 40.8,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-same-wing-fixed-v-moving": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 16,
+          "candidates_after_bounds_by_role": {
+            "carriage:stator": 16
+          },
+          "closest_non_candidate_witness": [
+            "-1:carriage-V-bearing-bush-V52-W-1-46",
+            "-1:fixed-stator-tie-W-1-spacer-V52"
+          ],
+          "eligible_mesh_pair_count": 19911,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 0.4000000000000057,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-B": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W-30",
+            "-1:main-inboard-half-U40-W30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        },
+        "R-vs-F": {
+          "bounded_triangle_pairs_passed_to_exact_projected_intervals": 0,
+          "candidate_unmated_mesh_pairs_examined": 0,
+          "candidates_after_bounds_by_role": {},
+          "closest_non_candidate_witness": [
+            "-1:main-inboard-half-U40-W30",
+            "-1:main-inboard-half-U40-W-30"
+          ],
+          "eligible_mesh_pair_count": 61009,
+          "gross_travel_mm": [
+            0.0,
+            13.25
+          ],
+          "ideal_nominal_GEOMETRIC_scope_only_coordinates_not_tolerance": true,
+          "non_candidate_swept_bounds_smallest_positive_mm": 4.399999999999999,
+          "possible_contact_or_existing_hard_overlap": {}
+        }
+      },
+      "rotor_angle_world_deg": 0.0
+    }
+  },
+  "four_swing_workspace_samples_against_same_OEM_module_other_heads_closed": {
+    "False": {
+      "R+0_vs_B_closed": [
+        {
+          "R_side_id": "-1:rigid-32278-U-bridge-W-1",
+          "counterparty_id": "-1:rigid-32278-U-bridge-W+1",
+          "new_triangle": 5280,
+          "old_triangle": 5808,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.32604,
+            -77.37772,
+            -20.673978404639726
+          ]
+        },
+        {
+          "R_side_id": "+1:rigid-32278-U-bridge-W-1",
+          "counterparty_id": "+1:rigid-32278-U-bridge-W+1",
+          "new_triangle": 5280,
+          "old_triangle": 5585,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.32604,
+            77.37772,
+            -27.326021595360274
+          ]
+        }
+      ],
+      "R+0_vs_F_closed": [
+        {
+          "R_side_id": "-1:rigid-32278-U-bridge-W+1",
+          "counterparty_id": "-1:rigid-32278-U-bridge-W-1",
+          "new_triangle": 5280,
+          "old_triangle": 5585,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.32604,
+            -77.37772,
+            27.326021595360274
+          ]
+        },
+        {
+          "R_side_id": "+1:rigid-32278-U-bridge-W+1",
+          "counterparty_id": "+1:rigid-32278-U-bridge-W-1",
+          "new_triangle": 5280,
+          "old_triangle": 5808,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.32604,
+            77.37772,
+            20.673978404639726
+          ]
+        }
+      ],
+      "R+0_vs_L_closed": [],
+      "R+45_vs_B_closed": [
+        {
+          "R_side_id": "-1:rigid-32278-U-bridge-W+1",
+          "counterparty_id": "-1:rigid-32278-U-bridge-W+1",
+          "new_triangle": 5299,
+          "old_triangle": 6361,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.795661238928492,
+            -79.6,
+            -43.01859496596428
+          ]
+        }
+      ],
+      "R+45_vs_F_closed": [
+        {
+          "R_side_id": "+1:rigid-32278-U-bridge-W-1",
+          "counterparty_id": "+1:rigid-32278-U-bridge-W-1",
+          "new_triangle": 5299,
+          "old_triangle": 6361,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.795661238928492,
+            79.6,
+            43.01859496596428
+          ]
+        }
+      ],
+      "R+45_vs_L_closed": [],
+      "R+90_vs_B_closed": [],
+      "R+90_vs_F_closed": [],
+      "R+90_vs_L_closed": [],
+      "R-45_vs_B_closed": [
+        {
+          "R_side_id": "+1:rigid-32278-U-bridge-W+1",
+          "counterparty_id": "+1:rigid-32278-U-bridge-W+1",
+          "new_triangle": 5280,
+          "old_triangle": 4673,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.32604,
+            78.95999689449641,
+            -49.20695385645497
+          ]
+        }
+      ],
+      "R-45_vs_F_closed": [
+        {
+          "R_side_id": "-1:rigid-32278-U-bridge-W-1",
+          "counterparty_id": "-1:rigid-32278-U-bridge-W-1",
+          "new_triangle": 5280,
+          "old_triangle": 4673,
+          "other_OEM": "32278.dat",
+          "r_side_OEM": "32278.dat",
+          "world_mm": [
+            27.32604,
+            -78.95999689449641,
+            49.20695385645497
+          ]
+        }
+      ],
+      "R-45_vs_L_closed": [],
+      "R-90_vs_B_closed": [],
+      "R-90_vs_F_closed": [],
+      "R-90_vs_L_closed": []
+    },
+    "True": {
+      "R+0_vs_B_closed": [],
+      "R+0_vs_F_closed": [],
+      "R+0_vs_L_closed": [],
+      "R+45_vs_B_closed": [],
+      "R+45_vs_F_closed": [],
+      "R+45_vs_L_closed": [],
+      "R+90_vs_B_closed": [],
+      "R+90_vs_F_closed": [],
+      "R+90_vs_L_closed": [],
+      "R-45_vs_B_closed": [],
+      "R-45_vs_F_closed": [],
+      "R-45_vs_L_closed": [],
+      "R-90_vs_B_closed": [],
+      "R-90_vs_F_closed": [],
+      "R-90_vs_L_closed": []
+    }
+  },
+  "long_short_mount_hole_centers_by_native_pitch_same": {
+    "baseline_long_front_most_U_mm": 12.4,
+    "new_native_11L_32525_axis_center_U": 80.0,
+    "reduced_short_front_most_U_mm": 36.4,
+    "retire_native_15L_32278_axis_center_U": 72.0,
+    "true_U_port_stations": [
+      40,
+      104,
+      112,
+      120
+    ]
+  },
+  "missing_gear_mount_live_output_and_stator_base_and_real_pan": true,
+  "new_motor_inventory_not_assumed_or_calibrated": true,
+  "new_nominal_ring_axis_world": {
+    "position_R_UVW": [
+      160,
+      0,
+      0
+    ],
+    "unit_axis_U": [
+      1,
+      0,
+      0
+    ]
+  },
+  "old_machine_separate_and_untouched": true,
+  "original_ring_instance_mapping_preserved": true,
+  "proposed_modified_interface_to_carrier_true_hard_screen": [],
+  "proposed_root_unfitted_noncanonical_pair_true_hard_screen": [],
+  "same_new_coupling_scope_closed": {
+    "adjacent_W+1": {
+      "instance": "-1:back-liner",
+      "sufficient_lower_mm": 3.214516946453376,
+      "triangle_index": 1
+    },
+    "adjacent_W-1": {
+      "instance": "-1:back-liner",
+      "sufficient_lower_mm": 3.214516946453376,
+      "triangle_index": 14
+    },
+    "own_empty_return_clear_for_arbitrary_signed_phi": {
+      "instance": "-1:back-liner",
+      "sufficient_lower_mm": -7.732508121060732,
+      "triangle_index": 6
+    }
+  },
+  "same_new_coupling_scope_fully_open": {
+    "adjacent_W+1": {
+      "instance": "-1:contact",
+      "sufficient_lower_mm": 5.230806044926716,
+      "triangle_index": 7
+    },
+    "adjacent_W-1": {
+      "instance": "+1:contact",
+      "sufficient_lower_mm": 5.230806044926716,
+      "triangle_index": 7
+    },
+    "own_empty_return_clear_for_arbitrary_signed_phi": {
+      "instance": "-1:contact",
+      "sufficient_lower_mm": 0.33804508702547054,
+      "triangle_index": 456
+    }
+  },
+  "separate_new_fixture_roles": {
+    "four_original_6558_live_U_V_W_from_true_pos": [
+      152,
+      [
+        -8,
+        8
+      ],
+      [
+        -16,
+        16
+      ]
+    ],
+    "front_facing_true_32526_mount_U_with_2780_at_W28": 120,
+    "gross_forward_V_tie_plane_relocated_along_V_to_32_adjacent_to_6536_at_V40": true,
+    "two_full_height_32525_V_rails_at_W32": true
+  },
+  "status": "HOLD: relocated ring independent CAD only; no old-frame intervention or drive"
+}
