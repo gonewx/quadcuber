@@ -1,0 +1,99 @@
+{
+  "status": "HOLD_CUSTODY_NOT_ESTABLISHED_BY_LOWER_GEAR_OR_SOFTWARE",
+  "native600InputSHA256": "e771c0f548212072bf02c4d674050b4deaae2aefa871282992e9a0cc50dddee8",
+  "threeDifferentMechanicalGates": {
+    "beforeTrueSeatingGapMm": 1.78863482,
+    "atLandingNominalContactTargetsD": [
+      "vertical--1-tyre-12",
+      "vertical-1-tyre-12"
+    ],
+    "atReleasedLandingNoAUpperContact": true,
+    "atHomeDPrepContactBandsNotIndependentActualRetention": {
+      "vertical--1-tyre--12": {
+        "Ymm": [
+          6.0,
+          10.0
+        ],
+        "Zmm": [
+          -13.00578187,
+          -10.99421813
+        ],
+        "nominalRadialXNormalSign": 1,
+        "yawMomentSignPerInwardNormal": -1,
+        "leverArmLowerBoundMm": 10.99421813,
+        "reportedRawMeshCompressionIsNotPreloadMm": 0.2
+      },
+      "vertical--1-tyre-12": {
+        "Ymm": [
+          6.0,
+          10.0
+        ],
+        "Zmm": [
+          10.99421813,
+          13.00578187
+        ],
+        "nominalRadialXNormalSign": 1,
+        "yawMomentSignPerInwardNormal": 1,
+        "leverArmLowerBoundMm": 10.99421813,
+        "reportedRawMeshCompressionIsNotPreloadMm": 0.2
+      },
+      "vertical-1-tyre--12": {
+        "Ymm": [
+          6.0,
+          10.0
+        ],
+        "Zmm": [
+          -13.00578187,
+          -10.99421813
+        ],
+        "nominalRadialXNormalSign": -1,
+        "yawMomentSignPerInwardNormal": 1,
+        "leverArmLowerBoundMm": 10.99421813,
+        "reportedRawMeshCompressionIsNotPreloadMm": 0.2
+      },
+      "vertical-1-tyre-12": {
+        "Ymm": [
+          6.0,
+          10.0
+        ],
+        "Zmm": [
+          10.99421813,
+          13.00578187
+        ],
+        "nominalRadialXNormalSign": -1,
+        "yawMomentSignPerInwardNormal": -1,
+        "leverArmLowerBoundMm": 10.99421813,
+        "reportedRawMeshCompressionIsNotPreloadMm": 0.2
+      }
+    }
+  },
+  "frictionlessNormalOnlyAnalysis": {
+    "opposedYawSignsConditional": {
+      "-1": {
+        "pair": [
+          "vertical--1-tyre--12",
+          "vertical-1-tyre-12"
+        ],
+        "forEqualNominalForceEachTangentLeverageNmPerNewton": 0.02198843626
+      },
+      "1": {
+        "pair": [
+          "vertical--1-tyre-12",
+          "vertical-1-tyre--12"
+        ],
+        "forEqualNominalForceEachTangentLeverageNmPerNewton": 0.02198843626
+      }
+    },
+    "upperTyreSheetCanOnlySupplyInwardRadialXWhenActuallyInContact": true,
+    "unrestrainedTranslationsAlongZandYForThisSubset": true,
+    "physicalDUpperReactionAndMotorOffCustodyStillRequireSameVersionEvidence": true
+  },
+  "handoffOrder": [
+    "Prove actual load is seated at cup corners and an independent passive catch is present before removing the current holder.",
+    "Prove lower layer path can take either drive sign and no X/Z walk, without using gear motor torque as a substitute for cup support.",
+    "Prove both actual upper layers held by two independent signed contact/reaction paths to static frame; lower seam remains clear.",
+    "D only after those facts; allow whole yaw only after independent receiving path already supports and upper release actually verified.",
+    "On lost power or any loss of evidence, no sheet submission. Preserve actual support without relying on brake current, do not assume correct cube state or rephase"
+  ],
+  "observationOnly": "World-referenced cup, at least two lower markers, independent middle/upper side markers. Positive and negative half-turn require intermediate signed evidence; identical end states and motor angles alone are inadequate."
+}
