@@ -1,0 +1,289 @@
+{
+  "Scope": "Local right side, only nominal geometry; no real release or motion.",
+  "placed": {
+    "brace": {
+      "id": "brace",
+      "partId": "32140",
+      "meshId": "32140.dat",
+      "color": 72,
+      "parent": "frame",
+      "position": [
+        32,
+        -96,
+        40
+      ],
+      "quaternion": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "includeInBom": true
+    },
+    "brace-root": {
+      "id": "brace-root",
+      "partId": "6558",
+      "meshId": "6558.dat",
+      "color": 72,
+      "parent": "frame",
+      "position": [
+        32,
+        -80,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "includeInBom": true
+    },
+    "aux-pin": {
+      "id": "aux-pin",
+      "partId": "32054",
+      "meshId": "32054.dat",
+      "color": 72,
+      "parent": "frame",
+      "position": [
+        40,
+        -72,
+        32
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "includeInBom": true
+    },
+    "retainer-root": {
+      "id": "retainer-root",
+      "partId": "15100",
+      "meshId": "15100.dat",
+      "color": 72,
+      "parent": "frame",
+      "position": [
+        48,
+        -72,
+        8
+      ],
+      "quaternion": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "includeInBom": true
+    },
+    "retainer-stop": {
+      "id": "retainer-stop",
+      "partId": "43857",
+      "meshId": "43857.dat",
+      "color": 72,
+      "parent": "frame",
+      "position": [
+        44,
+        -72,
+        16
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "includeInBom": true
+    },
+    "retainer-side-pin": {
+      "id": "retainer-side-pin",
+      "partId": "2780",
+      "meshId": "2780.dat",
+      "color": 72,
+      "parent": "frame",
+      "position": [
+        48,
+        -72,
+        12
+      ],
+      "quaternion": [
+        0.0,
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ],
+      "includeInBom": true
+    }
+  },
+  "head_pressure_forward": {
+    "firstInteriorAtTravelMm": 0.00023999999967106312,
+    "witness": {
+      "strictIntervalStarts": 0.00023999999967106312,
+      "strictIntervalEnds": 0.2333691083702023,
+      "exampleParameter": 0.0003399999996710631,
+      "exampleXYZ_mm": [
+        41.605068,
+        -68.825899,
+        28.0
+      ],
+      "direction": "stationary-edge"
+    }
+  },
+  "head_pressure_back": {
+    "firstInteriorAtTravelMm": 0.0002400000021848406,
+    "witness": {
+      "strictIntervalStarts": 0.0002400000021848406,
+      "strictIntervalEnds": 0.23336910825658086,
+      "exampleParameter": 0.0003400000021848406,
+      "exampleXYZ_mm": [
+        43.174101,
+        -70.394932,
+        20.0
+      ],
+      "direction": "stationary-edge"
+    }
+  },
+  "stop_reacts_on_root": {
+    "firstInteriorAtTravelMm": 0.0016000000098250298,
+    "witness": {
+      "strictIntervalStarts": 0.0016000000098250298,
+      "strictIntervalEnds": 1.0,
+      "exampleParameter": 0.0017000000098250298,
+      "exampleXYZ_mm": [
+        44.825899,
+        -70.394932,
+        11.9983
+      ],
+      "direction": "moving-edge"
+    }
+  },
+  "service": {
+    "remove_support_pin_+Z40": {
+      "retainer-root": {
+        "firstInteriorAtTravelMm": 0.0,
+        "witness": {
+          "strictIntervalStarts": 0.0,
+          "strictIntervalEnds": 0.0042478514737646555,
+          "exampleParameter": 0.0001,
+          "exampleXYZ_mm": [
+            50.041916,
+            -69.589714,
+            11.833926
+          ],
+          "direction": "moving-edge"
+        }
+      },
+      "retainer-stop": {
+        "firstInteriorAtTravelMm": 0.0,
+        "witness": {
+          "strictIntervalStarts": 0.0,
+          "strictIntervalEnds": 0.04389393398579186,
+          "exampleParameter": 0.0001,
+          "exampleXYZ_mm": [
+            49.386056,
+            -73.904874,
+            17.446963
+          ],
+          "direction": "moving-edge"
+        }
+      }
+    },
+    "remove_stop_+X24_when_dedicated_pin_removed": {},
+    "remove_aux_-Z40_when_stop_and_dedicated_pin_removed": {
+      "Zrail/1": {
+        "firstInteriorAtTravelMm": 0.0,
+        "witness": {
+          "strictIntervalStarts": 0.0,
+          "strictIntervalEnds": 0.029640333086966883,
+          "exampleParameter": 0.0001,
+          "exampleXYZ_mm": [
+            38.641986,
+            -73.923614,
+            33.596
+          ],
+          "direction": "moving-edge"
+        }
+      },
+      "brace": {
+        "firstInteriorAtTravelMm": 0.0,
+        "witness": {
+          "strictIntervalStarts": 0.0,
+          "strictIntervalEnds": 0.039968000000000024,
+          "exampleParameter": 0.0001,
+          "exampleXYZ_mm": [
+            38.641986,
+            -70.076386,
+            38.396
+          ],
+          "direction": "moving-edge"
+        }
+      }
+    }
+  },
+  "n1_no_side_pin_stop_PLUS_X_8": {},
+  "independent_root_loss_plus_Y24_with_gate_pin_intact": {
+    "retainer-root vs H": {
+      "firstInteriorAtTravelMm": 0.0,
+      "witness": {
+        "strictIntervalStarts": 0.0,
+        "strictIntervalEnds": 0.08033935004346582,
+        "exampleParameter": 0.0001,
+        "exampleXYZ_mm": [
+          46.740121,
+          -82.320623,
+          9.9892
+        ],
+        "direction": "moving-edge"
+      }
+    }
+  },
+  "without_new_stop_aux_pin_fault": {
+    "0": {
+      "distal_cylindrical_zone_overlap_bound": 6.400000000000006,
+      "all_case_minus": [
+        41.5154,
+        -69.804,
+        36.8
+      ],
+      "all_case_plus": [
+        39.7002,
+        -69.6596,
+        39.6578
+      ]
+    },
+    "4.0": {
+      "distal_cylindrical_zone_overlap_bound": 3.200000000000003,
+      "all_case_minus": [
+        40.5166,
+        -74.4045,
+        36.8
+      ],
+      "all_case_plus": [
+        37.1151,
+        -72.3837,
+        36.8
+      ]
+    },
+    "7.2": {
+      "distal_cylindrical_zone_overlap_bound": 0,
+      "all_case_minus": null,
+      "all_case_plus": null
+    },
+    "7.9": {
+      "distal_cylindrical_zone_overlap_bound": 0,
+      "all_case_minus": null,
+      "all_case_plus": null
+    },
+    "8": {
+      "distal_cylindrical_zone_overlap_bound": 0,
+      "all_case_minus": null,
+      "all_case_plus": null
+    },
+    "12": {
+      "distal_cylindrical_zone_overlap_bound": 0,
+      "all_case_minus": null,
+      "all_case_plus": null
+    }
+  }
+}
