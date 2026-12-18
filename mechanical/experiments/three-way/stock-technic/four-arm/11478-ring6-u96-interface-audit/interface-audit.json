@@ -1,0 +1,390 @@
+{
+  "status": "HOLD_NO_INSTALLED_DRIVE_OR_CUBE",
+  "evidence": {
+    "ringCommit": "714404071c82ca8d6044971dae78ca88df107ba6",
+    "pairedLocalCommit": "c5eca46453064b48b6cb7f9cef423b71076932e6",
+    "mpdSHA256": "6bd55b5de19a5f83251ccfc3babcbf990df5fddbd84f628104a1eb1b2d466dcc",
+    "ringReportSHA256": "859fb19fa8c60c48e35c1aa415dc3f902f58bb893bb4f0130af153c5ce1d957d",
+    "driveReportSHA256": "abeca83a16dc3750cb3403868cc478c90959db158f2621f409c12d2f8dd9edc5"
+  },
+  "motionPlane": "native U,V,W mm; +V points down (LDraw). Four rotors remain at local zero.",
+  "allNativePosePartChecks": 5928,
+  "linkInterfaceSideChecks": 132,
+  "clearLocalizedUnmatedMeshGridSamplesFromU96Source": 65,
+  "offGridSupplementaryLocalCheckMm": 6.625,
+  "adequateForFullFourWingMotion": false,
+  "sixStates": [
+    {
+      "scene": "new-ring-empty-V-stage-zero-all-closed.ldr",
+      "lowerUpperOpeningMmByArm": {
+        "R": [
+          0.0,
+          -0.0
+        ],
+        "L": [
+          0.0,
+          -0.0
+        ],
+        "F": [
+          0.0,
+          -0.0
+        ],
+        "B": [
+          0.0,
+          -0.0
+        ]
+      },
+      "matchingScope": "CLOSED_R_DATUM_ONLY",
+      "originalNativeLeaves": 988,
+      "installedServoScenePermitted": false
+    },
+    {
+      "scene": "new-ring-empty-V-stage-R-lower-only.ldr",
+      "lowerUpperOpeningMmByArm": {
+        "R": [
+          13.25,
+          -0.0
+        ],
+        "L": [
+          0.0,
+          -0.0
+        ],
+        "F": [
+          0.0,
+          -0.0
+        ],
+        "B": [
+          0.0,
+          -0.0
+        ]
+      },
+      "matchingScope": "IMPOSSIBLE_WITH_THIS_PAIRED_SHAFT",
+      "originalNativeLeaves": 988,
+      "installedServoScenePermitted": false
+    },
+    {
+      "scene": "new-ring-empty-V-stage-R-upper-only.ldr",
+      "lowerUpperOpeningMmByArm": {
+        "R": [
+          0.0,
+          13.25
+        ],
+        "L": [
+          0.0,
+          -0.0
+        ],
+        "F": [
+          0.0,
+          -0.0
+        ],
+        "B": [
+          0.0,
+          -0.0
+        ]
+      },
+      "matchingScope": "IMPOSSIBLE_WITH_THIS_PAIRED_SHAFT",
+      "originalNativeLeaves": 988,
+      "installedServoScenePermitted": false
+    },
+    {
+      "scene": "new-ring-empty-V-stage-R-both-halves.ldr",
+      "lowerUpperOpeningMmByArm": {
+        "R": [
+          13.25,
+          13.25
+        ],
+        "L": [
+          0.0,
+          -0.0
+        ],
+        "F": [
+          0.0,
+          -0.0
+        ],
+        "B": [
+          0.0,
+          -0.0
+        ]
+      },
+      "matchingScope": "R_PAIRED_LOCAL_MODEL_MATCH_ONLY",
+      "originalNativeLeaves": 988,
+      "installedServoScenePermitted": false
+    },
+    {
+      "scene": "new-ring-empty-V-stage-both-R-and-L.ldr",
+      "lowerUpperOpeningMmByArm": {
+        "R": [
+          13.25,
+          13.25
+        ],
+        "L": [
+          13.25,
+          13.25
+        ],
+        "F": [
+          0.0,
+          -0.0
+        ],
+        "B": [
+          0.0,
+          -0.0
+        ]
+      },
+      "matchingScope": "R_PROJECTION_ONLY_LEFT_AND_ARMS_NOT_AUDITED",
+      "originalNativeLeaves": 988,
+      "installedServoScenePermitted": false
+    },
+    {
+      "scene": "new-ring-empty-V-stage-both-R-and-L-mid.ldr",
+      "lowerUpperOpeningMmByArm": {
+        "R": [
+          6.625,
+          6.625
+        ],
+        "L": [
+          6.625,
+          6.625
+        ],
+        "F": [
+          0.0,
+          -0.0
+        ],
+        "B": [
+          0.0,
+          -0.0
+        ]
+      },
+      "matchingScope": "R_PROJECTION_ONLY_LEFT_AND_ARMS_NOT_AUDITED",
+      "originalNativeLeaves": 988,
+      "installedServoScenePermitted": false
+    }
+  ],
+  "localUFactsAtNamedOffsets": {
+    "0.0": {
+      "thetaDeg": -8.703186178613224,
+      "isIn65Grid": true,
+      "sitesByHalf": {
+        "lower": {
+          "carrierHoleAtUVW": [
+            96.0,
+            76.0,
+            24.0
+          ],
+          "receiverPinUVW": [
+            96.0,
+            76.0,
+            20.0
+          ],
+          "rodCentreAtReceiverUVW": [
+            96.0,
+            76.0,
+            16.0
+          ]
+        },
+        "upper": {
+          "carrierHoleAtUVW": [
+            96.0,
+            -76.0,
+            -24.0
+          ],
+          "receiverPinUVW": [
+            96.0,
+            -76.0,
+            -20.0
+          ],
+          "rodCentreAtReceiverUVW": [
+            96.0,
+            -76.0,
+            -16.0
+          ]
+        }
+      }
+    },
+    "6.625": {
+      "thetaDeg": 14.967989853201464,
+      "isIn65Grid": false,
+      "sitesByHalf": {
+        "lower": {
+          "carrierHoleAtUVW": [
+            96.0,
+            82.625,
+            24.0
+          ],
+          "receiverPinUVW": [
+            96.0,
+            82.625,
+            20.0
+          ],
+          "rodCentreAtReceiverUVW": [
+            96.0,
+            82.625,
+            16.0
+          ]
+        },
+        "upper": {
+          "carrierHoleAtUVW": [
+            96.0,
+            -82.625,
+            -24.0
+          ],
+          "receiverPinUVW": [
+            96.0,
+            -82.625,
+            -20.0
+          ],
+          "rodCentreAtReceiverUVW": [
+            96.0,
+            -82.625,
+            -16.0
+          ]
+        }
+      }
+    },
+    "13.25": {
+      "thetaDeg": 39.62811444076515,
+      "isIn65Grid": true,
+      "sitesByHalf": {
+        "lower": {
+          "carrierHoleAtUVW": [
+            96.0,
+            89.25,
+            24.0
+          ],
+          "receiverPinUVW": [
+            96.0,
+            89.25,
+            20.0
+          ],
+          "rodCentreAtReceiverUVW": [
+            96.0,
+            89.25,
+            16.0
+          ]
+        },
+        "upper": {
+          "carrierHoleAtUVW": [
+            96.0,
+            -89.25,
+            -24.0
+          ],
+          "receiverPinUVW": [
+            96.0,
+            -89.25,
+            -20.0
+          ],
+          "rodCentreAtReceiverUVW": [
+            96.0,
+            -89.25,
+            -16.0
+          ]
+        }
+      }
+    }
+  },
+  "nativeDatumChecks": {
+    "32525ReceiverCenterLDU": [
+      0,
+      0,
+      40
+    ],
+    "32525RodEndCentersZLDU": [
+      -100,
+      100
+    ],
+    "32316BearingAndMountCentersZLDU": [
+      -40,
+      20
+    ],
+    "32056KeyCenterSpacingLDU": 40
+  },
+  "fixedInterface": {
+    "shared50451CenterUVW": [
+      96,
+      0,
+      0
+    ],
+    "axis": "W",
+    "32316Mounted": [
+      {
+        "bodyCentre": [
+          112,
+          0,
+          -40
+        ],
+        "shaftBoreUVW": [
+          96,
+          0,
+          -40
+        ],
+        "rootPinUVW": [
+          120,
+          0,
+          -36
+        ]
+      },
+      {
+        "bodyCentre": [
+          112,
+          0,
+          40
+        ],
+        "shaftBoreUVW": [
+          96,
+          0,
+          40
+        ],
+        "rootPinUVW": [
+          120,
+          0,
+          36
+        ]
+      }
+    ],
+    "59443CentreUVW": [
+      96,
+      0,
+      64
+    ],
+    "nativeJoinerWSpanMm": [
+      56.0,
+      72.0
+    ],
+    "50451TipWMm": 63.800000000000004,
+    "rawJoinerOverlapMm": 7.800000000000004
+  },
+  "unclosedCaseTransform": {
+    "candidate64179Origin": [
+      92.0,
+      12.0,
+      64.0
+    ],
+    "candidate6558EarPinCentersUVW": {
+      "108.0": [
+        108.0,
+        4.0,
+        88.0
+      ],
+      "76.0": [
+        76.0,
+        4.0,
+        88.0
+      ]
+    },
+    "nearestFixedGroup": "one-full-height-moving-root-beam-W+1",
+    "nearestFixedAABBSeparationMm": 4.400000000000006,
+    "offsetModuloEightMm": 4,
+    "bearingAxis": "W",
+    "earSideInterfaceAxis": "V",
+    "actualCasePoseAndTwoSignReactionTransform": null,
+    "retainedStockLockAndUnpoweredHolding": null
+  },
+  "notes": [
+    "Named mechanical test poses only; no automatic playback, CAD replacement, servo, cube or machine command.",
+    "No motor-family outline or mesh exported; data never imply shaft-hung case support.",
+    "R/L projections record the old R-local link geometry only; no second bracket, paired-power input or all-wing interference evidence.",
+    "Shaft overlap is nominal axial geometry before chamfer, not a fit/retention claim."
+  ],
+  "browserVerified": false,
+  "hardwareAccepted": false,
+  "completeDriveModelExported": false
+}
