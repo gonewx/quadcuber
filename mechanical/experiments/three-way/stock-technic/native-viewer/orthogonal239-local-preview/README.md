@@ -12,3 +12,9 @@
     sha256sum "$o/239-HOLD.html"
 
 预期 SHA-256 见 report.json。后续真浏览器应分别验证第 0、32、72 站、倒退回起点、相机拖动不改当前站和零网络请求。
+
+### 真浏览器验收入口（未通过）
+
+    python -B "$d/browser-smoke.py" "$o/239-HOLD.html" --chromium /path/to/chromium
+
+需要已装的 Playwright 与正常可运行、启用沙箱的 Chromium。严格锁定 HTML 指纹并验证 WebGL2、画面像素随拖动和缩放变化、位姿哈希不随视角变化、全部 73 站正返、两端按钮禁用及零 HTTP 请求。环境没有可运行 Chromium 时退出 3；不得把这当成通过。本次本机读到了 Chromium 启动脚本，但底层执行文件不存在，浏览器没启动。
