@@ -1,0 +1,326 @@
+{
+  "added_bom": {
+    "2780.dat": 4,
+    "32316.dat": 2
+  },
+  "assembly_total": {
+    "2780.dat": 4,
+    "32316.dat": 6,
+    "3705.dat": 4,
+    "62462.dat": 4
+  },
+  "at_d16_external_bounds_mm": [
+    [
+      -20.0,
+      44.0,
+      -19.6
+    ],
+    [
+      20.0,
+      84.0,
+      19.6
+    ]
+  ],
+  "at_high_external_bounds_mm": [
+    [
+      -20.0,
+      28.0,
+      -19.6
+    ],
+    [
+      20.0,
+      68.0,
+      19.6
+    ]
+  ],
+  "baseline_same_sources": {
+    "common": "e75836dab1882fd690e08aa5ca6ad78d6a5a281ba6d314ca731c90fc13c94a06",
+    "split": "e81f5b5c4e50af22a751cbd8293502246be8e3d30e88a20f005f0b3b58a16418",
+    "split_manifest": "6577b26b7119564a24c517d23bdfefce7869e01cd704a7c4c840ef6693f19a74"
+  },
+  "full_same_wing_static_geometric_conditions": {
+    "0.0": {
+      "bounded_common_rigid_translation_v0_to40p8_no_case_motion": {
+        "instance": "-1:compression-column--16",
+        "mm": 0.3999999999999999,
+        "other": "L:+1:back-liner",
+        "other_stock": "11478.dat",
+        "stock": "62462.dat"
+      },
+      "exact_unchanged_wing_instances": 1152,
+      "only_new_bridge_and_pin_bound": {
+        "instance": "pin--8--8",
+        "mm": 16.0,
+        "other": "L:+1:back-liner",
+        "other_stock": "11478.dat",
+        "stock": "2780.dat"
+      },
+      "static_ideal_cube_56_intersections_with_wings_at_this_frozen_h": [],
+      "static_ideal_cube_56_raised_cassette_intersections": []
+    },
+    "13.25": {
+      "bounded_common_rigid_translation_v0_to40p8_no_case_motion": {
+        "instance": "-1:compression-column--16",
+        "mm": 0.3999999999999999,
+        "other": "L:+1:contact",
+        "other_stock": "11478.dat",
+        "stock": "62462.dat"
+      },
+      "exact_unchanged_wing_instances": 1152,
+      "only_new_bridge_and_pin_bound": {
+        "instance": "pin--8--8",
+        "mm": 9.199787679999998,
+        "other": "B:+1:contact",
+        "other_stock": "11478.dat",
+        "stock": "2780.dat"
+      },
+      "static_ideal_cube_56_intersections_with_wings_at_this_frozen_h": [],
+      "static_ideal_cube_56_raised_cassette_intersections": []
+    }
+  },
+  "hardware_commands": 0,
+  "local_assembly_and_true_load_faces": {
+    "hard_nonmating_assembly_feed": {},
+    "known_snap_pin_interfaces": {
+      "pin-+8-+8": {
+        "V_pin_span_mm": [
+          52.0,
+          68.0
+        ],
+        "both_real_lip_radii_mm": [
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886
+        ],
+        "counts_as_factory_elastic_snap_reason_not_rigid_retention_or_force": true,
+        "known_true_coaxial_pair": {
+          "above_foot": {
+            "instance": "+1:bottom-foot",
+            "known_native_fit_crossing": {
+              "new_triangle": 0,
+              "old_triangle": 1618,
+              "world_mm": [
+                10.956411405513226,
+                59.20005563664988,
+                9.224742638613977
+              ]
+            }
+          },
+          "below_bridge": {
+            "instance": "bridge-+8",
+            "known_native_fit_crossing": {
+              "new_triangle": 752,
+              "old_triangle": 1514,
+              "world_mm": [
+                10.956411405513226,
+                60.799944363350114,
+                9.224742638613975
+              ]
+            }
+          }
+        },
+        "nominal_dimensional_compare_lip_over_2p4_round_throat_mm": 0.2000708492972887
+      },
+      "pin-+8--8": {
+        "V_pin_span_mm": [
+          52.0,
+          68.0
+        ],
+        "both_real_lip_radii_mm": [
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886
+        ],
+        "counts_as_factory_elastic_snap_reason_not_rigid_retention_or_force": true,
+        "known_true_coaxial_pair": {
+          "above_foot": {
+            "instance": "-1:bottom-foot",
+            "known_native_fit_crossing": {
+              "new_triangle": 0,
+              "old_triangle": 1618,
+              "world_mm": [
+                10.956411405513226,
+                59.20005563664988,
+                -6.775257361386024
+              ]
+            }
+          },
+          "below_bridge": {
+            "instance": "bridge-+8",
+            "known_native_fit_crossing": {
+              "new_triangle": 752,
+              "old_triangle": 642,
+              "world_mm": [
+                10.956411405513226,
+                60.799944363350114,
+                -6.775257361386025
+              ]
+            }
+          }
+        },
+        "nominal_dimensional_compare_lip_over_2p4_round_throat_mm": 0.2000708492972887
+      },
+      "pin--8-+8": {
+        "V_pin_span_mm": [
+          52.0,
+          68.0
+        ],
+        "both_real_lip_radii_mm": [
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886
+        ],
+        "counts_as_factory_elastic_snap_reason_not_rigid_retention_or_force": true,
+        "known_true_coaxial_pair": {
+          "above_foot": {
+            "instance": "+1:bottom-foot",
+            "known_native_fit_crossing": {
+              "new_triangle": 0,
+              "old_triangle": 746,
+              "world_mm": [
+                -5.043588594486774,
+                59.20005563664988,
+                9.224742638613975
+              ]
+            }
+          },
+          "below_bridge": {
+            "instance": "bridge--8",
+            "known_native_fit_crossing": {
+              "new_triangle": 752,
+              "old_triangle": 1514,
+              "world_mm": [
+                -5.043588594486774,
+                60.799944363350114,
+                9.224742638613975
+              ]
+            }
+          }
+        },
+        "nominal_dimensional_compare_lip_over_2p4_round_throat_mm": 0.2000708492972887
+      },
+      "pin--8--8": {
+        "V_pin_span_mm": [
+          52.0,
+          68.0
+        ],
+        "both_real_lip_radii_mm": [
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886,
+          2.6000708492972886
+        ],
+        "counts_as_factory_elastic_snap_reason_not_rigid_retention_or_force": true,
+        "known_true_coaxial_pair": {
+          "above_foot": {
+            "instance": "-1:bottom-foot",
+            "known_native_fit_crossing": {
+              "new_triangle": 0,
+              "old_triangle": 746,
+              "world_mm": [
+                -5.043588594486774,
+                59.200055636649886,
+                -6.775257361386026
+              ]
+            }
+          },
+          "below_bridge": {
+            "instance": "bridge--8",
+            "known_native_fit_crossing": {
+              "new_triangle": 752,
+              "old_triangle": 642,
+              "world_mm": [
+                -5.043588594486774,
+                60.799944363350114,
+                -6.775257361386025
+              ]
+            }
+          }
+        },
+        "nominal_dimensional_compare_lip_over_2p4_round_throat_mm": 0.2000708492972887
+      }
+    },
+    "note": "Uses four intentional factory elastic joints. Does not prove zero play, force to seat or release, preload, fatigue, or hanging pull capacity.",
+    "one_signed_hard_stop_differential_demo_which_only_works_on_compression": {
+      "+1": {
+        "-0.1": {
+          "new_triangle": 17,
+          "old_triangle": 16,
+          "world_mm": [
+            4.4,
+            59.9,
+            11.600000000000001
+          ]
+        },
+        "0.0": null,
+        "0.1": null
+      },
+      "-1": {
+        "-0.1": {
+          "new_triangle": 17,
+          "old_triangle": 16,
+          "world_mm": [
+            4.4,
+            59.9,
+            -4.4
+          ]
+        },
+        "0.0": null,
+        "0.1": null
+      }
+    },
+    "paired_foot_to_moving_bridges_V60_compression_patch_areas_mm2": {
+      "U+8_W+8": 14.696542759544002,
+      "U+8_W-8": 14.69654275954399,
+      "U-8_W+8": 14.696542759544,
+      "U-8_W-8": 14.696542759543993
+    },
+    "pin_and_bridge_assembly_approach_samples": 33
+  },
+  "nominal_same_d_for_all_native_parts_delta16mm_max_deviation": {
+    "+1:bottom-foot": 0.0,
+    "+1:compression-column-+16": 0.0,
+    "+1:compression-column--16": 0.0,
+    "+1:full-4L-axle-+16": 0.0,
+    "+1:full-4L-axle--16": 0.0,
+    "+1:top-deck": 3.552713678800501e-15,
+    "-1:bottom-foot": 0.0,
+    "-1:compression-column-+16": 0.0,
+    "-1:compression-column--16": 0.0,
+    "-1:full-4L-axle-+16": 0.0,
+    "-1:full-4L-axle--16": 0.0,
+    "-1:top-deck": 3.552713678800501e-15,
+    "bridge-+8": 0.0,
+    "bridge--8": 0.0,
+    "pin-+8-+8": 7.105427357601002e-15,
+    "pin-+8--8": 7.105427357601002e-15,
+    "pin--8-+8": 7.105427357601002e-15,
+    "pin--8--8": 7.105427357601002e-15
+  },
+  "physical_acceptance": false,
+  "physical_correspondence": {
+    "do_not_read_plate_position_as_confirmed_grip": true,
+    "fixed_load_bearing_frame_not_certified": true,
+    "no_cube_motion_or_measured_load": true,
+    "no_fixed_controls_or_base_frame_modelled_here": true,
+    "no_stationary_crossbeam_through_retraction": true,
+    "no_supporting_cube_on_one_cassette_even_if_common_motion_is_requested": true,
+    "proposed_new_high_coplanar_moving_foot_plane": 68.0,
+    "proposed_new_low_candidate_d16_foot_plane": 84.0
+  },
+  "same_native_source_hashes": {
+    "mechanical/experiments/three-way/stock-technic/four-arm/axial/ldraw/55013.zip": "b159c91089abaaee23b603f8593d5dbc7e1ee56f4a656a739352b5f87d36a13f",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f1.zip": "fd60305f8fa9c65438cff519c149db86fc1c0e94c8c9479657a326c320445329",
+    "mechanical/experiments/three-way/stock-technic/four-arm/preload/ldraw/74741-f2.zip": "c0a733f2d13f5c35e1abcfbc34ca111b603afbcfd908d44509cb5f16de5a910a",
+    "mechanical/experiments/three-way/stock-technic/four-arm/wing-r8/oem/50451.zip": "7acbf989cdc75bc1d2d76edeed4e99bc9837558d018107bd97269ed9d1fa061d",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/geekservo-male-datum-proof.json": "1c7d851f96e82995fa784c5880039783f153d515904f81f26a2891e58a55f459",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/wide-full-fit/turntable-wide-reaction-candidate.mpd": "04838bdac2e8a1159a3dcffa6c4fd85ff173adc55c266d1371aa6e8979b10d61"
+  },
+  "side_to_side_kinematics": "One common compression foot. Explicit rigid motion simulation is not proof that partially latched or deformed parts mechanically follow.",
+  "split_12_unchanged": true,
+  "status": "MODEL SAME MOVING FOOT; physical support and anti-lift engagement HOLD",
+  "why_one_bridge_two_pins_is_not_equivalent": "One V-pin per tray cannot by itself fix relative yaw around that single pin or create a second shear line. The chosen two bridges give two attachment lines U\u00b18 per cassette."
+}
