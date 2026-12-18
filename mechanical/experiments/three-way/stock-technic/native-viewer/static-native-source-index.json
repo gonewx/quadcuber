@@ -1,0 +1,311 @@
+{
+  "schema": "quadcuber.native-static-source-index.v1",
+  "snapshotCommit": "6774e30dbd3e1716a54c13f200e82eef405306cf",
+  "repoPrefix": "mechanical/experiments/three-way/stock-technic",
+  "purpose": "只列可本地复算的原厂 Type-1 静态引用；不是现存 viewer 的模型注册清单，查阅键不能充当控制键。",
+  "limits": {
+    "hardwareVerified": false,
+    "webglVerified": false,
+    "wholeMachineModelBound": false,
+    "interpolate": false,
+    "motionButtons": false,
+    "deploy": false,
+    "assetsEmbedded": false
+  },
+  "lookupExamples": [
+    "jq -r '.entries[] | [.family,.id,.output.file] | @tsv' static-native-source-index.json",
+    "jq -r '.sourceSets.g2.projectionFilter' static-native-source-index.json > \"$work/g2.jq\"",
+    "先将同仓固定 c81b0fdf9 中的 witness.json 取到本地临时目录，核 sourceSets.g2.placementSHA256，再用 jq -er -f \"$work/g2.jq\" \"$work/witness.json\" 写新的本地临时 .ldr，并核条目的输出 SHA256。",
+    "其余条目由 sourceSets 指定的仓内 guide 定位完整参数及只读原厂库；sourceSelector 仅保留原CLI选择参数，不是完整调用。"
+  ],
+  "sourceSets": {
+    "fixed-b": {
+      "guide": "four-arm/fixed-B-cheek-stop/static-refs/README.md",
+      "tool": "four-arm/fixed-B-cheek-stop/static-refs/export-static-refs.py",
+      "toolSHA256": "b3bfe738cf74ac231a5aadec1295dbadab2ca5c2e4cb5fbc4080e978cacd7381",
+      "pinnedGeometryCommit": "01321c40cc47153fc0a72be018c29b23aa7c972c",
+      "requiredArgument": "--source-tree <fixed-B exact source tree>",
+      "sourceManifest": "four-arm/B-upper-handoff/SOURCE-SHA256SUMS",
+      "sourceManifestSHA256": "65b548d1d9361180552192c1f0e0b84b29ad72a9ee19e824bdf9d997647db4aa",
+      "sourceHighReportSHA256": "382ec511ea5987b94840ad5c98299cd179b14595aef50ad9643f841cc12fe60a",
+      "missingFromDisplayOnly": {
+        "geekservo.dat": 4,
+        "50945_nominal.dat": 8
+      }
+    },
+    "empty33": {
+      "guide": "turntable/direct-95658-fourface/empty33-refs/README.md",
+      "tool": "turntable/direct-95658-fourface/empty33-refs/refs-only.py",
+      "toolSHA256": "10503e39b9c85c64877c24d2ab56ffe4335002604079fe48d314edf24d9fee1e",
+      "requiredArgument": "--repo <full approved quadcuber clone>",
+      "placements": "turntable/direct-95658-fourface/empty33-refs/zero33.json",
+      "placementSHA256": "74e8f2d59ef0953e2aea71e17291f1abcbfdcc20514e8f882ce044399a5a257e",
+      "stockCommit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+      "stockPathFromRepoRoot": "generated/mechanical/models/support-raised.mpd",
+      "stockBlob": "2df8a60383ab355d5f1e6cfbd3e36cb1dc670424",
+      "stockSHA256": "4b33aedabad790a9c929600d30ef1b74761721d0c1d8d6568db6ca5c8f94b8c1",
+      "attributedClosureBlocks": 148
+    },
+    "first-diagnostics": {
+      "guide": "native-viewer/first-same-revision-diagnostics/README.md",
+      "tool": "native-viewer/first-same-revision-diagnostics/export-native-refs.py",
+      "toolSHA256": "f6b2bf126925ca6a0ea81dad65a6f958b1700eae00ebf70afec9278c904c13f7",
+      "fullInputProcedure": "native-viewer/first-same-revision-diagnostics/verify.sh",
+      "table": {
+        "frozenBase": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+        "frozenCorrection": "b02261da3c4a692feac8583e2d0aa5838958e2e1",
+        "originalCarrierArchive": "turntable/independent-dock/carrier51-and-94-rejection.zip",
+        "archivedBaseMpdSHA256": "779fa747c10ee5c329c59d22b8c7c5939fdc220ad0e10ff34ddc568be4aecf6e",
+        "witness": "turntable/independent-68-D-keyed-Z-sleeves/witness.json",
+        "witnessSHA256": "4cb8a0294920c2f368114b6c64d843cd39a14d60c914e7e70bc8c00a999884ff",
+        "report": "native-viewer/first-same-revision-diagnostics/table74-reference-audit.json",
+        "originalCarrierArchiveBlob": "18ceb572d5950a6c89eff7cbd1778d8c2b6f83a2"
+      },
+      "palm": {
+        "stockCommit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+        "stockMpdSHA256": "5cca7bad1c805721a38065e0834d7741e020ada15a6ab960021b82d7b8fb6d56",
+        "cacheSHA256": "26016ee6541b2e7ed62f226ec908edad540a0892180cf35397300b8ef26ea063",
+        "report": "native-viewer/first-same-revision-diagnostics/palm-q48-reference-audit.json"
+      }
+    },
+    "g2": {
+      "guide": "in-hand/palm-g2-dual-stock-seats/README.md",
+      "mechanicalHold": "in-hand/palm-g2-dual-stock-seats/HANDOFF-BOUND.md",
+      "frozenPlacementCommit": "c81b0fdf9b92c364ad141a6930062d2cf3af2a3f",
+      "placements": "in-hand/palm-g2-dual-stock-seats/witness.json",
+      "placementBlob": "64bb67bc5feecf0f2f6d2103b24b2778dd0de5dc",
+      "placementSHA256": "6d42b6cba4a91ead65e0995c36ced966bdbcbacfa7916fea3a7167d8000ab408",
+      "projectionTool": "jq",
+      "projectionFilter": "def z: if . == 0 then 0 else . end;\n[1,-1,-1] as $A |\nif .samePlaneOnly != true or .physical != false or .completePalmRelease != false or .bothNewSidesCarryKnownLoad != false or .plateAnchoredToWholePalm != false or (.stockPoses|length) != 23 then\n  error(\"unbound G2 static source\")\nelse\n  [\"0 FILE g2-23-static-hold.ldr\",\n   \"0 Independent G2 local bottom supports; not fixed-U, not a motion, HOLD.\",\n   \"0 Neutral colour 16 is not original inventory colour. Original OEM geometry is not embedded.\"] +\n  (.stockPoses | to_entries | sort_by(.key) | map(\n    . as $p | $p.value as $v |\n    if ($v.part|test(\"^[0-9]+[a-z0-9]*$\")|not) then error(\"non-stock reference\") else\n      [\"0 !QC_INSTANCE \" + $p.key,\n       ([\"1\",\"16\"] +\n        [range(0;3) as $i | ($v.world_center[$i] * $A[$i] * 2.5 | z | tostring)] +\n        [range(0;3) as $i | range(0;3) as $j |\n          ($A[$i] * $v.local_transform[$j][$i] * (if $v.original_RH_conversion then $A[$j] else 1 end) | z | tostring)] +\n        [$v.part + \".dat\"] | join(\" \"))]\n    end\n  ) | flatten) + [\"0 NOFILE\"] | .[]\nend\n",
+      "stockCommit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+      "stockPathFromRepoRoot": "mechanical/inputs/baseline-machine-899.mpd",
+      "stockSHA256": "5cca7bad1c805721a38065e0834d7741e020ada15a6ab960021b82d7b8fb6d56",
+      "attributedClosureBlocks": 65,
+      "actualRefBOM": {
+        "2780.dat": 8,
+        "32316.dat": 6,
+        "32523.dat": 2,
+        "32524.dat": 2,
+        "39790.dat": 1,
+        "6558.dat": 4
+      },
+      "maxNativeVertexRoundTripMmRounded": 0,
+      "sourceMatrixConvention": "G2 源用行向量矩阵和按件决定的本地RH基底；转为 LDraw 翻 Y/Z，以 0.4 mm/LDU 换算，色号16中性。",
+      "licenseSource": "同仓固定 MPD 65 个递归原件/原语均保留作者及 LDraw !LICENSE，投影不嵌入任何一段。",
+      "requiresExactPlacementSHA256BeforeProjection": true
+    }
+  },
+  "entries": [
+    {
+      "id": "four-b0-lock",
+      "family": "four-arm",
+      "sourceSet": "fixed-b",
+      "fixture": "original979-low-plus14",
+      "role": "static",
+      "sourceSelector": [
+        "--view",
+        "b0-work-lock-static"
+      ],
+      "output": {
+        "format": "LDraw-type-1-only",
+        "file": "b0-work-lock-static.ldr",
+        "rootReferences": 981,
+        "sha256": "c72d1c4512b28b8c83d9989e8b21bbe844958e724da44df148e85349fd65823b"
+      },
+      "motionKey": null,
+      "nextKey": null,
+      "transitionTargets": [],
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "低托退40.8 mm，B0、R/L开，14件候选锁；原979中只显示967，不删任何物理件。",
+      "firstMissing": "真 F/B 接管、双向锁和旧托安全退让未证。"
+    },
+    {
+      "id": "four-b50-unlocked",
+      "family": "four-arm",
+      "sourceSet": "fixed-b",
+      "fixture": "original979-high-no-cage",
+      "role": "static",
+      "sourceSelector": [
+        "--view",
+        "b50-high-tray-unlocked-static"
+      ],
+      "output": {
+        "format": "LDraw-type-1-only",
+        "file": "b50-high-tray-unlocked-static.ldr",
+        "rootReferences": 967,
+        "sha256": "763dc5d4ccdd1f7b491732cf674166d49fa4943a8dbcd5d5d93509714e14ea99"
+      },
+      "motionKey": null,
+      "nextKey": null,
+      "transitionTargets": [],
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "高托0 mm／四臂50°开，独立无锁架；不是从上一条移到此处。",
+      "firstMissing": "不能装着低托锁架从50°归零；46°是原错误路径首个2°网格硬碰。"
+    },
+    {
+      "id": "table-33-plus90-empty",
+      "family": "turntable",
+      "sourceSet": "empty33",
+      "fixture": "direct95658-empty-X33",
+      "role": "static",
+      "sourceSelector": [
+        "--angle",
+        "90"
+      ],
+      "output": {
+        "format": "LDraw-type-1-only",
+        "file": "33-empty-plus90.ldr",
+        "rootReferences": 34,
+        "sha256": "a73881eaccf9a093ea1a375e9eaaff9b5e382001fd08c964710cf3b3989a69e0"
+      },
+      "motionKey": null,
+      "nextKey": null,
+      "transitionTargets": [],
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "33件空载位置引用；95658分成定子与转子两条，故34引用。",
+      "firstMissing": "没有方、上两层保持、D动作或正负半圈。"
+    },
+    {
+      "id": "table-33-minus90-empty",
+      "family": "turntable",
+      "sourceSet": "empty33",
+      "fixture": "direct95658-empty-X33",
+      "role": "static",
+      "sourceSelector": [
+        "--angle",
+        "-90"
+      ],
+      "output": {
+        "format": "LDraw-type-1-only",
+        "file": "33-empty-minus90.ldr",
+        "rootReferences": 34,
+        "sha256": "18febcc8013d11be44a67da3ffed671856662f1a60a4e121bba26f8641a627b8"
+      },
+      "motionKey": null,
+      "nextKey": null,
+      "transitionTargets": [],
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "同版反号空载位置；两端没有顺序、连续播放或视图接管。",
+      "firstMissing": "不借45或旧50的任何角帧，不作D反转。"
+    },
+    {
+      "id": "table-74-b0-empty-parked",
+      "family": "turntable",
+      "sourceSet": "first-diagnostics",
+      "fixture": "independent74-raised-sleeves-B0",
+      "role": "static",
+      "sourceSelector": [
+        "table"
+      ],
+      "output": {
+        "format": "LDraw-type-1-only",
+        "file": "independent-74-b0-six-parked-empty-HOLD.ldr",
+        "rootReferences": 74,
+        "sha256": "7f01bbb188c95dd2300a79e4211c5701aa01cab312b05e316ced073ef6c15b23"
+      },
+      "motionKey": null,
+      "nextKey": null,
+      "transitionTargets": [],
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "21固定+47停在B0+6套停在Y−38 mm；有独立51母源，不同于95658、旧50或600。",
+      "firstMissing": "空杯，不放行A同步、套升起保持或D。"
+    },
+    {
+      "id": "palm-g2-23-static",
+      "family": "in-hand",
+      "sourceSet": "g2",
+      "fixture": "independent-G2-23",
+      "role": "static",
+      "sourceSelector": [],
+      "output": {
+        "format": "LDraw-type-1-only",
+        "file": "g2-23-static-hold.ldr",
+        "rootReferences": 23,
+        "sha256": "ea5024ae3eeb45162fff1ec2e62316b07f29397a767eea44be68e9e8c04a4d74"
+      },
+      "motionKey": null,
+      "nextKey": null,
+      "transitionTargets": [],
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "独立双脚静态站四只原厂鞋、同一低39790 D板，色号16仅作识别。",
+      "firstMissing": "未与整掌合并，D板无全掌回架，双侧未证受力；四柱不能先退；无转动或进出料。"
+    },
+    {
+      "id": "palm-q48-old-wrist-red",
+      "family": "in-hand",
+      "sourceSet": "first-diagnostics",
+      "fixture": "old198-q48-five-roots",
+      "role": "static-red",
+      "sourceSelector": [
+        "palm"
+      ],
+      "output": {
+        "format": "LDraw-type-1-only",
+        "file": "palm-q48-fixed-u-wrist-base-REJECT.ldr",
+        "rootReferences": 5,
+        "sha256": "9ceb8e5ea75a9d5258e6ec2ab7b84f1620d0b616ab4754bfcc321a8de04b6974"
+      },
+      "motionKey": null,
+      "nextKey": null,
+      "transitionTargets": [],
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "旧198中五件独立裁剪，原五个严交点。不是G2或X40。",
+      "firstMissing": "原固定腕足红证，不能视作走到新脚的第一帧。"
+    }
+  ],
+  "evidenceWithoutView": [
+    {
+      "id": "compact-short-rail-two-fixed-heights",
+      "family": "four-arm",
+      "source": "four-arm/11478-compact-two-height-rail/report.json",
+      "sourceSHA256": "286d6b886e4e484d737645c29ad14118f0a8e0b6f6bee1a95e9d92030be4b7fa",
+      "sourceGuide": "four-arm/11478-compact-two-height-rail/README.md",
+      "status": "native-audit-no-complete-root-placements-bound-here",
+      "output": null,
+      "motionKey": null,
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "固定V68/V80用不同塔/垫片，不是变高度动作。保留32209.dat、axleho10.dat、axleho12.dat的原厂读入；闭眼在轴在位时从上方进入有硬干涉。不要把原B0/B50当短轨模型。"
+    },
+    {
+      "id": "g2-retract-handoff-no-motion",
+      "family": "in-hand",
+      "source": "in-hand/palm-g2-dual-stock-seats/HANDOFF-BOUND.md",
+      "status": "no-integrated-root-for-the-two-contact-carry-z-withdrawal",
+      "output": null,
+      "motionKey": null,
+      "motionButtons": false,
+      "interpolation": false,
+      "scope": "几何支撑凸包及原13件局部降柱样点不授权撤掉四柱，先证明两侧实际接重且独立回架。"
+    }
+  ],
+  "forbiddenComparisonLinks": [
+    {
+      "fromId": "four-b50-unlocked",
+      "toId": "four-b0-lock",
+      "reason": "高低原生状态和附加锁不同；旧误装路径有硬碰。"
+    },
+    {
+      "fromId": "table-33-plus90-empty",
+      "toId": "table-33-minus90-empty",
+      "reason": "只读签向端态，不绑定角路径，不能作D。"
+    },
+    {
+      "fromId": "table-74-b0-empty-parked",
+      "toId": "table-33-plus90-empty",
+      "reason": "不同杯、驱动和实例树。"
+    },
+    {
+      "fromId": "palm-q48-old-wrist-red",
+      "toId": "palm-g2-23-static",
+      "reason": "旧红态与G2不是同一父级或连续替换。"
+    }
+  ]
+}
