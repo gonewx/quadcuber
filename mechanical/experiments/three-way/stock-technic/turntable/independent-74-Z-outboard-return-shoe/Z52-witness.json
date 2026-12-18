@@ -1,0 +1,656 @@
+{
+  "assumptions": {
+    "BRemainsAtDesignZeroDuringShoePhases_RequiredNotProven": true,
+    "cubeIdeal56MatchedCaseOnly": true,
+    "physicalAcceptance": false,
+    "poweredRelease": false,
+    "shoeStaysStationaryWhileYawCasesArePerturbed": true,
+    "twoOrthogonalShoeMotionsArePrescribedNotActuated": true
+  },
+  "candidateNodesNotAConnectedAssembly": {
+    "fixed-bed-2780/24": {
+      "color": 14,
+      "id": "fixed-bed-2780/24",
+      "includeInBom": true,
+      "meshId": "2780.dat",
+      "parent": "frame",
+      "partId": "2780",
+      "position": [
+        44.0,
+        -136.0,
+        24.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "fixed-bed-2780/32": {
+      "color": 14,
+      "id": "fixed-bed-2780/32",
+      "includeInBom": true,
+      "meshId": "2780.dat",
+      "parent": "frame",
+      "partId": "2780",
+      "position": [
+        44.0,
+        -136.0,
+        32.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "fixed-bed-extension-40490": {
+      "color": 14,
+      "id": "fixed-bed-extension-40490",
+      "includeInBom": true,
+      "meshId": "40490.dat",
+      "parent": "frame",
+      "partId": "40490",
+      "position": [
+        48.0,
+        -136.0,
+        56.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "lower-plate-11478": {
+      "color": 14,
+      "id": "lower-plate-11478",
+      "includeInBom": true,
+      "meshId": "11478.dat",
+      "parent": "frame",
+      "partId": "11478",
+      "position": [
+        8.0,
+        -42.0,
+        48.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "outboard-11478-upper-shoe": {
+      "color": 14,
+      "id": "outboard-11478-upper-shoe",
+      "includeInBom": true,
+      "meshId": "11478.dat",
+      "parent": "frame",
+      "partId": "11478",
+      "position": [
+        8.0,
+        -34.0,
+        52.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "cubeWholeYawWithShoeStationary_firstSampleDegrees": {
+    "engaged_waiting_above_raised_sleeve": {
+      "-1": {
+        "XYZmm": [
+          9.41550724,
+          -29.93528696,
+          32.69921362
+        ],
+        "angleDeg": -18.6,
+        "i": 186
+      },
+      "1": {
+        "XYZmm": [
+          5.48300216,
+          -29.95108548,
+          33.4353516
+        ],
+        "angleDeg": 43.6,
+        "i": 436
+      }
+    },
+    "pressed_down_but_never_yielded_Z": {
+      "-1": {
+        "XYZmm": [
+          9.41550724,
+          -33.93528696,
+          32.69921362
+        ],
+        "angleDeg": -18.6,
+        "i": 186
+      },
+      "1": {
+        "XYZmm": [
+          5.48300216,
+          -33.95108548,
+          33.4353516
+        ],
+        "angleDeg": 43.6,
+        "i": 436
+      }
+    },
+    "returned_and_retracted_40": {
+      "-1": null,
+      "1": null
+    }
+  },
+  "externalShoeYHoleCentres": [
+    [
+      8.0,
+      -34.0,
+      36.0
+    ],
+    [
+      8.0,
+      -34.0,
+      68.0
+    ]
+  ],
+  "horizontalMinZProof": {
+    "allYawMaxRadius74PlusLowerL_WithoutNewOuterShoe": 68.071726877,
+    "baselineAxisAlignedProofOfShoeRetreat40mmEntireRotorYawGapLowerBoundMm": 4.328273123,
+    "idealCube_ZpositiveExtremeMmInJointWindow": 28.984402845,
+    "idealVerticalApproach_ZgapLowerBoundMm": 3.415597155,
+    "minRetreatForThisSufficientSeparationCriterionMm": 35.671726877,
+    "stockShoeMinimumZmm": 32.4,
+    "workingSleeveZinterval": [
+      28.4,
+      35.6
+    ]
+  },
+  "idealZNecessaryStripOnThisXAndYProfileOnly": {
+    "allActualForcesAndBindUnknown": true,
+    "bestBalancedHalfOfThatConservativeZOnlyStripNotAcceptance_mm": 0.6,
+    "modelPressTriangleLeverFromTrueSleeveAxis_mm": 2.931784221,
+    "shaftMaxZmm": 34.4,
+    "sleeveMaxZmm": 35.6,
+    "strictZSeparatedFromShaftYetAnyGeometricOverlapWithSleeve_tipZRangeOpen": [
+      34.4,
+      35.6
+    ]
+  },
+  "independentShoeDepthErrors_mm_notAnOEMTolerance": {
+    "-0.1": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          10.5456,
+          -32.0,
+          33.3544
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          9.3777,
+          -32.0,
+          32.574
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 3.3,
+      "shaftSeparationByZmm": -2.1,
+      "tipMinZmm": 32.3
+    },
+    "-0.2": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          10.5456,
+          -32.0,
+          33.2544
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          9.3777,
+          -32.0,
+          32.474
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 3.4,
+      "shaftSeparationByZmm": -2.2,
+      "tipMinZmm": 32.2
+    },
+    "-0.25": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          10.5456,
+          -32.0,
+          33.2044
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          9.3777,
+          -32.0,
+          32.424
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 3.45,
+      "shaftSeparationByZmm": -2.25,
+      "tipMinZmm": 32.15
+    },
+    "0.0": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          10.5456,
+          -32.0,
+          33.4544
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          9.3777,
+          -32.0,
+          32.674
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 3.2,
+      "shaftSeparationByZmm": -2.0,
+      "tipMinZmm": 32.4
+    },
+    "0.1": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          10.5456,
+          -32.0,
+          33.5544
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          9.3777,
+          -32.0,
+          32.774
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 3.1,
+      "shaftSeparationByZmm": -1.9,
+      "tipMinZmm": 32.5
+    },
+    "0.5": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          10.5456,
+          -32.0,
+          33.9544
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          8.0172,
+          -32.0,
+          32.9034
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 2.7,
+      "shaftSeparationByZmm": -1.5,
+      "tipMinZmm": 32.9
+    },
+    "1.19": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          9.3907,
+          -32.0054,
+          33.8727
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          8.0172,
+          -32.0,
+          33.5934
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 2.01,
+      "shaftSeparationByZmm": -0.81,
+      "tipMinZmm": 33.59
+    },
+    "1.2": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          6.6223,
+          -32.0,
+          33.874
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          8.0172,
+          -32.0,
+          33.6034
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 2.0,
+      "shaftSeparationByZmm": -0.8,
+      "tipMinZmm": 33.6
+    },
+    "1.25": {
+      "downAgainstSleeveHeldUp_firstSample": [
+        3.95,
+        [
+          9.3777,
+          -32.0,
+          33.924
+        ]
+      ],
+      "downAgainstTrueShaft_firstSample": [
+        3.95,
+        [
+          8.0172,
+          -32.0,
+          33.6534
+        ]
+      ],
+      "outermostRadialOverlapWithSleeveAlongZmm": 1.95,
+      "shaftSeparationByZmm": -0.75,
+      "tipMinZmm": 33.65
+    }
+  },
+  "nativeHandOffTracks": {
+    "01_InZAtYhigh_SleeveHeldUp_AndLowerPlateHigh": {},
+    "02_LowerPlateCanLeaveBeforeShoeDescends_AssumeSLeeveStillUp": {},
+    "03_AlignedShoeAndSleeve_MoveTogetherNotCommand": {
+      "shoe + Z/actual4L/1": [
+        1,
+        3.95,
+        [
+          9.3777,
+          -32.0,
+          32.674
+        ]
+      ]
+    },
+    "03_ShoeDown_EmptyPathIgnoringOnlySLeeve": {
+      "Z/actual4L/1": {
+        "XYZmm": [
+          9.3777,
+          -32.0,
+          32.674
+        ],
+        "i": 1,
+        "shift": [
+          0.0,
+          3.95,
+          0.0
+        ]
+      }
+    },
+    "04_OutZ_OnlyAfterSLeeveParked": {
+      "Z/actual4L/1": {
+        "XYZmm": [
+          9.5663,
+          -35.354,
+          32.8
+        ],
+        "i": 0,
+        "shift": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "blindEscape_UpperCanRetractWhenSleeveStuckHigh_AtShoeHigh": {},
+    "eachYSampleCount": 81,
+    "eachZApproachOrRetreatSamples": 201,
+    "negative_DownPressureWithLowerPlateStillHigh": {
+      "lower-plate-11478": {
+        "XYZmm": [
+          6.6013,
+          -36.0,
+          30.1159
+        ],
+        "i": 1,
+        "shift": [
+          0.0,
+          3.95,
+          0.0
+        ]
+      }
+    },
+    "negative_ShoePushLeavesItsFirstHardContact_WhenSLeeveIsKeptStuckRaised": {
+      "Z-sleeve/1": {
+        "XYZmm": [
+          10.5456,
+          -32.0,
+          33.4544
+        ],
+        "i": 1,
+        "shift": [
+          0.0,
+          3.95,
+          0.0
+        ]
+      }
+    },
+    "negative_ZApproachAtWrongHeight_SLeeveHeldUp": {
+      "Z-sleeve/1": {
+        "XYZmm": [
+          8.3491,
+          -34.9865,
+          35.4694
+        ],
+        "i": 185,
+        "shift": [
+          0.0,
+          0.0,
+          3.0
+        ]
+      }
+    }
+  },
+  "remaining": "No hard interlock against wrong-Z/wrong-Y or dropout, no release confirmation, no connection to upper shoe at X8 and its real far endpoint or earlier X48 Y-136 roots, no shared positive return to the other 5 sleeves, B input/output still absent, material forces/play and several stock fastener removals manual/not modelled.",
+  "scope": "One outer stationary-planned shoe, not connected to A or any static anchor. Geometry prescribes relative displacement only. No axis/lock/command, no claimed release, no hardware. Do not merge 600,61 or prior upper interference variant.",
+  "shoeCentreZ_mm": 52.0,
+  "shoeNormXYZparkedBounds": [
+    [
+      4.4,
+      -36.0,
+      32.4
+    ],
+    [
+      11.6,
+      -32.0,
+      71.6
+    ]
+  ],
+  "source74": [
+    21,
+    53
+  ],
+  "sourceShoe11478SHA256": "61b24c21ff9f94a34efe16c178efc2c28b2d16b3d83c3e40c8010f1b987bd61e",
+  "widePort27StaticFootprintControls": [
+    {
+      "Xmm": -0.5,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": -0.5,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": 0.0,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": -0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": 0.0,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": -1.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 0.0
+    },
+    {
+      "Xmm": 0.5,
+      "Zmm": 0.5,
+      "strictAtParkedAcrossVerticalHeights": null,
+      "yawDeg": 1.0
+    }
+  ]
+}
