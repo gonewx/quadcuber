@@ -1,0 +1,115 @@
+{
+  "hold": true,
+  "actuatorCommands": 0,
+  "wholeMachineTrajectoryProved": false,
+  "sourceCommit": "3a968b2065c71fb2e19caae1c4b40c9eb6d06676",
+  "frozenSourceSHA256": {
+    "bed": "120cd8ba3ff9a685c1086340ed75ce8974ab7f29975f0246d789932f03a1e9d5",
+    "shock": "ac4492b97d239760812fcbba97c65ea93f29132de8a6a347dcda7457f4bbaa4d",
+    "shockWitness": "687dab3676616104e1ad9e278b7f1e2ad83e0fee3b83c3f45874fee65050011d",
+    "cage": "696b2d99d6b3742787a0c081027ad4f0506bd13219be7aa1e509b03e0fc48bfb",
+    "cageWitness": "c61e69585db53a7804f3f47fc87e28dc3f29375d1bef0e816dacf7e6d23f6a16"
+  },
+  "independentPartialModelsOnly": {
+    "fourArm": {
+      "fixedFixtureCases": [
+        {
+          "independentFixtureH": 0.0,
+          "contactPlaneVmm": 64.0,
+          "trayFootPlaneNominalMm2IfPresent": [
+            46.888228,
+            46.888228
+          ],
+          "bothKeepersAndBoltsCanBeClosedStaticallyWithTrayAbsent": true,
+          "independentWitnessOfBothSidesBearing": false
+        },
+        {
+          "independentFixtureH": 13.25,
+          "contactPlaneVmm": 76.0,
+          "trayFootPlaneNominalMm2IfPresent": [
+            46.888228,
+            46.888228
+          ],
+          "bothKeepersAndBoltsCanBeClosedStaticallyWithTrayAbsent": true,
+          "independentWitnessOfBothSidesBearing": false
+        }
+      ],
+      "closingSweepWithNoTrayProvedByThisNegative": false
+    },
+    "turntable": {
+      "sourceZone": "low61 right U only; original OEM32054 and 4255",
+      "seedOffsetZmm": 8.4,
+      "nominalProjectionRangesZmm": {
+        "pin": [
+          20.0,
+          44.0
+        ],
+        "cylinder": [
+          20.0,
+          28.0
+        ],
+        "upright": [
+          28.0,
+          36.0
+        ]
+      },
+      "cylinderProjectionStrictlyDisjointForZOffsetGreaterThanMm": 8.0,
+      "crossingWitnessOfUpright": {
+        "radiusMm": 1.516,
+        "kind": "moving pin edge / fixed upright triangle",
+        "edgeIndex": 3442,
+        "triangleIndex": 62,
+        "parametersAtSeed": [
+          0.969502470455,
+          0.263527884339,
+          0.337037087412
+        ],
+        "parameterSlopePerMm": [
+          0.0,
+          -0.15625,
+          0.15625
+        ],
+        "minimumSlackAtIntervalEnds": 0.026452884339
+      },
+      "sameFaultDemonstratedOnClosedIntervalZOffsetMm": [
+        8.041,
+        8.759
+      ],
+      "minimumPositivePinToCylinderProjectionGapMm": 0.041,
+      "noInferenceOfLoadCapacityOrInsertionProcedure": true
+    },
+    "inHand": {
+      "faultposesByWorldZOffsetMm": {
+        "-2.125": {
+          "center-axle--4-4": {
+            "actualSeatID": "seat/1",
+            "axisProjectionStrictlyDisjointForAbsoluteZOffsetGreaterThanMm": 2.0,
+            "sampledGapMm": 0.125
+          },
+          "center-axle-4-4": {
+            "actualSeatID": "seat/1",
+            "axisProjectionStrictlyDisjointForAbsoluteZOffsetGreaterThanMm": 2.0,
+            "sampledGapMm": 0.125
+          }
+        },
+        "2.125": {
+          "center-axle--4--4": {
+            "actualSeatID": "seat/-1",
+            "axisProjectionStrictlyDisjointForAbsoluteZOffsetGreaterThanMm": 2.0,
+            "sampledGapMm": 0.125
+          },
+          "center-axle-4--4": {
+            "actualSeatID": "seat/-1",
+            "axisProjectionStrictlyDisjointForAbsoluteZOffsetGreaterThanMm": 2.0,
+            "sampledGapMm": 0.125
+          }
+        }
+      },
+      "anyStrictCageMeshCrossingAtEitherFaultSample": false,
+      "wholePairLostAtEachFaultSample": true,
+      "testedMotionBetweenPoints": false,
+      "g2HoldingOrOriginalFullWristCovered": false
+    }
+  },
+  "sharedDecisionBoundary": "A closed or present index in one member is not proof of a connection to the actual loaded mate; require separate evidence of true per-side reaction and locked engagement before letting existing support go."
+}
