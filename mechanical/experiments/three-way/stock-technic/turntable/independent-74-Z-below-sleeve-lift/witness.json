@@ -1,0 +1,611 @@
+{
+  "candidateNodes": {
+    "X_same_lower_plate_counterfactual": {
+      "color": 14,
+      "id": "X_same_lower_plate_counterfactual",
+      "includeInBom": true,
+      "meshId": "11478.dat",
+      "parent": "frame",
+      "partId": "11478",
+      "position": [
+        48.0,
+        -42.0,
+        16.0
+      ],
+      "quaternion": [
+        0.0,
+        0.7071067811865475,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "fixed-bed-2780/24": {
+      "color": 14,
+      "id": "fixed-bed-2780/24",
+      "includeInBom": true,
+      "meshId": "2780.dat",
+      "parent": "frame",
+      "partId": "2780",
+      "position": [
+        44.0,
+        -136.0,
+        24.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "fixed-bed-2780/32": {
+      "color": 14,
+      "id": "fixed-bed-2780/32",
+      "includeInBom": true,
+      "meshId": "2780.dat",
+      "parent": "frame",
+      "partId": "2780",
+      "position": [
+        44.0,
+        -136.0,
+        32.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "fixed-bed-extension-40490": {
+      "color": 14,
+      "id": "fixed-bed-extension-40490",
+      "includeInBom": true,
+      "meshId": "40490.dat",
+      "parent": "frame",
+      "partId": "40490",
+      "position": [
+        48.0,
+        -136.0,
+        56.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    "lower-plate-11478": {
+      "color": 14,
+      "id": "lower-plate-11478",
+      "includeInBom": true,
+      "meshId": "11478.dat",
+      "parent": "frame",
+      "partId": "11478",
+      "position": [
+        8.0,
+        -42.0,
+        48.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "upper-plate-11478_counterfactual_return_only": {
+      "color": 14,
+      "id": "upper-plate-11478_counterfactual_return_only",
+      "includeInBom": true,
+      "meshId": "11478.dat",
+      "parent": "frame",
+      "partId": "11478",
+      "position": [
+        8.0,
+        -34.0,
+        48.0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "conditionalStatic74OnlyNoMotorSeparation": {
+    "allEarlier74FixedHighestY": -62.0,
+    "minY_of_localCandidateSet": -44.0,
+    "positiveSeparationYOnlyEvenWhileLocalPlateRotates": 18.0,
+    "scope": "Only original 21 old fixed pieces, not cameras, motors, outside foundation coupling, people or later blanket coverage."
+  },
+  "cubeVerticalApproachWithTemporaryUpperAndLowerParts": {
+    "Z+.50": {
+      "upper-plate-11478_counterfactual_return_only": {
+        "XYZmm": [
+          8.25144547,
+          -32.1,
+          28.45
+        ],
+        "cubeHeightAboveSeatMm": 3.8,
+        "i": 101
+      }
+    },
+    "center": {},
+    "jointMinus": {},
+    "jointPlus": {},
+    "nearPlus": {}
+  },
+  "fixedBaseForeignMatterStrictScreen": {
+    "fixed-bed-2780/24": {
+      "forbiddenForeignOnEntireSideInstall": {},
+      "signedNaturalShearWitness_05mmDigitalPerturbationOnly": {
+        "-1": {
+          "DK-outer-floor-two-ties-1": [
+            40.2811,
+            -136.0251,
+            26.395
+          ],
+          "fixed-bed-extension-40490": [
+            47.7189,
+            -136.0251,
+            26.395
+          ]
+        },
+        "1": {
+          "DK-outer-floor-two-ties-1": [
+            43.1188,
+            -135.9748,
+            26.395
+          ],
+          "fixed-bed-extension-40490": [
+            44.8812,
+            -135.9748,
+            26.395
+          ]
+        }
+      }
+    },
+    "fixed-bed-2780/32": {
+      "forbiddenForeignOnEntireSideInstall": {},
+      "signedNaturalShearWitness_05mmDigitalPerturbationOnly": {
+        "-1": {
+          "DK-outer-floor-two-ties-1": [
+            40.2811,
+            -136.0251,
+            34.395
+          ],
+          "fixed-bed-extension-40490": [
+            47.7189,
+            -136.0251,
+            34.395
+          ]
+        },
+        "1": {
+          "DK-outer-floor-two-ties-1": [
+            43.1188,
+            -135.9748,
+            34.395
+          ],
+          "fixed-bed-extension-40490": [
+            44.8812,
+            -135.9748,
+            34.395
+          ]
+        }
+      }
+    }
+  },
+  "lostBetweenFoundationAndLocalLiftingEye_xyz": [
+    -40.0,
+    94.0,
+    0.0
+  ],
+  "nativeApproachPaths": {
+    "Z_sleeve_restore_from_above_after_L_preassembly": {},
+    "add_upper_from_above": {},
+    "floor_extension_from_exterior": {},
+    "floor_pins_from_exterior_with_extension": {
+      "fixed-bed-2780/24": {
+        "fixed-bed-extension-40490": {
+          "XYZmm": [
+            51.2,
+            -136.4,
+            21.4796
+          ],
+          "i": 45,
+          "shift": [
+            15.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "fixed-bed-2780/32": {
+        "fixed-bed-extension-40490": {
+          "XYZmm": [
+            51.2,
+            -136.4,
+            29.4796
+          ],
+          "i": 45,
+          "shift": [
+            15.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "lower_before_installing_selected_new_Z_sleeve_from_above": {},
+    "lower_horizontal_inZ_attempt": {
+      "Z/actual4L/1": {
+        "XYZmm": [
+          8.5027,
+          -42.5405,
+          34.3
+        ],
+        "i": 91,
+        "shift": [
+          0.0,
+          0.0,
+          5.8
+        ]
+      }
+    },
+    "lower_with_Z_sleeve_still_installed_from_above": {
+      "Z-sleeve/1": {
+        "XYZmm": [
+          7.0189,
+          -36.2,
+          30.7176
+        ],
+        "i": 81,
+        "shift": [
+          0.0,
+          7.8,
+          0.0
+        ]
+      }
+    }
+  },
+  "nativeOpenHoleProfiles": {
+    "DK-outer-floor-two-ties-1/XZ24": {
+      "core": [
+        [],
+        [],
+        []
+      ],
+      "raw_wall": [
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ]
+      ]
+    },
+    "DK-outer-floor-two-ties-1/XZ32": {
+      "core": [
+        [],
+        [],
+        []
+      ],
+      "raw_wall": [
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ],
+        [
+          36.8,
+          43.2
+        ]
+      ]
+    },
+    "fixed-bed-extension-40490/XZ24": {
+      "core": [
+        [],
+        [],
+        []
+      ],
+      "raw_wall": [
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ]
+      ]
+    },
+    "fixed-bed-extension-40490/XZ32": {
+      "core": [
+        [],
+        [],
+        []
+      ],
+      "raw_wall": [
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ],
+        [
+          44.8,
+          51.2
+        ]
+      ]
+    },
+    "lower_portY/Z32.0": {
+      "centre": [
+        [],
+        [],
+        []
+      ],
+      "nearKeyProfiles": [
+        [],
+        [
+          -44.0,
+          -40.0
+        ],
+        [],
+        [
+          -44.0,
+          -40.0
+        ]
+      ]
+    },
+    "lower_portY/Z64.0": {
+      "centre": [
+        [],
+        [],
+        []
+      ],
+      "nearKeyProfiles": [
+        [],
+        [
+          -44.0,
+          -40.0
+        ],
+        [
+          -44.0,
+          -40.0
+        ],
+        [
+          -44.0,
+          -40.0
+        ]
+      ]
+    }
+  },
+  "nominalYPlanesAndAxes": {
+    "localPointForLaterInputXYZ": [
+      8.0,
+      -42.0,
+      64.0
+    ],
+    "lowerPlateY": [
+      -44.0,
+      -40.0
+    ],
+    "positiveZOriginalPadTopY": -44.0,
+    "positiveZParkedSleeveBottomY": -40.0,
+    "rootTwoActualPortsYZa": [
+      [
+        -136.0,
+        24.0
+      ],
+      [
+        -136.0,
+        32.0
+      ]
+    ],
+    "sameXOriginalLowerCollarTopY": -40.0,
+    "sameXParkedSleeveBottomY": -40.0
+  },
+  "physicalAcceptance": false,
+  "positiveLowerContactIfSleeveHeld_AndReverseFunctionalCountercase": {
+    "lowerFromRaisedPinnedHalfSleeve": {
+      "lower-plate-11478": {},
+      "upper-plate-11478_counterfactual_return_only": {
+        "XYZmm": [
+          7.0189,
+          -32.05,
+          30.7176
+        ],
+        "forcedPlateY": 3.95,
+        "sample": 1,
+        "stuckSleeveY": 4.0
+      }
+    },
+    "raise": {
+      "XYZmm": [
+        9.3384,
+        -39.95,
+        33.7973
+      ],
+      "forcedPlateY": 0.05,
+      "sample": 1,
+      "stuckSleeveY": 0.0
+    }
+  },
+  "poweredRelease": false,
+  "radiusChange_ifOutsidePlateStaysAttached": {
+    "old74": 44.329306046,
+    "withLower11478": 68.071726877
+  },
+  "retainedRealPart11478SourceSHA256": "61b24c21ff9f94a34efe16c178efc2c28b2d16b3d83c3e40c8010f1b987bd61e",
+  "scope": "Native admitted orientation (not actual hardware). True fixed lower foundation and lower shoe are deliberately NOT connected. No powered A placement, no sidewalls/full upper grip, new floor anchor does not mean its loads are certified. Whole committed envelope with any proposed coupler not inferred.",
+  "separateZFootLoadDirectionNotMotorIntegrated": true,
+  "source74Same": true,
+  "stockStatic": {
+    "X_same_lower_plate_counterfactual": {
+      "DK-cup-low-x-registration-half-bush-1-1--26": {
+        "XYZmm": [
+          35.4409,
+          -43.9991,
+          15.2
+        ],
+        "i": 0,
+        "shift": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "fixed-bed-2780/24": {
+      "DK-outer-floor-two-ties-1": {
+        "XYZmm": [
+          43.8299,
+          -133.5897,
+          21.9581
+        ],
+        "i": 0,
+        "shift": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "fixed-bed-extension-40490": {
+        "XYZmm": [
+          44.1701,
+          -133.5897,
+          21.9581
+        ],
+        "i": 0,
+        "shift": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "fixed-bed-2780/32": {
+      "DK-outer-floor-two-ties-1": {
+        "XYZmm": [
+          43.8299,
+          -133.5897,
+          29.9581
+        ],
+        "i": 0,
+        "shift": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "fixed-bed-extension-40490": {
+        "XYZmm": [
+          44.1701,
+          -133.5897,
+          29.9581
+        ],
+        "i": 0,
+        "shift": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "fixed-bed-extension-40490": {},
+    "lower-plate-11478": {},
+    "upper-plate-11478_counterfactual_return_only": {}
+  },
+  "togetherPrescribedRiseThenFall_NotAnActuation": {
+    "only_below": {
+      "allNewStrict": {},
+      "samples": 161
+    },
+    "with_upper_capture_test_only": {
+      "allNewStrict": {},
+      "samples": 161
+    }
+  }
+}
