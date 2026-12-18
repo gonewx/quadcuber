@@ -1,0 +1,45 @@
+{
+  "status": "HOLD",
+  "physicalCommands": 0,
+  "physicalFaceletsCommitted": 0,
+  "publishedRModelOnly": {
+    "revision": "1971170ae6e074b7973fab28b4feb0c8b06498b2",
+    "rawSha256": "7f37f32d022e57678529e8435566fa2012af9a7ee9a30d24cb10b30067dbf194",
+    "scope": "original R, ideal 56mm, frozen error corner; never actual fall, force or manufacturing tolerance",
+    "externalSweepsWithoutCandidatesSigns": [
+      -1,
+      1
+    ],
+    "fourSignedErrorCorners": 4,
+    "planeSufficientBeyondDeg": 0.614232101,
+    "planeGapAtZeroMm": -0.004270828,
+    "planeGapAtOneDegMm": 0.002664443,
+    "peakAtDeg": 53.130102354,
+    "peakGapMm": 0.195729172,
+    "reason": "EXTERNAL_CLEARANCE_NOT_DYNAMIC_CUSTODY"
+  },
+  "syntheticOnly": [
+    {
+      "reason": "STOPPING_TAIL_EXCEEDS_CERTIFIED_ARC",
+      "availableDeg": 0.55,
+      "withoutSensorGapDeg": 0.46,
+      "withSensorGapDeg": 0.62
+    },
+    {
+      "reason": "NEGATIVE_SIGN_REACTION_BELOW_DEMAND",
+      "dimensionlessRequirement": 1.05,
+      "positiveCapacity": 1.22,
+      "negativeCapacity": 1.03
+    },
+    {
+      "reason": "NEIGHBOR_LAYER_MOVED_MID_ARC_DESPITE_CORRECT_ENDPOINTS",
+      "neighborSamplesDeg": [
+        0,
+        0.22,
+        0
+      ],
+      "guaranteedMidAbsDeg": 0.19,
+      "illustrativeBoundDeg": 0.15
+    }
+  ]
+}

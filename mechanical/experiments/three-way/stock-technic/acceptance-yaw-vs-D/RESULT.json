@@ -1,0 +1,98 @@
+{
+  "reportClass": "EXCLUSIVELY_COMPUTED_COUNTERFACTUALS_NO_PHYSICAL_DATA",
+  "sourceCommit": "ffead0a764484d449eed4b536eb91ca47b781a4f",
+  "physical": {
+    "status": "HOLD",
+    "physicalAcceptance": false,
+    "commandsIssued": 0,
+    "physicalFaceletsCommitted": 0
+  },
+  "cases": [
+    {
+      "caseId": "legal-a",
+      "logicalMove": "U'",
+      "inputFaceletSha256": "d437beb6d344370f1bb5a4ec84f8c239f50483db7c3cd7c9b63a7437fbad533b",
+      "structureFirstGate": "STRUCTURE_ONLY_SYNTHETIC",
+      "hypotheticalAllowance": "Even granting valid pre-start prerequisites and the correct cup scalar, never assert measured action.",
+      "expected": {
+        "targetWorldFace": "D",
+        "deckDeltaDeg": -90,
+        "orientationPreserved": true,
+        "physicalModelRequired": "same as independent installed identity"
+      },
+      "witness": {
+        "sameCupDelta": true,
+        "targetStillFacesWorldD": true,
+        "yawIntrinsicChanges": 0,
+        "yawOrientationFixed": false,
+        "worldCenterDirectionChanges": [
+          "R",
+          "F",
+          "L",
+          "B"
+        ],
+        "intendedLayerIntrinsicChanges": 17,
+        "independentOracleAgrees": true
+      },
+      "sourceScope": {
+        "originModel": "600",
+        "disallowedDestination": "239",
+        "traceFileSha256": "59250ceae15cb540eaa0b583de68be01079089b299aa7cb5491ac25c97b58f38"
+      },
+      "rejections": {
+        "yawAsLayer": [
+          "RIGID_WORLD_ORIENTATION_CHANGED_IN_LAYER",
+          "WRONG_INTRINSIC_LAYER_DELTA"
+        ],
+        "scopeSwap": [
+          "MECHANICAL_EVIDENCE_BUILD_MISMATCH"
+        ]
+      },
+      "sameScopeMathControl": "MATHEMATICALLY_CONSISTENT_ONLY",
+      "committedFacelets": 0
+    },
+    {
+      "caseId": "legal-b",
+      "logicalMove": "R2",
+      "inputFaceletSha256": "4afc221add18778b8cfb968332f537f0070cdae321742f1a79526633f7ab1a9a",
+      "structureFirstGate": "STRUCTURE_ONLY_SYNTHETIC",
+      "hypotheticalAllowance": "Even granting valid pre-start prerequisites and the correct cup scalar, never assert measured action.",
+      "expected": {
+        "targetWorldFace": "D",
+        "deckDeltaDeg": 180,
+        "orientationPreserved": true,
+        "physicalModelRequired": "same as independent installed identity"
+      },
+      "witness": {
+        "sameCupDelta": true,
+        "targetStillFacesWorldD": true,
+        "yawIntrinsicChanges": 0,
+        "yawOrientationFixed": false,
+        "worldCenterDirectionChanges": [
+          "U",
+          "F",
+          "D",
+          "B"
+        ],
+        "intendedLayerIntrinsicChanges": 18,
+        "independentOracleAgrees": true
+      },
+      "sourceScope": {
+        "originModel": "600",
+        "disallowedDestination": "239",
+        "traceFileSha256": "4e2c2fc3df08b899d95337bf685c380b69a71a8f3f478bf4635264f5cd7ad9af"
+      },
+      "rejections": {
+        "yawAsLayer": [
+          "RIGID_WORLD_ORIENTATION_CHANGED_IN_LAYER",
+          "WRONG_INTRINSIC_LAYER_DELTA"
+        ],
+        "scopeSwap": [
+          "MECHANICAL_EVIDENCE_BUILD_MISMATCH"
+        ]
+      },
+      "sameScopeMathControl": "MATHEMATICALLY_CONSISTENT_ONLY",
+      "committedFacelets": 0
+    }
+  ]
+}
