@@ -1,0 +1,201 @@
+{
+  "added_actuator_count": 0,
+  "candidate_60483": {
+    "all_clock_rotating_full_native_radius_upper_mm": 11.6,
+    "axial_thickness_mm": 8.0,
+    "crosshole_sidewall_full_width_count": 44,
+    "mesh_triangles": 536,
+    "positive_axial_hard_walls_in_mating_full_depth_key_flanks": false,
+    "their_normal_Z_abs_max_unscaled": 0.0,
+    "true_pin_axis_offset_mm": 8.0
+  },
+  "drawing_range_mm_not_mesh": {
+    "case_boss_contact_detail_unmeasured": true,
+    "cross_output_axle_category_only": true,
+    "datasheet": "https://nettigo.eu/attachments/589",
+    "loaded_torque_not_taken_from_catalogue": true,
+    "mfg_shoulder_to_tip_nominal_axial_mm": [
+      0.0,
+      5.6
+    ],
+    "model": "JiBei DP3009-01/JM9G Rev.A, GKRD-03-JY-0905, pp3 and 5"
+  },
+  "four_posts_not_touched": true,
+  "hardware_operated": false,
+  "matched_measurement_rows": "not_measured",
+  "mechanical_interfaces_reference_only_not_robot": true,
+  "nominal_standard_shape_test": {
+    "aligned_axial_query_count": 227,
+    "aligned_samples_first_axial_hits_if_any": {},
+    "insertion_overlap_if_axial_gap_mm": {
+      "0.0": 5.6,
+      "0.4": 5.2,
+      "0.8": 4.8,
+      "1.6": 4.0,
+      "4.0": 1.6,
+      "5.5": 0.1,
+      "5.6": 0.0,
+      "6.0": 0.0
+    },
+    "minimum_straight_travel_interaction_envelope_W_to_fully_expose_nominal_shaft_mm": [
+      0.0,
+      13.6
+    ],
+    "no_friction_or_clutch_as_mechanical_keeper": true,
+    "not_manufactured_servo_mesh": true,
+    "positive_and_negative_clock_flanges_signed_samples": {
+      "-1": {
+        "-0.0": null,
+        "-0.025": [
+          -0.0005,
+          -2.3999,
+          5.5927
+        ],
+        "-0.05": [
+          -0.001,
+          -2.3998,
+          5.5853
+        ],
+        "-0.125": [
+          -0.0026,
+          -2.3995,
+          5.5634
+        ],
+        "-0.25": [
+          -0.0052,
+          -2.399,
+          5.5268
+        ],
+        "-0.5": [
+          -0.0105,
+          -2.3979,
+          5.4536
+        ],
+        "-1.0": [
+          -0.0209,
+          -2.3958,
+          5.3074
+        ],
+        "-10.0": [
+          -0.2065,
+          -2.3589,
+          2.7126
+        ],
+        "-2.0": [
+          -0.0418,
+          -2.3917,
+          5.0158
+        ],
+        "-25.0": [
+          -0.8,
+          -2.2276,
+          2.571
+        ],
+        "-45.0": [
+          -0.8,
+          -1.9314,
+          3.1947
+        ],
+        "-5.0": [
+          -0.1039,
+          -2.3793,
+          4.1463
+        ]
+      },
+      "1": {
+        "0.0": null,
+        "0.025": [
+          0.3456,
+          -2.3313,
+          0.7754
+        ],
+        "0.05": [
+          0.3951,
+          -2.3214,
+          0.097
+        ],
+        "0.125": [
+          0.4333,
+          -2.3138,
+          3.8554
+        ],
+        "0.25": [
+          0.4496,
+          -2.3106,
+          3.7385
+        ],
+        "0.5": [
+          0.4619,
+          -2.3082,
+          3.7157
+        ],
+        "1.0": [
+          0.4756,
+          -2.3054,
+          3.7818
+        ],
+        "10.0": [
+          0.6609,
+          -2.2686,
+          2.0036
+        ],
+        "2.0": [
+          0.4977,
+          -2.301,
+          3.9713
+        ],
+        "25.0": [
+          1.3021,
+          -0.8993,
+          3.2552
+        ],
+        "45.0": [
+          1.9314,
+          -0.8,
+          3.1947
+        ],
+        "5.0": [
+          0.5593,
+          -2.2888,
+          0.5924
+        ]
+      }
+    },
+    "rotating_reference_is_stock_3705_unmodified_profile": true,
+    "where_the_hub_can_withdraw_mm": 5.6,
+    "wrong_clock_insertion_native_witnesses_not_CCD": {
+      "-5.0": {
+        "first_queried_intersecting_gap_mm": 5.575,
+        "initial_gap_mm": 8.0,
+        "previous_queried_nonintersecting_gap_mm": 5.6,
+        "strict_world_mm": [
+          -0.2092,
+          -2.3909,
+          5.575
+        ]
+      },
+      "5.0": {
+        "first_queried_intersecting_gap_mm": 5.575,
+        "initial_gap_mm": 8.0,
+        "previous_queried_nonintersecting_gap_mm": 5.6,
+        "strict_world_mm": [
+          0.2092,
+          -2.3909,
+          5.575
+        ]
+      }
+    }
+  },
+  "origin_and_axes": "W=Z from catalogue reference output shoulder outward; crank pin at U=0,V=8 mm, W-axis parallel to shaft",
+  "refuse_calling_an_oem_servo_torque_proof_while_profile_unmeasured": true,
+  "remote_written": false,
+  "sequence_reasoning": "Approach from +W with key clock and load isolated; overlap decreases symmetrically under withdrawal. No populated service/case corridor or independently grounded axial keeper has been established. Reverse assembly is a geometric path of the isolated interface, not installation instructions.",
+  "source_hashes": {
+    "generated/mechanical/models/FB0-held.mpd": "ab3e86fbcc83fba6a4389795fb5d851b249f7ffec6d83e22e119ba564451e81e",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/build_geekservo_drive_coupon.py": "0aa9b9fca395ee98dd5fd4bee609eba01029d4b1c96b32e71ebf9e776ce02782",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/geekservo-fit/geekservo-interface-measurements.csv": "2ff4c9b0ed72bd3a4f06b9792c2d1020721a8921bd6ea06fd35b84c0d88a74cd",
+    "mechanical/experiments/three-way/stock-technic/turntable/correction/native_check.py": "85b37458f1191b2094f511cbe0b9765a0472f88e0223844c6ab7a93b929eeabb"
+  },
+  "status": "HOLD_DIRECT_60483_SIGNED_KEY_IS_ONLY_LOCAL_NOMINAL_GAUGE_AND_HAS_NO_AXIAL_RETENTION",
+  "unrelated_fixed_stop_frame_or_control_not_edited": true
+}

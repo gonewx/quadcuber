@@ -1,0 +1,1239 @@
+{
+  "candidate_design_gate": "independent W/roll hard envelope with both tire normals surviving V/pitch after real tray handoff; no substitution between signs",
+  "native_inputs_sha_index": "55dc37ef67b38b8a75197df26c61935add9338478d262e99edb14d28aeb02362",
+  "no_contact_force_or_actual_slippage_assumed": true,
+  "old_root_design_no_datum_adjustment_inferred": true,
+  "original_native_CAD_preserved": true,
+  "selected_example_disturbances_not_a_field_error_or_physical_tolerance": true,
+  "source": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+  "state": "HOLD: controlled digitally isolated cases; no root repair, motor or hardware accepted",
+  "units": "mm, deg; U=world R, V down, W cross-layer",
+  "wings": {
+    "L": {
+      "drive_axis_station_to_old_nominal_crown_world_U_mm": 80.37911901761257,
+      "endpoint_control_cases": {
+        "V_and_pitch": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.722930795294758,
+                28.110147343569135,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": 0.11014734356913536,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": 0.11014734356913536
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.51991095147227,
+                -27.280938946554205,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.7190610534457953,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.7190610534457953
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.3271347775600333,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 305,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.3271347775600333,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0.12,
+            0,
+            0,
+            0.21
+          ]
+        },
+        "V_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                27.815729171917805,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.18427082808219453,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.18427082808219453
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                -27.575729171917803,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4242708280821965,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.4242708280821965
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.998232917577738,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 305,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.998232917577738,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0.12,
+            0,
+            0,
+            0
+          ]
+        },
+        "W_and_roll": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                27.587255716642897,
+                -4.8397040906554984
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                -27.587255716642897,
+                2.339704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 414,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+              "axial_bound_mm": -1.081911301878538,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": -1.4878912737006615,
+              "sufficient_lower_bound_mm": -1.081911301878538,
+              "triangle": 118
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.3221413106045468,
+              "id": 314,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.7560442752980236,
+              "sufficient_lower_bound_mm": 1.3221413106045468,
+              "triangle": 116
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {
+            "W-1@-10deg": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": -10.0,
+              "id": 304,
+              "layer_point_mm": [
+                -27.151344505902955,
+                27.2453063845878,
+                -9.845567307443126
+              ],
+              "minimum_strict_interior_depth_mm": 0.5122339741097921,
+              "part": "32449.dat",
+              "triangle": 120,
+              "world_point_mm": [
+                -22.007756770457796,
+                31.546170455392144,
+                -9.845567307443126
+              ]
+            }
+          },
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            -1.25,
+            -2.0,
+            0
+          ]
+        },
+        "W_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                27.695729171917804,
+                -3.8747360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                -27.695729171917804,
+                -3.8747360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 0.08333333333333393,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": -0.30029086005222894,
+              "sufficient_lower_bound_mm": 0.08333333333333393,
+              "triangle": 116
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 2.583333333333334,
+              "id": 305,
+              "oem": "32449.dat",
+              "radial_bound_mm": 2.251099931830808,
+              "sufficient_lower_bound_mm": 2.583333333333334,
+              "triangle": 112
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            -1.25,
+            0,
+            0
+          ]
+        },
+        "both_groups": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.722930795294758,
+                28.00149453669897,
+                -4.849979136666201
+              ],
+              "full_tire_supporting_plane_gap_mm": 0.0014945366989707054,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": 0.0014945366989707054
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.51991095147227,
+                -27.17264506951962,
+                2.3294160601574925
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.8273549304803787,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 414,
+              "signed_true_face_separation_mm": -0.8273549304803787
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+              "axial_bound_mm": -1.0925612846939448,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": -1.0658791397653857,
+              "sufficient_lower_bound_mm": -1.0658791397653857,
+              "triangle": 118
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.2938342091144612,
+              "id": 314,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.1009970608250157,
+              "sufficient_lower_bound_mm": 1.2938342091144612,
+              "triangle": 476
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {
+            "W-1@-10deg": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": -10.0,
+              "id": 304,
+              "layer_point_mm": [
+                -27.31555870336237,
+                27.66888638635981,
+                -9.77019870563586
+              ],
+              "minimum_strict_interior_depth_mm": 0.3311136136401913,
+              "part": "32449.dat",
+              "triangle": 120,
+              "world_point_mm": [
+                -22.095922289866643,
+                31.99183082129401,
+                -9.77019870563586
+              ]
+            }
+          },
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0.12,
+            -1.25,
+            -2.0,
+            0.21
+          ]
+        },
+        "centered": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                27.695729171917804,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                -27.695729171917804,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.8946985381851817,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 305,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.8946985381851817,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mirror_V_sign": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.51991095147227,
+                27.280938946554205,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.7190610534457953,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.7190610534457953
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.722930795294758,
+                -28.110147343569135,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": 0.11014734356913536,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": 0.11014734356913536
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.46269942031042177,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 305,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.46269942031042177,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            -0.12,
+            0,
+            0,
+            -0.21
+          ]
+        },
+        "mirror_W_sign": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                27.587255716642897,
+                4.8397040906554984
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 350,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                -27.587255716642897,
+                -2.339704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.3221413106045468,
+              "id": 313,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.6358592259613545,
+              "sufficient_lower_bound_mm": 1.3221413106045468,
+              "triangle": 116
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+              "axial_bound_mm": -1.0953101440730801,
+              "id": 305,
+              "oem": "32449.dat",
+              "radial_bound_mm": -1.4878912737006615,
+              "sufficient_lower_bound_mm": -1.0953101440730801,
+              "triangle": 476
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {
+            "W+1@-10deg": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": -10.0,
+              "id": 305,
+              "layer_point_mm": [
+                -27.029991331900334,
+                27.378269393816993,
+                9.845567307443126
+              ],
+              "minimum_strict_interior_depth_mm": 0.5122339741097921,
+              "part": "32449.dat",
+              "triangle": 121,
+              "world_point_mm": [
+                -21.865158439597614,
+                31.656040700225237,
+                9.845567307443126
+              ]
+            }
+          },
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            1.25,
+            2.0,
+            0
+          ]
+        },
+        "pitch_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.722930795294758,
+                27.990147343569134,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.009852656430865636,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.009852656430865636
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.51991095147227,
+                -27.400938946554206,
+                -2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.5990610534457943,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.5990610534457943
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.223535598282787,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 305,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.223535598282787,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            0,
+            0,
+            0.21
+          ]
+        },
+        "roll_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                27.587255716642897,
+                -3.589704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 312,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                -23.620880982387433,
+                -27.587255716642897,
+                3.589704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 321,
+              "original_true_triangle_ix": 414,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 0.11947441293319194,
+              "id": 304,
+              "oem": "32449.dat",
+              "radial_bound_mm": -0.5556099081726416,
+              "sufficient_lower_bound_mm": 0.11947441293319194,
+              "triangle": 116
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 0.11947441293319194,
+              "id": 314,
+              "oem": "32449.dat",
+              "radial_bound_mm": -0.4367307684962256,
+              "sufficient_lower_bound_mm": 0.11947441293319194,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            0,
+            -2.0,
+            0
+          ]
+        }
+      },
+      "example_axial_separation_sufficient_hard_halfwidth_mm_not_a_part_tolerance": 6.751775911114128,
+      "original_cheek_max_abs_V_mm": 38.27191071158513,
+      "original_hard_cheeks_closed_actual_W_halfwidth_mm": 8.0,
+      "pivot": {
+        "original_id": 282,
+        "world_uvw_mm": [
+          -104.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "R": {
+      "drive_axis_station_to_old_nominal_crown_world_U_mm": 80.37911901761257,
+      "endpoint_control_cases": {
+        "V_and_pitch": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.722930795294758,
+                28.110147343569135,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": 0.11014734356913536,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": 0.11014734356913536
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.51991095147227,
+                -27.280938946554205,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.7190610534457953,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.7190610534457953
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.3271347775600333,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 137,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.3271347775600333,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0.12,
+            0,
+            0,
+            -0.21
+          ]
+        },
+        "V_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                27.815729171917805,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.18427082808219453,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.18427082808219453
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                -27.575729171917803,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4242708280821965,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.4242708280821965
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.998232917577738,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 137,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.998232917577738,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0.12,
+            0,
+            0,
+            0
+          ]
+        },
+        "W_and_roll": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                27.587255716642897,
+                -4.8397040906554984
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 350,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                -27.587255716642897,
+                2.339704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+              "axial_bound_mm": -1.0953101440730801,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": -1.4878912737006615,
+              "sufficient_lower_bound_mm": -1.0953101440730801,
+              "triangle": 476
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.3221413106045468,
+              "id": 146,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.6358592259613545,
+              "sufficient_lower_bound_mm": 1.3221413106045468,
+              "triangle": 116
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {
+            "W-1@+10deg": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": 10.0,
+              "id": 138,
+              "layer_point_mm": [
+                27.029991331900334,
+                27.378269393816993,
+                -9.845567307443126
+              ],
+              "minimum_strict_interior_depth_mm": 0.5122339741097921,
+              "part": "32449.dat",
+              "triangle": 121,
+              "world_point_mm": [
+                21.865158439597614,
+                31.656040700225237,
+                -9.845567307443126
+              ]
+            }
+          },
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            -1.25,
+            -2.0,
+            0
+          ]
+        },
+        "W_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                27.695729171917804,
+                1.3747360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                -27.695729171917804,
+                1.3747360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 0.08333333333333393,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": -0.30029086005222894,
+              "sufficient_lower_bound_mm": 0.08333333333333393,
+              "triangle": 116
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 2.583333333333334,
+              "id": 137,
+              "oem": "32449.dat",
+              "radial_bound_mm": 2.251099931830808,
+              "sufficient_lower_bound_mm": 2.583333333333334,
+              "triangle": 112
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            -1.25,
+            0,
+            0
+          ]
+        },
+        "both_groups": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.722930795294758,
+                28.00149453669897,
+                -4.849979136666201
+              ],
+              "full_tire_supporting_plane_gap_mm": 0.0014945366989707054,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 350,
+              "signed_true_face_separation_mm": 0.0014945366989707054
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.51991095147227,
+                -27.17264506951962,
+                2.3294160601574925
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.8273549304803787,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.8273549304803787
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+              "axial_bound_mm": -1.0774281174734899,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": -1.4000133570267579,
+              "sufficient_lower_bound_mm": -1.0774281174734899,
+              "triangle": 474
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.3252634220831556,
+              "id": 146,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.1009970608250157,
+              "sufficient_lower_bound_mm": 1.3252634220831556,
+              "triangle": 499
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {
+            "W-1@+10deg": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": 10.0,
+              "id": 138,
+              "layer_point_mm": [
+                27.320872751677538,
+                27.659770849010894,
+                -9.849307418172554
+              ],
+              "minimum_strict_interior_depth_mm": 0.34022915098910644,
+              "part": "32449.dat",
+              "triangle": 121,
+              "world_point_mm": [
+                22.102738502296393,
+                31.983776544245888,
+                -9.849307418172554
+              ]
+            }
+          },
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0.12,
+            -1.25,
+            -2.0,
+            -0.21
+          ]
+        },
+        "centered": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                27.695729171917804,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                -27.695729171917804,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.3042708280821955,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.3042708280821955
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.8946985381851817,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 137,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.8946985381851817,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "mirror_V_sign": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.51991095147227,
+                27.280938946554205,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.7190610534457953,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.7190610534457953
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.722930795294758,
+                -28.110147343569135,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": 0.11014734356913536,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": 0.11014734356913536
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.46269942031042177,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 137,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.46269942031042177,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            -0.12,
+            0,
+            0,
+            0.21
+          ]
+        },
+        "mirror_W_sign": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                27.587255716642897,
+                4.8397040906554984
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                -27.587255716642897,
+                -2.339704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 414,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.3221413106045468,
+              "id": 147,
+              "oem": "32449.dat",
+              "radial_bound_mm": 0.7560442752980236,
+              "sufficient_lower_bound_mm": 1.3221413106045468,
+              "triangle": 116
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": false,
+              "axial_bound_mm": -1.081911301878538,
+              "id": 137,
+              "oem": "32449.dat",
+              "radial_bound_mm": -1.4878912737006615,
+              "sufficient_lower_bound_mm": -1.081911301878538,
+              "triangle": 118
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {
+            "W+1@+10deg": {
+              "angle_applied_about_W": true,
+              "cube_angle_deg": 10.0,
+              "id": 137,
+              "layer_point_mm": [
+                27.151344505902955,
+                27.2453063845878,
+                9.845567307443126
+              ],
+              "minimum_strict_interior_depth_mm": 0.5122339741097921,
+              "part": "32449.dat",
+              "triangle": 120,
+              "world_point_mm": [
+                22.007756770457796,
+                31.546170455392144,
+                9.845567307443126
+              ]
+            }
+          },
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            1.25,
+            2.0,
+            0
+          ]
+        },
+        "pitch_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.722930795294758,
+                27.990147343569134,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.009852656430865636,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 222,
+              "signed_true_face_separation_mm": -0.009852656430865636
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.51991095147227,
+                -27.400938946554206,
+                2.6247360000000004
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.5990610534457943,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.5990610534457943
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.223535598282787,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 1.333333333333334,
+              "id": 137,
+              "oem": "32449.dat",
+              "radial_bound_mm": 1.223535598282787,
+              "sufficient_lower_bound_mm": 1.333333333333334,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            0,
+            0,
+            -0.21
+          ]
+        },
+        "roll_only": {
+          "actual_leading_tire_faces": {
+            "V+": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                27.587255716642897,
+                -3.589704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 145,
+              "original_true_triangle_ix": 350,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            },
+            "V-": {
+              "face_footprint_mesh_uvw_mm": [
+                23.620880982387433,
+                -27.587255716642897,
+                3.589704090655499
+              ],
+              "full_tire_supporting_plane_gap_mm": -0.4127442833571031,
+              "native_original_part_id": 154,
+              "original_true_triangle_ix": 286,
+              "signed_true_face_separation_mm": -0.4127442833571031
+            }
+          },
+          "fixed_case_full_union_signed_quarter_and_half_bounds_hard": {
+            "-1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 0.11947441293319194,
+              "id": 138,
+              "oem": "32449.dat",
+              "radial_bound_mm": -0.5556099081726416,
+              "sufficient_lower_bound_mm": 0.11947441293319194,
+              "triangle": 117
+            },
+            "1:hard": {
+              "all_parameter_domain_and_full_signed_quarter_half_union_clear": true,
+              "axial_bound_mm": 0.11947441293319194,
+              "id": 146,
+              "oem": "32449.dat",
+              "radial_bound_mm": -0.5556099081726416,
+              "sufficient_lower_bound_mm": 0.11947441293319194,
+              "triangle": 114
+            }
+          },
+          "independently_turning_adjacent_layer_exact_hard_triangle_samples": {},
+          "original_hard_own_zero_angle_witnesses": [],
+          "world_dV_dW_rollU_pitchW": [
+            0,
+            0,
+            -2.0,
+            0
+          ]
+        }
+      },
+      "example_axial_separation_sufficient_hard_halfwidth_mm_not_a_part_tolerance": 6.751775911114128,
+      "original_cheek_max_abs_V_mm": 38.27191071158513,
+      "original_hard_cheeks_closed_actual_W_halfwidth_mm": 8.0,
+      "pivot": {
+        "original_id": 115,
+        "world_uvw_mm": [
+          104.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}
