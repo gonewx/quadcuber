@@ -27,6 +27,12 @@
 - **真单手：** [G2 两路底脚](in-hand/palm-g2-dual-stock-seats/)能形成真实支撑域，但旧柱仍承重时不能推断新脚各自分载。[独立移动笼](in-hand/palm-g2-candidate-moving-cage/)只是数字随动，横偏约 2.125 mm 的故障对照能失去两个支点，仍不能撤柱。
 - **演示：** [七份静态原厂引用索引](native-viewer/static-native-source-index.json)不启用动作键；[两组合法乱方附表](acceptance-route-debug/STATIC-NATIVE-APPENDIX.md)保留六条机械路线均停在首步。数字复原没有冒充实机。
 
+## 前鞋与原销、分体肩的复跑更新
+
+- **四臂：** [前鞋与原 2780 同退](four-arm/recoverable-front-cassettes/)而非从模型删除残销。已知托盘由独立支点抬持 0.40 mm，两个高度都复现：两侧实际侧退 8 mm 后，硬托的第一严格碰撞样点是下移 4.05 mm；仅一侧退到位、另一侧掉鞋留下销，首样点是 0.85 mm。数字托持不是实际承重；保持、抗滚和载荷尚未过门。
+- **单臂＋转台：** [低 61 的 X 向末端](turntable/independent-61-M-X-slot-screen/)仅证局部约 1 mm 输出，不能由运动游标推断导向已固定。另一个 74 样机的[分体肩](turntable/independent-74-split-stock-shoulder/)和[右侧低绕](turntable/independent-74-split-right-underroute/)可出现夹套止面，但真实安装与独立防上爬未成立，不借低 61 结论。
+- **真单手：** [旧冠短轴盒的接驳座](in-hand/palm-g2-short-axle-box/)保留局部回力练习，不是现有驱动已接入，也不证明转层与换握。
+
 ## 预览与实机的边界
 
 [一条命令生成三种局部 3D 的统一入口](native-viewer/three-local-previews/)。[五份现有局部页的实浏览器检查](native-viewer/three-local-previews/FIVE-LOCAL-CHROMIUM-HOLD.md)只通过精确输入预检，未启动浏览器。新增的[原腕足与独立空杯两份静态原件引用](native-viewer/first-same-revision-diagnostics/)没有动作键，不能与旧页动作合并。
