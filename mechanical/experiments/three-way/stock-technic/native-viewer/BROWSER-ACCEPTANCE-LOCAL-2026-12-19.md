@@ -14,8 +14,6 @@ OUT=/path/to/new-preview-directory
 CHROMIUM=/absolute/path/to/chromium
 GIT_NO_LAZY_FETCH=1 GIT_ALLOW_PROTOCOL='' GIT_TERMINAL_PROMPT=0 \
   sh "$V/three-local-previews/build-all.sh" "$PWD" "$OUT"
-env -u PYTHONOPTIMIZE python3 -B "$V/three-local-previews/chromium-smoke.py" \
-  --previews "$OUT" --chromium "$CHROMIUM"
 ```
 
 构建脚本只生成页面和本地入口，不会跑各页的 CPU 检查。要核对本次构建，在同一工作树另外执行：
@@ -26,7 +24,7 @@ d108724b13776911dff533146786162596be80afaa5b0563955d64fd3a3fe836  11478-LOCAL-HO
 d1e0c77aa7d50f614990915566ec54e4d21fd4845bd35055206d17ef2bc18026  239-bound-HOLD.html
 6680c8621f8a6677a3fd5a7cd3f0eab75ee21dd2c121483162a83cd929bae877  Palm-16-24-LOCAL-HOLD.html
 SUMS
-)
+) || exit 1
 for lane in four-arm-11478-local-preview orthogonal239-bound-preview palm-16-24-drive-local-preview; do
   env -u PYTHONOPTIMIZE -u QC239_TEST_STAGING -u NODE_OPTIONS \
     GIT_NO_LAZY_FETCH=1 GIT_ALLOW_PROTOCOL='' GIT_TERMINAL_PROMPT=0 \
@@ -35,6 +33,13 @@ done
 ```
 
 这些命令需完整本地历史、Python 和 NumPy 2.3.5、Node、Git 与 GNU coreutils。每个验证器在临时目录独立重建，不检查整机操作，也不代替 Chromium、键盘或手机触控验收。
+
+上述检查通过后，浏览器是独立的验收步骤。当前固定版单手页仍有前述已知阻塞，因此不要用这批命令报告三页浏览器通过：
+
+```sh
+env -u PYTHONOPTIMIZE python3 -B "$V/three-local-previews/chromium-smoke.py" \
+  --previews "$OUT" --chromium "$CHROMIUM"
+```
 
 这一批是薄夹 11478、转台 239 守护版和单手 16/16＋24。只有报告的 `PASS_EXACT_LOCAL_CHROMIUM` 才表示临时测试页真实渲染并接受相机拖动、滚轮和切换证据样点。相机手势须改变实际画布像素但不改变姿态键。预检、CPU 或匹配文件哈希都不是该通过。
 
