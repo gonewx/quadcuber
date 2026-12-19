@@ -4,7 +4,8 @@ Run in this directory using Python 3. The two bundles are the cases included in 
 
 ```sh
 set -o pipefail
-python3 -B -m unittest -v
+python3 -B -m unittest -v  # portable semantic tests; artifact suite skips if not supplied
+QC600_HTML=/path/to/600-offline-trace-review.html python3 -B -m unittest -v
 python3 -B gate.py /path/to/600-offline-trace-review.html | cmp - result.json
 ```
 
