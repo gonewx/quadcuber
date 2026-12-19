@@ -1,0 +1,9 @@
+# Four-arm orthogonal stock pivot package: HOLD
+
+With fixed 6632 crosspieces moved to U126/U134 and separate forward saddle positions, the turning 6632 remains at U112. Another stock 6632 at [116,0,0], perpendicular to the moving bar, has central round bore along U and two keyed support holes at V±8, W0. Pose basis is the previous [V,U,W] rotated +90° about U (model coordinates mm). A genuine 3673 centered [114,0,0] spans both adjacent round bore areas. This uses true 6632 round holes instead of coercing the keyed holes of 39793 or 32523 into a rotational bearing.
+
+Two genuine 3706 on the U axis, each centered [132,±8,0], engage those side holes and the corresponding stock openings of the fixed original 39793. The nominal shaft U interval is [108.2,155.8], spanning the 4 mm orthogonal support and 7.8 mm of the old receiver. Mesh geometry verifies stationary package and a path for transverse reaction to the existing fixed original stock member; actuator torque, joint fit and axial retention have not been measured.
+
+In an independent exact mesh run, every transformed cuff, shaft, pivot and orthogonal support fits its static position without angled pivot. At −10°, 0° and +10°, the moving rocker has no unrelated strict contact; nonzero-angle hits are solely the intended round pivot mate, listed without treating elastic snap as established. Both localized original-axis saddles remain unanchored; the new support shaft ends have no proved positive axial keeper. True sequential threading and full stroke of the equalizer links or tray have not been demonstrated here.
+
+Recomputed local JSON SHA-256 `d3b66b748872af1c57fb02d0d452ff95de29411467b5f3b6b720089f646d2c7b`. All checks preserve the original scene besides explicit stock additions; no browser, test rig or physical cube action.
