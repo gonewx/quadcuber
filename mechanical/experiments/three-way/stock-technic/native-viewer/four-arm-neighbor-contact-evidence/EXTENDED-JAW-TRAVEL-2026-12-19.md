@@ -1,0 +1,7 @@
+# Extended independent-jaw screen: HOLD
+
+Same exact frozen V104 model, two imposed signed biases, same sharp 56 mm cube and mesh checks as INDEPENDENT-JAW-TRAVEL-2026-12-19.md. Eight new commanded angles per bias (±120°, ±135°, ±160°, ±180°). Each guide offset is set independently to local tangency first; exact static mesh scans followed. None of the 16 added states shows strict intersection with either tested cubical slab at the solved pose. Together with the 22 prior states, the largest observed pad-travel spread is now 2.589711 mm between the two local guide coordinates, and the overall local q range is −1.148185…+1.441526 mm. Not continuous collision clearance, force, safe travel or physical tolerance. Raw added states: local JSON SHA-256 `60e1376c96caacc4721df03be17bec2746de9a4ac16e15f48e4a0f928efe4d72`.
+
+The 8 mm lever ideal half-difference demand goes to ~1.295 mm, ~9.31°, and about 0.105 mm transverse end movement. Published U112 candidate was checked at only ±9.125°, and used 32523 as a packaging mesh; it is not qualified by this new range.
+
+Separate native pivot clarification: a rotating 3706 cross axle keyed at 0°/90° shows strict-fit interference with 32523 and 39793 at the sampled intermediate angles. Do not promote either keyed hole to a round bearing. 6632 exposes a genuine middle round pin hole; axial keeper, frame bracket, clocked ends and compliant/snap pin assembly still require specific proof.
