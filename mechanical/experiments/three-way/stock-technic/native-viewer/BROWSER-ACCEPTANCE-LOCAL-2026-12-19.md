@@ -1,0 +1,37 @@
+# 两套本地 3D 浏览器验收入口
+
+三案均未做整机解方验收。此页区分两批**互不替代**的局部 HTML。源文件、输出哈希和 CPU 矩阵已核；当前未实跑真实 Chromium、WebGL、拖动或缩放。GitHub 文件页不执行本地 HTML。
+
+## 先做三案当前局部预览
+
+在已有 Python、NumPy、Node、Playwright 和可用 Chromium 的获准 Linux 工作树，从实验分支仓根执行。工作树须有固定的原始 Git 对象（见各构建入口），目录必须新建，不覆盖已有输出：
+
+```sh
+V=mechanical/experiments/three-way/stock-technic/native-viewer
+OUT=/path/to/new-preview-directory
+CHROMIUM=/absolute/path/to/chromium
+GIT_NO_LAZY_FETCH=1 GIT_ALLOW_PROTOCOL='' GIT_TERMINAL_PROMPT=0 \
+  sh "$V/three-local-previews/build-all.sh" "$PWD" "$OUT"
+env -u PYTHONOPTIMIZE python3 -B "$V/three-local-previews/chromium-smoke.py" \
+  --previews "$OUT" --chromium "$CHROMIUM"
+```
+
+这一批是薄夹 11478、转台 239 守护版和单手 16/16＋24。只有报告的 `PASS_EXACT_LOCAL_CHROMIUM` 才表示临时测试页真实渲染并接受相机拖动、滚轮和切换证据样点。相机手势须改变实际画布像素但不改变姿态键。预检、CPU 或匹配文件哈希都不是该通过。
+
+## 另一批独立试验：R8、单掌轴盒、外置 50
+
+从 [local-action-source](local-action-source/) 和 [离线输入门](preflight/OFFLINE-INPUTS.md) 准备三份固定的 HTML。在允许本地浏览器读精确文件和写报告的环境执行：
+
+```sh
+# ACTIONS 指三份固定页目录；REPORT 指已存在的本次独立输出目录。
+env -u PYTHONOPTIMIZE python3 -B "$V/browser-ci/real-browser-smoke.py" \
+  --chromium "$CHROMIUM" \
+  --r8 "$ACTIONS/R8-R3706-ORIGINAL-FEED-LOCAL-HOLD.html" \
+  --palm "$ACTIONS/PALM-CASSETTE-14-SOURCE-STEPS-HOLD.html" \
+  --table "$ACTIONS/QuadCuber-outboard50-shaft-fault-5-LOCAL-HOLD.html" \
+  --report "$REPORT/actions.json"
+```
+
+仅 `PASS_REAL_CHROMIUM_WEBGL_AND_INPUT` 算本地真浏览器通过；`--preflight` 即使退出 0 也不能算通过。不得用 Python `-O` 或开启 `PYTHONOPTIMIZE`，否则会跳过部分姿态断言。触控模拟不是手机 Safari 验收。这批脚本并未作为实验分支推送的浏览器 CI 运行。
+
+两套都不会接设备，不能证明持方、转层或解出实物魔方。不要为跑测试关闭浏览器沙箱或更改访问限制。
