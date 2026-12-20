@@ -1,0 +1,444 @@
+{
+  "status": "HOLD | CAD root housing fixture without drive shaft, unequivocally not powered or accepted",
+  "unit": "LDU (0.4 mm), LDraw native +Y down, row-major basis",
+  "prerequisite": "unchanged exact lowered native 67 as in fixed-floor frame, plus separately floating side EV3 coupon; replace ONLY its 32523 by native 32316 centered [60,270,160] with identity orientation, no motor/port displacement",
+  "order": "Install first 14 pieces, move EV3 + shelf + 2 pins as one from +Z260 straight in (no drive shaft), install last two plain locators. Plain locators have no axial lock.",
+  "addedPieces": [
+    {
+      "name": "L fixed crossbar eye",
+      "part": "15100.dat",
+      "origin": [
+        40,
+        340,
+        140
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "insertionFrom": [
+        0,
+        0,
+        100
+      ],
+      "intendedMates": [
+        "cross120"
+      ]
+    },
+    {
+      "name": "L longitudinal floor sill",
+      "part": "32316.dat",
+      "origin": [
+        20,
+        340,
+        180
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        -100,
+        0,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "L crossbar to sill pin",
+      "part": "2780.dat",
+      "origin": [
+        30,
+        340,
+        140
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        -100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "L fixed crossbar eye",
+        "L longitudinal floor sill"
+      ]
+    },
+    {
+      "name": "L rising short rail",
+      "part": "32523.dat",
+      "origin": [
+        40,
+        320,
+        160
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "insertionFrom": [
+        0,
+        -80,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "L sill to standup pin",
+      "part": "2780.dat",
+      "origin": [
+        30,
+        340,
+        160
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        -100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "L longitudinal floor sill",
+        "L rising short rail"
+      ]
+    },
+    {
+      "name": "L top transverse seat",
+      "part": "15100.dat",
+      "origin": [
+        60,
+        300,
+        160
+      ],
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "insertionFrom": [
+        90,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "L rising short rail"
+      ]
+    },
+    {
+      "name": "L keyed .5L face datum",
+      "part": "41677.dat",
+      "origin": [
+        60,
+        285,
+        160
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "insertionFrom": [
+        0,
+        -65,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "R fixed crossbar eye",
+      "part": "15100.dat",
+      "origin": [
+        80,
+        340,
+        140
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "insertionFrom": [
+        0,
+        0,
+        100
+      ],
+      "intendedMates": [
+        "cross120"
+      ]
+    },
+    {
+      "name": "R longitudinal floor sill",
+      "part": "32316.dat",
+      "origin": [
+        100,
+        340,
+        180
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        100,
+        0,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "R crossbar to sill pin",
+      "part": "2780.dat",
+      "origin": [
+        90,
+        340,
+        140
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "R fixed crossbar eye",
+        "R longitudinal floor sill"
+      ]
+    },
+    {
+      "name": "R rising short rail",
+      "part": "32523.dat",
+      "origin": [
+        80,
+        320,
+        200
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "insertionFrom": [
+        0,
+        -80,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "R sill to standup pin",
+      "part": "2780.dat",
+      "origin": [
+        90,
+        340,
+        200
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "R longitudinal floor sill",
+        "R rising short rail"
+      ]
+    },
+    {
+      "name": "R top transverse seat",
+      "part": "15100.dat",
+      "origin": [
+        60,
+        300,
+        200
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        -90,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "R rising short rail"
+      ]
+    },
+    {
+      "name": "R keyed .5L face datum",
+      "part": "41677.dat",
+      "origin": [
+        60,
+        285,
+        200
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "insertionFrom": [
+        0,
+        -65,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "L local vertical keyed locator 3L",
+      "part": "4519.dat",
+      "origin": [
+        60,
+        285,
+        160
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        0,
+        -110,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "R local vertical keyed locator 3L",
+      "part": "4519.dat",
+      "origin": [
+        60,
+        285,
+        200
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "insertionFrom": [
+        0,
+        -110,
+        0
+      ],
+      "intendedMates": []
+    }
+  ]
+}
