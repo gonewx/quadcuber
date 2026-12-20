@@ -1,0 +1,120 @@
+{
+  "schema": "quadcuber-caseB-67-offset-ev3-side-envelope-v1",
+  "units": "LDU, .4mm, +Y toward gravity",
+  "matrix": "row-major",
+  "status": "Floating native geometry, HOLD; not mounted load-bearing drive",
+  "scope": {
+    "move": "rigid linear +Z260 LDU offset to 0, then can reverse same geometry",
+    "held": "exact standalone lowered 67 plus parked native 32269 [-9°] only",
+    "excluded": [
+      "55013 axle",
+      "mounted bridge",
+      "power",
+      "rotating actuation",
+      "full loaded motion"
+    ],
+    "continuousAxisSeparationLowerBoundLDU": 10
+  },
+  "placements": [
+    {
+      "role": "95658 case shell for exact preassembly CAD",
+      "part": "99550c01.dat",
+      "origin": [
+        0,
+        250,
+        100
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "role": "same 95658's real rotor indexed -9 degrees about same axis",
+      "part": "99617c01.dat",
+      "origin": [
+        0,
+        250,
+        100
+      ],
+      "matrix": [
+        0,
+        -0.9876883405951378,
+        0.15643446504023087,
+        -1,
+        0,
+        0,
+        0,
+        -0.15643446504023087,
+        -0.9876883405951378
+      ]
+    },
+    {
+      "role": "local floating underside shelf",
+      "part": "32523.dat",
+      "origin": [
+        60,
+        270,
+        160
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "role": "local motor Y pin at Z140",
+      "part": "2780.dat",
+      "origin": [
+        60,
+        260,
+        140
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "role": "local motor Y pin at Z180",
+      "part": "2780.dat",
+      "origin": [
+        60,
+        260,
+        180
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}
