@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuadCuber 138 件 · 局部 CAD</title><style>
+:root{color-scheme:dark;font:16px system-ui;background:#0e1423;color:#edf4ff}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:18px}h1{font-size:clamp(22px,4vw,34px);margin:.3em 0}.warning{font-weight:650;color:#ffd58a;margin:.6em 0}.view{width:100%;height:min(65vh,640px);display:block;border:1px solid #394967;border-radius:12px;touch-action:none;background:#0e1423}.view:focus{outline:2px solid #9bc2ff}nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}button{font:inherit;padding:8px 16px;border:1px solid #506285;border-radius:8px;color:#e9f2ff;background:#172137;cursor:pointer}button[aria-pressed=true]{background:#214c74;border-color:#77bcfa}p{margin:.6em 0;line-height:1.45}#phase{color:#c7d8f2}.error{color:#ffb0a3;font-weight:bold}
+</style><body><main><h1>QuadCuber · 18 件托面 + 120 件 R5 底框</h1><p class="warning">HOLD｜局部几何验证，非 112 件总成或 399 体机械臂，不可作为搭建或运行说明。</p>
+<canvas id="view" class="view" tabindex="0" aria-label="可旋转的局部三维 CAD 几何"></canvas>
+<nav aria-label="CAD 姿态"><button type="button">原位</button><button type="button">下降 18 mm</button><button type="button">停车</button><output id="phase">正在读取模型…</output></nav>
+<p>拖动旋转，滚轮缩放；也可用方向键、+ / −，按 0 恢复视角。三个按钮是独立 CAD 姿态，不播放或验证实体动作。</p>
+<p>黄色为托面，红色为托面结构，蓝色为插销，绿为受力叠层。中间留空，不补画未恢复的支撑和关节。无机械臂、齿轮、魔方、受力或安全验证。</p>
+<noscript>此离线预览需要 JavaScript 和 WebGL；也可用原始 LDraw MPD 查看。</noscript><p id="error" role="alert" class="error"></p></main>
+<script id="stock" type="application/octet-stream">PAYLOAD_TOKEN</script><script>
+"use strict";
+const P=[[0,0,0],[0,18,0],[-36,18,0]], C=[0,82,0], MIL=1000;
+const COLORS={0:[.25,.29,.34],1:[.30,.60,1],2:[.21,.78,.60],4:[.94,.35,.26],14:[1,.78,.18],71:[.58,.63,.70],72:[.44,.50,.59]};
+const sub=(a,b)=>a.map((v,i)=>v-b[i]), dot=(a,b)=>a.reduce((q,v,i)=>q+v*b[i],0);
+const cross=([x,y,z],[a,b,c])=>[y*c-z*b,z*a-x*c,x*b-y*a];
+const unit=a=>{const n=Math.hypot(...a);return n?a.map(x=>x/n):[0,-1,0]};
+function camera(yaw,pitch,dist){
+ const E=[C[0]+dist*Math.cos(pitch)*Math.sin(yaw),C[1]-dist*Math.sin(pitch),C[2]+dist*Math.cos(pitch)*Math.cos(yaw)];
+ const f=unit(sub(C,E)),r=unit(cross(f,[0,-1,0])),u=unit(cross(r,f));return {E,f,r,u};
+}
+async function unpack(b64){
+ const b=Uint8Array.from(atob(b64),c=>c.charCodeAt());
+ const stream=new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'));
+ return JSON.parse(await new Response(stream).text());
+}
+function decode(b64){
+ const bytes=Uint8Array.from(atob(b64),c=>c.charCodeAt());
+ if(bytes.length%36)throw Error("Malformed triangles");
+ const dv=new DataView(bytes.buffer), t=new Float32Array(bytes.length/4);
+ for(let i=0;i<t.length;i++)t[i]=dv.getFloat32(4*i,true);return t;
+}
+function geometry(data){
+ const dictionary=Object.fromEntries(Object.entries(data.geo).map(([k,v])=>[k,decode(v)]));
+ function batch(rows){
+  const n=rows.reduce((s,p)=>s+dictionary[p[0]].length/3,0), buf=new Float32Array(n*9);let c=0;
+  for(const [part,color,x,y,z,a,b,e,d,f,g,h,i,j]of rows){
+   const colorRGB=COLORS[color]||[.66,.70,.75],mesh=dictionary[part];
+   for(let k=0;k<mesh.length;k+=9){
+    const T=[];
+    for(let l=k;l<k+9;l+=3){
+     const X=mesh[l],Y=mesh[l+1],Z=mesh[l+2];T.push([x+a*X+b*Y+e*Z,y+d*X+f*Y+g*Z,z+h*X+i*Y+j*Z]);
+    }
+    const normal=unit(cross(sub(T[1],T[0]),sub(T[2],T[0])));
+    for(const p of T){buf.set(p,c);buf.set(normal,c+3);buf.set(colorRGB,c+6);c+=9}
+   }
+  }
+  if(c!==buf.length)throw Error("Geometry count mismatch");return buf;
+ }
+ return [batch(data.parts['qc-r5-floor.ldr']),batch(data.parts['qc-deck-only.ldr'])];
+}
+const VS="attribute vec3 pos;attribute vec3 norm;attribute vec3 tint;uniform vec3 eye,rr,uu,ff,shift;uniform vec2 lens;varying vec3 shade;void main(){vec3 w=pos+shift-eye;float z=dot(w,ff);gl_Position=vec4(dot(w,rr)*lens.x,dot(w,uu)*lens.y,1.001251*z-5.003127,z);float q=abs(dot(normalize(norm),normalize(vec3(.42,-.86,.29))));shade=tint*(.57+.43*q);}";
+const FS="precision mediump float; varying vec3 shade;void main(){gl_FragColor=vec4(shade,1.);}";
+function boot(canvas,buttons,status,data,onerror){
+ const gl=canvas.getContext("webgl",{alpha:false,antialias:true});if(!gl)throw Error("WebGL is not available in this browser");
+ function compile(type,src){const h=gl.createShader(type);gl.shaderSource(h,src);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));return h}
+ const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,VS));gl.attachShader(p,compile(gl.FRAGMENT_SHADER,FS));gl.linkProgram(p);
+ if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));gl.useProgram(p);
+ const parts=geometry(data).map(arr=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,arr,gl.STATIC_DRAW);return [b,arr.length/9]});
+ const U=Object.fromEntries(["eye","rr","uu","ff","shift","lens"].map(n=>[n,gl.getUniformLocation(p,n)]));
+ const A=["pos","norm","tint"].map(n=>gl.getAttribLocation(p,n));A.forEach(a=>gl.enableVertexAttribArray(a));
+ gl.enable(gl.DEPTH_TEST);gl.clearColor(.055,.075,.13,1);
+ let phase=0,yaw=.72,pitch=.82,dist=650,drag=null,frame=false;
+ function draw(){
+  frame=false;
+  const pixel=Math.min(2,globalThis.devicePixelRatio||1),w=Math.max(1,Math.round(canvas.clientWidth*pixel)),h=Math.max(1,Math.round(canvas.clientHeight*pixel));
+  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}gl.viewport(0,0,w,h);
+  const {E,f,r,u}=camera(yaw,pitch,dist);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.uniform3fv(U.eye,E);gl.uniform3fv(U.rr,r);gl.uniform3fv(U.uu,u);gl.uniform3fv(U.ff,f);gl.uniform2f(U.lens,2.36*h/w,2.36);
+  parts.forEach(([b,n],k)=>{gl.bindBuffer(gl.ARRAY_BUFFER,b);A.forEach((a,i)=>gl.vertexAttribPointer(a,3,gl.FLOAT,false,36,12*i));gl.uniform3fv(U.shift,k===0?[0,0,0]:P[phase]);gl.drawArrays(gl.TRIANGLES,0,n)});
+ }
+ const queue=()=>{if(frame===false){frame=true;requestAnimationFrame(draw)}};
+ function select(i){
+  phase=i;buttons.forEach((b,k)=>b.setAttribute("aria-pressed",String(k===phase)));
+  const d=P[i];status.textContent=["原位","下降","停车"][i]+" · X "+d[0]+" / Y "+d[1]+" / W "+d[2]+" mm";queue();
+ }
+ function move(dx,dy){yaw+=dx*.008;pitch=Math.max(-1.48,Math.min(1.48,pitch+dy*.008));queue()}
+ function zoom(q){dist=Math.max(40,Math.min(1500,dist*Math.exp(q)));queue()}
+ buttons.forEach((b,k)=>b.addEventListener("click",()=>select(k)));
+ canvas.addEventListener("pointerdown",e=>{if(drag)return;drag=[e.pointerId,e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});
+ canvas.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==drag[0])return;move(e.clientX-drag[1],e.clientY-drag[2]);drag=[e.pointerId,e.clientX,e.clientY]});
+ for(const s of ["pointerup","pointercancel","lostpointercapture"])canvas.addEventListener(s,e=>{if(drag&&drag[0]===e.pointerId)drag=null});
+ canvas.addEventListener("wheel",e=>{e.preventDefault();zoom(e.deltaY*.001)},{passive:false});
+ canvas.addEventListener("keydown",e=>{const m={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]};if(m[e.key])move(...m[e.key]);else if(e.key==="+"||e.key==="=")zoom(-.12);else if(e.key==="-")zoom(.12);else if(e.key==="0"){yaw=.72;pitch=.82;dist=650;queue()}else return;e.preventDefault()});
+ canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();if(onerror)onerror("WebGL 上下文丢失，请重新打开此文件。")});
+ if(globalThis.ResizeObserver)new ResizeObserver(queue).observe(canvas);else if(globalThis.addEventListener)globalThis.addEventListener("resize",queue);select(0);return {select,draw,parts};
+}
+
+(async()=>{
+ const out=document.getElementById("error"), phase=document.getElementById("phase");
+ const fail=e=>{out.textContent=String(e)+"。可用原始 LDraw MPD 查看。";phase.textContent="预览不可用"};
+ try {
+  const data=await unpack(document.getElementById("stock").textContent.trim());
+  if(data.parts['qc-r5-floor.ldr'].length!==120||data.parts['qc-deck-only.ldr'].length!==18)throw Error("库存几何身份计数不匹配");
+  boot(document.getElementById("view"),[...document.querySelectorAll("nav button")],phase,data,fail);
+ }catch(e){fail(e.message||e)}
+})();
+</script>
