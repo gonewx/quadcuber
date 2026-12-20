@@ -1,0 +1,490 @@
+{
+  "status": "HOLD: CAD-only, fixed station geometry; no device, load or drive",
+  "unit": "LDU (0.4mm)",
+  "matrix": "row-major proper rotation, native LDraw coordinates +Y down",
+  "base": {
+    "filename": "carrier51-zero.mpd",
+    "sha256": "779fa747c10ee5c329c59d22b8c7c5939fdc220ad0e10ff34ddc568be4aecf6e",
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "requiredTranslation": [
+      0,
+      40,
+      0
+    ],
+    "included": false
+  },
+  "floor": {
+    "y": 349,
+    "stockInterfaceAreaMm2": 4096,
+    "hullXZ": [
+      [
+        -140,
+        -130
+      ],
+      [
+        140,
+        -130
+      ],
+      [
+        140,
+        130
+      ],
+      [
+        -140,
+        130
+      ]
+    ],
+    "centerToEdgeMm": 52,
+    "scope": "signed native contact against nominal rigid planar datum. No physical bench, clamp, or test implied."
+  },
+  "parts": [
+    {
+      "name": "rail-120",
+      "part": "32525.dat",
+      "origin": [
+        -120,
+        340,
+        0
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "translationFrom": [
+        -120,
+        0,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "rail120",
+      "part": "32525.dat",
+      "origin": [
+        120,
+        340,
+        0
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "translationFrom": [
+        120,
+        0,
+        0
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "eye-140:-100",
+      "part": "15100.dat",
+      "origin": [
+        -140,
+        340,
+        -100
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "translationFrom": [
+        -100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail-120"
+      ]
+    },
+    {
+      "name": "eye-140:100",
+      "part": "15100.dat",
+      "origin": [
+        -140,
+        340,
+        100
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "translationFrom": [
+        -100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail-120"
+      ]
+    },
+    {
+      "name": "eye140:-100",
+      "part": "15100.dat",
+      "origin": [
+        140,
+        340,
+        -100
+      ],
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "translationFrom": [
+        100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail120"
+      ]
+    },
+    {
+      "name": "eye140:100",
+      "part": "15100.dat",
+      "origin": [
+        140,
+        340,
+        100
+      ],
+      "matrix": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "translationFrom": [
+        100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail120"
+      ]
+    },
+    {
+      "name": "cross-120",
+      "part": "32278.dat",
+      "origin": [
+        0,
+        340,
+        -120
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "translationFrom": [
+        0,
+        0,
+        -120
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "cross120",
+      "part": "32278.dat",
+      "origin": [
+        0,
+        340,
+        120
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "translationFrom": [
+        0,
+        0,
+        120
+      ],
+      "intendedMates": []
+    },
+    {
+      "name": "crosspin-140:-110",
+      "part": "2780.dat",
+      "origin": [
+        -140,
+        340,
+        -110
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "translationFrom": [
+        0,
+        0,
+        -120
+      ],
+      "intendedMates": [
+        "eye-140:-100",
+        "cross-120"
+      ]
+    },
+    {
+      "name": "crosspin-140:110",
+      "part": "2780.dat",
+      "origin": [
+        -140,
+        340,
+        110
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "translationFrom": [
+        0,
+        0,
+        120
+      ],
+      "intendedMates": [
+        "eye-140:100",
+        "cross120"
+      ]
+    },
+    {
+      "name": "crosspin140:-110",
+      "part": "2780.dat",
+      "origin": [
+        140,
+        340,
+        -110
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "translationFrom": [
+        0,
+        0,
+        -120
+      ],
+      "intendedMates": [
+        "eye140:-100",
+        "cross-120"
+      ]
+    },
+    {
+      "name": "crosspin140:110",
+      "part": "2780.dat",
+      "origin": [
+        140,
+        340,
+        110
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "translationFrom": [
+        0,
+        0,
+        120
+      ],
+      "intendedMates": [
+        "eye140:100",
+        "cross120"
+      ]
+    },
+    {
+      "name": "solepin-110:-60",
+      "part": "2780.dat",
+      "origin": [
+        -110,
+        340,
+        -60
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "translationFrom": [
+        -100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail-120",
+        "S51#9"
+      ]
+    },
+    {
+      "name": "solepin-110:60",
+      "part": "2780.dat",
+      "origin": [
+        -110,
+        340,
+        60
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "translationFrom": [
+        -100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail-120",
+        "S51#9"
+      ]
+    },
+    {
+      "name": "solepin110:-60",
+      "part": "2780.dat",
+      "origin": [
+        110,
+        340,
+        -60
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "translationFrom": [
+        100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail120",
+        "S51#31"
+      ]
+    },
+    {
+      "name": "solepin110:60",
+      "part": "2780.dat",
+      "origin": [
+        110,
+        340,
+        60
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "translationFrom": [
+        100,
+        0,
+        0
+      ],
+      "intendedMates": [
+        "rail120",
+        "S51#31"
+      ]
+    }
+  ]
+}
