@@ -1,0 +1,931 @@
+{
+  "schema": "quadcuber.raised-return-local.v1",
+  "status": "HOLD: reference-only partial CAD overlay; not a build, motor, or solve release",
+  "unit": {
+    "name": "LDU",
+    "millimetersPerUnit": 0.4
+  },
+  "transform": "world = origin + matrix × partLocal; matrix row-major; +Y rotation maps +X toward −Z",
+  "base": {
+    "commit": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "filename": "bottom-D-minus3p0-shaft-collision.mpd",
+    "sha256": "6027e73dd186adb6c3855d7b7a585169f916a0b0c1afcea81d7880ecfa16c519",
+    "context": "Requires later retained dual-root CAD stage; historical file alone is not that context. Do not layer over the rejected lower cage."
+  },
+  "parts": [
+    {
+      "id": "RR01",
+      "part": "43857.dat",
+      "origin": [
+        -80,
+        340,
+        -50
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "outside 43857 reverse seat"
+    },
+    {
+      "id": "RR02",
+      "part": "15100.dat",
+      "origin": [
+        -80,
+        360,
+        -60
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "outside lower 15100"
+    },
+    {
+      "id": "RR03",
+      "part": "32524.dat",
+      "origin": [
+        -100,
+        380,
+        -60
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "label": "new outside 32524 long web"
+    },
+    {
+      "id": "RR04",
+      "part": "2780.dat",
+      "origin": [
+        -90,
+        360,
+        -60
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "outside lower X hold 2780"
+    },
+    {
+      "id": "RR05",
+      "part": "11478.dat",
+      "origin": [
+        -40,
+        355,
+        -40
+      ],
+      "matrix": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "label": "new outer thin return 11478"
+    },
+    {
+      "id": "RR06",
+      "part": "43093.dat",
+      "origin": [
+        -80,
+        350,
+        -40
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "native distal 43093 anti-yaw"
+    },
+    {
+      "id": "RR07",
+      "part": "32140.dat",
+      "origin": [
+        -20,
+        440,
+        -40
+      ],
+      "matrix": [
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "label": "raised actual 32140 root elbow"
+    },
+    {
+      "id": "RR08",
+      "part": "43093.dat",
+      "origin": [
+        -20,
+        430,
+        -40
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "raised actual near root pin"
+    },
+    {
+      "id": "RR09",
+      "part": "2780.dat",
+      "origin": [
+        -40,
+        430,
+        -40
+      ],
+      "matrix": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "raised actual far root pin"
+    },
+    {
+      "id": "RR10",
+      "part": "15100.dat",
+      "origin": [
+        -80,
+        420,
+        -60
+      ],
+      "matrix": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "label": "outside upper 15100"
+    },
+    {
+      "id": "RR11",
+      "part": "2780.dat",
+      "origin": [
+        -90,
+        420,
+        -60
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "outside upper X hold 2780"
+    }
+  ],
+  "contextReferencesOnly": {
+    "retained": [
+      {
+        "id": "N01",
+        "part": "32140.dat",
+        "origin": [
+          -20,
+          370,
+          -40
+        ],
+        "matrix": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "label": "lower escape elbow, direct pressure mate"
+      },
+      {
+        "id": "N02",
+        "part": "24316.dat",
+        "origin": [
+          -20,
+          380,
+          -40
+        ],
+        "matrix": [
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "existing locator, deferred"
+      },
+      {
+        "id": "N03",
+        "part": "32524.dat",
+        "origin": [
+          20,
+          420,
+          -40
+        ],
+        "matrix": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "label": "retained second upper crossbar, deferred"
+      },
+      {
+        "id": "N04",
+        "part": "2780.dat",
+        "origin": [
+          80,
+          410,
+          -40
+        ],
+        "matrix": [
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained second-branch near pin, starts recessed at Y390, deferred"
+      },
+      {
+        "id": "N05",
+        "part": "2780.dat",
+        "origin": [
+          0,
+          410,
+          -40
+        ],
+        "matrix": [
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained far pin, deferred"
+      },
+      {
+        "id": "N06",
+        "part": "32140.dat",
+        "origin": [
+          -20,
+          400,
+          -100
+        ],
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained upper exterior transverse"
+      },
+      {
+        "id": "N07",
+        "part": "32123a.dat",
+        "origin": [
+          -20,
+          385,
+          -40
+        ],
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0
+        ],
+        "label": "retained half-spaced cap"
+      },
+      {
+        "id": "N08",
+        "part": "15100.dat",
+        "origin": [
+          -20,
+          420,
+          -80
+        ],
+        "matrix": [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained branch-A upper exterior eye"
+      },
+      {
+        "id": "N09",
+        "part": "6558.dat",
+        "origin": [
+          0,
+          420,
+          -80
+        ],
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained branch-A long pin"
+      },
+      {
+        "id": "N10",
+        "part": "32524.dat",
+        "origin": [
+          20,
+          420,
+          -80
+        ],
+        "matrix": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "label": "retained left portal post accepting branch A"
+      },
+      {
+        "id": "N11",
+        "part": "6558.dat",
+        "origin": [
+          40,
+          400,
+          -80
+        ],
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained branch-B stock anchor pin"
+      },
+      {
+        "id": "N12",
+        "part": "43857.dat",
+        "origin": [
+          60,
+          390,
+          -80
+        ],
+        "matrix": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0
+        ],
+        "label": "retained branch-B short side web"
+      },
+      {
+        "id": "N13",
+        "part": "15100.dat",
+        "origin": [
+          80,
+          380,
+          -80
+        ],
+        "matrix": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "label": "retained branch-B lower side eye"
+      },
+      {
+        "id": "N14",
+        "part": "2780.dat",
+        "origin": [
+          70,
+          380,
+          -80
+        ],
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained branch-B X pin at lower side eye"
+      },
+      {
+        "id": "N15",
+        "part": "32523.dat",
+        "origin": [
+          80,
+          400,
+          -60
+        ],
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "label": "retained branch-B longitudinal beam"
+      },
+      {
+        "id": "N16",
+        "part": "32316.dat",
+        "origin": [
+          40,
+          400,
+          -80
+        ],
+        "matrix": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "label": "retained experimental dual stack vertical beam 0 plus; terminal of branch B; not a raw historical MPD index"
+      }
+    ],
+    "originalChassis": [
+      "Upstream pinned chassis and previously staged 35-step fixture are external prerequisites, not replaced or emitted here. N16 is the retained local 32316 upright and must not be confused with a raw historical identifier."
+    ],
+    "movingNotIncluded": [
+      {
+        "part": "18938.dat",
+        "origin": [
+          0,
+          320,
+          0
+        ],
+        "t0Matrix": [
+          0.99862953,
+          0,
+          -0.052335956,
+          0,
+          -1,
+          0,
+          -0.052335956,
+          0,
+          -0.99862953
+        ],
+        "rotationYDegrees": "−t/3"
+      },
+      {
+        "part": "69779.dat",
+        "origin": [
+          100,
+          320,
+          0
+        ],
+        "t0Matrix": "R_y(17.5°) × pinned raw[459] rotation; raw index zero-based, authentic 32269 orientation reference only",
+        "rotationYDegrees": "t"
+      }
+    ]
+  },
+  "assembly": {
+    "parkedInputDegrees": [
+      0,
+      17.5,
+      18
+    ],
+    "scope": "13 named staged entries at each parked angle: 9 new-body stages (11 new pieces total; two preassemblies), plus 4 confirmed retained components restored. Pre-load N04 before moving any of the named stages. Translational sampled native-mate whitelist; not continuous assembly-path proof.",
+    "stages": [
+      {
+        "number": 1,
+        "bodies": [
+          "RR01",
+          "RR02"
+        ],
+        "offsetWaypoints": [
+          [
+            -40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": []
+      },
+      {
+        "number": 2,
+        "bodies": [
+          "RR03"
+        ],
+        "offsetWaypoints": [
+          [
+            -40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": []
+      },
+      {
+        "number": 3,
+        "bodies": [
+          "RR04"
+        ],
+        "offsetWaypoints": [
+          [
+            -40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "RR03",
+          "RR01+RR02"
+        ]
+      },
+      {
+        "number": 4,
+        "bodies": [
+          "RR05"
+        ],
+        "offsetWaypoints": [
+          [
+            -40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": []
+      },
+      {
+        "number": 5,
+        "bodies": [
+          "RR06"
+        ],
+        "offsetWaypoints": [
+          [
+            0,
+            -40,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "RR01+RR02",
+          "RR05"
+        ]
+      },
+      {
+        "number": 6,
+        "bodies": [
+          "N02"
+        ],
+        "offsetWaypoints": [
+          [
+            0,
+            40,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "N01",
+          "N06",
+          "N07",
+          "RR05"
+        ]
+      },
+      {
+        "number": 7,
+        "bodies": [
+          "N03"
+        ],
+        "offsetWaypoints": [
+          [
+            -40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": []
+      },
+      {
+        "number": 8,
+        "bodies": [
+          "N04"
+        ],
+        "offsetWaypoints": [
+          [
+            0,
+            -20,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "N04 (preload)",
+          "N15",
+          "N03"
+        ]
+      },
+      {
+        "number": 9,
+        "bodies": [
+          "N05"
+        ],
+        "offsetWaypoints": [
+          [
+            0,
+            40,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "N06",
+          "N03"
+        ]
+      },
+      {
+        "number": 10,
+        "bodies": [
+          "RR07",
+          "RR08"
+        ],
+        "offsetWaypoints": [
+          [
+            0,
+            40,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "N03"
+        ]
+      },
+      {
+        "number": 11,
+        "bodies": [
+          "RR09"
+        ],
+        "offsetWaypoints": [
+          [
+            0,
+            40,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "RR07+RR08",
+          "N03"
+        ]
+      },
+      {
+        "number": 12,
+        "bodies": [
+          "RR10"
+        ],
+        "offsetWaypoints": [
+          [
+            40,
+            -20,
+            0
+          ],
+          [
+            0,
+            -20,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "RR07+RR08 (second leg only)"
+        ]
+      },
+      {
+        "number": 13,
+        "bodies": [
+          "RR11"
+        ],
+        "offsetWaypoints": [
+          [
+            -40,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allowedMateNames": [
+          "RR03",
+          "RR10"
+        ]
+      }
+    ]
+  },
+  "clearance": {
+    "angleInputDegrees": [
+      0,
+      18
+    ],
+    "nominalChangedPartsOnlyRingLowerBoundLDU": 0.719127223,
+    "controllingBody": "RR01",
+    "controllingAgainst": "18938.dat",
+    "boundMethod": "Conservative radial AABB bound: sqrt(71^2+31^2) minus actual 18938 outer radial vertex maximum; unchanged by nominal world Y rotation. Not measured minimum, system tolerance or load margin.",
+    "shelfRingLowerBoundLDU": 3.09524819557,
+    "modeledPinionOnlyXZBoxLDU": [
+      -0.25,
+      0.25
+    ],
+    "scope": "Original-handed direct phase; no torque, force, real engagement, or complete solve declared."
+  }
+}
