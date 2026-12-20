@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadcuber .16｜手动维护 3D</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1118;--glass:#111a24;--line:#263447;--muted:#abb9c8;--white:#f1f5f8;--orange:#ffb46c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:15px system-ui,sans-serif}main{max-width:1480px;margin:auto;padding:24px}header{display:flex;gap:16px;align-items:start;justify-content:space-between}h1{font-size:clamp(24px,4vw,39px);margin:0 0 6px;font-weight:680;letter-spacing:-.03em}p{margin:0}.muted{color:var(--muted)}.badge{display:inline-block;background:#4a2617;color:var(--orange);border:1px solid #945129;padding:7px 12px;border-radius:7px;font-weight:800;white-space:nowrap;letter-spacing:.08em}
+section{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:22px;background:var(--glass)}.bar{padding:12px 14px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}.bar>*{max-width:100%}select,button,.pick{font:inherit;color:var(--white);background:#1b2837;border:1px solid #425168;border-radius:6px;padding:7px 10px;cursor:pointer}select:disabled{opacity:.45}.pick input{position:absolute;width:1px;height:1px;opacity:0}.pick:focus-within{outline:2px solid var(--orange)}#view{position:relative;background:radial-gradient(ellipse at 45% 40%,#253845,#111923 70%);min-height:340px;height:min(65vh,760px);overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.hint{position:absolute;bottom:12px;left:14px;pointer-events:none;padding:5px 9px;border-radius:6px;background:#101921e0;color:#dae3e9;font-size:13px}.empty{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}.empty[hidden]{display:none}.detail{padding:14px 16px;display:grid;gap:8px}#status[role=status]{min-height:1.3em}footer{padding-top:14px;color:var(--muted);font-size:13px}em{font-style:normal;color:var(--orange)}
+</style>
+<main>
+<header><div><h1>Quadcuber .16</h1><p class="muted">手动维护｜可旋转 CAD 快照</p></div><span class="badge">HOLD｜禁止上电运行</span></header>
+<section aria-label="离线 3D 查看器">
+<div class="bar">
+<label class="pick">导入本地 .qcp<input id="files" type="file" accept=".qcp,application/octet-stream" multiple></label>
+<label>规格 <select id="size" disabled><option value="">未载入</option></select></label>
+<label>阶段 <select id="stage" disabled></select></label><button id="reset" disabled>重置视角</button>
+</div>
+<div id="view"><canvas id="canvas" aria-label="3D 模型，拖动旋转，滚轮缩放" tabindex="0"></canvas><div class="empty" id="empty"><strong>打开本地 .qcp 查看模型</strong><span class="muted">仅本地读取，不联网、不下发指令。</span></div><div class="hint">拖动旋转 · 滚轮或 ± 缩放 · 方向键旋转</div></div>
+<div class="detail"><strong id="stageText">仅显示已保存的静态场景</strong><p class="muted" id="status" role="status"></p></div>
+</section>
+<footer><em>CAD 快照不等于实机放行。</em> 门架只在 q48 停住后安装，返回前拆除。装卸需人工托住，未验证动力运行、独立限位或实物重复定位。.18 不在此查看器中。</footer>
+</main>
+<script>
+"use strict";
+const stageInfo={
+ dockBeforePortal:["01 · 停在 q48，未装门架","机体已停在 q48，保留 X144 立架；此处不显示夹持组件。"],
+ dockEmpty:["02 · q48 空仓，门架就位","41 件临时门架就位。此帧不含魔方或夹持组件。"],
+ releasedPortal:["03 · 释放门架锁件","显示拆去锁销和垫件、托架退出的状态。"],
+ rejoinPlus120:["04 · 组件退到 +120 mm","正 Z 侧组件仍在 +120 mm。此帧无魔方。"],
+ approachY140:["05 · 魔方进入手托路径","标称方块中心位于 Y140 / Z140 mm。"],
+ handoffY0Z140:["06 · 魔方转入中心路径","中心位于 Y0 / Z140 mm；仍为人工托持。"],
+ rejoinSeatedGauge:["07 · 魔方入位，组件尚未归位","方块中心在原点，正 Z 侧组件仍停在 +120 mm。"]
+};
+const portalHash="9ee2b9d5ac2cbcaadeebec85477404af02efc895137af498f1758558f6435c30";
+function parsePreview(buffer){
+ if(!(buffer instanceof ArrayBuffer)||buffer.byteLength<12)throw Error("文件不完整。");
+ const D=new DataView(buffer),m=[0,1,2,3].map(i=>String.fromCharCode(D.getUint8(i))).join("");
+ if(m!=="QCP1")throw Error("仅支持 .16 的 QCP1 数据。");
+ const n=D.getUint32(4,true);if(!n||n>4000000||8+n>buffer.byteLength)throw Error("文件头异常。");
+ const H=JSON.parse(new TextDecoder().decode(new Uint8Array(buffer,8,n))),a=8+((n+3)&~3);
+ if(H.id!=="quadcuber-manual-016"||H.state!=="HOLD"||H.version!==1||H.srcPortalSha256!==portalHash||H.units!=="mm"||![55.9,56,56.1].includes(H.gauge))throw Error("数据不属于已归档的 .16 三规格场景。");
+ if(!Number.isInteger(H.vertices)||H.vertices<1||H.vertices>9000000||a+H.vertices*12!==buffer.byteLength)throw Error("网格长度异常。");
+ if(!Array.isArray(H.roles)||H.roles.length>50||!Array.isArray(H.bodies)||H.bodies.length>2000||!H.stages||Object.keys(H.stages).length!==7)throw Error("场景目录异常。");
+ for(const [name,first,count,bb] of H.bodies){
+  if(typeof name!=="string"||![first,count].every(Number.isInteger)||first<0||count<3||count%3!==0||first+count>H.vertices||
+   !Array.isArray(bb)||bb.length!==2||bb.some(v=>!Array.isArray(v)||v.length!==3||!v.every(Number.isFinite))||bb[0].some((x,i)=>x>bb[1][i]))throw Error("零件索引异常。");
+ }
+ for(const k of Object.keys(stageInfo)){
+  if(!Array.isArray(H.stages[k])||!H.stages[k].length)throw Error("缺少维护快照。");
+  for(const pair of H.stages[k])if(!Array.isArray(pair)||pair.length!==2||!pair.every(Number.isInteger)||!H.roles[pair[0]]||!H.bodies[pair[1]])throw Error("场景零件引用异常。");
+ }
+ return {H,positions:new Float32Array(buffer,a,H.vertices*3)};
+}
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+const norm=a=>{const n=Math.hypot(...a)||1;return a.map(x=>x/n);};
+function matrix(E,T,aspect,far){const z=norm(E.map((x,i)=>x-T[i])),x=norm(cross([0,0,1],z)),y=cross(z,x),V=[x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,E),-dot(y,E),-dot(z,E),1],n=.5,k=1/Math.tan(.375),P=[k/aspect,0,0,0,0,k,0,0,0,0,(far+n)/(n-far),-1,0,0,2*far*n/(n-far),0],R=new Float32Array(16);
+ for(let j=0;j<4;j++)for(let i=0;i<4;i++)for(let l=0;l<4;l++)R[j*4+i]+=P[l*4+i]*V[j*4+l];return R;}
+if(typeof document!=="undefined")boot();
+function boot(){
+ const $=s=>document.getElementById(s),c=$("canvas"),g=c.getContext("webgl2",{alpha:true,antialias:true}),available=new Map();
+ const sizes=$("size"),stage=$("stage"),status=$("status"),empty=$("empty"),pick=$("files"),reset=$("reset");
+ const color={B:[.50,.65,.78],D:[.35,.44,.55],S:[.44,.54,.63],M:[.62,.68,.78],REAR:[.71,.49,.29],remainingMirror:[.56,.4,.3],CSG:[.95,.59,.22],LK:[.85,.31,.3],withdrawnBracket:[.85,.31,.3],Zpod:[.40,.74,.85],supports:[.39,.72,.5],gauge:[.96,.80,.34]};
+ if(!g){status.textContent="本机 WebGL 2 不可用，本页未渲染模型。";pick.disabled=true;return;}
+ let prog,buff,matrixLoc,colorLoc;
+ function shader(type,source){const s=g.createShader(type);g.shaderSource(s,source);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));return s;}
+ try{
+  prog=g.createProgram();const vertex="#version 300 es\nlayout(location=0) in vec3 p; uniform mat4 vp; out vec3 w; void main(){w=p;gl_Position=vp*vec4(p,1.);}";
+  const fragment="#version 300 es\nprecision highp float; in vec3 w; uniform vec3 c; out vec4 ink; void main(){vec3 N=normalize(cross(dFdx(w),dFdy(w)));float d=abs(dot(N,normalize(vec3(.5,-.55,.8))));float h=.41+.57*d;ink=vec4(c*h,1.);}";
+  g.attachShader(prog,shader(g.VERTEX_SHADER,vertex));g.attachShader(prog,shader(g.FRAGMENT_SHADER,fragment));g.linkProgram(prog);
+  if(!g.getProgramParameter(prog,g.LINK_STATUS))throw Error(g.getProgramInfoLog(prog));
+  g.useProgram(prog);matrixLoc=g.getUniformLocation(prog,"vp");colorLoc=g.getUniformLocation(prog,"c");buff=g.createBuffer();
+  g.bindBuffer(g.ARRAY_BUFFER,buff);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,3,g.FLOAT,false,0,0);g.enable(g.DEPTH_TEST);
+ }catch(e){status.textContent="WebGL 初始化失败："+e.message;pick.disabled=true;return;}
+ let current=null,T=[0,0,0],az=.9,el=.54,d=700,dist0=700,raf=0,pointer=null,x=0,y=0;
+ function redraw(){if(!raf)raf=requestAnimationFrame(draw);}
+ function draw(){raf=0;if(!current)return;const r=Math.min(devicePixelRatio||1,2),w=Math.max(1,Math.round(c.clientWidth*r)),h=Math.max(1,Math.round(c.clientHeight*r));
+  if(c.width!==w||c.height!==h){c.width=w;c.height=h;}
+  g.viewport(0,0,w,h);g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
+  const E=[T[0]+d*Math.cos(el)*Math.cos(az),T[1]+d*Math.cos(el)*Math.sin(az),T[2]+d*Math.sin(el)];
+  g.uniformMatrix4fv(matrixLoc,false,matrix(E,T,w/h,Math.max(d+dist0*8,5000)));
+  let last=-1;const H=current.H;
+  for(const [role,id] of H.stages[stage.value]){if(role!==last){last=role;g.uniform3fv(colorLoc,color[H.roles[role]]??[.67,.68,.72]);}const item=H.bodies[id];g.drawArrays(g.TRIANGLES,item[1],item[2]);}
+ }
+ function frame(resetAngles){if(!current)return;let lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);const H=current.H;
+  for(const [,id] of H.stages[stage.value]){const b=H.bodies[id][3];lo=lo.map((p,i)=>Math.min(p,b[0][i]));hi=hi.map((p,i)=>Math.max(p,b[1][i]));}
+  T=lo.map((p,i)=>(p+hi[i])/2);dist0=Math.max(110,1.48*Math.hypot(...lo.map((p,i)=>hi[i]-p)));d=dist0;
+  if(resetAngles){az=.9;el=.54;}redraw();
+ }
+ function updateStage(){const info=stageInfo[stage.value];$("stageText").textContent=info[0];status.textContent=info[1]+" "+current.H.gauge.toFixed(1)+" mm · "+current.H.stages[stage.value].length+" 显示对象。";frame(false);}
+ function selectSize(){const f=available.get(+sizes.value);if(!f)return;current=f;
+  for(let i=0;i<8&&g.getError()!==g.NO_ERROR;i++){}g.bindBuffer(g.ARRAY_BUFFER,buff);g.bufferData(g.ARRAY_BUFFER,current.positions,g.STATIC_DRAW);
+  if(g.getError()!==g.NO_ERROR){status.textContent="显存不足或绘图设备已断开。";current=null;return;}
+  empty.hidden=true;reset.disabled=false;stage.disabled=false;updateStage();
+ }
+ for(const [key,x] of Object.entries(stageInfo))stage.add(new Option(x[0],key));
+ pick.addEventListener("change",async()=>{const failures=[];let added=null;
+  for(const f of pick.files){try{const d=parsePreview(await f.arrayBuffer());available.set(d.H.gauge,d);added=d.H.gauge;}catch(e){failures.push(f.name+"："+e.message);}}
+  if(added!==null){sizes.replaceChildren();for(const n of [...available.keys()].sort((a,b)=>a-b))sizes.add(new Option(n.toFixed(1)+" mm",n));sizes.disabled=false;sizes.value=available.has(56)?"56":String(added);selectSize();}
+  if(failures.length)status.textContent+=(status.textContent?" ":"")+failures.join(" ");
+  pick.value="";
+ });
+ sizes.addEventListener("change",selectSize);stage.addEventListener("change",updateStage);reset.addEventListener("click",()=>frame(true));
+ c.addEventListener("pointerdown",e=>{if(!current)return;pointer=e.pointerId;x=e.clientX;y=e.clientY;c.setPointerCapture(pointer);});
+ c.addEventListener("pointermove",e=>{if(pointer!==e.pointerId)return;az-=(e.clientX-x)*.008;el=Math.max(-1.48,Math.min(1.48,el+(e.clientY-y)*.008));x=e.clientX;y=e.clientY;redraw();});
+ const end=e=>{if(e.pointerId===pointer)pointer=null;};c.addEventListener("pointerup",end);c.addEventListener("pointercancel",end);c.addEventListener("lostpointercapture",end);
+ function zoom(x){d=Math.max(dist0*.08,Math.min(dist0*7,d*Math.exp(x)));redraw();}
+ c.addEventListener("wheel",e=>{if(!current)return;e.preventDefault();zoom(Math.max(-.4,Math.min(.4,e.deltaY*(e.deltaMode===1?.04:.0014))));},{passive:false});
+ c.addEventListener("keydown",e=>{if(!current)return;switch(e.key){case"+":case"=":zoom(-.12);break;case"-":zoom(.12);break;case"ArrowLeft":az+=.12;break;case"ArrowRight":az-=.12;break;case"ArrowUp":el=Math.min(1.48,el+.12);break;case"ArrowDown":el=Math.max(-1.48,el-.12);break;default:return;}e.preventDefault();redraw();});
+ c.addEventListener("webglcontextlost",e=>{e.preventDefault();current=null;status.textContent="绘图设备已断开，请重新打开本页。";});new ResizeObserver(redraw).observe(c);
+}
+</script>
