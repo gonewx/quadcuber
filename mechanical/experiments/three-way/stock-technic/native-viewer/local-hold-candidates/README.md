@@ -24,6 +24,10 @@
 
 [固定基座零件模型](turntable-independent-floor16-hold.mpd)和[放置清单](turntable-independent-floor16-hold.json)只含 16 个新增原厂件；不含其基准 51 件旋转底座，也不与旧 600 件机架混装。16 步局部 CAD 装入检查均通过，六个原厂接地面共面。名义地面投影总面积 4,096 mm²；受力、止退实物公差、侧面驱动和整机均未验收。清单给出相应基准文件及偏移；此处不分发该基准的嵌入网格。
 
+## 单臂＋转台：独立底架的侧装电机座
+
+[双路原厂固定架模型](turntable-independent-motor-seat16-hold.mpd)、[装入顺序及逐件清单](turntable-independent-motor-seat16-hold.json)与[侧装路径初始模型](turntable-independent-side-motor-envelope-hold.mpd)／[范围和参数](turntable-independent-side-motor-envelope-hold.json)。侧装初始模型含 3L 电机托梁；按固定架清单替换为 5L 后，两处连接能落到新独立底座。模型验证了装入、取出定位轴和反向退出，**没有验证定位轴本身的轴向防脱，也不含已安装的传动轴**。不作为装机运行、通电或实体解方依据。
+
 ## 用本地元件库重建
 
 只在自己的可写输出目录生成带网格的文件。仓库里的脚本和几份 LDraw 是引用/源码，不分发原厂网格。
