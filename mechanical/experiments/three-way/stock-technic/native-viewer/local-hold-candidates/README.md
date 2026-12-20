@@ -3,9 +3,35 @@
 
 | 项目 | 本目录已有 | 尚缺 |
 | --- | --- | --- |
-| 四臂 | [LDraw 引用模型](deck-r5-validation.mpd)，可在已有原厂零件库的 MPD 读者中选择初始、下降、停放。每个组合姿态只有 18 个底托件和 120 个 R5 底架件。另附 [本地渲染模板](deck18-r5-viewer.template.html)。 | 模板没有原生网格载荷，不是可直接打开的完整 HTML；没有完整 112/399 场景、夹持力或实测。 |
-| 单臂＋转台 | 此入口记录实验状态：已在刚体 CAD 内验证固定布局的主齿轮对 0–18° 与双向 ±0.25 LDU；不包含整套换面、负载或完整解方。 | 原生加载侧文件仍需恢复和许可核查；带网格的离线生成器及渲染成果未入库。 |
-| 单手 | [离线阅读器](palm-016-viewer.html)和 [HOLD 说明](palm-016-hold.json)。阅读器不联网，导入本地 `.qcp` 后才有几何。目标范围是三种尺寸的七个手动维护静态快照。 | 生成所需的冻结输入、侧文件和三份数据包未在此目录交付；无防碰齿放行或整机解方。 |
+| 四臂 | [LDraw 引用模型](deck-r5-validation.mpd)，可在已有原厂零件库的 MPD 读者中选择初始、下降、停放。每个组合姿态只有 18 个底托件和 120 个 R5 底架件。另附 [本地渲染模板](deck18-r5-viewer.template.html)与[重建脚本](rebuild-deck-view.py)。 | 模板不自带原厂网格；从本地库重建后才有完整 HTML。没有完整 112/399 场景、夹持力或实测。 |
+| 单臂＋转台 | 有[主齿轮对原厂件引用](turntable-direct-hold.ldr)及[相位生成／本地输入校验](turntable-gear-pair.cjs)。已在刚体 CAD 验证固定布局主齿轮对 0–18° 与双向 ±0.25 LDU；不包含整套换面、负载或完整解方。 | 带网格的整机对照生成器未入库。参考模型只含两只齿轮，不含 35 步支架。 |
+| 单手 | [离线阅读器](palm-016-viewer.html)和 [HOLD 说明](palm-016-hold.json)和[本地数据生成器](palm-016-build.cjs)。阅读器不联网，导入本地 `.qcp` 后才有几何。目标范围是三种尺寸的七个手动维护静态快照。 | 数据包不入库；生成器读取本地、固定版本的原始输入；无防碰齿放行或整机解方。 |
+
+
+## 用本地元件库重建
+
+只在自己的可写输出目录生成带网格的文件。仓库里的脚本和两份 LDraw 是引用/源码，不分发原厂网格。
+
+```sh
+# 在本目录运行，LDraw 指向你已有的经授权的本地元件库
+python3 rebuild-deck-view.py --mpd deck-r5-validation.mpd \
+  --template deck18-r5-viewer.template.html --ldraw /path/to/LDRAW \
+  --require-captured-geometry > /tmp/quadcuber-deck-hold.html
+
+# 转台：输出单一相位的引用模型；角度 0–18，任选其中一个
+node turntable-gear-pair.cjs 9 > /tmp/quadcuber-gear-pair-9.ldr
+node turntable-gear-pair.cjs --manifest
+node turntable-gear-pair.cjs --verify-assets /path/to/LDRAW /path/to/historical.mpd
+
+# 单手：固定历史树 c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f
+node --expose-gc palm-016-build.cjs --pins
+node --expose-gc palm-016-build.cjs --inputs /path/to/pinned-tree \
+  --rebuild-cache --gauge 56.0 --check
+node --expose-gc palm-016-build.cjs --inputs /path/to/pinned-tree \
+  --rebuild-cache --gauge 56.0 --out /tmp/quadcuber-palm-56.qcp
+```
+
+用本地浏览器打开单手阅读器并导入生成的数据；其它尺寸用 55.9 或 56.1。不要把生成的 HTML、网格缓存或数据包误当成可再分发的源码。输入校验和生成回放已用冻结输入运行，不能代替你本地库或真实浏览器的验收。
 
 ## 验证边界
 
