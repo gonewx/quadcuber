@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "status": "HOLD",
+  "scope": "Same-frame historic R-arm jaw crop only, 8/10 stock references; not a retrofit or integrated mechanism.",
+  "coordinateFrame": {
+    "units": "LDU",
+    "mmPerLdu": 0.4,
+    "axisOrderXYZ": [
+      "U arm radial",
+      "V closure (+ down)",
+      "W neighboring-layer axis"
+    ],
+    "cubeCenterLdu": [
+      0,
+      0,
+      0
+    ],
+    "idealCubeWidthMm": 56,
+    "qMm": 0,
+    "rollDeg": 0,
+    "noModelOffsets": true,
+    "displayHint": "Switch MPD submodels with identical camera/view; do not center each crop separately or overlay the alternatives."
+  },
+  "mpdFile": "four-arm-head-width-compare-hold.mpd",
+  "mpdSha256": "c739515117388959f1387cf000b04feca1423de95f0e70716d57e3304074c35c",
+  "maxSourceRoundTripVertexErrorMm": 7.105427357601002e-15,
+  "provenance": {
+    "olderReferenceCommit": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+    "baselineMachine899MpdSha256": "5cca7bad1c805721a38065e0834d7741e020ada15a6ab960021b82d7b8fb6d56",
+    "traySwingSourceSha256": "70f72b4bcfc760418a64dd1dc6870a298e3e1803d68d7c5360e23c89c58a61bb",
+    "historicalAlignedComparisonSha256": "ae7839e833e0f1027d613795941be5179b9e36e87780112de29c35d9933f0be8",
+    "historicalAlignedComparatorSourceSha256": "831450bac564ce6be8d2b4594685f3c74010be4d15c974a2dafde1058c8d2fdd"
+  },
+  "evidence": {
+    "originalFirstHardParts": [
+      "original-N137",
+      "original-N138"
+    ],
+    "nominalJawHardWidthMm": [
+      16,
+      7.2
+    ],
+    "oldFirstStrictSampleDeg": 6.25,
+    "syntheticExample": {
+      "WoffsetMm": [
+        -0.8,
+        0.8
+      ],
+      "UrollDeg": [
+        -1,
+        1
+      ],
+      "VoffsetMm": 0,
+      "pitchDeg": 0
+    },
+    "planarIndependentLegacyResearchBoundMm": 3.214516946453376,
+    "planarProofScope": "Historical 283-body R arm, not 10-row crop; different prior 4D synthetic envelope."
+  },
+  "omitted": [
+    "Two legacy tyres: source only had nominal tyre comparison; excluded from native crop.",
+    "Other legacy hard bodies and planar V104 rest of arm.",
+    "Late 112/399, end-to-end transmissions, deck and real cube geometry.",
+    "Grip force, backing/key hardware fit and dynamic layer retention not validated; not for installation/power."
+  ],
+  "models": [
+    {
+      "model": "legacy-32449-fork-hold.ldr",
+      "stockCount": 8,
+      "parts": [
+        {
+          "id": "original-N137",
+          "stock": "32449.dat",
+          "color": 4,
+          "originLdu": [
+            90.15729171917802,
+            84.68999999999998,
+            15.0
+          ],
+          "matrixRowMajor": [
+            0.06699999999999998,
+            0.0,
+            -0.997752975440314,
+            0.997752975440314,
+            0.0,
+            0.06699999999999998,
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "original-N138",
+          "stock": "32449.dat",
+          "color": 4,
+          "originLdu": [
+            90.15729171917802,
+            84.68999999999998,
+            -15.0
+          ],
+          "matrixRowMajor": [
+            0.06699999999999998,
+            0.0,
+            -0.997752975440314,
+            0.997752975440314,
+            0.0,
+            0.06699999999999998,
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "original-N143",
+          "stock": "32062.dat",
+          "color": 0,
+          "originLdu": [
+            60.2247024559686,
+            86.69999999999999,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            0.06699999999999998,
+            0.997752975440314,
+            0.0,
+            0.997752975440314,
+            -0.06699999999999998,
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "original-N144",
+          "stock": "42610.dat",
+          "color": 7,
+          "originLdu": [
+            60.2247024559686,
+            86.69999999999999,
+            0.0
+          ],
+          "matrixRowMajor": [
+            -0.997752975440314,
+            0.06699999999999998,
+            0.0,
+            0.06699999999999998,
+            0.997752975440314,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "id": "original-N146",
+          "stock": "32449.dat",
+          "color": 4,
+          "originLdu": [
+            90.15729171917802,
+            -84.68999999999998,
+            15.0
+          ],
+          "matrixRowMajor": [
+            -0.06699999999999998,
+            0.0,
+            -0.997752975440314,
+            0.997752975440314,
+            0.0,
+            -0.06699999999999998,
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "original-N147",
+          "stock": "32449.dat",
+          "color": 4,
+          "originLdu": [
+            90.15729171917802,
+            -84.68999999999998,
+            -15.0
+          ],
+          "matrixRowMajor": [
+            -0.06699999999999998,
+            0.0,
+            -0.997752975440314,
+            0.997752975440314,
+            0.0,
+            -0.06699999999999998,
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "original-N152",
+          "stock": "32062.dat",
+          "color": 0,
+          "originLdu": [
+            60.2247024559686,
+            -86.69999999999999,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            -0.06699999999999998,
+            0.997752975440314,
+            0.0,
+            0.997752975440314,
+            0.06699999999999998,
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "original-N153",
+          "stock": "42610.dat",
+          "color": 7,
+          "originLdu": [
+            60.2247024559686,
+            -86.69999999999999,
+            0.0
+          ],
+          "matrixRowMajor": [
+            -0.997752975440314,
+            -0.06699999999999998,
+            0.0,
+            -0.06699999999999998,
+            0.997752975440314,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      ]
+    },
+    {
+      "model": "v104-11478-planar-hold.ldr",
+      "stockCount": 10,
+      "parts": [
+        {
+          "id": "R:-1:contact",
+          "stock": "11478.dat",
+          "color": 10,
+          "originLdu": [
+            100.0,
+            -75.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "R:-1:back-liner",
+          "stock": "11478.dat",
+          "color": 8,
+          "originLdu": [
+            100.0,
+            -85.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "R:-1:root",
+          "stock": "40490.dat",
+          "color": 7,
+          "originLdu": [
+            180.0,
+            -100.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "R:-1:pin40",
+          "stock": "32054.dat",
+          "color": 0,
+          "originLdu": [
+            100.0,
+            -80.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "R:-1:pin48",
+          "stock": "32054.dat",
+          "color": 0,
+          "originLdu": [
+            120.0,
+            -80.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "R:+1:contact",
+          "stock": "11478.dat",
+          "color": 10,
+          "originLdu": [
+            100.0,
+            75.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "R:+1:back-liner",
+          "stock": "11478.dat",
+          "color": 8,
+          "originLdu": [
+            100.0,
+            85.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "R:+1:root",
+          "stock": "40490.dat",
+          "color": 7,
+          "originLdu": [
+            180.0,
+            100.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "R:+1:pin40",
+          "stock": "32054.dat",
+          "color": 0,
+          "originLdu": [
+            100.0,
+            80.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "R:+1:pin48",
+          "stock": "32054.dat",
+          "color": 0,
+          "originLdu": [
+            120.0,
+            80.0,
+            0.0
+          ],
+          "matrixRowMajor": [
+            0.0,
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ]
+}
