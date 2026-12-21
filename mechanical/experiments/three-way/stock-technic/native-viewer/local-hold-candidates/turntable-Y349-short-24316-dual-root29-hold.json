@@ -1,0 +1,1126 @@
+{
+  "schema": "quadcuber-stock-ldraw-placements-v1",
+  "units": "LDU",
+  "positiveY": "down",
+  "millimetersPerLDU": 0.4,
+  "baseline": {
+    "mode": "Original independent carrier51+16 at Y349; previous verified 10 Y-sill and 21 stator Z-lock are required; all held for assembly",
+    "sourceCommit": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "sourcePath": "mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd",
+    "sourceSha256": "779fa747c10ee5c329c59d22b8c7c5939fdc220ad0e10ff34ddc568be4aecf6e",
+    "carrierTranslation": [
+      0,
+      40,
+      0
+    ],
+    "changedBaseOmissions": [],
+    "requiredParkedPair": "bare 69779 (0,160,100) and 24316 (0,178,100) at authentic -9 degree clock",
+    "doNotCombineWith": [
+      "old 41677 stop center Y140",
+      "old Y125 roof coupon",
+      "older lower restraint 24 that touches rotor",
+      "Y389 tall chassis",
+      "12-part outside roots separately; all 12 are included here"
+    ],
+    "motor": "absent"
+  },
+  "additions": [
+    {
+      "step": 1,
+      "id": "extroot-1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -100,
+        180,
+        40
+      ],
+      "entryOffset": [
+        -80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#16"
+      ],
+      "assemblyGroup": "outside roots"
+    },
+    {
+      "step": 2,
+      "id": "extfeed-1",
+      "nativePart": "32316.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -100,
+        200,
+        80
+      ],
+      "entryOffset": [
+        0,
+        0,
+        90
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "outside roots"
+    },
+    {
+      "step": 3,
+      "id": "extpin-1",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -100,
+        190,
+        40
+      ],
+      "entryOffset": [
+        0,
+        85,
+        0
+      ],
+      "heldNativeMates": [
+        "extroot-1",
+        "extfeed-1"
+      ],
+      "assemblyGroup": "outside roots"
+    },
+    {
+      "step": 4,
+      "id": "extroot1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        100,
+        180,
+        40
+      ],
+      "entryOffset": [
+        80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#38"
+      ],
+      "assemblyGroup": "outside roots"
+    },
+    {
+      "step": 5,
+      "id": "extfeed1",
+      "nativePart": "32316.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        100,
+        200,
+        80
+      ],
+      "entryOffset": [
+        0,
+        0,
+        90
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "outside roots"
+    },
+    {
+      "step": 6,
+      "id": "extpin1",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        100,
+        190,
+        40
+      ],
+      "entryOffset": [
+        0,
+        85,
+        0
+      ],
+      "heldNativeMates": [
+        "extroot1",
+        "extfeed1"
+      ],
+      "assemblyGroup": "outside roots"
+    },
+    {
+      "step": 7,
+      "id": "head-1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -100,
+        180,
+        120
+      ],
+      "entryOffset": [
+        0,
+        -90,
+        0
+      ],
+      "heldNativeMates": [
+        "extfeed-1"
+      ],
+      "assemblyGroup": "outside uprights"
+    },
+    {
+      "step": 8,
+      "id": "outside-riser-1",
+      "nativePart": "32316.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -120,
+        140,
+        120
+      ],
+      "entryOffset": [
+        -90,
+        0,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "outside uprights"
+    },
+    {
+      "step": 9,
+      "id": "outside-rise-pin-1",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -110,
+        180,
+        120
+      ],
+      "entryOffset": [
+        -90,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "head-1",
+        "outside-riser-1"
+      ],
+      "assemblyGroup": "outside uprights"
+    },
+    {
+      "step": 10,
+      "id": "head1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        100,
+        180,
+        120
+      ],
+      "entryOffset": [
+        0,
+        -90,
+        0
+      ],
+      "heldNativeMates": [
+        "extfeed1"
+      ],
+      "assemblyGroup": "outside uprights"
+    },
+    {
+      "step": 11,
+      "id": "outside-riser1",
+      "nativePart": "32316.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        120,
+        140,
+        120
+      ],
+      "entryOffset": [
+        90,
+        0,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "outside uprights"
+    },
+    {
+      "step": 12,
+      "id": "outside-rise-pin1",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        110,
+        180,
+        120
+      ],
+      "entryOffset": [
+        90,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "head1",
+        "outside-riser1"
+      ],
+      "assemblyGroup": "outside uprights"
+    },
+    {
+      "step": 13,
+      "id": "topEye-1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        -100,
+        100,
+        120
+      ],
+      "entryOffset": [
+        80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "outside-riser-1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 14,
+      "id": "inner2L-1",
+      "nativePart": "43857.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -40,
+        110,
+        100
+      ],
+      "entryOffset": [
+        40,
+        0,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 15,
+      "id": "innerTopEye-1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        100,
+        100
+      ],
+      "entryOffset": [
+        -80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "inner2L-1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 16,
+      "id": "roof-1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        -20,
+        120,
+        100
+      ],
+      "entryOffset": [
+        20,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "inner2L-1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 17,
+      "id": "bend-1",
+      "nativePart": "32526.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -20,
+        80,
+        100
+      ],
+      "entryOffset": [
+        0,
+        -80,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 18,
+      "id": "bendPin-1:60",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        90,
+        100
+      ],
+      "entryOffset": [
+        0,
+        -80,
+        0
+      ],
+      "heldNativeMates": [
+        "innerTopEye-1",
+        "bend-1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 19,
+      "id": "topEye1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        100,
+        100,
+        120
+      ],
+      "entryOffset": [
+        -80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "outside-riser1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 20,
+      "id": "inner2L1",
+      "nativePart": "43857.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        40,
+        110,
+        100
+      ],
+      "entryOffset": [
+        -40,
+        0,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 21,
+      "id": "innerTopEye1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        60,
+        100,
+        100
+      ],
+      "entryOffset": [
+        80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "inner2L1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 22,
+      "id": "roof1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        20,
+        120,
+        100
+      ],
+      "entryOffset": [
+        -20,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "inner2L1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 23,
+      "id": "bend1",
+      "nativePart": "32526.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        20,
+        80,
+        100
+      ],
+      "entryOffset": [
+        0,
+        -80,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 24,
+      "id": "bendPin1:60",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        90,
+        100
+      ],
+      "entryOffset": [
+        0,
+        -80,
+        0
+      ],
+      "heldNativeMates": [
+        "innerTopEye1",
+        "bend1"
+      ],
+      "assemblyGroup": "overhead bridges"
+    },
+    {
+      "step": 25,
+      "id": "lowRoot-1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        -100,
+        120,
+        120
+      ],
+      "entryOffset": [
+        80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "outside-riser-1"
+      ],
+      "assemblyGroup": "second height roots"
+    },
+    {
+      "step": 26,
+      "id": "longTie-1",
+      "nativePart": "6558.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -100,
+        100,
+        120
+      ],
+      "entryOffset": [
+        0,
+        -100,
+        0
+      ],
+      "heldNativeMates": [
+        "topEye-1",
+        "lowRoot-1",
+        "bend-1"
+      ],
+      "assemblyGroup": "second height roots"
+    },
+    {
+      "step": 27,
+      "id": "lowRoot1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        100,
+        120,
+        120
+      ],
+      "entryOffset": [
+        -80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "outside-riser1"
+      ],
+      "assemblyGroup": "second height roots"
+    },
+    {
+      "step": 28,
+      "id": "longTie1",
+      "nativePart": "6558.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        100,
+        100,
+        120
+      ],
+      "entryOffset": [
+        0,
+        -100,
+        0
+      ],
+      "heldNativeMates": [
+        "topEye1",
+        "lowRoot1",
+        "bend1"
+      ],
+      "assemblyGroup": "second height roots"
+    },
+    {
+      "step": 29,
+      "id": "stopcap",
+      "nativePart": "41677.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -10,
+        135,
+        100
+      ],
+      "entryOffset": [
+        75,
+        0,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "removable compression stop"
+    }
+  ],
+  "validation": {
+    "stepSizeLDU": 0.5,
+    "roofTwoCompressionPatchCentersX": [
+      -20,
+      20
+    ],
+    "roofToCapPlaneY": 130,
+    "roofToCapCompressionAreaEachLDU2": 9.76709271096,
+    "capCenterY": 135,
+    "capShaftPlaneY": 140,
+    "shaftMinusYTravelLimitLDU": -8,
+    "shaftCapContactAreaLDU2": 139.71721738858,
+    "shaftPositiveGearPressurePlaneY": 150,
+    "shaftPositiveGearAreaLDU2": 65.19709310499,
+    "outerRootLevelsY": [
+      100,
+      120
+    ],
+    "rotationGuard": {
+      "status": "3 sampled hypotheses, no positive tolerance determination",
+      "outputPinionAngleDeg": [
+        0,
+        6.8,
+        18
+      ],
+      "nativeCupSector": "minus input / 3"
+    },
+    "missing": [
+      "The cap is free to slide along +X; no independent captive release latch.",
+      "No rotating radial bearings for the 24316; no measured play, force, loaded yaw or physical drive.",
+      "No motor, power or complete solver."
+    ],
+    "machineStatus": "HOLD / not to be fitted to powered device",
+    "finalNativeReplay": {
+      "references": 29,
+      "staged": 29,
+      "failures": [],
+      "maxLDU": 0,
+      "signedShaft": [
+        [
+          1,
+          139.975,
+          100.158384
+        ],
+        null,
+        null
+      ],
+      "shaftArea": 139.71721738857843,
+      "reverse": null,
+      "roofAreas": [
+        [
+          "roof-1",
+          9.767092710962629
+        ],
+        [
+          "roof1",
+          9.767092710962515
+        ]
+      ]
+    }
+  }
+}
