@@ -44,6 +44,14 @@
 
 [21 件原厂模型](turntable-original-height-stator-Zlock21-hold.mpd)及[逐件清单与装入顺序](turntable-original-height-stator-Zlock21-hold.json)是原高度无垫片支撑的另一种后续装法，不叠加到上述有零间隙的 24 件版，也不用于加高框。改变四个原厂接头的方向后，35 件预组装组件和最后两根销可在同一 CAD 场景中装入；纯偏航时，新增接头对转盘的名义连续分隔至少 1 LDU（0.4 mm）。另在相同基准上单独核对了未装轴的小齿轮：侧向可装，0–18° 的 46 个角度样点未见新干涉。无轴承、动力联接、实测公差或带载运行结论。
 
+## 转台引用模型怎样组合
+
+1. 这几组 MPD 只显示各自新增的原厂件。共同基准是固定版本 [carrier51-zero.mpd](https://github.com/gonewx/quadcuber/blob/5a8ff1d9105ad455d52b531b47dac928615194ac/mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd)。源文件首个子模型名虽含 `bowl94-only`，本次取的是该根节点的 51 条顶层放置，不是 94 件组件。**只给这 51 条基准放置加一次 `[0,40,0]` LDU**；这个目录的新增件坐标已经在该坐标系内。1 LDU = 0.4 mm，原生 +Y 朝下。
+2. 加入[独立底架 16 件](turntable-independent-floor16-hold.mpd)后，二选一：
+   - **未加高（Y349）**：按[无垫片支撑清单](turntable-shim-free-sill10-hold.json)移除原始根节点内从零起算的 10 条指定记录，加入 [10 件支撑](turntable-shim-free-sill10-hold.mpd)，再按 [21 件修正版顺序](turntable-original-height-stator-Zlock21-hold.json)组装。不要另外叠加有零间隙的 24 件旧固定件。
+   - **加高（Y389）**：不加无垫片支撑、21 件固定件或旧电机座。按[加高框清单](turntable-taller-closed24-hold.json)从 16 件底架去掉原前横梁和两根销，再加入 [24 件加高框](turntable-taller-closed24-hold.mpd)。
+3. MPD 不含完整整机或动画装配；逐件顺序和各阶段省略项见各 JSON。无轴、带载、实体解方或通电许可。
+
 ## 用本地元件库重建
 
 只在自己的可写输出目录生成带网格的文件。仓库里的脚本和几份 LDraw 是引用/源码，不分发原厂网格。
