@@ -1,0 +1,930 @@
+{
+  "schema": "quadcuber-stock-ldraw-placements-v1",
+  "units": "LDU",
+  "positiveY": "down",
+  "millimetersPerLDU": 0.4,
+  "baseline": {
+    "name": "Original independent 51+16 with shim-free Y-facing sill changes, Y349 floor",
+    "carrierSourceCommit": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "carrierSourceHash": "779fa747c10ee5c329c59d22b8c7c5939fdc220ad0e10ff34ddc568be4aecf6e",
+    "carrierTranslation": [
+      0,
+      40,
+      0
+    ],
+    "requiresSillOverlay": "quadcuber-low-51-plus16-shim-free-Y-sill-10",
+    "omitMoreOriginals": [],
+    "notCompatibleByAssumptionWith": "The separate +24 taller Y389 chassis or separate earlier 24-part original-height lower hold-down with rotor-face contact; neither is a parent",
+    "pinion": "absent",
+    "originalSillOverlayOmissions": [
+      7,
+      10,
+      17,
+      19,
+      26,
+      29,
+      32,
+      39,
+      41,
+      48
+    ]
+  },
+  "additions": [
+    {
+      "step": 1,
+      "id": "parent-1:-40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        -60,
+        240,
+        -40
+      ],
+      "entryOffset": [
+        75,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#25"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 2,
+      "id": "parent-1:40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        -60,
+        240,
+        40
+      ],
+      "entryOffset": [
+        75,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#16"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 3,
+      "id": "relay-1",
+      "nativePart": "32523.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        220,
+        0
+      ],
+      "entryOffset": [
+        0,
+        0,
+        70
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 4,
+      "id": "relaypin-1:-40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        230,
+        -40
+      ],
+      "entryOffset": [
+        0,
+        70,
+        0
+      ],
+      "heldNativeMates": [
+        "parent-1:-40",
+        "relay-1"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 5,
+      "id": "relaypin-1:40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        230,
+        40
+      ],
+      "entryOffset": [
+        0,
+        70,
+        0
+      ],
+      "heldNativeMates": [
+        "parent-1:40",
+        "relay-1"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 6,
+      "id": "parent1:-40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        240,
+        -40
+      ],
+      "entryOffset": [
+        -75,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#47"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 7,
+      "id": "parent1:40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        240,
+        40
+      ],
+      "entryOffset": [
+        -75,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#38"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 8,
+      "id": "relay1",
+      "nativePart": "32523.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        220,
+        0
+      ],
+      "entryOffset": [
+        0,
+        0,
+        70
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 9,
+      "id": "relaypin1:-40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        230,
+        -40
+      ],
+      "entryOffset": [
+        0,
+        70,
+        0
+      ],
+      "heldNativeMates": [
+        "parent1:-40",
+        "relay1"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 10,
+      "id": "relaypin1:40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        230,
+        40
+      ],
+      "entryOffset": [
+        0,
+        70,
+        0
+      ],
+      "heldNativeMates": [
+        "parent1:40",
+        "relay1"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 11,
+      "id": "crossB0",
+      "nativePart": "32525.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        200,
+        0
+      ],
+      "entryOffset": [
+        120,
+        0,
+        0
+      ],
+      "heldNativeMates": [],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 12,
+      "id": "crossBP-1:0",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        210,
+        0
+      ],
+      "entryOffset": [
+        0,
+        80,
+        0
+      ],
+      "heldNativeMates": [
+        "crossB0",
+        "relay-1"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 13,
+      "id": "crossBP1:0",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        210,
+        0
+      ],
+      "entryOffset": [
+        0,
+        80,
+        0
+      ],
+      "heldNativeMates": [
+        "crossB0",
+        "relay1"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 14,
+      "id": "core-1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        -20,
+        180,
+        0
+      ],
+      "entryOffset": [
+        0,
+        -60,
+        0
+      ],
+      "heldNativeMates": [
+        "crossB0"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 15,
+      "id": "core1",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        20,
+        180,
+        0
+      ],
+      "entryOffset": [
+        0,
+        -60,
+        0
+      ],
+      "heldNativeMates": [
+        "crossB0"
+      ],
+      "assemblyGroup": "rooted portal"
+    },
+    {
+      "step": 16,
+      "id": "eye-1:-20",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        -20,
+        180,
+        -20
+      ],
+      "entryOffset": [
+        20,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#0"
+      ],
+      "assemblyGroup": "inboard, premated capsule"
+    },
+    {
+      "step": 17,
+      "id": "eye-1:20",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        -20,
+        180,
+        20
+      ],
+      "entryOffset": [
+        20,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#0"
+      ],
+      "assemblyGroup": "inboard, premated capsule"
+    },
+    {
+      "step": 18,
+      "id": "eye1:-20",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        20,
+        180,
+        -20
+      ],
+      "entryOffset": [
+        -20,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#0"
+      ],
+      "assemblyGroup": "inboard, premated capsule"
+    },
+    {
+      "step": 19,
+      "id": "eye1:20",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        20,
+        180,
+        20
+      ],
+      "entryOffset": [
+        -20,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#0"
+      ],
+      "assemblyGroup": "inboard, premated capsule"
+    },
+    {
+      "step": 20,
+      "id": "pinZ-1",
+      "nativePart": "6558.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -20,
+        180,
+        0
+      ],
+      "entryOffset": [
+        0,
+        0,
+        95
+      ],
+      "heldNativeMates": [
+        "eye-1:-20",
+        "core-1",
+        "eye-1:20"
+      ],
+      "assemblyGroup": "final locking pins"
+    },
+    {
+      "step": 21,
+      "id": "pinZ1",
+      "nativePart": "6558.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        20,
+        180,
+        0
+      ],
+      "entryOffset": [
+        0,
+        0,
+        95
+      ],
+      "heldNativeMates": [
+        "eye1:-20",
+        "core1",
+        "eye1:20"
+      ],
+      "assemblyGroup": "final locking pins"
+    }
+  ],
+  "staging": {
+    "portalStepRange": [
+      1,
+      15
+    ],
+    "inboardCapsuleEyeStepRange": [
+      16,
+      19
+    ],
+    "wholeCapsuleTransferAfterStep": 19,
+    "entryDelta": [
+      0,
+      -130,
+      0
+    ],
+    "unchangedNativeStatorSourceId": 0,
+    "originalNativeRotorAndCupMovingIndices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      20,
+      21,
+      22,
+      23,
+      24,
+      28,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      42,
+      43,
+      44,
+      45,
+      46,
+      50
+    ],
+    "carriedCapsuleEyes": [
+      "eye-1:-20",
+      "eye-1:20",
+      "eye1:-20",
+      "eye1:20"
+    ],
+    "capsuleMemberCount": 35,
+    "individualPinStepRange": [
+      20,
+      21
+    ],
+    "incrementLDU": 0.5
+  },
+  "geometry": {
+    "statorPortAxes": "X at native Y180 / Z ±20",
+    "inboardEyeModification": "90 degree authored rigid rotation about grip X axis, newly exposed eye Z-normal",
+    "continuousGuard": {
+      "method": "World Y inequalities on complete triangle vertex sets, unchanged by pure Y-axis yaw",
+      "movingMaxY": 170,
+      "addedMinY": 171,
+      "absoluteYSeparationLDU": 1,
+      "absoluteYSeparationMM": 0.4,
+      "noPinion": true,
+      "excludedFromClaim": [
+        "original factory rotor/stator intended mate",
+        "mechanical tolerance",
+        "elastic deformation and torque",
+        "loaded yaw / full assembly"
+      ]
+    },
+    "centerPegNativeRimsLDU2": [
+      85.72284224,
+      13.0049244
+    ],
+    "final6558BodyMinY": 172.199,
+    "final6558EndRimAreaLDU2": [
+      17.12663387365,
+      17.12663387365
+    ],
+    "final6558OtherMeasuredRimsLDU2": {
+      "atZ8": 77.7124405192,
+      "atZ12": 77.7124405192
+    },
+    "limits": "No rig stiffness, motor/drive mesh, electrical, physical-fit or running/release claim.",
+    "independentNativeCheck": {
+      "referenceCount": 21,
+      "maximumTriangleVertexDeltaLDU": 0,
+      "minimumAddedY": 171,
+      "maximumNativeMovingY": 170,
+      "exactCarriedMembership": [
+        "S51#0",
+        "S51#1",
+        "S51#2",
+        "S51#3",
+        "S51#4",
+        "S51#5",
+        "S51#6",
+        "S51#8",
+        "S51#11",
+        "S51#12",
+        "S51#13",
+        "S51#14",
+        "S51#15",
+        "S51#20",
+        "S51#21",
+        "S51#22",
+        "S51#23",
+        "S51#24",
+        "S51#28",
+        "S51#30",
+        "S51#33",
+        "S51#34",
+        "S51#35",
+        "S51#36",
+        "S51#37",
+        "S51#42",
+        "S51#43",
+        "S51#44",
+        "S51#45",
+        "S51#46",
+        "S51#50",
+        "eye-1:-20",
+        "eye-1:20",
+        "eye1:-20",
+        "eye1:20"
+      ]
+    }
+  }
+}
