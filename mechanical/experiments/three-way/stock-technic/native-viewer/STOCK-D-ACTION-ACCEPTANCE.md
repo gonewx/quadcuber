@@ -18,3 +18,9 @@
 - 对照 [51 件基线原厂回转副](https://github.com/gonewx/quadcuber/blob/5a8ff1d9105ad455d52b531b47dac928615194ac/mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd)：18938/18939 的最小有效通径至少 24 mm，15462 十字轴身外包径 4.8 mm。它可穿过回转环，不能直接从环得到径向支承。
 
 后续必须在同一新版本确认轴的径向承托、双向轴向止退，以及受力回到固定机架的路径。历史网格出现的微小键槽相交对求交阈值敏感，不作制造公差结论。未进行支承加载、完整装配、浏览器操作或实机动作；固定 D 仍是 HOLD。
+
+## 60 齿环承托转杯：保留路线，不等于驱动放行
+
+在上面的 [51 件基线 MPD](https://github.com/gonewx/quadcuber/blob/5a8ff1d9105ad455d52b531b47dac928615194ac/mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd) 中，18938 外缘为 12 组真实的 5 齿段，即 60 齿。18938 内环与 18939 固定环同轴；名义公共圆柱半径 37 LDU，Y349 基准重叠区为 Y156–170 LDU，中心是 X0/Z0，不是输入轴 X0/Z100。固定环的四个 X 向端口（X±40、Y180、Z±20 LDU）可在 CAD 中沿固定腿追到机架。既有分段几何证明了传力路线的形状，不证明配合游隙、强度或装入；转杯承托和小齿轮支承是两件事。
+
+69779 名义齿轮位置 (0,160,100) LDU；历史 EV3 输出轴 (0,250,100) LDU 只是停放位置。在同一版本明确固定电机、独立承托小齿轮并核对完整相位、载荷和轴向约束之前，不能把旧裸齿检查算作装好的传动。旧 94 件场景的 32269 曾与外圈相交，不作可直接替换件。60 齿环不代表已经完成带方动作或整机放行。
