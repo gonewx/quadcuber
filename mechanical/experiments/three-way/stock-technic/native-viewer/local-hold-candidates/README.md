@@ -76,6 +76,14 @@
 
 未验证新的固定路线、换抓期间悬空持方、反扭或完整 3×3 解方。不得把单向接触、包围盒接近或旧服务姿态算作整手通过。
 
+## 真单手：第一步 R 的接管验收（HOLD）
+
+1. **固定掌根。** 18939 底座与滑架到保留掌架尚无已证的实体固定和双向止退。随转盘移动的 64179、Zpod 内部套件和可撤服务件都不能当作掌架的固定止挡。
+2. **同帧的双侧接触。** [冻结 .16 生成器](https://github.com/gonewx/quadcuber/blob/79cf8536817d3923b996a215502f8266359c2c12/mechanical/experiments/three-way/stock-technic/native-viewer/local-hold-candidates/palm-016-build.cjs) 中，`dockEmpty`／`dockBeforePortal` 有原位双杯但没有量规，`rejoinSeatedGauge` 有中心量规但 +Z 模组已平移 +120 mm。[原生模型](https://github.com/gonewx/quadcuber/blob/c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f/mechanical/experiments/three-way/in-hand/model.js) 的 56 mm 是计划几何参数，不是同场碰撞实体。不得拼帧证明双杯接触或持方。
+3. **支撑交接。** 在同版完整姿态证实双侧有向接触、实体止退和独立持方以前，保留人工及中掌托持，不撤托、不翻整方。已复跑的 55.9、56.0、56.1 mm 量规在 Z=4.0 mm 均显示：内托单独承托止于 Z=3.6 mm，外轨单独承托始于 Z=4.4 mm；其中任一组单独工作都不覆盖魔方中心。名义共面不是实测共面、静态接触力或安全撤托依据。
+
+现有源码的 `HANDOFF-ENDSTOP-DRIVE-MISSING` 仍在套爪接管阶段阻止第一步，完成数为 **0**。这些是离线验收条件，不是硬件操作步骤。
+
 ## 用本地元件库重建
 
 只在自己的可写输出目录生成带网格的文件。仓库里的脚本和几份 LDraw 是引用/源码，不分发原厂网格。
