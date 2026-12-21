@@ -1,0 +1,453 @@
+{
+  "schema": "quadcuber-stock-ldraw-placements-v1",
+  "units": "LDU",
+  "millimetersPerLDU": 0.4,
+  "positiveY": "down",
+  "baseline": {
+    "sourceCommit": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "carrierPath": "mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd",
+    "carrierSha256": "779fa747c10ee5c329c59d22b8c7c5939fdc220ad0e10ff34ddc568be4aecf6e",
+    "carrierAppliedNativeTranslation": [
+      0,
+      40,
+      0
+    ],
+    "fixture": "Original independent 51+16 at floor Y349, not taller +24",
+    "omitCarrierSourceIndices": [
+      7,
+      10,
+      17,
+      19,
+      26,
+      29,
+      32,
+      39,
+      41,
+      48
+    ],
+    "omitPartBySourceIndex": {
+      "7": "32316",
+      "10": "2780",
+      "17": "2780",
+      "19": "2780",
+      "26": "2780",
+      "29": "32316",
+      "32": "2780",
+      "39": "2780",
+      "41": "2780",
+      "48": "2780"
+    },
+    "omitPinion": true
+  },
+  "additions": [
+    {
+      "step": 1,
+      "id": "eye-1:-40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        -60,
+        200,
+        -40
+      ],
+      "entryOffset": [
+        80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#25"
+      ]
+    },
+    {
+      "step": 2,
+      "id": "eye-1:40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        -60,
+        200,
+        40
+      ],
+      "entryOffset": [
+        80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#16"
+      ]
+    },
+    {
+      "step": 3,
+      "id": "sill-1",
+      "nativePart": "32316.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        180,
+        0
+      ],
+      "entryOffset": [
+        0,
+        -65,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 4,
+      "id": "pin-1:-40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        190,
+        -40
+      ],
+      "entryOffset": [
+        0,
+        65,
+        0
+      ],
+      "heldNativeMates": [
+        "eye-1:-40",
+        "sill-1"
+      ]
+    },
+    {
+      "step": 5,
+      "id": "pin-1:40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -60,
+        190,
+        40
+      ],
+      "entryOffset": [
+        0,
+        65,
+        0
+      ],
+      "heldNativeMates": [
+        "eye-1:40",
+        "sill-1"
+      ]
+    },
+    {
+      "step": 6,
+      "id": "eye1:-40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        200,
+        -40
+      ],
+      "entryOffset": [
+        -80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#47"
+      ]
+    },
+    {
+      "step": 7,
+      "id": "eye1:40",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        200,
+        40
+      ],
+      "entryOffset": [
+        -80,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "S51#38"
+      ]
+    },
+    {
+      "step": 8,
+      "id": "sill1",
+      "nativePart": "32316.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        180,
+        0
+      ],
+      "entryOffset": [
+        0,
+        -65,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 9,
+      "id": "pin1:-40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        190,
+        -40
+      ],
+      "entryOffset": [
+        0,
+        65,
+        0
+      ],
+      "heldNativeMates": [
+        "eye1:-40",
+        "sill1"
+      ]
+    },
+    {
+      "step": 10,
+      "id": "pin1:40",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        60,
+        190,
+        40
+      ],
+      "entryOffset": [
+        0,
+        65,
+        0
+      ],
+      "heldNativeMates": [
+        "eye1:40",
+        "sill1"
+      ]
+    }
+  ],
+  "finalCapsule": {
+    "afterStep": 10,
+    "entryOffset": [
+      0,
+      -130,
+      0
+    ],
+    "statorSourceIndex": 0,
+    "movingSourceIndices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      20,
+      21,
+      22,
+      23,
+      24,
+      28,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      42,
+      43,
+      44,
+      45,
+      46,
+      50
+    ],
+    "count": 31,
+    "sourceOrderUnchanged": true,
+    "mode": "Whole native preassembled capsule with authored rotor/stator mate; no new click-assembly claim"
+  },
+  "evidence": {
+    "stageIncrementLDU": 0.5,
+    "deltaStagesClear": 10,
+    "capsuleUnexpectedCrossings": 0,
+    "statorY170SignedAreaLDU2PerSide": 224.562557954,
+    "seatY190SignedAreaLDU2PerContact": 52.046026486,
+    "seatCount": 4,
+    "nativeFastenerRimAreasLDU2": [
+      17.126633874,
+      77.712440519
+    ],
+    "yawSamples": 73,
+    "newFixtureUnexpectedYawCrossings": 0,
+    "scope": "Absent pinion; nominal CAD static and sampled only. No independent stator hold-down, radial lock, casing, complete floor path, force or loaded yaw claim."
+  }
+}
