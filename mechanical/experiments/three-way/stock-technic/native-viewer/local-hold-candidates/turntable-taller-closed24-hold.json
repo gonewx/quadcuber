@@ -1,0 +1,904 @@
+{
+  "schema": "quadcuber-stock-ldraw-placements-v1",
+  "units": "LDU",
+  "millimetersPerLDU": 0.4,
+  "positiveY": "down",
+  "baseline": {
+    "historicalSourceCommit": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "carrierPath": "mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd",
+    "carrierSha256": "779fa747c10ee5c329c59d22b8c7c5939fdc220ad0e10ff34ddc568be4aecf6e",
+    "carrierAppliedNativeTranslation": [
+      0,
+      40,
+      0
+    ],
+    "existingFixtureReference": "quadcuber-low-51-fixed-floor-frame.mpd",
+    "omitExistingFixtureIds": [
+      "cross120",
+      "crosspin-140:110",
+      "crosspin140:110"
+    ],
+    "omitEntireOverlay": "previous EV3 dogleg and plain 4519 locators; also all prior retention coupons"
+  },
+  "additions": [
+    {
+      "step": 1,
+      "id": "railNew-1",
+      "nativePart": "32525.dat",
+      "matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -120,
+        380,
+        0
+      ],
+      "entryOffset": [
+        -120,
+        0,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 2,
+      "id": "column-1:-80",
+      "nativePart": "32523.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -140,
+        360,
+        -80
+      ],
+      "entryOffset": [
+        -100,
+        0,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 3,
+      "id": "upper-1:-80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -130,
+        340,
+        -80
+      ],
+      "entryOffset": [
+        -100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "rail-120",
+        "column-1:-80"
+      ]
+    },
+    {
+      "step": 4,
+      "id": "lower-1:-80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -130,
+        380,
+        -80
+      ],
+      "entryOffset": [
+        -100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew-1",
+        "column-1:-80"
+      ]
+    },
+    {
+      "step": 5,
+      "id": "column-1:80",
+      "nativePart": "32523.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -140,
+        360,
+        80
+      ],
+      "entryOffset": [
+        -100,
+        0,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 6,
+      "id": "upper-1:80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -130,
+        340,
+        80
+      ],
+      "entryOffset": [
+        -100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "rail-120",
+        "column-1:80"
+      ]
+    },
+    {
+      "step": 7,
+      "id": "lower-1:80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        -130,
+        380,
+        80
+      ],
+      "entryOffset": [
+        -100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew-1",
+        "column-1:80"
+      ]
+    },
+    {
+      "step": 8,
+      "id": "railNew1",
+      "nativePart": "32525.dat",
+      "matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        120,
+        380,
+        0
+      ],
+      "entryOffset": [
+        120,
+        0,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 9,
+      "id": "column1:-80",
+      "nativePart": "32523.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        140,
+        360,
+        -80
+      ],
+      "entryOffset": [
+        100,
+        0,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 10,
+      "id": "upper1:-80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        130,
+        340,
+        -80
+      ],
+      "entryOffset": [
+        100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "rail120",
+        "column1:-80"
+      ]
+    },
+    {
+      "step": 11,
+      "id": "lower1:-80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        130,
+        380,
+        -80
+      ],
+      "entryOffset": [
+        100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew1",
+        "column1:-80"
+      ]
+    },
+    {
+      "step": 12,
+      "id": "column1:80",
+      "nativePart": "32523.dat",
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        140,
+        360,
+        80
+      ],
+      "entryOffset": [
+        100,
+        0,
+        0
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 13,
+      "id": "upper1:80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        130,
+        340,
+        80
+      ],
+      "entryOffset": [
+        100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "rail120",
+        "column1:80"
+      ]
+    },
+    {
+      "step": 14,
+      "id": "lower1:80",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        130,
+        380,
+        80
+      ],
+      "entryOffset": [
+        100,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew1",
+        "column1:80"
+      ]
+    },
+    {
+      "step": 15,
+      "id": "corner-140:-120",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        -140,
+        380,
+        -100
+      ],
+      "entryOffset": [
+        -85,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew-1"
+      ]
+    },
+    {
+      "step": 16,
+      "id": "corner140:-120",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "translation": [
+        140,
+        380,
+        -100
+      ],
+      "entryOffset": [
+        85,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew1"
+      ]
+    },
+    {
+      "step": 17,
+      "id": "lowcross-120",
+      "nativePart": "32278.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        380,
+        -120
+      ],
+      "entryOffset": [
+        0,
+        0,
+        -120
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 18,
+      "id": "lowcrosspin-140:-120",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -140,
+        380,
+        -110
+      ],
+      "entryOffset": [
+        0,
+        0,
+        -120
+      ],
+      "heldNativeMates": [
+        "corner-140:-120",
+        "lowcross-120"
+      ]
+    },
+    {
+      "step": 19,
+      "id": "lowcrosspin140:-120",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        140,
+        380,
+        -110
+      ],
+      "entryOffset": [
+        0,
+        0,
+        -120
+      ],
+      "heldNativeMates": [
+        "corner140:-120",
+        "lowcross-120"
+      ]
+    },
+    {
+      "step": 20,
+      "id": "corner-100:20",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "translation": [
+        -100,
+        380,
+        0
+      ],
+      "entryOffset": [
+        85,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew-1"
+      ]
+    },
+    {
+      "step": 21,
+      "id": "corner100:20",
+      "nativePart": "15100.dat",
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        100,
+        380,
+        0
+      ],
+      "entryOffset": [
+        -85,
+        0,
+        0
+      ],
+      "heldNativeMates": [
+        "railNew1"
+      ]
+    },
+    {
+      "step": 22,
+      "id": "lowcross20",
+      "nativePart": "32525.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        380,
+        20
+      ],
+      "entryOffset": [
+        0,
+        0,
+        70
+      ],
+      "heldNativeMates": []
+    },
+    {
+      "step": 23,
+      "id": "lowcrosspin-100:20",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        -100,
+        380,
+        10
+      ],
+      "entryOffset": [
+        0,
+        0,
+        70
+      ],
+      "heldNativeMates": [
+        "corner-100:20",
+        "lowcross20"
+      ]
+    },
+    {
+      "step": 24,
+      "id": "lowcrosspin100:20",
+      "nativePart": "2780.dat",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "translation": [
+        100,
+        380,
+        10
+      ],
+      "entryOffset": [
+        0,
+        0,
+        70
+      ],
+      "heldNativeMates": [
+        "corner100:20",
+        "lowcross20"
+      ]
+    }
+  ],
+  "evidence": {
+    "stageSamplesEveryLDU": 0.5,
+    "stagesPassed": 24,
+    "referenceExpansionMaxLDU": 0,
+    "floorPressurePlaneY": 389,
+    "floorPatchAreaLDU2": {
+      "railNew-1": 4000,
+      "railNew1": 4000,
+      "lowcross-120": 5600,
+      "lowcross20": 4000
+    },
+    "totalFloorAreaLDU2": 17600,
+    "frontInnerCrossPlaneEdgeGapLDU": 1,
+    "frontSnapNativeRimAreasLDU2": [
+      17.12663387365,
+      77.71244051919
+    ],
+    "relocatedMotorReferenceOrigin": [
+      0,
+      330,
+      100
+    ],
+    "motorLowestNativeYLDU": 380,
+    "motorNominalFloorClearanceLDU": 9,
+    "motorNominalFloorClearanceMM": 3.6,
+    "motorEarlyAssemblyStartDelta": [
+      0,
+      0,
+      260
+    ],
+    "motorEarlyAssemblyScope": "Unmounted motor case/rotor/shelf and existing ear pins, no drive shafts, joints or recapture",
+    "spaceLowerNativeStationY": 175,
+    "movedRotorFirstNativeY": 300,
+    "optimisticAxialPackageBoundLDU": 125,
+    "notProven": [
+      "positive EV3 housing retention",
+      "rotating radial supports",
+      "paired phased joint fit and engagement",
+      "rigidity or load",
+      "powered motion",
+      "whole solve"
+    ]
+  }
+}
