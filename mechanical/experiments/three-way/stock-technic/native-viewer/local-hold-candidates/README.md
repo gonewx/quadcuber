@@ -28,6 +28,10 @@
 
 [双路原厂固定架模型](turntable-independent-motor-seat16-hold.mpd)、[装入顺序及逐件清单](turntable-independent-motor-seat16-hold.json)与[侧装路径初始模型](turntable-independent-side-motor-envelope-hold.mpd)／[范围和参数](turntable-independent-side-motor-envelope-hold.json)。侧装初始模型含 3L 电机托梁；按固定架清单替换为 5L 后，两处连接能落到新独立底座。模型验证了装入、取出定位轴和反向退出，**没有验证定位轴本身的轴向防脱，也不含已安装的传动轴**。不作为装机运行、通电或实体解方依据。
 
+## 单臂＋转台：24 件加高闭合框
+
+[原厂件模型](turntable-taller-closed24-hold.mpd)和[型号、坐标及装入顺序](turntable-taller-closed24-hold.json)只包含 24 个新增原厂件。应用到独立底座时，以清单指定组合为基准，并移除清单列出的原前梁、两根销和前一版电机座；不是旧机架的直接替换。24 步 CAD 装入检查通过，外移 32 mm 的电机外壳还可侧向装入，距新地面名义 3.6 mm。约 50 mm 的轴向空间不是联轴件装配许可；无已安装的电机、传动、强度测试或完整解方。
+
 ## 用本地元件库重建
 
 只在自己的可写输出目录生成带网格的文件。仓库里的脚本和几份 LDraw 是引用/源码，不分发原厂网格。
