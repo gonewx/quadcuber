@@ -1,0 +1,78 @@
+{
+  "status": "HOLD",
+  "baseRoots": [
+    {
+      "axis": "X",
+      "center": [
+        112,
+        -56,
+        16
+      ],
+      "part": "2780",
+      "pair": [
+        "21-32525 original static beam",
+        "added32523 outer vertical"
+      ]
+    },
+    {
+      "axis": "X",
+      "center": [
+        112,
+        -56,
+        24
+      ],
+      "part": "2780",
+      "pair": [
+        "22-32524 original static beam",
+        "added32523 outer vertical"
+      ]
+    }
+  ],
+  "bearing": {
+    "part": "32523",
+    "pose": {
+      "center": [
+        120,
+        -40,
+        0
+      ],
+      "rot": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    "sourceChecks": [
+      "rotating 3706 and 15462 strict intersections zero; no tolerance measurement",
+      "two X116 Y−40 Z±8 standard 2780 true round-hole fit",
+      "X124 insertion collides with original EV3 motor housing; X120 Y-axis direction hits alternate axle"
+    ]
+  },
+  "blocked": [
+    "independent continuous bearing-to-base bridge, not simply disconnected pair tests",
+    "bidirectional gear thrust stop with locked physical setup",
+    "loaded handoff and tray withdrawal, physically validated"
+  ],
+  "rejected": [
+    "existing original Y-64 three pin holes occupied",
+    "original axial sleeve stack requires more than 15.5 mm behind 0.65 mm shift and indents housing",
+    "old gear front 4 mm half bush enters new rotating member envelope",
+    "Nominal angle geometry is not measured stiffness"
+  ],
+  "related": [
+    "ec0a55b91cb73582377028fd4978f6af51bd92c1",
+    "1cd96393ba1a4ea2a485629d8b4a1f50f220ed7a"
+  ]
+}
