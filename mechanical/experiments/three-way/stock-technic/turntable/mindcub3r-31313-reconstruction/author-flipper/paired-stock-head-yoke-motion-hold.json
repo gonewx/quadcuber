@@ -1,0 +1,49 @@
+{
+  "status": "HOLD_NO_RELEASE_PAIRED_BODY_AND_LINK_LOCAL_CAD_ONLY",
+  "staticModels": {
+    "coupon": "stock-short-hold-head14.ldr (acc4b6723)",
+    "priorCup": "29be957a same-centre 111",
+    "newCup": "e75d81262f3e8114fdb3c16d7e169f22419d30d2 active-117-eight-rollers-ladder-braced.mpd",
+    "world": "centre gear origin and +Z down, Y transverse"
+  },
+  "hold": "Mirror yaw by 180° for second bank; true opposing X normals establish possible four-spot normal-force couples along each upper layer provided positive clamping pressure, ground reaction and lower clearance. Torque, grip and force are not yet measured.",
+  "clearance": {
+    "jawParts": "16 per side (+ control/rods extra), outer stationary-lateral seats Y=±100, open about (±102+/-case X fit,0,-200) along Y",
+    "rawHeadOutSweep": "15 sampled angles 0..60 × 3 physical cube sizes (45 positions). Both true banks and stationary-size box, and original stock 111 cup: 0 strict body crossings. Adding stock 3708 through the pivot reported two expected nominal cylindrical proxy mesh crossings per nonzero position, retained separately. It is not a released dynamic bearing.",
+    "open60FullYawRadialLDU": [
+      4.72507205585,
+      4.12629262156,
+      3.52936091664
+    ],
+    "open60FullYawRadialMinMM": 1.411744366656,
+    "interpretation": "Conservative radial separation for the 16-part bank geometry within the cube Z band, full yaw sector. Does not include remaining rocker supports, flipper or motor integration. End angular clear cannot be used to assert full arm dynamics."
+  },
+  "symmetricLinkage": {
+    "construction": "Use four original 32526 support cheeks plus one actual 32526 control bellcrank at outer Y per bank. Its corner and lower stem can engage the hinge and rear shaft; short limb places drive point 40 LDU inboard. Use 32524 true 7L rods pinned end-to-end (120 LDU). Y-separated rods connect to shared centre axle sliding only in Z.",
+    "nominal56SliderZ": [
+      -302.7423963123306,
+      -252.97176830386053
+    ],
+    "nominal57SliderZ": [
+      -301.9776323514132,
+      -251.78489142268268
+    ],
+    "nominal58SliderZ": [
+      -301.1916498531376,
+      -250.5631504134097
+    ],
+    "minimumIncrementPerDegree56": 0.7017728441952,
+    "intervalTest": "Three sizes at every 1-degree sample, 61×3; rod bodies and additional 32526 control body clear from corresponding moving jaw and benchmark cup for the initial outboard body coupon. Drive pin, positive capture and real foundation not certified.",
+    "rejected": "Using the existing vertical cheek's spare upper hole as the crank creates a dead-center/reversing output in initial full stroke. Do not reuse it as a simpler motor interface."
+  },
+  "slider": {
+    "setup": [
+      "50450 across Y, X=0, variable Z",
+      "2×6536 keyed to Y axle at Y±80",
+      "2×3708 vertical fixed candidate axes X=20,Y±80,Z center−285"
+    ],
+    "oemTestLatest117": "183/183 incremental poses show zero carriage self-crossings and zero to 117 cup. Each pose reports two strict common 50450 shaft vs rod round eye surface intersections separately. The two proposed fixed axes have no attached real gantry yet; guide and rod retention unresolved.",
+    "unproven": "clearance of complete carriage+rod+motors when all supports registered; raw circular joints not waived"
+  },
+  "next": "Complete retained bearing mount and actual A→slider/flip sequence. One-input secondary cam phase references are not motor commands or evidence of cube rollover."
+}
