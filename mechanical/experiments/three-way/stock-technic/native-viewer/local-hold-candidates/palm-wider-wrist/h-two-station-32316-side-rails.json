@@ -1168,5 +1168,93 @@
         }
       }
     }
+  },
+  "xCupHandoffStudies": {
+    "status": "HOLD",
+    "scope": "Geometric proof only; no measured assembled grip, pressure, pull-out or hardware test.",
+    "rearX120Liftarms": {
+      "part": "32316",
+      "sites": [
+        [
+          120,
+          -16,
+          -32
+        ],
+        [
+          120,
+          -16,
+          32
+        ],
+        [
+          120,
+          16,
+          -32
+        ],
+        [
+          120,
+          16,
+          32
+        ]
+      ],
+      "travel": [
+        0,
+        8,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48
+      ],
+      "ringSamplingDegrees": {
+        "start": 0,
+        "step": 15,
+        "count": 24
+      },
+      "tests": 1056,
+      "nonmateIntersectionsAgainstRetainedZAndWrist": 0,
+      "limitations": "Does not validate larger outer rails or combined installed front mechanisms."
+    },
+    "frontXTips": {
+      "part": "4519",
+      "contactPlanes": [
+        27.95,
+        28,
+        28.05
+      ],
+      "Y": [
+        -8.4,
+        7.6
+      ],
+      "Z": [
+        -13,
+        13
+      ],
+      "strictIntersectionsAgainstClosedOriginalZ": 0,
+      "areaPerIdealContactSqMm": 12.29056,
+      "actualTipZ": [
+        10.6,
+        15.4
+      ],
+      "maxIdealLayerBoundary": 9.35,
+      "reportedGap": 1.25,
+      "edgeFrictionUnmeasured": true,
+      "rejected": "3713 at cube surface touches existing Z rim in all four stations; only recessed 32123a at plane+4 clears combined held-Z geometry."
+    },
+    "movingTipKeyCarrier": {
+      "part": "41677",
+      "X": [
+        40,
+        44,
+        48
+      ],
+      "Ymirror": "two orientations facing inward or outward along Y",
+      "clockCheckCount": 24,
+      "strictCrossAgainstClosedZ": 0,
+      "limits": "One key captures rotation of the 4519 in CAD but neither axial stop nor second noncoaxial root from this candidate to an installed actual front cup has been demonstrated; Y and Z tip station are provisional and not certified original-part stack."
+    }
   }
 }
