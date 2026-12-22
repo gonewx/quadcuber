@@ -1,0 +1,74 @@
+{
+  "status": "HOLD",
+  "units": "LDU",
+  "source": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd"
+  },
+  "motor": {
+    "parts": [
+      "99550c01.dat",
+      "99617c01.dat"
+    ],
+    "transform": "(y,250-x,100+z)"
+  },
+  "secondFrame": {
+    "part": "64179.dat",
+    "transform": "(x-120,y+300,z+160)",
+    "box": [
+      [
+        -170,
+        -70
+      ],
+      [
+        290,
+        310
+      ],
+      [
+        90,
+        230
+      ]
+    ],
+    "triangles": 7728,
+    "motorAABBCandidates": [
+      0,
+      0
+    ]
+  },
+  "foundationCandidate": {
+    "part": "64179.dat",
+    "transform": "(x-220,y+300,z+160)",
+    "mountingYAxesAt": [
+      [
+        -180,
+        300,
+        140
+      ],
+      [
+        -180,
+        300,
+        180
+      ],
+      [
+        -260,
+        300,
+        140
+      ],
+      [
+        -260,
+        300,
+        180
+      ]
+    ],
+    "axisDirection": [
+      0,
+      1,
+      0
+    ],
+    "halfSpace": "frame max X -170 vs actual source motor min X -109; 61 LDU projected separation, not a mounting certification"
+  },
+  "unverified": [
+    "True foot/floor attachment, cross-axis resisting shear, hard opposite axial shoulders, positive locking or mounting path.",
+    "No reconstruction of old Y349 D0a. Nominal fit is not a grounded or loaded assembly."
+  ]
+}
