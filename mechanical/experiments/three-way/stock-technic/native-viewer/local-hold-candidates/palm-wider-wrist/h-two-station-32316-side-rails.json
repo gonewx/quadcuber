@@ -3034,7 +3034,50 @@
               ]
             }
           },
-          "validation": "Both local mirrors give six intended strict new intersections separately, no new interference with actual 18938 at sampled pose. Do not count existing mating rotor/stator nominal surface crossing as a new fastener collision or evidence about friction. Must still connect these slide-spine members to motor framework and test all roll angles against updated real cage and full world support, and provide retention and loading proof."
+          "validation": "Both local mirrors give six intended strict new intersections separately, no new interference with actual 18938 at sampled pose. Do not count existing mating rotor/stator nominal surface crossing as a new fastener collision or evidence about friction. Must still connect these slide-spine members to motor framework and test all roll angles against updated real cage and full world support, and provide retention and loading proof.",
+          "offStationBridgeDiagnostic": {
+            "status": "HOLD",
+            "allowedCandidates": {
+              "part": "32278",
+              "centres": [
+                [
+                  "152 or 168 or 184",
+                  0,
+                  8
+                ]
+              ],
+              "basis": [
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "supportPins": {
+                "part": "2780",
+                "centres": [
+                  [
+                    "152 or 168 or 184",
+                    "+/-48",
+                    4
+                  ]
+                ],
+                "axis": "Z"
+              }
+            },
+            "test": "Against real dual EV3 carriage and the two side spines, each of three offset stations gives 4 strict intended crossings from transverse-to-spine pins and no new crossing. It is not yet attached to the EV3 group. X160/X176 overlaps original crossmembers. Additional Z pins through existing X160/X176 Y-pin stations create strict pin-pair strikes, e.g. [162.22408,-23.6,23.11616] and [178.22408,-23.6,23.11616], not accepted.",
+            "limitedRearRadialScan": "One true 32524 outer rear spoke was checked across X136,144,152,160,168,176 and 24 roll angles against two actual Y±48 side spines. All 288 comparisons zero strict intersection. Other rotating parts and clamping movements are unverified."
+          }
         }
       },
       "offsetGroundAndTravel": {
