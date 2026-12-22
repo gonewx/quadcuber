@@ -1,0 +1,155 @@
+{
+  "status": "HOLD_NOMINAL",
+  "units": "LDU",
+  "originalPartSource": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd"
+  },
+  "assemblyRefs": [
+    "outer-foundation-shift-audit.json",
+    "outer-foundation-eye-rejection.json",
+    "second-frame-foundation-source.json"
+  ],
+  "candidate": {
+    "part": "32526.dat",
+    "translation": [
+      -160,
+      280,
+      40
+    ],
+    "matrix": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "bbox": [
+      [
+        -209,
+        -151
+      ],
+      [
+        270,
+        290
+      ],
+      [
+        31,
+        129
+      ]
+    ],
+    "nativeHoleCenters": [
+      [
+        0,
+        0,
+        60
+      ],
+      [
+        20,
+        0,
+        80
+      ]
+    ],
+    "worldHoleCenters": [
+      [
+        -160,
+        280,
+        100
+      ],
+      [
+        -180,
+        280,
+        120
+      ]
+    ],
+    "trueAxis": "Y"
+  },
+  "method": "Frozen native triangulated faces; AABB then strict bidirectional edge into open triangle; zero reported pairs means no strictly crossing pairs at nominal only.",
+  "checks": [
+    {
+      "n": "upper",
+      "q": 186,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "lower",
+      "q": 176,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "foundation",
+      "q": 558,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "diag",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "shell",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "hub",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "post-170:140",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "post-170:180",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "post-90:140",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "post-90:180",
+      "q": 0,
+      "count": 0,
+      "first": null
+    }
+  ],
+  "notVerified": [
+    "Opposed finite-area contact, pin seating, service path, second independently fixed bridge, positive anti-pull retention, structural loads."
+  ]
+}
