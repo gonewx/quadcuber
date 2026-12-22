@@ -278,6 +278,82 @@
         },
         "fixedToCarrier": false,
         "stopStatus": "Candidate surface only. No physical force, compliance, fastener/polyhedral collision, or positive mounting to carrier verified."
+      },
+      "gridShiftedCapWithOnePieceAdapter": {
+        "status": "HOLD_FINITE_MATERIAL_AND_FASTENER_FIT_UNVERIFIED",
+        "cap": {
+          "part": "11478.dat",
+          "positiveCenter": [
+            40,
+            24,
+            23.6
+          ],
+          "negativeMirrorCenter": [
+            40,
+            -24,
+            -23.6
+          ],
+          "positiveNearWall": {
+            "X": [
+              38,
+              42
+            ],
+            "Y": [
+              8,
+              40
+            ],
+            "Z": 20
+          },
+          "positiveIndependentBoreAxes": [
+            {
+              "axis": "X",
+              "Y": 16,
+              "Z": 23.6
+            },
+            {
+              "axis": "X",
+              "Y": 32,
+              "Z": 23.6
+            }
+          ],
+          "axleEndAreaLowerBoundMm2": 2.0106192982974678
+        },
+        "positiveAdapter": {
+          "part": "64179.dat",
+          "parent": "upper",
+          "position": [
+            40,
+            24,
+            7.6
+          ],
+          "quaternion": [
+            -0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "rawTransform": "raw LDraw scaled mm x,y,z -> y,z,x then add position. If preprocessed RH use quaternion.",
+          "alignedXAxes": [
+            {
+              "Y": 16,
+              "Z": 23.6
+            },
+            {
+              "Y": 32,
+              "Z": 23.6
+            }
+          ],
+          "alignedIndependentZAxis": {
+            "X": 40,
+            "Y": 24
+          },
+          "approxMaterialX": [
+            36,
+            44
+          ],
+          "notes": "Forces the adapter to overlap cap X range38..42 unless genuine face and hole profile provide separated mounting. Removes all previously proven .4 axial room at both edges; touching is not release. Static triangulation, compliant insertion, occupied collar area and tool/service checks not yet done."
+        },
+        "risk": "Independent X pin center Z23.6 vs protected Z axle tip Z20 leaves3.6mm center-to-end boundary; at nominal R3.2 pin only .4mm projected clearance, not an actual tolerance or first-collision proof."
       }
     }
   },
