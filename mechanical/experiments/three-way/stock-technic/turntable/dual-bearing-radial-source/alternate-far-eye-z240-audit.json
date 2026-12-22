@@ -1,0 +1,138 @@
+{
+  "status": "HOLD_PARTIAL",
+  "units": "LDU",
+  "source": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "candidate": {
+    "part": "15100.dat",
+    "transform": "(x,y,z)->(-160-y,300+x,240+z)",
+    "realBox": [
+      [
+        -170,
+        -150
+      ],
+      [
+        291,
+        330
+      ],
+      [
+        231,
+        249
+      ]
+    ],
+    "existingPartner": "Existing base eye 2 at (-240,300,240), not another added eye",
+    "axis": "world X at Y300/Z240"
+  },
+  "checks": [
+    {
+      "n": "newB",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "baseEye1",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "baseEye2",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "vertical",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "capEye",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "cap",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "far",
+      "candidateTriangles": 350,
+      "count": 24,
+      "first": [
+        -164.90006538193347,
+        325.4728456146334,
+        236.74117200138014
+      ]
+    },
+    {
+      "n": "farEye",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "near",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "nearBeam",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "top",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "bottom",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "diag",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "oldDiagEye1",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "oldDiagEye2",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "shell",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "hub",
+      "candidateTriangles": 0,
+      "count": 0,
+      "first": null
+    }
+  ],
+  "limitations": [
+    "Exactly 24 strict intended finish-position mate pairs; no other parts had candidate triangles in this probe.",
+    "No press-fit or attachment established. Old lower frame only 1 LDU away by Z projection, not necessarily overall minimum.",
+    "Two independent Z-lines 160/240 require a common independently grounded bridge, not an 80-100 LDU unsupported pin."
+  ]
+}
