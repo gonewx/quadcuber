@@ -1182,6 +1182,85 @@
                 "nonMatingStrictIntersectionCount": 0
               },
               "limitations": "Designed mouth/press-fit mesh intersections persist, no actual compliant insertion. No independent positive cap retention; reverse release, full adjacent motor/hardware and physical loads untested."
+            },
+            "headedAuxiliaryZPinPositive72": {
+              "part": "32054.dat",
+              "parent": "upper",
+              "position": [
+                72,
+                24,
+                48
+              ],
+              "rawToParentAxes": "(-z,-y,-x)",
+              "insertionIntervalZ": [
+                36,
+                52
+              ],
+              "headIntervalZ": [
+                52,
+                60
+              ],
+              "testedNominalAndHeadDisplacementPairs": {
+                "I": {
+                  "n": 112,
+                  "w": [
+                    73.38381427328899,
+                    22.09362788671101,
+                    38.55308
+                  ]
+                },
+                "H": {
+                  "n": 112,
+                  "w": [
+                    73.38381427328899,
+                    25.906372113288988,
+                    49.446920000000006
+                  ]
+                },
+                "C": {
+                  "n": 0
+                },
+                "M": {
+                  "n": 0
+                },
+                "V": {
+                  "n": 0
+                },
+                "head": [
+                  {
+                    "dz": -0.1,
+                    "n": 11,
+                    "w": [
+                      75.32604,
+                      22.622280000000003,
+                      52
+                    ]
+                  },
+                  {
+                    "dz": -0.05,
+                    "n": 5,
+                    "w": [
+                      75.32604,
+                      22.622280000000003,
+                      52
+                    ]
+                  },
+                  {
+                    "dz": 0,
+                    "n": 0
+                  },
+                  {
+                    "dz": 0.05,
+                    "n": 0
+                  },
+                  {
+                    "dz": 0.1,
+                    "n": 0
+                  }
+                ]
+              },
+              "status": "HOLD_ONE_WAY_POSITIVE_SHOULDER_ONLY",
+              "remaining": "No demonstrated compliant assembly or independent +Z positive retention. Do not add a floating cap to solve the recurring load-path gap. New carrier must supply an independent non-coaxial retaining root."
             }
           }
         }
