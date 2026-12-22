@@ -1,0 +1,25 @@
+{
+  "scope": "Independent software replay only, no mechanical/physical solves",
+  "ref": "ba92ffb4",
+  "gitBlobByFile": {
+    "core/cube3.js": "61ae4be4fa911e753d1843d88f2f06c0fa38af99",
+    "core/vendor/cube.js": "01d706be7d7a91313d3490f21636e958d0098652",
+    "core/vendor/solve.js": "d263e3aa2989b6798ac5b208351e3263b9c8527c"
+  },
+  "fixtures": [
+    {
+      "facelets": "LRBRUDRLDLBUDRUDLFBFFBFLDRLFBBFDUBDRUDDULLLRRRUFBBFUFU",
+      "moveCount": 14
+    },
+    {
+      "facelets": "LDDRUUULLBFRRRFRRURUUDFDDBDLUBFDBFBRDUFLLLURFFFBLBBBDL",
+      "moveCount": 9
+    }
+  ],
+  "assertions": [
+    "Use pinned native Core solver and its full historic vendor dependencies.",
+    "For each input, call solve then applyMoves and check SOLVED; separately vendor.Cube.fromString(facelets).move(solution).asString() equals SOLVED. Vendor replay is a distinct state representation, not a second independent solver.",
+    "Both assertions succeeded for both cases in a hosted JS isolate using original browser UMD branch; no host browser or mechanical model tested. A prior expected 13 moves for the first fixture was wrong."
+  ],
+  "realTests": "none; total remains 0/6"
+}
