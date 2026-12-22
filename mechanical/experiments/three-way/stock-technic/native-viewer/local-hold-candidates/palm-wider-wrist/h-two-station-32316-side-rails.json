@@ -2928,6 +2928,29 @@
           },
           "terminal": "4 actual X104 bolt openings to parent 18939 using surrounding OEM block and pin; true body mesh disjoint, pin shows intended stator and block contact. Needs a fixed rail-to-stator backbone that does not rotate and cannot borrow the X roll cage. No assembly or holding claim."
         }
+      },
+      "offsetGroundAndTravel": {
+        "status": "HOLD",
+        "coordinates": {
+          "movingRailX": 200,
+          "fixedShoeX": 240,
+          "lowerUpperShellPinsX": [
+            232,
+            248
+          ],
+          "groundPinX": [
+            224,
+            256
+          ],
+          "outside": "32316 5L at Y-32",
+          "inside": "32523 3L at Y-16"
+        },
+        "axisOverlapAtClosed": 15.2,
+        "tests": "11 moving motor/lift pieces against revised 4 fixed geometry members each rail over 7 axial stations: zero strict penetration. Body support assumes nominal source and not load. With top frame and outward 5L statically together, original same-X ground/shoe pins clash; moving ground pins X224/X256 yields 12 intended intersections per mirror, no pin intersection. Inside rail must remain short.",
+        "endStopSurfacesOnly": {
+          "geometricMargin0p8": "32523 shapes at X168 (forward) and X264 (rear), Y-16,Z±24. Strict first overlaps at -0.81 forward and 48.81 retreat, no strict overlaps at -0.80 and 48.80. These shapes were floating when tested and cannot be reported as verified stops.",
+          "pending": "Both components must be independently attached to a permanently moving carrier. Rear end at X264 does not reach actual current 11L guide X243.6; use separate real carrier or reject. Need physical axial retention, stator spine, two completed holding cups and across-axis actions."
+        }
       }
     }
   }
