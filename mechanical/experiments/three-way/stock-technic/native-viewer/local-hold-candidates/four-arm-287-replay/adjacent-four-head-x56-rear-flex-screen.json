@@ -1,0 +1,232 @@
+{
+  "status": "HOLD",
+  "measurement": "OEM LDraw triangle crossings (strict; no continuous bound or load test)",
+  "officialZIP_SHA256": "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
+  "source": "70c67f5-derived trial overlay; original 208 model itself does NOT pass",
+  "orientation": {
+    "RL": 90,
+    "FB": 0
+  },
+  "tests": {
+    "adjacentPairs": [
+      "RF",
+      "RB",
+      "LF",
+      "LB"
+    ],
+    "directions": [
+      "RL opens while FB held at index 0",
+      "FB opens while RL held at index 0"
+    ],
+    "index": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "X48Rear": {
+      "closed": 0,
+      "fullOpenRL": 4,
+      "fullOpenFB": 0,
+      "witnesses": [
+        [
+          "32523",
+          "6536"
+        ],
+        [
+          "87083",
+          "45590"
+        ]
+      ]
+    },
+    "X56Rear": {
+      "strictCrossings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shoes": {
+        "part": "32523",
+        "position": [
+          "24",
+          "±16",
+          "±(32+stroke)"
+        ]
+      },
+      "rubber": {
+        "part": "45590",
+        "position": [
+          56,
+          "±16",
+          "±(32+stroke)"
+        ]
+      },
+      "frontDrive": {
+        "part": "3706",
+        "position": [
+          44,
+          "±16",
+          "±(32+stroke)"
+        ]
+      },
+      "innerShort": {
+        "part": "32062",
+        "position": [
+          52,
+          "±16",
+          "±(24+stroke)"
+        ]
+      },
+      "guidePlates": {
+        "part": "32523",
+        "position": [
+          64,
+          "±32",
+          "±(40 or 56 + stroke)"
+        ]
+      },
+      "internalCollisionWitnesses": [
+        [
+          "45590",
+          "outerFB6536@X56"
+        ],
+        [
+          "45590",
+          "front_cross@X56"
+        ],
+        [
+          "3706",
+          "outerFB6536@X56"
+        ],
+        [
+          "32062",
+          "outerFB6536@X56"
+        ],
+        [
+          "32062",
+          "front_cross@X56"
+        ]
+      ]
+    }
+  },
+  "scope": [
+    "near assemblies only, rotating end geometry and retained near hardware",
+    "no complete new guide/torque path or load calibration",
+    "no unsupported cube transfer, tray withdrawal or first layer release"
+  ],
+  "limitations": [
+    "strict crossing does not detect all coplanar/coincident occupancy",
+    "not continuous collision clearance",
+    "no actuator or hardware operation"
+  ]
+}
