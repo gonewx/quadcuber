@@ -1,0 +1,115 @@
+import sys,numpy as np, itertools
+import argparse,hashlib,json
+from pathlib import Path
+p=argparse.ArgumentParser(description='Historical c5835d parallel four-arm R-head dual-ear drive, HOLD')
+p.add_argument('mechanical',type=Path);p.add_argument('strict_path',type=Path)
+p.add_argument('ldraw',type=Path,help='LDraw library root containing official parts/32063.dat, parts/3737.dat, p/axleend2.dat')
+p.add_argument('--pose',type=int,default=0,choices=range(13))
+p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
+a=p.parse_args()
+for f,h in [('candidate.py','8d8afb59e15e700b29d38a89e32537cba37298ad'),('inputs/baseline_model.py','aae1f20d27b32b565268c822996623e05d6a838f')]:
+ raw=(a.mechanical/f).read_bytes(); assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==h
+sys.path[:0]=[str(a.mechanical),str(a.strict_path)]
+import candidate as C,geometry as G
+def read_part(f):
+ return (a.ldraw/f).read_text().splitlines()
+placements=[]
+def reset():
+ placements.clear()
+D=np.diag([1.,-1.,-1.]); S=np.array([[1,0,0],[0,0,-1],[0,1,0]]); Y=np.array([[0,0,1],[1,0,0],[0,1,0]]); Z=np.array([[0,1,0],[0,0,1],[1,0,0]]); A=np.array([[0,-1,0],[1,0,0],[0,0,1]])
+def M(n,R,q):
+ placements.append(dict(part=n+'.dat',position_mm=np.asarray(q).tolist(),rotation=R.tolist()))
+ return C.mesh(n+'.dat')*.4@R.T+q
+news=[('near32278',M('32278',S,[40,0,z]))for z in[-16,16]]+[('far32525',M('32525',S,[40,0,z]))for z in[-56,56]]
+news +=[('guide3707',M('3707',Z,[40,y,z]))for y in[-40,-8,8,40]for z in[-36,36]]
+for sy,sz in itertools.product([-1,1],repeat=2):
+ T=np.array([[0,0,1],[0,-sz,0],[sz,0,0]])
+ for n,r,t in [('32140',T,[48,sy*40,sz*16]),('6536',A,[48,sy*48,sz*24]),('front4519',Z,[40,sy*48,sz*20]),('mid4519',Y,[48,sy*44,sz*24]),('rear3705',Y,[64,sy*36,sz*16])]:
+  mesh=n[-4:] if n not in ['32140','6536'] else n;news.append((n+f':{sy}/{sz}',M(mesh,r,t)))
+
+# v2 static carriage joints; X pins, shoe spacers, half-bush limits, circular followers.
+Q=np.array([[0,1,0],[0,0,1],[1,0,0]])
+Xb=np.array([[0,0,1],[0,1,0],[-1,0,0]])
+def carriage(travel):
+ out=[]
+ for sy,sz in itertools.product([-1,1],repeat=2):
+  z=sz*(32+travel)
+  out.append(('shoe',M('32523',Q,[24,24*sy,z])))
+  for k in [16,32]:
+   y=k*sy;sgn=(-1 if k==16 else 1)*sy
+   out.append(('block',M('6536',np.diag([1.,sgn,sgn]),[40,y,z])))
+   out.append(('xaxle',M('3705',np.eye(3),[32,y,z])))
+   out.extend(('xbush',M('32123a',Xb,[x,y,z]))for x in [18,30,34,46])
+ return out
+
+C.files['32063.dat']=read_part('parts/32063.dat')
+C.files['3737.dat']=read_part('parts/3737.dat')
+C.files['axleend2.dat']=read_part('p/axleend2.dat')
+def links(x,ys):
+ dist=x-40
+ r=np.sqrt(40**2-dist**2)
+ q=[]
+ for sz in [-1,1]:
+  u=np.array([dist/40,0,-sz*r/40]);w=np.array([0.,1.,0.])
+  R=np.column_stack((np.cross(w,u),w,u))
+  # 32524 first to sixth: use local z=-24 and +16 (last hole extends 8mm beyond inner end).
+  centre=np.array([56,ys[0 if sz<0 else 1],sz*r])+u*20
+  q.append(('32063link',M('32063',R,centre)))
+ return q
+skip=set(range(120,154))|set(range(158,162))|set(range(163,167))
+outx=[24,40,56]
+def platform(travel):
+ out=[]
+ for sz in [-1,1]:
+  z=sz*(32+travel)
+  out.extend(('middle32523',M('32523',Q,[48,y,z]))for y in [-24,24])
+  
+  for sy in [-1,1]:
+   out.append(('shoe',M('32523',Q,[24,24*sy,z])))
+   for k in [16,32]:
+    y=k*sy;sgn=(-1 if k==16 else 1)*sy
+    out.append(('block',M('6536',np.diag([1.,sgn,sgn]),[40,y,z])))
+    out.append(('xaxle',M('3707',np.eye(3),[40,y,z])))
+    out.extend(('xbush',M('32123a',Xb,[x,y,z]))for x in ([18,30,34,62] if k==16 else [18,30,34,54,58,62]))
+ return out
+def outputs(travel):
+ res=[]
+ for sz in [-1,1]:
+  z=sz*(32+travel); R=np.array([[1,0,0],[0,0,sz],[0,-sz,0]])
+  res.extend(('output6536',M('6536',R,[56,y,z]))for y in [-16,16])
+  res.append(('output3705',M('3706',Y,[56,0,z-8*sz])))
+ return res
+fixed=list(placements)
+print_lines=[]
+for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
+ if not a.scan and k!=a.pose: continue
+ ys=(-10,10)
+ reset()
+ travel=np.sqrt(40**2-(x-40)**2)-np.sqrt(40**2-(71.750716-40)**2)
+ out=platform(travel)+outputs(travel); ll=links(x,ys)
+ R=D@C.m.ARM_ROT['R']
+ old=C.module(max(0,min(C.m.OPEN_S,(71.750716-x)/.4)),90)
+ Y=np.array([[0,0,1],[1,0,0],[0,1,0]])
+ center=[x+16,0,0]
+ head=[('32013shift',M('32013',R@old[154].rot,R@old[154].pos*.4+[16,0,0])),('3737short',M('3737',R@old[162].rot,[x+60,0,0])),
+ ('cross3705',M('3705',Y,center)),('spacer-',M('32123a',S,[x+16,-6,0])),('spacer+',M('32123a',S,[x+16,6,0])),
+ ('retainer-',M('32123a',S,[x+16,-14,0])),('retainer+',M('32123a',S,[x+16,14,0]))]
+ g=C.module(0,90)[115]
+ guide=M('39793',R@g.rot,R@g.pos*.4+[16,0,0])
+ if k==a.pose:
+  chosen=dict(status='HOLD',arms='R-only, historical roll90',origin_mm=[0,140,0],source='c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f',pose=k,
+              removals=sorted(skip|{115,154,155,156,157,162}),travel_mm=travel,parts=fixed+placements.copy(),
+              missing=['physical pivot fit','hard captures','grounding rear guide','axis service path','whole-machine continuous motion'])
+ if not a.scan: continue
+ for i,(n,V) in enumerate(ll):
+  hit=[]
+  for m,T in news+out+ll[:i]+head+[('newguide',guide)]:
+   if h:=G.strict(V,T): hit.append((m,h['world_mm']))
+  for a in C.m.ARMS:
+   P=D@C.m.ARM_ROT[a]; call=C.module(min(C.m.OPEN_S,(71.750716-x)/.4) if a=='R' else 0,90 if a in 'RL' else 0)
+   for j,p in enumerate(call):
+    if a=='R' and (j in skip or j in (115,154,155,156,157,162)):continue
+    if h:=G.strict(V,C.world(p)@P.T):hit.append((a,j,p.name,h['world_mm']))
+  print_lines.append(dict(pose=k,link=i,hits=hit))
+if a.scan:chosen['link_scan']=print_lines
+print(json.dumps(chosen,ensure_ascii=False,indent=2))
