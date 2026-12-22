@@ -1,0 +1,27 @@
+{
+  "status": "HOLD_5R_GRAPH_MISSING_CLOSING_CONSTRAINT",
+  "mechanicalSources": {
+    "p75": "xref2255 verifies the inner 32271’s short-end extreme keyed eye over common 55013; the outer 32271 short-end penultimate round eye is shown unblocked at P74. These are distinct pin types and rigid groups.",
+    "p78": "xref2324 reverse view shows two free long stems of inner keyed 32271, not frame members in the loose subassembly.",
+    "p81": "xref2389 extra third arrow reaches the free keyed stem of a candidate inner linkage close to a distinct already-fixed 6629 brace; public PDF doesn’t alone register previously modelled motor ear as G.",
+    "p83": "xref2459 adds motor-side white covers and shows the U-R-W stack angled; there is no proof by itself of active half-bush preload or 32068 contact."
+  },
+  "mechanicalLocal": {
+    "A0": "true motor output fixed axis",
+    "A1": "paired 32348 crank penultimate pin coupled to red main rail second hole",
+    "Ru": "outer 32271 upper end to red rail at circular 32184 via gray 4519",
+    "Rw": "55013 shared joint: two inner 32271 and three 32068 keyed to shaft; two outer 32271 rotate at round penultimate holes",
+    "G": "candidate inner upper keyed/free ends coupled to fixed ground or a further moving group; need confirm mating side and whether two separate axes"
+  },
+  "mobility": {
+    "ifGIndependentFixed": "five links including ground, five planar revolute pairs, mobility 3(5-1)-2(5)=2 before any contact or additional coupling; bilateral repetition doesn't remove the second planar DOF when projected axes coincide.",
+    "consequence": "Admitting one A motor or forced animation is not proof of constrained motion. Need additional true hard contact, phase-dependent passive constraint, dependent axis, or re-identification of grounded link.",
+    "notProved": [
+      "where the upper inner axle bears on stationary frame",
+      "what the gray retained tabs touch under load",
+      "full OUT→FLIP→HOLD cycle",
+      "whether a true four-bar equivalent is appropriate"
+    ]
+  },
+  "bearingsHold": "32123a or b on X±44..45 including four keyed clock phases and both flips yielded no strict-clear solution to existing crowded geometry. Yellow bushes remain off witness until axis stack corrected. No hardware or controller motion attempted."
+}
