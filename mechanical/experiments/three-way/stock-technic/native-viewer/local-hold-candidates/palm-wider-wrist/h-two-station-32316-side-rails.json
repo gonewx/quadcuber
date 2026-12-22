@@ -1576,5 +1576,138 @@
         ]
       }
     }
+  },
+  "XOuterStockFrame": {
+    "status": "HOLD",
+    "outerRails": {
+      "part": "32525",
+      "centers": [
+        88,
+        "+/-64",
+        "+/-64"
+      ],
+      "basis": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "YSpokes": {
+      "part": "32525",
+      "centers": [
+        [
+          64,
+          "+/-32",
+          "+/-56"
+        ],
+        [
+          120,
+          "+/-32",
+          "+/-56"
+        ]
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cornerPins": {
+        "part": "2780",
+        "centers": [
+          [
+            "64 or 120",
+            "+/-64",
+            "+/-60"
+          ]
+        ],
+        "axis": "Z"
+      },
+      "validation": "24 nominal individual corner joints at X56/64/120 and Z offsets inward/outward by 8: axial rail and Y spoke bodies do not cross; each pin crosses both intended seats only in scoped first-frame environment."
+    },
+    "rearConnection": {
+      "part": "32524",
+      "centers": [
+        128,
+        "+/-16",
+        "+/-40"
+      ],
+      "basis": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "pins": {
+        "part": "2780",
+        "centers": [
+          [
+            "124",
+            "+/-16",
+            "+/-32"
+          ],
+          [
+            "124",
+            "+/-16",
+            "+/-56"
+          ]
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "validation": "8 true nominal pin joints tie stock X120 short radial beam to new X120 wide spoke; both designated mate crossings and no unwanted strict intersections in checks."
+    },
+    "continuousSeparationNote": "Z-window candidate axial X ends at 51.6; X64 spoke begins 60.4, nominal 8.8. This is not a verified total-system tolerance or grip test. 11L rail is longer than previously screened 7L and must be retested against the translated motor shells.",
+    "kinematics": "X-sliding gear, motor and static ring translate with the rotating group; spokes rotate relative to these. Scans keeping these fixed during translation are not acceptance evidence.",
+    "pending": "Front grip and positive retention, outer frame pair exclusions, full dynamic including kept original surroundings, installation path, loads and across-axis solve."
   }
 }
