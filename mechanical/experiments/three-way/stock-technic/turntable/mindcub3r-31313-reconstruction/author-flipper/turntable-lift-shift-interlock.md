@@ -1,0 +1,21 @@
+# Turntable stage sequencing contract (HOLD)
+
+Real part references: stock-4158-4159-servo-selector-swept.mpd (4a78c278), stock-3706-high-lock-witness.mpd (c828e93b). This is a design gate for the negative-Y shared drive, not a tested machine or commands to energize it.
+
+Coordinate datum: table revision af9a17e7 uses the grounded cross-members Z+180, Y±340. Target high rotation axle X0/Z−180, parallel Y, and independent transverse catch Z−220, Y−360. Old −173 and −213 are geometry witnesses, not final interface settings. OEM grid, 1 LDU=.4mm. Nominal cube seat center Z−139, giving 41 LDU/16.4mm rise. Retain Z−180 only after the integrated OEM mesh is swept at new heights for all specified cube sizes.
+
+| State | Mechanical support | A output may power | Transition preconditions |
+|---|---|---|---|
+| SEATED | cup + roll registration; Y grip before any lift | lift only after selected, no twist | confirm B indexed/stopped, X heads open, cup registration, both Y grips closed at measured preload, high-axis clutch disengaged |
+| LIFT | guided carriage and its independently qualified anti-drop mechanism | lift only | confirm gear selector in lift gear, catch retracted, coupling open; no released grip; require a position/fault feedback, not a timer |
+| HIGH_LOCKED | both transverse catch cheeks and carriage in double shear | OFF | reach mechanical index; positively confirm full catch in; transfer carriage weight to catch, not the lifting drivetrain; verify stance before allowing lift-gear exit |
+| NEUTRAL | full high catch retained, cup A-drive stopped | OFF | wait for A measured stopped and disabled; disconnect the loaded lifting path before entering neutral; mechanically index both output phases; loss of catch or position feedback => fault, no shift |
+| READY_TO_ROTATE | high catch held, positively engaged Y high clutch | turn-only, separately supervised | choose end gear only at zero A speed and mechanical index; confirm actual engagement, high catch, Y grip, X heads open and B stopped; do not use a 2-LDU neutral clearance or a servo timer as feedback |
+| ROTATE | high catch held; both Y-side rotors synchronized or positively constrained | turn only | no beam/gear slip, angle track; stop/disable A at new 90° index; positively lock the new orientation before high clutch disengages |
+| LOWER_READY | high catch remains engaged while lift drivetrain reacquires weight | lift only after positively selected | verify A stopped before neutral crossing; verify high Y clutch released, rotation index locked; shift to lift while catch still holds; take weight with A using measurable confirmation; only then retract catch |
+| LOWER | qualified continuously supporting lift path | lift only | keep both Y grips closed and X open. A loss-of-power cannot depend on the servo or motor; qualify a passive guide-mounted ratchet or other continuous load retention before power tests |
+| RESEATED | positively seated in cup | OFF before handoff | after verified full seating and B indexed, open Y grips and either retract both clear or transfer to X upper-two-layer hold; validate bottom turn with X holding and Y released |
+
+Fault: never command the selector or remove a supporting catch after loss of sensor/actuator confidence. Never release both Y clamps in the air. De-energize rotational commands and retain the currently engaged support. If no independently verified load support exists while lifting or lowering, the state machine must not enable the mechanism for load tests; a single high catch only handles the high stage.
+
+Open gates: actual Geekservo part SKU/cross-drive mounting and output feedback; 4158/3705 independent axis support and axial retention; lifting/translation with a carriage-guided back-driven protection mechanism; restraint against target drop; two Y sides synchronizing; X hold opening; loaded slip/torque on four 45590 pads; measured upper lock support/deflection; A angular commissioning. One shared A, B turntable, medium scanner, existing 4 Geekservos only. The example original 4158 uses a stock 3705-class 4L axle per LEGO instruction 42159 step 179 (https://www.lego.com/cdn/product-assets/product.bi.additional.main.pdf/42159_FR_BI_Build_Translate.pdf#page=117); this does not certify our mounting or torque.
