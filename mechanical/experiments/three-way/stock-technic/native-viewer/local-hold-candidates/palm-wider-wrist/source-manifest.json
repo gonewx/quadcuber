@@ -362,5 +362,406 @@
       }
     },
     "notes": "All native angle pins preserved. On extended bottom beam clips against whole old scene only intended corner axle open-box candidates, no certification of gear binding or hard retention. Added side anchors not yet physically tied to load path. No full OEM pair collision audit, flip, handoff or actual hold/preload."
+  },
+  "thirdSubassembly": {
+    "status": "HOLD_NOMINAL_SIDE_UPRIGHTS_AND_REJECTED_LONG_STOP_BRIDGES",
+    "uprights": {
+      "part": "40490.dat",
+      "centers": [
+        [
+          -48,
+          -8,
+          -20
+        ],
+        [
+          -48,
+          -8,
+          20
+        ],
+        [
+          48,
+          -8,
+          -20
+        ],
+        [
+          48,
+          -8,
+          20
+        ]
+      ],
+      "rawToWorldAxes": "(-x,z,y)",
+      "realLayerChecks": [
+        {
+          "x": -48,
+          "z": -20,
+          "B": [
+            [
+              -51.6,
+              -44.4
+            ],
+            [
+              -43.6,
+              27.6
+            ],
+            [
+              -24,
+              -16
+            ]
+          ],
+          "hits": {}
+        },
+        {
+          "x": -48,
+          "z": 20,
+          "B": [
+            [
+              -51.6,
+              -44.4
+            ],
+            [
+              -43.6,
+              27.6
+            ],
+            [
+              16,
+              24
+            ]
+          ],
+          "hits": {}
+        },
+        {
+          "x": 48,
+          "z": -20,
+          "B": [
+            [
+              44.4,
+              51.6
+            ],
+            [
+              -43.6,
+              27.6
+            ],
+            [
+              -24,
+              -16
+            ]
+          ],
+          "hits": {}
+        },
+        {
+          "x": 48,
+          "z": 20,
+          "B": [
+            [
+              44.4,
+              51.6
+            ],
+            [
+              -43.6,
+              27.6
+            ],
+            [
+              16,
+              24
+            ]
+          ],
+          "hits": {}
+        }
+      ],
+      "sourceModelOriginalComponents": 202,
+      "boreLink": {
+        "ZDirection": true,
+        "YMinus32": "New 13L bottom at X±48",
+        "Y8Y16": "Two distinct 39793 sites at X±48",
+        "note": "Alternative geometry only; no axial pins, torque, drive or hard fastening checked."
+      }
+    },
+    "longEndStopBridges": {
+      "part": "41239.dat",
+      "nativeTrueCentres": [
+        [
+          0,
+          -8,
+          32
+        ],
+        [
+          0,
+          -8,
+          48
+        ],
+        [
+          0,
+          8,
+          32
+        ],
+        [
+          0,
+          8,
+          48
+        ]
+      ],
+      "rawToWorldAxes": "(z,x,y)",
+      "trueBoxCandidates": [
+        {
+          "y": -8,
+          "z": 32,
+          "B": [
+            [
+              -51.6,
+              51.6
+            ],
+            [
+              -11.6,
+              -4.4
+            ],
+            [
+              28,
+              36
+            ]
+          ],
+          "hits": {
+            "z-p-shell-rim1-v-1": [
+              231,
+              [
+                30.622279999999993,
+                -4.673959999999999,
+                35.19999999999999
+              ]
+            ],
+            "z-p-shell-rim1-v1": [
+              231,
+              [
+                -33.37772000000001,
+                -4.673959999999999,
+                35.2
+              ]
+            ]
+          }
+        },
+        {
+          "y": -8,
+          "z": 48,
+          "B": [
+            [
+              -51.6,
+              51.6
+            ],
+            [
+              -11.6,
+              -4.4
+            ],
+            [
+              44,
+              52
+            ]
+          ],
+          "hits": {
+            "wrist-column-48-48": [
+              302,
+              [
+                -46.62228,
+                -8.673959999999997,
+                48.8
+              ]
+            ],
+            "wrist-column48-48": [
+              302,
+              [
+                49.37772,
+                -8.673959999999997,
+                48.8
+              ]
+            ],
+            "wrist-extension48-48": [
+              304,
+              [
+                41.37772,
+                -8.673960000000001,
+                47.2
+              ]
+            ],
+            "z-p-cup-core": [
+              638,
+              [
+                27.200000000000003,
+                -9.22464,
+                45.04352
+              ]
+            ]
+          }
+        },
+        {
+          "y": 8,
+          "z": 32,
+          "B": [
+            [
+              -51.6,
+              51.6
+            ],
+            [
+              4.4,
+              11.6
+            ],
+            [
+              28,
+              36
+            ]
+          ],
+          "hits": {
+            "z-p-shell-rim1-v-1": [
+              231,
+              [
+                30.622279999999996,
+                11.32604,
+                35.199999999999996
+              ]
+            ],
+            "z-p-shell-rim1-v1": [
+              231,
+              [
+                -33.37772,
+                11.32604,
+                35.2
+              ]
+            ],
+            "root-1,1": [
+              526,
+              [
+                -51.32604,
+                6.62228,
+                28.8
+              ]
+            ],
+            "root1,1": [
+              526,
+              [
+                51.32604,
+                9.37772,
+                28.8
+              ]
+            ]
+          }
+        },
+        {
+          "y": 8,
+          "z": 48,
+          "B": [
+            [
+              -51.6,
+              51.6
+            ],
+            [
+              4.4,
+              11.6
+            ],
+            [
+              44,
+              52
+            ]
+          ],
+          "hits": {
+            "wrist-column-48-48": [
+              302,
+              [
+                -46.62228,
+                7.326039999999999,
+                48.79999999999999
+              ]
+            ],
+            "wrist-link-48-48b": [
+              336,
+              [
+                -51.5999999,
+                10.7756,
+                45.0436
+              ]
+            ],
+            "wrist-column48-48": [
+              302,
+              [
+                49.37772,
+                7.326039999999999,
+                48.79999999999999
+              ]
+            ],
+            "wrist-extension48-48": [
+              304,
+              [
+                41.37772,
+                7.326039999999999,
+                47.199999999999996
+              ]
+            ],
+            "wrist-link48-48b": [
+              656,
+              [
+                44,
+                10.7756,
+                45.0436
+              ]
+            ],
+            "z-p-cup-core": [
+              638,
+              [
+                27.200000000000003,
+                9.224639999999997,
+                45.04352
+              ]
+            ]
+          }
+        }
+      ],
+      "trueFirstStrictTriangleIntersections": [
+        {
+          "y": -8,
+          "z": 32,
+          "first": {
+            "id": "z-p-shell-rim1-v-1",
+            "w": [
+              29.454439999999995,
+              -4.4,
+              31.999999999999993
+            ]
+          }
+        },
+        {
+          "y": -8,
+          "z": 48,
+          "first": {
+            "id": "wrist-column-48-48",
+            "w": [
+              -50.428776,
+              -5.376391999999999,
+              51.199999999999996
+            ]
+          }
+        },
+        {
+          "y": 8,
+          "z": 32,
+          "first": {
+            "id": "z-p-shell-rim1-v-1",
+            "w": [
+              29.454439999999998,
+              11.6,
+              31.999999999999993
+            ]
+          }
+        },
+        {
+          "y": 8,
+          "z": 48,
+          "first": {
+            "id": "wrist-column-48-48",
+            "w": [
+              -50.428776,
+              10.623608,
+              51.199999999999996
+            ]
+          }
+        }
+      ],
+      "verdict": "Reject all four studied static positions; does not establish a shorter local attachment, and the shifted 64179 remains unrestrained."
+    }
   }
 }
