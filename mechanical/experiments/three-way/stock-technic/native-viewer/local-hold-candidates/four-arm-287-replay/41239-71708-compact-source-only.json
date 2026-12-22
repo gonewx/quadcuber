@@ -79,5 +79,23 @@
     "Verify two independent U128/U136 fasteners have bilateral mechanical retention, an accessible reversible release sequence, and positive contacts rather than round-hole alignment or friction.",
     "Demonstrate load transfer from 60483 through 71708 and both new roots, without transmitting through the protected 60485; verify continuous adjacent-layer, wiring and load interaction separately."
   ],
-  "verified": "public source hole table and nominal outermost projected dimensions only; no locally executed mesh fit, no CAD collision or physical validation"
+  "verified": "public source hole table and nominal outermost projected dimensions only; no locally executed mesh fit, no CAD collision or physical validation",
+  "oneWayShoulder": {
+    "part": "32054",
+    "source": "https://library.ldraw.org/library/official/parts/32054.dat",
+    "bridgeBorePrimitive": "https://library.ldraw.org/library/official/p/connhole.dat",
+    "assemblyDirection": "Insert from +V toward -V, in signed mirrored local frame; shoulder at v=52+q; nominal tip flush with opposite face at v=36+q",
+    "stationsU": [
+      128,
+      136
+    ],
+    "basis": "Actual opposite-facing exterior ring8 sections at keyed clock matching modulo 22.5 degrees; coincident 16-gon ring radii 8–9 LDU. Area = 8 sin(22.5 deg) (9^2-8^2) (0.4 mm/LDU)^2",
+    "nominalContactAreaMm2": 8.327191488264354,
+    "scope": "Source cross-section establishes one compressive direction only; no real insertion, opposite stop, full mesh mating, or capacity tested."
+  },
+  "oppositeStop": {
+    "target": "Head-back cap on +V side, independently tied to the 41239 carrier, or a distinct positive tensile feature on the opposite shaft end.",
+    "important": "For a headed pin entering from +V, the exterior head seat resists further insertion (-V), whereas reverse pull-out (+V) requires retaining the head at its outside face or transmitting tension by a captured shaft feature. A bare obstruction against its flush v36 tip on the negative-V side acts in the same direction as the head seat; it does not block pull-out.",
+    "status": "not designed or verified"
+  }
 }
