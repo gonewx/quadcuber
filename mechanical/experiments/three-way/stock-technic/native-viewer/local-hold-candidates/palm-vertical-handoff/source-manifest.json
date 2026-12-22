@@ -3716,7 +3716,169 @@
           11.536959032815489
         ]
       },
-      "limits": "The ideal guide clearance calculation is illustrative only, not a measured capture limit; fixed guide, locking arm, attached opposite side, independent axial retention, antiroll, true preload and real twist/hold not verified."
+      "limits": "The ideal guide clearance calculation is illustrative only, not a measured capture limit; fixed guide, locking arm, attached opposite side, independent axial retention, antiroll, true preload and real twist/hold not verified.",
+      "fixedGuideUframeTrial": {
+        "status": "HOLD_SHORT_GUIDE_SPACE_NOT_ATTACHMENT_OR_ANTIROLL",
+        "longRail11478": {
+          "positions": [
+            [
+              40,
+              0,
+              14
+            ],
+            [
+              40,
+              16,
+              14
+            ]
+          ],
+          "rawToWorldAxes": "(z,x,y)",
+          "clearOldMeshBoxes": [
+            {
+              "tag": "railY0",
+              "B": [
+                [
+                  20.4,
+                  59.6
+                ],
+                [
+                  -3.6,
+                  3.6
+                ],
+                [
+                  12,
+                  16
+                ]
+              ],
+              "hits": {}
+            },
+            {
+              "tag": "railY16",
+              "B": [
+                [
+                  20.4,
+                  59.6
+                ],
+                [
+                  12.4,
+                  19.6
+                ],
+                [
+                  12,
+                  16
+                ]
+              ],
+              "hits": {}
+            },
+            {
+              "tag": "cross",
+              "B": [
+                [
+                  52.4,
+                  59.6
+                ],
+                [
+                  -3.6000000000000014,
+                  19.6
+                ],
+                [
+                  16,
+                  24
+                ]
+              ],
+              "hits": {}
+            }
+          ],
+          "absXRange": [
+            20.4,
+            59.6
+          ],
+          "rejected": "Direct geometric intrusion into ideal 56 mm cube domain despite zero older OEM boundary intersections."
+        },
+        "shortRail32449": {
+          "positions": [
+            [
+              44,
+              0,
+              14
+            ],
+            [
+              44,
+              16,
+              14
+            ]
+          ],
+          "wallOrientation": "same as 11478",
+          "trueOpenBoxNominalTest": [
+            {
+              "tag": "shortRailY0",
+              "B": [
+                [
+                  28.4,
+                  59.6
+                ],
+                [
+                  -3.6,
+                  3.6
+                ],
+                [
+                  12,
+                  16
+                ]
+              ],
+              "hits": {}
+            },
+            {
+              "tag": "shortRailY16",
+              "B": [
+                [
+                  28.4,
+                  59.6
+                ],
+                [
+                  12.4,
+                  19.6
+                ],
+                [
+                  12,
+                  16
+                ]
+              ],
+              "hits": {}
+            }
+          ],
+          "cubeMaxAbsX56p1": 28.05,
+          "minimumNominalCubeGapMm": 0.35,
+          "outerKeyedBoresAtX": [
+            32,
+            56
+          ],
+          "interiorRoundBoresAtX": [
+            40,
+            48
+          ],
+          "note": "Both original 40490 and far 32523 candidate have round holes; no true keyed fastener seating or positive capture verified."
+        },
+        "unchangedOuterCrossMember": {
+          "part": "32523.dat",
+          "position": [
+            56,
+            8,
+            20
+          ],
+          "rawToWorldAxes": "(x,z,-y)",
+          "nominalZHoleAxes": {
+            "X": 56,
+            "Y": [
+              0,
+              8,
+              16
+            ]
+          },
+          "scope": "Positive side 198 old parts open box excluded. Common near-plane Z16 not yet validated as positive bearing/retention."
+        },
+        "limits": "Guide nominal near walls only span Z12..16. Secondary slide key at Z21 remains unconstrained. No force, preload, axial shoulder, installation, negative mirrored carrier or complete motion verified."
+      }
     }
   }
 }
