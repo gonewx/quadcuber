@@ -1,0 +1,45 @@
+{
+  "status": "HOLD",
+  "source": "dc6f7fa3052ed0ee26790c539577a5d7b77d35a2",
+  "candidates": {
+    "shoe": {
+      "part": "32523.dat",
+      "local_centres_y": [
+        -16,
+        16
+      ],
+      "local_z_closed_abs": 32,
+      "ideal_56mm_actual_mesh_open_angle_samples": 91,
+      "min_continuous_radial_margin_mm_at_13": 2.5678832234962172,
+      "remaining_after_radial_bias_0p5_and_axis_tilt_3deg_mm": 0.6024764486937899
+    },
+    "link": {
+      "part": "32063.dat",
+      "length": 40,
+      "plane_y": [
+        -6,
+        6
+      ],
+      "output_x": 72,
+      "output_z_abs_closed": 16,
+      "output_z_abs_open": 29,
+      "input_x_closed": 108.66060555964673,
+      "input_x_open": 99.54995462791182,
+      "input_required_travel": 9.110650931734899,
+      "stock_servo_travel": 12.923070602083328,
+      "ideal_near_closed_displacement_ratio": 2.29128784747792,
+      "input_cross_axle": "4519.dat"
+    }
+  },
+  "evidence": {
+    "rear_return_58pieces_10p96_mm_all_13_samples": "zero strict pair tests vs other three-head occupancy and F/B mirrored returns; not 13mm",
+    "old_8p667mm_trial": "first ideal shoe/cube crossing 25 degrees, total 14 sampled angles",
+    "whole_13mm_shoe_and_return_candidate": "66 parts after shifting outer brackets Y±16 and rear X64/X80, X88 crossbeam. At 0,middle,full only 4519 vs 32063 own pivot crossings; missing central rigid mechanical bridge. Do not infer continuum or hardware",
+    "old_X64_X72_rear_bridge_at_full_13": "4 non-mating collisions with full-open rods; rejected"
+  },
+  "pending": [
+    "rigid connection between X72 puller and physically distinct outside roots",
+    "slider guide relative to static frame, anti-extraction hard shoulder and controlled servo setup",
+    "loads/phase/pivot fit, four-head crossing at all states, no hardware performed"
+  ]
+}
