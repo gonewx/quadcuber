@@ -1,0 +1,66 @@
+{
+  "status": "HOLD_NOMINAL_UNILATERAL_CONTACT_NOT_AUTHOR_CERTIFIED_OR_A_CLOSED_CHAIN",
+  "partsSource": "Official complete LDraw 2026-11, original MindCub3r p75/p78/p83/p114. Model snapshot author-flipper-p79-stock-joints-witness.ldr before inclusion of end-bush, head bridge and motor ground.",
+  "fixed": "Two 32271 outer instances in nominal p79 rail local fixed pose.",
+  "moving": "Two inner 32271 and three 32068 keyed to common 55013; rotate entire rigid cohort around shared X line Y=152,Z=24. Gray side stations ±40 LDU. Coordinates follow p65 local basis. No model edits, soft bodies, or scales.",
+  "sourceInspection": "P114 xref3516 lower flipper crop x=200..750,y=75..480 shows gray tabs with upper eye empty and xref2459 shows same under white covers. Hard stop is one plausible identity, not proven physical contact or sourcing for the original robot.",
+  "sampleResults": {
+    "relativeAngleDegreesConsecutiveSweep": [
+      -100,
+      100,
+      5
+    ],
+    "coarseStrictContactOnly": "Two side gray32068/outer32271 pairs at +5..+50 degrees; central32068 and two inner32271 gave no crossings in this local comparison.",
+    "entryBracketDegrees": [
+      2.390170693397522,
+      2.390170991420746
+    ],
+    "exitBracketDegrees": [
+      51.69691801071167,
+      51.69691860675812
+    ],
+    "entryWitnessPointsLDU": [
+      [
+        -51,
+        126.0851,
+        49
+      ],
+      [
+        51,
+        126.0851,
+        49
+      ]
+    ],
+    "axialSensitivityPositiveSide": [
+      [
+        37,
+        "No intersections for 1-degree sampled -5..59"
+      ],
+      [
+        38,
+        2.9332733154296875
+      ],
+      [
+        39,
+        2.9332733154296875
+      ],
+      [
+        39.5,
+        2.3903656005859375
+      ],
+      [
+        40,
+        2.3903656005859375
+      ],
+      [
+        40.5,
+        "already intersected at -5"
+      ],
+      [
+        41,
+        "already intersected at -5"
+      ]
+    ]
+  },
+  "consequence": "One unilateral stop can reduce 5R mobility to one DOF only while the commanded or passive load actually presses toward the observed stop. Free travel still has a second DOF; requires evidence gravity/preload direction, assembly rail fit and full continuous contact replacement through flip/hold phases. Do not jump the forbidden angular gap. This is strict surface contact screening, not penetration depth."
+}
