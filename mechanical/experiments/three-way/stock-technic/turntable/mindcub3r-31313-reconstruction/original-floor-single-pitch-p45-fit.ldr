@@ -1,0 +1,16 @@
+0 Original p45 - single pitch seat branch with both independent roots
+0 Name: original-floor-single-pitch-p45-fit.ldr
+0 Author: Quadcuber reconstruction after David Gilday
+0 HOLD: p45 exact shared occurrence vs side-blue pin still needs same-pin view.
+0 +Z downward. Two cross shafts on X=+/-20, Z=-20 (run Y).
+0 Per-side 92907 round root has axis X, Z=-40; 32140 foot/upper difference=20.
+0 Place 32140 rotated: its own +X needs map to +Z so foot is lower, its +Y maps to world +/-X.
+0 The body's own Z=60 maps to the matched root line (Y=-50 / +50).
+0 Upper 32140 same X bore is exactly at Z=-60; straight beam top tangent Z=-69.
+0 This file constrains actual bore alignment; pin shoulders, finite faces and all part meshes not passed.
+1 72 20 0 -20 0 -1 0 1 0 0 0 0 1 55013.dat
+1 72 -20 0 -20 0 -1 0 1 0 0 0 0 1 55013.dat
+1 71 20 -50 -40 0 0 1 1 0 0 0 1 0 92907.dat
+1 71 -20 50 -40 0 0 -1 -1 0 0 0 1 0 92907.dat
+1 0 40 10 -60 0 -1 0 0 0 -1 1 0 0 32140.dat
+1 0 -40 -10 -60 0 1 0 0 0 1 1 0 0 32140.dat
