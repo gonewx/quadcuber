@@ -1,0 +1,232 @@
+{
+  "status": "HOLD_MESH_CLOSURE_MISSING",
+  "units": "LDU",
+  "motorNativeSource": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+    "transform": "(x,y,z)->(y,250-x,100+z)"
+  },
+  "frameSource": {
+    "main": "https://library.ldraw.org/library/official/parts/39790.dat",
+    "subparts": [
+      "s/39790s01.dat",
+      "s/39790s02.dat"
+    ],
+    "missing": [
+      "npeghol20.dat"
+    ],
+    "transforms": [
+      {
+        "translation": [
+          20,
+          260,
+          120
+        ],
+        "rotation": "identity"
+      },
+      {
+        "translation": [
+          20,
+          260,
+          200
+        ],
+        "rotation": "identity"
+      }
+    ],
+    "nominalYHoleLines": [
+      [
+        -80,
+        260,
+        140
+      ],
+      [
+        -80,
+        260,
+        180
+      ]
+    ]
+  },
+  "results": [
+    {
+      "z": 120,
+      "name": "left",
+      "b": [
+        [
+          -91,
+          -69
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          -32,
+          272
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 70,
+        "99617c01.dat": 0
+      }
+    },
+    {
+      "z": 120,
+      "name": "right",
+      "b": [
+        [
+          109,
+          131
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          -32,
+          272
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 0,
+        "99617c01.dat": 0
+      }
+    },
+    {
+      "z": 120,
+      "name": "front",
+      "b": [
+        [
+          -92,
+          132
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          -32,
+          -8
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 114,
+        "99617c01.dat": 0
+      }
+    },
+    {
+      "z": 120,
+      "name": "rear",
+      "b": [
+        [
+          -92,
+          132
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          248,
+          272
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 0,
+        "99617c01.dat": 0
+      }
+    },
+    {
+      "z": 200,
+      "name": "left",
+      "b": [
+        [
+          -91,
+          -69
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          48,
+          352
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 17,
+        "99617c01.dat": 0
+      }
+    },
+    {
+      "z": 200,
+      "name": "right",
+      "b": [
+        [
+          109,
+          131
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          48,
+          352
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 0,
+        "99617c01.dat": 0
+      }
+    },
+    {
+      "z": 200,
+      "name": "front",
+      "b": [
+        [
+          -92,
+          132
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          48,
+          72
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 365,
+        "99617c01.dat": 30
+      }
+    },
+    {
+      "z": 200,
+      "name": "rear",
+      "b": [
+        [
+          -92,
+          132
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          328,
+          352
+        ]
+      ],
+      "candidates": {
+        "99550c01.dat": 0,
+        "99617c01.dat": 0
+      }
+    }
+  ],
+  "limits": [
+    "Expanded true motor shell and dual hub meshes against deliberately enlarged analytical rail prisms from real source layout. Counts are motor triangles by AABB overlap and are not strict collision.",
+    "Complete frame mesh dependency missing; both positions retain overlap candidates and neither is approved.",
+    "Independent foundation and hard capture remain unproved; no hardware or old-frame modification."
+  ]
+}
