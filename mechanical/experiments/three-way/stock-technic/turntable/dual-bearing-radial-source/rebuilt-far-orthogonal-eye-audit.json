@@ -1,0 +1,149 @@
+{
+  "status": "HOLD_SINGLE_LINE",
+  "units": "LDU",
+  "source": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "candidate": {
+    "part": "15100.dat",
+    "transform": "(x,y,z)->(-180-y,300+x,160+z)",
+    "trueEyeAxis": "world X at Y300, Z160",
+    "actualBounds": [
+      [
+        -190,
+        -170
+      ],
+      [
+        291,
+        330
+      ],
+      [
+        151,
+        169
+      ]
+    ],
+    "intendedMate": "32526 far Y320"
+  },
+  "baseEye": {
+    "part": "15100.dat",
+    "transform": "(x,y,z)->(-240+y,300-x,160+z)",
+    "sameAxis": true
+  },
+  "checks": {
+    "bb": [
+      [
+        -190,
+        -170
+      ],
+      [
+        291,
+        330
+      ],
+      [
+        151,
+        169
+      ]
+    ],
+    "out": [
+      {
+        "n": "newB",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "baseEye1",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "baseEye2",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "vertical",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "capEye",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "cap",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "far",
+        "candidateTriangles": 480,
+        "count": 24,
+        "first": [
+          -184.90006538195718,
+          325.47284561454217,
+          156.74117200141563
+        ]
+      },
+      {
+        "n": "near",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "nearBeam",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "top",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "bottom",
+        "candidateTriangles": 96,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "diag",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "oldDiagEye1",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "oldDiagEye2",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "shell",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "hub",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      }
+    ]
+  },
+  "limitation": "Eye housings occupy X[-250,-230] and [-190,-170]. Forty LDU gap; full stack 80 LDU. Using a long through axle does not provide a second reaction axis or positive retention. No hardware or main change."
+}
