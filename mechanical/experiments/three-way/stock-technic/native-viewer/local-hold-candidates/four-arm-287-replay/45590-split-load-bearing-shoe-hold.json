@@ -1,0 +1,100 @@
+{
+  "status": "HOLD",
+  "archive_sha256": "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
+  "archive_url": "https://library.ldraw.org/updates",
+  "units": "mm; x along clamp arm; y along shoe pair; z opens/closes",
+  "nominal": [
+    [
+      "45590",
+      32,
+      16,
+      32
+    ],
+    [
+      "32523-shoe",
+      24,
+      16,
+      32
+    ],
+    [
+      "32062-outside-driving",
+      28,
+      16,
+      32
+    ],
+    [
+      "4519-inner-driving",
+      40,
+      16,
+      24
+    ],
+    [
+      "6536",
+      40,
+      16,
+      24
+    ],
+    [
+      "6536",
+      48,
+      16,
+      24
+    ],
+    [
+      "32523-side-bridge",
+      48,
+      24,
+      16
+    ],
+    [
+      "2780-Y",
+      40,
+      20,
+      16
+    ],
+    [
+      "2780-Y",
+      48,
+      20,
+      16
+    ],
+    [
+      "6536-secondary-return",
+      56,
+      32,
+      24
+    ],
+    [
+      "2780-Y",
+      56,
+      28,
+      16
+    ]
+  ],
+  "notes": [
+    "Use mirror signs independently for y and z and right-hand part transforms; first 6536 X axis at Z24, eye along Y at Z16.",
+    "Delete direct 3737 rigid axle bypass through shoe in the audited subassembly; split into short outer 32062 and inner 4519. Any replacement route from the support to the shoe must keep their elastic degree separate.",
+    "Side bridge at X48/Y24/Z16 takes two independent genuine snap joints and a third side return at X56. Stock 2780 clips intended rings without reaching the split driven axle.",
+    "Side return still lacks a validated attachment to the actual co-moving chassis and mechanical capture. No elastic stiffness or maximum deflection can be proved by rigid geometry; verify force and steering under load independently."
+  ],
+  "exclusions": [
+    "32524 extended side bridge crosses old 32526.",
+    "Long X4519 trial extension crosses actual front cross axle at X≈58; use short internal axle.",
+    "A straight same-Z X rail X48→X68 crosses fixed support bar and a snap pin.",
+    "Offset opening trials with closed rigid shoes are not force qualification."
+  ],
+  "cube_band": {
+    "cube_width_mm": [
+      55.9,
+      56,
+      56.1
+    ],
+    "lateral_offsets_mm": [
+      -0.5,
+      0,
+      0.5
+    ],
+    "at_rigid_0_4mm_closure": "At ±0.5 mm eccentricity one near shoe overlaps 0.45–0.55 mm while the far shoe has 0.45–0.55 mm gap. At centered 55.9/56/56.1, each shoe has +0.05/0/−0.05 mm geometric gap respectively.",
+    "requires_mm_differential_travel": 1
+  }
+}
