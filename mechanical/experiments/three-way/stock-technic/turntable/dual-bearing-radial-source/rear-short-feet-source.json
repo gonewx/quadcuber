@@ -47,7 +47,15 @@
         -48.885315000000006,
         230,
         60.325295000000004
-      ]
+      ],
+      "shellStrictTrianglePairs": {
+        "count": 314,
+        "first": [
+          -39.436443616451115,
+          231.12711276709777,
+          52.1120633414896
+        ]
+      }
     },
     {
       "Z": 140,
@@ -104,7 +112,7 @@
   ],
   "interpretation": [
     "Numbers named by OEM part are actual triangle AABB candidates not intersections.",
-    "Z60 shell candidate set still requires narrow phase; not failure or pass.",
+    "Z60 rejected: 314 strict shell/foot triangle pairs; first witness recorded under shellStrictTrianglePairs.",
     "Z140/Z180 no shell/hub/bearing AABB candidates and one strict shared-interior opposite-normal planar witness each, giving nonzero area but not measured area.",
     "Frame planar contact alone is not full mounting or ground; current candidate non-mating mesh check, shell compliance, load and installation unverified."
   ]
