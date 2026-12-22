@@ -1,0 +1,74 @@
+{
+  "status": "HOLD; do not assemble or retract loaded tray from this model",
+  "tested_source": "e46821f15882cc5704bc0c53d03c645125e24e34",
+  "scope": "Exact OEM mesh triangle intersections in isolated local closed-jaw roll; not stiffness and not continuous coverage",
+  "examples": [
+    {
+      "roll_deg": 15,
+      "rotating": "Y32 32524",
+      "static": "28-32123a",
+      "point_mm": [
+        99.6,
+        -38.0605638512577,
+        2.9506390719872684
+      ]
+    },
+    {
+      "roll_deg": 15,
+      "rotating": "Y40 split 32523",
+      "static": "23-44294",
+      "point_mm": [
+        98.51941498796252,
+        -42.33150082164631,
+        0.34421697665175854
+      ]
+    },
+    {
+      "roll_deg": 15,
+      "rotating": "Y36 second Y pin",
+      "static": "28-32123a",
+      "point_mm": [
+        99.05423847272512,
+        -37.427060210125454,
+        -2.5045913476231463
+      ]
+    },
+    {
+      "roll_deg": 15,
+      "rotating": "Y44 third Y pin",
+      "static": "28-32123a",
+      "point_mm": [
+        96.91848,
+        -41.738213581008395,
+        3.0851182726183124
+      ]
+    },
+    {
+      "roll_deg": 30,
+      "rotating": "Y28 first Y pin",
+      "static": "23-44294",
+      "point_mm": [
+        97.6969994,
+        -39.3148196799613,
+        -2.263649116312301
+      ]
+    },
+    {
+      "roll_deg": 45,
+      "rotating": "Y24 ring 32524 receiver",
+      "static": "23-44294",
+      "point_mm": [
+        94.62228,
+        -37.844856373949696,
+        0.7999999999999972
+      ]
+    }
+  ],
+  "related_evidence": "near head 104 zero does not imply rotational clearance; fixed gear source center [104,-40,0], gear X interval 100.15–107.85, support must be checked independently",
+  "not_verified": [
+    "real inventory of substitute drive support",
+    "original ring and input relative gear phase",
+    "new static drive retention and pilot supports",
+    "loaded handover and single-layer turn"
+  ]
+}
