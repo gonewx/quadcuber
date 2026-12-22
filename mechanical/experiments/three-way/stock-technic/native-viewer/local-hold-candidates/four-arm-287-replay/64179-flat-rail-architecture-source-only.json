@@ -1,0 +1,79 @@
+{
+  "status": "HOLD",
+  "scope": "Independent whole clamp carrier concept; not a modification of the validated 287-piece model",
+  "units": "mm",
+  "sources": {
+    "frame": "https://library.ldraw.org/library/official/parts/s/64179s01.dat",
+    "rail": "https://library.ldraw.org/library/official/parts/32278.dat"
+  },
+  "frame": {
+    "part": 64179,
+    "origin": "[128,j*(64+q),0]",
+    "columns": "[jY,jZ,X]",
+    "signedW": [
+      -4,
+      4
+    ],
+    "U": [
+      100,
+      156
+    ],
+    "signedV": "44+q..84+q",
+    "candidateSupportAxes": [
+      {
+        "U": 120,
+        "V": "48+q",
+        "axis": "W"
+      },
+      {
+        "U": 136,
+        "V": "80+q",
+        "axis": "W"
+      }
+    ],
+    "candidateServoAxis": {
+      "U": 104,
+      "V": "48+q",
+      "axis": "W"
+    }
+  },
+  "rails": {
+    "part": 32278,
+    "count": 2,
+    "origins": "[132,j*64,±8]",
+    "rotationColumns": "[Z,X,Y]",
+    "U": [
+      128,
+      136
+    ],
+    "WOuter": [
+      -11.6,
+      11.6
+    ],
+    "WInner": [
+      -4.4,
+      4.4
+    ],
+    "fixedPlaneNormals": "±W",
+    "continuousV": [
+      8,
+      120
+    ],
+    "holeAxes": "U; holes at world W=±8, V=8..120 in steps of 8; v64 ±16 roots are candidates only",
+    "movementRange": "At either mirror q in [0,4.025], full absolute carrier V extent remains [44,88.025]; true projected planar contact area must instead be verified over finite selected facets.",
+    "knownPairNegativeWGuard": {
+      "edge": -12,
+      "minimumNominalSeparation": 0.4,
+      "verifiedOtherPairs": false
+    },
+    "idealClearancePerSide": 0.4
+  },
+  "gaps": [
+    "Only left-right guiding in W is defined; need opposing ±U support faces to hold lateral orientation while permitting V translation, not friction.",
+    "Two fixed frame anchors per beam are not verified: example U axes at V48 and V80, W±8 require actual unchanged member closures. Avoid false use of moving frame to anchor fixed rails.",
+    "64179 local X=50 LDU official side is normal V in this vertical orientation, not a rail contact. Opposed candidate moving W faces originate from local Y faces (±10 LDU); positive area at U128..136 through every q still unverified. Rail length alone does not prove contact or fit.",
+    "Original fixed members, conductor, drives and service no new full CAD; neither 287 evidence nor this envelope proves actual support or non-adjacent-layer grasp."
+  ],
+  "retention": "Choose independent fixed rails/pads and true end stops; no U-axis removable 60485 latch chain is reused.",
+  "jaw": "Retain concept of narrow OEM 11478 contact region; new carrier-to-jaw connection, force retention, full motion sweep, and 18.67mm one-layer tolerance budget not verified."
+}
