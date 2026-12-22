@@ -1,0 +1,90 @@
+{
+  "status": "HOLD_GROUND_P81_NOT_REGISTERED",
+  "physicalEvidence": {
+    "p24": "EV3 Large motor installed upright, original case ear’s three holes vertical.",
+    "p25": "44294 true 7L crosses both native 99617 hubs; two stock black friction pins separately set onto radial positions.",
+    "p27_31": "Original bracket image shows 41678 around top of black 32348 crank, with grey cross visible on 44294. P28/32 32556 tan pin at native [32,0,84] penultimate round; keyed distal [48,0,96] remains empty at this step.",
+    "p81": "Three actual SVG callouts point to two red-rail second-hole region attachments and a separate black inner linkage upper axle region, not another motor shaft."
+  },
+  "localMotorFrame": {
+    "motorDatum": [
+      0,
+      0,
+      0
+    ],
+    "motorRotation": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "motorXAxisAlongLocalCross": true,
+    "physicallyFixedEarNativePositions": [
+      [
+        0,
+        -60,
+        -40
+      ],
+      [
+        0,
+        -60,
+        -60
+      ],
+      [
+        0,
+        -60,
+        -80
+      ]
+    ],
+    "correspondingLocalPositions": [
+      [
+        0,
+        40,
+        60
+      ],
+      [
+        0,
+        60,
+        60
+      ],
+      [
+        0,
+        80,
+        60
+      ]
+    ],
+    "note": "The middle [0,60,60] bore is keyed and fixes side brace. It cannot be assumed to be independent free-spinning linkage G."
+  },
+  "oem": {
+    "parts": [
+      "99550c01",
+      "99617c01",
+      "44294",
+      "41678",
+      "32348",
+      "32556a",
+      "48989"
+    ],
+    "fullLibrarySha": "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
+    "axle44294": "Stock axle on motor X, centered and ±0.5 LDU axis offset: all three positions 2 AABB/0 strict crossings between shaft and hub/case. This is motor axle insertion geometry, not all surrounding clips.",
+    "supportFork": "41678 vs exact 44294 cross edges intersects in candidate fitted planes; no mesh manipulation, seated clock still unresolved.",
+    "staticCrank": "32348 keyed top face candidate centered on A0, exact cross-axis; moving part body vs OEM motor/case, fork, and axle produces 0 strict crossings for X±40/50/60 at four orthogonal phase positions. The 32556 pin lip/barb in 32348 remains strict mesh-gated."
+  },
+  "radiusLDUFromCoaxialHypothesis": 89.88882021697692,
+  "assemblyGates": [
+    "Verify brace and extra linkage mount identities from p81/114, not from motor flange adjacency.",
+    "Verify P81 A1 actual load path through tan and 48989 without locking revolute arm.",
+    "Allocate ground axes in same coordinate frame as cup, confirm non-jamming continuous stroke before generating a motor control sequence."
+  ]
+}
