@@ -1,0 +1,1268 @@
+{
+  "status": "HOLD; orientation only, no action or physical qualification",
+  "source": "3f0d4dc65837116a9c568a8e44a61b749db6e92e",
+  "slots": "URFDLB",
+  "driveCommands": {
+    "Y+": [
+      0,
+      1,
+      5,
+      2,
+      3,
+      4
+    ],
+    "Y-": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      2
+    ],
+    "F+": [
+      2,
+      4,
+      1,
+      3,
+      0,
+      5
+    ]
+  },
+  "mechanicalFPlus": [
+    "q0 low: confirm tray aligns and both Y heads open; take up support and close clamps",
+    "latch both heads; confirm closed and both low docking actuators disengaged",
+    "retract both high carrier coupling sleeves, release both lift latches under support, lift",
+    "lock high supports; positively engage both flip couplings at zero load and confirmed phase",
+    "perform positive +90° carrier rotation; stop at q90",
+    "release lift latches under support only; retract both couplings exactly to safe travel; lower to seat the cube with size-adjusted set point",
+    "independently verify seated support; dock and release both Y jaws at q90; retain cube in cup",
+    "mechanically retain open for empty return; undock; raise empty carrier without moving seated cube",
+    "lock support, engage at correct q90 phase, rotate empty q90 to q0 at full height; stop/retract and lower open"
+  ],
+  "cases": [
+    {
+      "start": "URFDLB",
+      "target": "U",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "RULDFB"
+    },
+    {
+      "start": "URFDLB",
+      "target": "R",
+      "commands": [],
+      "end": "URFDLB"
+    },
+    {
+      "start": "URFDLB",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "LFRBUD"
+    },
+    {
+      "start": "URFDLB",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "BDRFUL"
+    },
+    {
+      "start": "URFDLB",
+      "target": "L",
+      "commands": [
+        "F+"
+      ],
+      "end": "FLRDUB"
+    },
+    {
+      "start": "URFDLB",
+      "target": "B",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "DBRLUF"
+    },
+    {
+      "start": "URBFDL",
+      "target": "U",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "RUDFBL"
+    },
+    {
+      "start": "URBFDL",
+      "target": "R",
+      "commands": [],
+      "end": "URBFDL"
+    },
+    {
+      "start": "URBFDL",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "LFRBUD"
+    },
+    {
+      "start": "URBFDL",
+      "target": "D",
+      "commands": [
+        "F+"
+      ],
+      "end": "BDRFUL"
+    },
+    {
+      "start": "URBFDL",
+      "target": "L",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "FLRDUB"
+    },
+    {
+      "start": "URBFDL",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "DBRLUF"
+    },
+    {
+      "start": "URDLBF",
+      "target": "U",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "RUBLDF"
+    },
+    {
+      "start": "URDLBF",
+      "target": "R",
+      "commands": [],
+      "end": "URDLBF"
+    },
+    {
+      "start": "URDLBF",
+      "target": "F",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "LFRBUD"
+    },
+    {
+      "start": "URDLBF",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "BDRFUL"
+    },
+    {
+      "start": "URDLBF",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "FLRDUB"
+    },
+    {
+      "start": "URDLBF",
+      "target": "B",
+      "commands": [
+        "F+"
+      ],
+      "end": "DBRLUF"
+    },
+    {
+      "start": "FLRDUB",
+      "target": "U",
+      "commands": [
+        "F+"
+      ],
+      "end": "RULDFB"
+    },
+    {
+      "start": "FLRDUB",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "URLBFD"
+    },
+    {
+      "start": "FLRDUB",
+      "target": "F",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "LFUDRB"
+    },
+    {
+      "start": "FLRDUB",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "BDLRFU"
+    },
+    {
+      "start": "FLRDUB",
+      "target": "L",
+      "commands": [],
+      "end": "FLRDUB"
+    },
+    {
+      "start": "FLRDUB",
+      "target": "B",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "DBLUFR"
+    },
+    {
+      "start": "URLBFD",
+      "target": "U",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "RUFBLD"
+    },
+    {
+      "start": "URLBFD",
+      "target": "R",
+      "commands": [],
+      "end": "URLBFD"
+    },
+    {
+      "start": "URLBFD",
+      "target": "F",
+      "commands": [
+        "F+"
+      ],
+      "end": "LFRBUD"
+    },
+    {
+      "start": "URLBFD",
+      "target": "D",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "BDRFUL"
+    },
+    {
+      "start": "URLBFD",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "FLRDUB"
+    },
+    {
+      "start": "URLBFD",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "DBRLUF"
+    },
+    {
+      "start": "BDRFUL",
+      "target": "U",
+      "commands": [
+        "F+"
+      ],
+      "end": "RUDFBL"
+    },
+    {
+      "start": "BDRFUL",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "URDLBF"
+    },
+    {
+      "start": "BDRFUL",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "LFDRBU"
+    },
+    {
+      "start": "BDRFUL",
+      "target": "D",
+      "commands": [],
+      "end": "BDRFUL"
+    },
+    {
+      "start": "BDRFUL",
+      "target": "L",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "FLDUBR"
+    },
+    {
+      "start": "BDRFUL",
+      "target": "B",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "DBUFRL"
+    },
+    {
+      "start": "DBRLUF",
+      "target": "U",
+      "commands": [
+        "F+"
+      ],
+      "end": "RUBLDF"
+    },
+    {
+      "start": "DBRLUF",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "URBFDL"
+    },
+    {
+      "start": "DBRLUF",
+      "target": "F",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "LFBUDR"
+    },
+    {
+      "start": "DBRLUF",
+      "target": "D",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "BDULRF"
+    },
+    {
+      "start": "DBRLUF",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "FLBRDU"
+    },
+    {
+      "start": "DBRLUF",
+      "target": "B",
+      "commands": [],
+      "end": "DBRLUF"
+    },
+    {
+      "start": "FLBRDU",
+      "target": "U",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "RULDFB"
+    },
+    {
+      "start": "FLBRDU",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "URLBFD"
+    },
+    {
+      "start": "FLBRDU",
+      "target": "F",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "LFDRBU"
+    },
+    {
+      "start": "FLBRDU",
+      "target": "D",
+      "commands": [
+        "F+"
+      ],
+      "end": "BDLRFU"
+    },
+    {
+      "start": "FLBRDU",
+      "target": "L",
+      "commands": [],
+      "end": "FLBRDU"
+    },
+    {
+      "start": "FLBRDU",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "DBLUFR"
+    },
+    {
+      "start": "FLDUBR",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "RULDFB"
+    },
+    {
+      "start": "FLDUBR",
+      "target": "R",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "URLBFD"
+    },
+    {
+      "start": "FLDUBR",
+      "target": "F",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "LFBUDR"
+    },
+    {
+      "start": "FLDUBR",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "BDLRFU"
+    },
+    {
+      "start": "FLDUBR",
+      "target": "L",
+      "commands": [],
+      "end": "FLDUBR"
+    },
+    {
+      "start": "FLDUBR",
+      "target": "B",
+      "commands": [
+        "F+"
+      ],
+      "end": "DBLUFR"
+    },
+    {
+      "start": "RULDFB",
+      "target": "U",
+      "commands": [],
+      "end": "RULDFB"
+    },
+    {
+      "start": "RULDFB",
+      "target": "R",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "URFDLB"
+    },
+    {
+      "start": "RULDFB",
+      "target": "F",
+      "commands": [
+        "F+"
+      ],
+      "end": "LFUDRB"
+    },
+    {
+      "start": "RULDFB",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "BDULRF"
+    },
+    {
+      "start": "RULDFB",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "FLUBRD"
+    },
+    {
+      "start": "RULDFB",
+      "target": "B",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "DBUFRL"
+    },
+    {
+      "start": "LFRBUD",
+      "target": "U",
+      "commands": [
+        "F+"
+      ],
+      "end": "RUFBLD"
+    },
+    {
+      "start": "LFRBUD",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "URFDLB"
+    },
+    {
+      "start": "LFRBUD",
+      "target": "F",
+      "commands": [],
+      "end": "LFRBUD"
+    },
+    {
+      "start": "LFRBUD",
+      "target": "D",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "BDFULR"
+    },
+    {
+      "start": "LFRBUD",
+      "target": "L",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "FLUBRD"
+    },
+    {
+      "start": "LFRBUD",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "DBFRLU"
+    },
+    {
+      "start": "BDLRFU",
+      "target": "U",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "RUDFBL"
+    },
+    {
+      "start": "BDLRFU",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "URDLBF"
+    },
+    {
+      "start": "BDLRFU",
+      "target": "F",
+      "commands": [
+        "F+"
+      ],
+      "end": "LFDRBU"
+    },
+    {
+      "start": "BDLRFU",
+      "target": "D",
+      "commands": [],
+      "end": "BDLRFU"
+    },
+    {
+      "start": "BDLRFU",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "FLDUBR"
+    },
+    {
+      "start": "BDLRFU",
+      "target": "B",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "DBFRLU"
+    },
+    {
+      "start": "BDFULR",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "RUDFBL"
+    },
+    {
+      "start": "BDFULR",
+      "target": "R",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "URDLBF"
+    },
+    {
+      "start": "BDFULR",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "LFDRBU"
+    },
+    {
+      "start": "BDFULR",
+      "target": "D",
+      "commands": [],
+      "end": "BDFULR"
+    },
+    {
+      "start": "BDFULR",
+      "target": "L",
+      "commands": [
+        "F+"
+      ],
+      "end": "FLDUBR"
+    },
+    {
+      "start": "BDFULR",
+      "target": "B",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "DBLUFR"
+    },
+    {
+      "start": "RUDFBL",
+      "target": "U",
+      "commands": [],
+      "end": "RUDFBL"
+    },
+    {
+      "start": "RUDFBL",
+      "target": "R",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "URBFDL"
+    },
+    {
+      "start": "RUDFBL",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "LFUDRB"
+    },
+    {
+      "start": "RUDFBL",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "BDULRF"
+    },
+    {
+      "start": "RUDFBL",
+      "target": "L",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "FLUBRD"
+    },
+    {
+      "start": "RUDFBL",
+      "target": "B",
+      "commands": [
+        "F+"
+      ],
+      "end": "DBUFRL"
+    },
+    {
+      "start": "DBFRLU",
+      "target": "U",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "RUBLDF"
+    },
+    {
+      "start": "DBFRLU",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "URBFDL"
+    },
+    {
+      "start": "DBFRLU",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "LFBUDR"
+    },
+    {
+      "start": "DBFRLU",
+      "target": "D",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "BDLRFU"
+    },
+    {
+      "start": "DBFRLU",
+      "target": "L",
+      "commands": [
+        "F+"
+      ],
+      "end": "FLBRDU"
+    },
+    {
+      "start": "DBFRLU",
+      "target": "B",
+      "commands": [],
+      "end": "DBFRLU"
+    },
+    {
+      "start": "DBLUFR",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "RUBLDF"
+    },
+    {
+      "start": "DBLUFR",
+      "target": "R",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "URBFDL"
+    },
+    {
+      "start": "DBLUFR",
+      "target": "F",
+      "commands": [
+        "F+"
+      ],
+      "end": "LFBUDR"
+    },
+    {
+      "start": "DBLUFR",
+      "target": "D",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "BDFULR"
+    },
+    {
+      "start": "DBLUFR",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "FLBRDU"
+    },
+    {
+      "start": "DBLUFR",
+      "target": "B",
+      "commands": [],
+      "end": "DBLUFR"
+    },
+    {
+      "start": "RUBLDF",
+      "target": "U",
+      "commands": [],
+      "end": "RUBLDF"
+    },
+    {
+      "start": "RUBLDF",
+      "target": "R",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "URDLBF"
+    },
+    {
+      "start": "RUBLDF",
+      "target": "F",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "LFUDRB"
+    },
+    {
+      "start": "RUBLDF",
+      "target": "D",
+      "commands": [
+        "F+"
+      ],
+      "end": "BDULRF"
+    },
+    {
+      "start": "RUBLDF",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "FLUBRD"
+    },
+    {
+      "start": "RUBLDF",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "DBUFRL"
+    },
+    {
+      "start": "FLUBRD",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "RULDFB"
+    },
+    {
+      "start": "FLUBRD",
+      "target": "R",
+      "commands": [
+        "F+"
+      ],
+      "end": "URLBFD"
+    },
+    {
+      "start": "FLUBRD",
+      "target": "F",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "LFRBUD"
+    },
+    {
+      "start": "FLUBRD",
+      "target": "D",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "BDLRFU"
+    },
+    {
+      "start": "FLUBRD",
+      "target": "L",
+      "commands": [],
+      "end": "FLUBRD"
+    },
+    {
+      "start": "FLUBRD",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "DBLUFR"
+    },
+    {
+      "start": "LFUDRB",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "RUFBLD"
+    },
+    {
+      "start": "LFUDRB",
+      "target": "R",
+      "commands": [
+        "F+"
+      ],
+      "end": "URFDLB"
+    },
+    {
+      "start": "LFUDRB",
+      "target": "F",
+      "commands": [],
+      "end": "LFUDRB"
+    },
+    {
+      "start": "LFUDRB",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "BDFULR"
+    },
+    {
+      "start": "LFUDRB",
+      "target": "L",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "FLRDUB"
+    },
+    {
+      "start": "LFUDRB",
+      "target": "B",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "DBFRLU"
+    },
+    {
+      "start": "LFDRBU",
+      "target": "U",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "RUFBLD"
+    },
+    {
+      "start": "LFDRBU",
+      "target": "R",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "URFDLB"
+    },
+    {
+      "start": "LFDRBU",
+      "target": "F",
+      "commands": [],
+      "end": "LFDRBU"
+    },
+    {
+      "start": "LFDRBU",
+      "target": "D",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "BDFULR"
+    },
+    {
+      "start": "LFDRBU",
+      "target": "L",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "FLBRDU"
+    },
+    {
+      "start": "LFDRBU",
+      "target": "B",
+      "commands": [
+        "F+"
+      ],
+      "end": "DBFRLU"
+    },
+    {
+      "start": "LFBUDR",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "RUFBLD"
+    },
+    {
+      "start": "LFBUDR",
+      "target": "R",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "URFDLB"
+    },
+    {
+      "start": "LFBUDR",
+      "target": "F",
+      "commands": [],
+      "end": "LFBUDR"
+    },
+    {
+      "start": "LFBUDR",
+      "target": "D",
+      "commands": [
+        "F+"
+      ],
+      "end": "BDFULR"
+    },
+    {
+      "start": "LFBUDR",
+      "target": "L",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "FLDUBR"
+    },
+    {
+      "start": "LFBUDR",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "DBFRLU"
+    },
+    {
+      "start": "RUFBLD",
+      "target": "U",
+      "commands": [],
+      "end": "RUFBLD"
+    },
+    {
+      "start": "RUFBLD",
+      "target": "R",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "URLBFD"
+    },
+    {
+      "start": "RUFBLD",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "LFUDRB"
+    },
+    {
+      "start": "RUFBLD",
+      "target": "D",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "BDULRF"
+    },
+    {
+      "start": "RUFBLD",
+      "target": "L",
+      "commands": [
+        "F+"
+      ],
+      "end": "FLUBRD"
+    },
+    {
+      "start": "RUFBLD",
+      "target": "B",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "DBUFRL"
+    },
+    {
+      "start": "BDULRF",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "RUDFBL"
+    },
+    {
+      "start": "BDULRF",
+      "target": "R",
+      "commands": [
+        "F+"
+      ],
+      "end": "URDLBF"
+    },
+    {
+      "start": "BDULRF",
+      "target": "F",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "LFDRBU"
+    },
+    {
+      "start": "BDULRF",
+      "target": "D",
+      "commands": [],
+      "end": "BDULRF"
+    },
+    {
+      "start": "BDULRF",
+      "target": "L",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "FLDUBR"
+    },
+    {
+      "start": "BDULRF",
+      "target": "B",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "DBRLUF"
+    },
+    {
+      "start": "DBUFRL",
+      "target": "U",
+      "commands": [
+        "Y+",
+        "Y+",
+        "F+"
+      ],
+      "end": "RUBLDF"
+    },
+    {
+      "start": "DBUFRL",
+      "target": "R",
+      "commands": [
+        "F+"
+      ],
+      "end": "URBFDL"
+    },
+    {
+      "start": "DBUFRL",
+      "target": "F",
+      "commands": [
+        "Y+",
+        "F+"
+      ],
+      "end": "LFBUDR"
+    },
+    {
+      "start": "DBUFRL",
+      "target": "D",
+      "commands": [
+        "F+",
+        "F+"
+      ],
+      "end": "BDRFUL"
+    },
+    {
+      "start": "DBUFRL",
+      "target": "L",
+      "commands": [
+        "Y-",
+        "F+"
+      ],
+      "end": "FLBRDU"
+    },
+    {
+      "start": "DBUFRL",
+      "target": "B",
+      "commands": [],
+      "end": "DBUFRL"
+    }
+  ]
+}
