@@ -1,0 +1,68 @@
+{
+  "status": "HOLD",
+  "parent": "e339e7f97aed048703d9af49cf79a5b8e73894f8",
+  "candidate_mounted_shoe_guide": {
+    "oem_parts": [
+      [
+        "32523 original shoe",
+        24,
+        16,
+        32
+      ],
+      [
+        "32062 normal split shoe/root pin along X",
+        28,
+        24,
+        32
+      ],
+      [
+        "6536 orthogonal beam",
+        32,
+        24,
+        32
+      ],
+      [
+        "2780 coaxial Z",
+        32,
+        32,
+        36
+      ],
+      [
+        "32523 mobile guide plate with Z holes",
+        40,
+        32,
+        40
+      ],
+      [
+        "3705 guideA along Z",
+        40,
+        32,
+        48
+      ],
+      [
+        "3705 guideB along Z",
+        48,
+        32,
+        48
+      ],
+      [
+        "32523 retrofit fixed-side candidate only",
+        40,
+        32,
+        56
+      ]
+    ],
+    "mirrors": "Apply independent Y and Z signs; all move with base opening q. Separate deformation stroke is relative between mobile and fixed plate.",
+    "geometry_notes": [
+      "Spare Y±24 hole of original shoe receives independent short X32062, not the rubber-driven X32062 on Y±16.",
+      "6536 connects X-key on Y±24 to a round Z eye at Y±32. Stock split gap is bridged with 2780 into moving beam, using X32 rather than blocking X40 or X48 sliding holes.",
+      "Low-Z attempt put the mobile guide at Z32 and intersects real 6536 exterior: use Z40 to reach the adjoining face instead; Z56 fixed guide is an unrooted candidate.",
+      "The two slide shafts and plates must be captured by actual shoulder surfaces and redundant torsional attachment. No elastomer strain inference or hardware release."
+    ]
+  },
+  "pending": [
+    "Validate fixed guide anchored to true same moving carrier",
+    "Check four arms plus frame and fixed guide in all roll and closure states",
+    "Loaded grip, anti-rotation, tray withdrawal and R move"
+  ]
+}
