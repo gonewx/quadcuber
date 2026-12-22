@@ -73,6 +73,49 @@
         ]
       },
       "result": "Passes only nominal single-axis W projection; now must verify retained fixed guide and drive including positive-V corridor. Known old U96/W0 fixed 3706 starts signed-v60.2, intersects coarse box at q=0 and q=4.025; this does not prove real material collision at U96 because frame is hollow. Its local X=±20 rails have a near rail only v44..52, far rail only v76..84 at q0. Need true 3706 terminal/span and clock to resolve upper rail."
+    },
+    {
+      "plane": "UV, translated +8 mm in U",
+      "origin": "[128,j*(64+q),0]",
+      "rotationColumns": "[jY,jZ,X]",
+      "W_axis_holes_U": [
+        104,
+        120,
+        136,
+        152
+      ],
+      "W_axis_holes_signed_V": "48+q or 80+q",
+      "bounds": {
+        "U": [
+          100,
+          156
+        ],
+        "signedV": "44+q..84+q",
+        "signedW": [
+          -4,
+          4
+        ]
+      },
+      "singleSeparatingProjection": {
+        "fixedItem": "fixed-wall-V-short-tie-U96 (3706)",
+        "fixedUMax": 98.4,
+        "frameUMin": 100,
+        "nominalMinimumGap": 1.6,
+        "scope": "One retained piece only, independent of its V-end coordinate; not whole-scene CAD."
+      },
+      "fitGate": {
+        "knownVStations": [
+          104,
+          112,
+          120,
+          128,
+          136
+        ],
+        "knownOccupied": "The proposed 71708/41239 route uses U104/112 for the chain, U120 for end-stop connection, U128/136 for protected pins. Existing short original carrier ends at U104.",
+        "sameU15100": "Necessary U matches U104/120/136, all occupied; no match left at U152 on 41239.",
+        "offset8_6536": "Theoretically U112 to W104 or W120; U128 to W120 or W136; all known matching V stations occupied. W152 would require V144 or V160, neither on 41239.",
+        "conclusion": "Cannot carry forward both protected chain and two unoccupied orthogonal bridge roots. Select a new co-designed carrier interface and the location of the operating shaft/retention before CAD."
+      }
     }
   ],
   "preserve": [
