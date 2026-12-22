@@ -120,5 +120,23 @@
     "effectiveFaceModel": "Discrete OEM aperture annuli, not continuous rails and not initially touching when centred. V envelope of each annulus is [56.4,63.6] or [64.4,71.6], U128.4..135.6; inside real continuous 32524 wall U128..136 and shared full-stroke V44.025..88.",
     "nominalEachAnnulusAreaMm2": 8.327191488264354,
     "attachGate": "Outer W faces at ±12. At negative W this is flush to the known W=-12 bound; where the original return spans the holes, no normal external service clearance is established. Inserting from inside the 8.0 mm slot with 7.2 mm jaw in place leaves only 0.4 mm nominal, and any projecting pin/collar spoils bearing face. Require independently fixed frame outside this guarded footprint, or service procedure before attaching a separately grounded stock bracket."
+  },
+  "symmetricGuidePrior": {
+    "status": "HOLD; nominal geometry, not measured tolerances",
+    "widthsMm": {
+      "slot": 8.8,
+      "carriageSidewalls": 7.2,
+      "eachSideGap": 0.8,
+      "fullReversalTravel": 1.6
+    },
+    "twoStationsSignedV": [
+      48,
+      80
+    ],
+    "stationSeparationMm": 32,
+    "opposedGapWorstCaseYawDeg": 2.8624052261117474,
+    "preloadRequirement": "For each commanded pose and both torque directions, both separated contact sites must keep a strictly positive normal reaction against the same verified rigid datum. One spring point alone is insufficient to prove the far end stays seated. Verify installation, retained travel, end limits and force with an approved separate hardware test; do not infer force from shape.",
+    "adjacentLayerMetric": "Measure local lateral shift, angular displacement and compliance at the furthest contact feature. Include D tan(theta) in swept layer-direction bounds, where D is measured moment-arm distance, and compare the total budget plus safety margin to the measured free width of the target layer.",
+    "oldSpringRoot": "Previously documented U64/U80 moving spring linkage uses stock 6536,3705 and 32123a rings joined on original shared U-axis 3705. Existing spring-following links move with q and are not independent fixed-frame mounts. A W-normal preload would require true reaction roots and redirecting or reorienting the complete stock spring assembly; existing tests establish neither at the chosen V48/V80 stations. No material force data were measured."
   }
 }
