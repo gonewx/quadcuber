@@ -1,0 +1,171 @@
+{
+  "status": "PARTIAL_ORIGINAL_RECONSTRUCTION_HOLD",
+  "provenance": {
+    "author": "David Gilday, MindCub3r v1p0",
+    "variant": "EV3 Home 31313",
+    "pdf": "https://github.com/Pedro-Beirao/mindcuber-python/blob/f6692636d40c3d56b03a9c5f3672ec587105fa1f/MindCub3r-v1p0.pdf",
+    "sha256": "eb6cee210e8502f32ab6805156ed49f6b2bf0026724f7561d303d221c40f0b6e",
+    "physicalPages": 116,
+    "pageConvention": "physical = printed + 1"
+  },
+  "basis": {
+    "units": "LDraw units; 20 per Technic pitch",
+    "description": "Cup wheel origin and native +Z; native XY lie in rotation plane. This is a module-local reference only, not the global original CAD.",
+    "verticalSignAndClockRelativeToBase": null
+  },
+  "ldrawReferenceLines": [
+    "1 0 0 0 0 1 0 0 0 1 0 0 0 1 32498.dat"
+  ],
+  "cupDrive": {
+    "gear": "32498.dat",
+    "physicalPage": 44,
+    "step": 16,
+    "source": "https://library.ldraw.org/library/official/parts/32498.dat",
+    "nativeZCrossHoleAxes": [
+      {
+        "xy": [
+          0,
+          -20
+        ],
+        "z": [
+          -10,
+          10
+        ]
+      },
+      {
+        "xy": [
+          0,
+          0
+        ],
+        "z": [
+          -10,
+          10
+        ]
+      },
+      {
+        "xy": [
+          0,
+          20
+        ],
+        "z": [
+          -10,
+          10
+        ]
+      }
+    ],
+    "centreStem": {
+      "physicalPage": 45,
+      "step": 17,
+      "partCandidate": "55013.dat",
+      "partRole": "8L cross axle shown extending below cup",
+      "alignedLocalToNativePlusZ": [
+        1,
+        0,
+        0
+      ],
+      "pointOnAxis": [
+        0,
+        0,
+        0
+      ],
+      "shoulderDepth": null,
+      "clock": null
+    },
+    "fasteners": {
+      "physicalPage": 44,
+      "step": 15,
+      "quantity": 2,
+      "partCandidate": "43093.dat",
+      "exactVerified": false,
+      "assignedGearPortXY": [
+        [
+          0,
+          -20
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "note": "The separate blue pins show cross-shaped tips under the gear in the enlarged illustration; insertion depth/clock and exact ID remain unresolved."
+    }
+  },
+  "chassis": {
+    "observed": [
+      {
+        "physicalPage": 16,
+        "step": 14,
+        "role": "large EV3, cup-side output vertical"
+      },
+      {
+        "physicalPage": 18,
+        "step": 16,
+        "role": "two 6L vertical black axles and two yellow half bushes",
+        "axleCandidate": "3706.dat",
+        "bushCandidate": "4265c.dat"
+      },
+      {
+        "physicalPage": 19,
+        "step": 17,
+        "role": "separate lower black unequal-L member",
+        "part": null
+      },
+      {
+        "physicalPage": 20,
+        "step": 18,
+        "role": "black 15L beam above the lower member",
+        "partCandidate": "32278.dat",
+        "holeAxis": "parallel to cup stem"
+      },
+      {
+        "physicalPage": 21,
+        "step": 19,
+        "role": "two black 12T gears at the vertical shafts",
+        "part": "32270.dat"
+      },
+      {
+        "physicalPage": 59,
+        "step": 38,
+        "role": "cup centre axle installed through chassis region; one grey long cylindrical member and two yellow half bushes shown between layers",
+        "grayPartCandidate": "4716.dat",
+        "grayRole": null
+      }
+    ],
+    "onlyWorkingPitchHypothesis": {
+      "gearToothRatio": [
+        36,
+        12
+      ],
+      "two12TStationsBeamHoleOffset": [
+        -3,
+        3
+      ],
+      "meshCentreDistanceEachLDU": 60,
+      "centreStemExactBeamHoleOrdinal": null,
+      "validated": false,
+      "explanation": "3:1 is consistent with the two actual gear sizes. Symmetric ±3 holes are a candidate in the observed beam row; neither centre hole registration, full mesh nor radial seats are validated by this alone."
+    }
+  },
+  "cupWalls": {
+    "physicalPages": [
+      46,
+      57
+    ],
+    "finishedPhysicalPage": 58,
+    "role": "stationary relative to the cup; guide the cube, and cup assembly rotates relative to base",
+    "transforms": null
+  },
+  "flipper": {
+    "motorPhysicalPage": 24,
+    "motorRole": "second large EV3, horizontal output",
+    "assemblyPhysicalPages": [
+      60,
+      80
+    ],
+    "assemblyMountPhysicalPage": 81,
+    "mountStep": 39,
+    "mountAxle": "3L",
+    "hingesAndContactTransforms": null
+  },
+  "scope": "This file provides one reproducing LDraw reference line and measured gear source hole axes only. It does not claim assembly completion, exact drive registration, radial bearing fits, cube retention, action track, existing-user-inventory match or a verified full solve. No Y349 or legacy 205 geometry was used. No third-party artwork or part mesh is bundled."
+}
