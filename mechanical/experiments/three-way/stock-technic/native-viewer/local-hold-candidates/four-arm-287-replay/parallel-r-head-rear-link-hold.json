@@ -1,0 +1,43 @@
+{
+  "status": "HOLD",
+  "historical": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "assembly84": "84e88804883b5d2b7863e236588cd156a81d1b78",
+  "link": {
+    "original_lego": "32063",
+    "official_source": "https://library.ldraw.org/library/official/parts/32063.dat",
+    "hole_pitch_mm": 8,
+    "thickness_mm": 4,
+    "joint_distance_mm": 40,
+    "source_mesh_triangles": 5316
+  },
+  "positions_relative_cube": {
+    "fixed_output_x_mm": 56,
+    "link_y_mm": [
+      -10,
+      10
+    ],
+    "input_closed_x_mm": 87.75071601,
+    "input_open_x_mm": 74.8276454,
+    "output_closed_abs_z_mm": 24.328831,
+    "output_open_abs_z_mm": 35.291922
+  },
+  "movement": {
+    "stroke_mm": 12.9230706,
+    "output_stroke_per_side_mm": 10.963091,
+    "link_only_open_close_checks": 26,
+    "strict_crossings_link_vs_84parts_and_retained_environment": 0,
+    "removed_or_repositioned": "R 115,154,155,156,157,162; position of replacement 39793 evaluated at X112 only, no frame mount demonstrated"
+  },
+  "input_model": {
+    "real_short_axle": "3737, 10L, 80 mm, rear end remains at original location",
+    "crosshead": "32013 at original motion +16mm",
+    "source_nominal_contact": "With shifted 32013/3737, bushings and 3705 input axle, four 2-link poses only reported actual triangle crossings at 3705 to 32063. Other clips are not proven automatically. A relative-clock screen of 3705,32054,6558,3673,2780 vs 32063 round hole did not yield a fully crossing-free position in sampled nominal meshes, needs joint design/fit check."
+  },
+  "unclosed": [
+    "X56 to X40 rigid return/anti-rotation",
+    "retained independent rear radial support",
+    "physical double-shear compatibility and axial hard capture",
+    "continuous/whole-assembly turn with links and real tolerance",
+    "hardware validation"
+  ]
+}
