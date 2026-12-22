@@ -93,7 +93,10 @@
       36.4,
       43.6
     ],
-    "notes": "Round alignment only. Fully recursive frozen meshes expanded without missing sources. RH mapping (x,y,z)->(.4*x,-.4*y,-.4*z) then qZ−90 gives parent X=48−.4*rawY. The ring-fork plane envelope X36.4..43.6 excludes 18938 nominally by .4 mm for all angles; it does not exclude other rotating members, nor prove 18939 ear contact or retention."
+    "notes": "Round alignment only. Fully recursive frozen meshes expanded without missing sources. RH mapping (x,y,z)->(.4*x,-.4*y,-.4*z) then qZ−90 gives parent X=48−.4*rawY. The ring-fork plane envelope X36.4..43.6 excludes 18938 nominally by .4 mm for all angles; it does not exclude other rotating members, nor prove 18939 ear contact or retention.",
+    "fullUpperDialPairCount": 18,
+    "minimumNominalAxialGapMm": 0.4,
+    "excluded": "All 18 exact moving upper-dial solids, continuous roll by invariant axial X. Pair against fixed 18939 static ears and new connecting fasteners remains open."
   },
   "remaining": [
     "Solid swept-envelope clearance incl. original bracket and 18938 through full allowed rotation",
@@ -117,6 +120,57 @@
         50
       ],
       "maxRadius": 26.801653352891556
-    }
+    },
+    "otherMovingUpperDial": [
+      {
+        "part": "40490.dat",
+        "count": 2,
+        "X": [
+          12,
+          20
+        ]
+      },
+      {
+        "part": "40490.dat",
+        "count": 2,
+        "X": [
+          20,
+          28
+        ]
+      },
+      {
+        "part": "4519.dat",
+        "count": 4,
+        "X": [
+          8,
+          32
+        ]
+      },
+      {
+        "part": "32123a.dat",
+        "count": 4,
+        "X": [
+          8,
+          12
+        ]
+      },
+      {
+        "part": "32123a.dat",
+        "count": 4,
+        "X": [
+          28,
+          32
+        ]
+      },
+      {
+        "part": "64179.dat",
+        "count": 1,
+        "X": [
+          28,
+          36
+        ],
+        "vertexCountWithDuplicates": 16712
+      }
+    ]
   }
 }
