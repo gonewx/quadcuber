@@ -129,5 +129,32 @@
       "nominalDistanceFromSliceBoundary": 1.192122505,
       "limits": "Not an original viewer key. Rebuild using the continuous historical jaw equations. Does not check wheel rims, all other solid parts, angular/elastic errors, allowable force, traction, real loaded support, servo limits or whole-layer motion."
     }
+  },
+  "trayHeldLayerRejection": {
+    "status": "HOLD for first turn with tray held at top",
+    "historicAction": "layer-90, layer--90 and layer-180 all start at tray=40.8 and four clamp states; there is no stock tray=0 layer-turn key.",
+    "wheelMeshNotUsed": "Enough to use true 32524 support-ring point and mathematical ideal cube; does not depend on tyre friction.",
+    "proof": {
+      "cubeCentre": [
+        0,
+        140,
+        0
+      ],
+      "bottomPlaneY": 112,
+      "positiveWorldXWitness": [
+        16,
+        112,
+        11.4
+      ],
+      "negativeWorldXWitness": [
+        16,
+        112,
+        -11.4
+      ],
+      "source": "Seat_deck world Z=±8, wheel-axis circle hole world X=16. The point is 3.4mm away from centre along Z; therefore inside actual ring8 annular face R3.2..3.6 mm. It is inside R slice X>28/3.",
+      "rotatedBottomFormula": "In cube-centred coordinates y=(-28-z*sin(theta))/cos(theta). When z*sin(theta)>0 and theta small nonzero, this moving face lies below y=-28. The opposing witnesses on Z±11.4 give strict intersection in both signs; also reflect X to test the corresponding opposite X slab."
+    },
+    "topLayer": "Y+ ideal layer remains above Y149.333; one-pair tray separation is possible but no Y top rotor is established in the model.",
+    "consequence": "Do not use tray=0 to circumvent handoff before first X-axis layer turn. Identify a real non-rotating lateral/anti-torsional hold after tray withdrawal instead."
   }
 }
