@@ -1,0 +1,101 @@
+{
+  "status": "HOLD_SOURCE_ONLY",
+  "units": "LDU",
+  "frameEdgeRejection": "64179 end npeghol2/npeghol19 insufficient to certify a full depth Z bore; not used",
+  "outboardSpacerYHoles": [
+    [
+      -180,
+      280,
+      140
+    ],
+    [
+      -180,
+      280,
+      180
+    ]
+  ],
+  "proposedEyes": {
+    "part": "15100.dat",
+    "referenceCenters": [
+      [
+        -180,
+        260,
+        140
+      ],
+      [
+        -180,
+        300,
+        180
+      ]
+    ],
+    "eyeAxes": "X",
+    "pegAxes": "+Y then -Y",
+    "positiveAxialLock": "not found",
+    "outerFaceX": -190
+  },
+  "link": {
+    "part": "32526.dat",
+    "translation": [
+      -200,
+      260,
+      100
+    ],
+    "matrix": [
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "localRoundHoleCenters": [
+      [
+        0,
+        0,
+        40
+      ],
+      [
+        40,
+        0,
+        80
+      ]
+    ],
+    "worldRoundHoleCenters": [
+      [
+        -200,
+        260,
+        140
+      ],
+      [
+        -200,
+        300,
+        180
+      ]
+    ],
+    "normalAxis": [
+      -1,
+      0,
+      0
+    ],
+    "attachmentPlaneX": -190,
+    "source": "https://sources.debian.org/src/ldraw-parts-free/2502%2Bdfsg-2/parts/s/32526s01.dat",
+    "sourceLines": [
+      101,
+      102
+    ]
+  },
+  "limits": [
+    "Both true local beamhole directives preserve local Y as normal, though the second rotates in its plane.",
+    "Only fit of nominal axes and projected plane; dimensional seating, simultaneous static mesh, finite positive contact area, service and capture still unverified.",
+    "Relative to known complete motor shell Xmin=-109, even the nearest X=-190 link plane is separated by 81 LDU. No general chassis or floor attachment proof."
+  ]
+}
