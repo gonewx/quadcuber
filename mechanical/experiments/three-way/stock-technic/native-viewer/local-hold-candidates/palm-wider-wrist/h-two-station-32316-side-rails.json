@@ -290,5 +290,67 @@
       94.400143
     ],
     "interpretation": "The staged common-pin installation tests are valid only as unpowered assembly probes; the common pin itself occupies the real powered shaft volume and must be removed/replaced. Tested original 32123a additional bushing at Z74/Z76 had zero strict conflicts in twelve clock angles; Z92/Z94/Z96/Z98/Z100 each hit the invalid common pin in all twelve angles. These were free-volume checks, not dedicated thrust stops. Retain verified rail-to-H submodules but redesign offset connection."
+  },
+  "dualOffsetPoweredConfiguration": {
+    "status": "HOLD",
+    "replace": "Remove centered Z96 6558, whose rigid interference with shaft is recorded above.",
+    "commonPins": [
+      [
+        "6558",
+        [
+          40,
+          -8,
+          72
+        ]
+      ],
+      [
+        "6558",
+        [
+          40,
+          8,
+          104
+        ]
+      ]
+    ],
+    "axes": "distinct X axes",
+    "finalMating": "only specific H ports had strict surfaces at nominal; no rotation/retenion physical claim",
+    "moduleInwardX": {
+      "sampleCountPerMirror": 14,
+      "bothPinsAndDriveShaftRetained": true,
+      "strictThirdPartWitnesses": [
+        0,
+        0
+      ]
+    },
+    "bothEndFrameOrders": {
+      "samplesTotal": 40,
+      "strictThirdPartWitnesses": [
+        0,
+        0
+      ]
+    },
+    "sameModelRunning": {
+      "anglesDegrees": [
+        0,
+        7.5,
+        15,
+        22.5,
+        30,
+        37.5,
+        45,
+        52.5,
+        60,
+        67.5,
+        75,
+        82.5
+      ],
+      "spindle": "3707",
+      "pinion": "32269 with 9° offset",
+      "bushes": "32123a at Z80/Z88",
+      "fixedCounterparts": "Both 14720s, 32316s, 64179s, four 2780s, two offset 6558s and relocated EV3",
+      "strictNonmateWitnesses": 0,
+      "limits": "Nominal repeated phase, not continuous span; deliberately not testing intended gear key or motor output key. Rotor omitted from this local fixed-support loop; prior 3:1 gear evidence is not whole wrist verification."
+    },
+    "notAccepted": "Independent 6558 retention, spindle thrust, native key seating, turning under load, cup connection or two-axis handoff/solve."
   }
 }
