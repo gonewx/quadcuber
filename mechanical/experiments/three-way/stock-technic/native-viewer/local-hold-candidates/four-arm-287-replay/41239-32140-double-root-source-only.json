@@ -1,0 +1,90 @@
+{
+  "scope": "separate source-only alternative; do not merge into the verified 287 overlay",
+  "status": "HOLD",
+  "executable_cad": false,
+  "units": "mm",
+  "source": {
+    "carrier": "https://library.ldraw.org/library/official/parts/41239.dat",
+    "bridge": "https://library.ldraw.org/library/official/parts/32140.dat"
+  },
+  "carrier": {
+    "part": "41239",
+    "origin": "[88,j*(40+q),0]",
+    "rotation": "same as original 40490",
+    "through_hole_axes": "V",
+    "u_centres": [
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120,
+      128,
+      136
+    ],
+    "u_extent": [
+      36.4,
+      139.6
+    ]
+  },
+  "bridge": {
+    "part": "32140",
+    "origin": "[144,j*(48+q),0]",
+    "rotation_columns": "[-j*Z,-j*Y,-X]",
+    "through_hole_axes": "V",
+    "stations_uw": [
+      {
+        "u": 144,
+        "w": 0,
+        "type": "keyed; unused"
+      },
+      {
+        "u": 136,
+        "w": 0,
+        "type": "round; candidate new root"
+      },
+      {
+        "u": 128,
+        "w": 0,
+        "type": "round; candidate new root"
+      },
+      {
+        "u": 120,
+        "w": 0,
+        "type": "round; existing nominal alignment"
+      },
+      {
+        "u": 120,
+        "w": -8,
+        "type": "round; aligned with existing 60483 keyed bore"
+      }
+    ],
+    "u_extent": [
+      116.4,
+      147.6
+    ],
+    "signed_w_extent": [
+      -11.6,
+      3.6
+    ]
+  },
+  "constraints": {
+    "fixed_guard_signed_w_edge": -12,
+    "nominal_single_guard_projection_gap": 0.4,
+    "bridge_tip_overhang_relative_to_41239": 8,
+    "minimum_axis_span_for_full_depth_at_U128_and_U136": 16,
+    "positive_axial_lock": false,
+    "proof": "The four-hole arm and its sole side hole share the elbow at one terminal grid station. Placing the side hole at U120/W-8 and covering U128 and U136 forces the straight arm to run in +U to U144. If the origin is instead U136 with the arm still in -U, the elbow moves to U112, so W-8 no longer serves 60483. Swapping the long/short arm cannot span 16 mm in U. Compact alternative requires another genuine hole pattern or relocating the stop."
+  },
+  "next_acceptance": [
+    "Check both mirrors at q=0 and q=4.025 including actual U139.6–147.6 bridge overhang, all near fixed components, intended fit interactions and full insertion/extraction poses.",
+    "Select two genuine double-retained or independently capped stock fasteners. Their 16 mm working length alone is insufficient; require verified positive axial seat in both directions and release corridor. Existing 32054 shows fitting overlap but no validated exterior shoulder in a prior different bore: do not import a lock.",
+    "Verify load route from 60483 through its attachment into the bridge and the two carrier interfaces, without 60485 or already occupied U104/U112 shafts acting as retention."
+  ],
+  "no_hardware": true
+}
