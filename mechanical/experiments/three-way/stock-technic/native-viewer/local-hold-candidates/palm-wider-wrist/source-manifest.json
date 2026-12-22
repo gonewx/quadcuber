@@ -1,0 +1,188 @@
+{
+  "status": "HOLD_REJECTED_CURRENT_56P1_AND_UNBUILT_SLIDE",
+  "ref": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "units": "mm",
+  "rawMeshBaseline": "mechanical/inputs/baseline-machine-899.mpd",
+  "modelBaseline": "mechanical/experiments/three-way/in-hand/model.js",
+  "newBottoms": [
+    {
+      "part": "32278.dat",
+      "centre": [
+        0,
+        -32,
+        -28
+      ],
+      "rawToWorldAxes": "(z,-x,-y)"
+    },
+    {
+      "part": "32278.dat",
+      "centre": [
+        0,
+        -32,
+        -12
+      ],
+      "rawToWorldAxes": "(z,-x,-y)"
+    },
+    {
+      "part": "32278.dat",
+      "centre": [
+        0,
+        -32,
+        12
+      ],
+      "rawToWorldAxes": "(z,-x,-y)"
+    },
+    {
+      "part": "32278.dat",
+      "centre": [
+        0,
+        -32,
+        28
+      ],
+      "rawToWorldAxes": "(z,-x,-y)"
+    }
+  ],
+  "newRoots": [
+    {
+      "sign": -1,
+      "sz": -1,
+      "B": [
+        [
+          -60,
+          -36
+        ],
+        [
+          -3.6000000000000014,
+          19.6
+        ],
+        [
+          -32,
+          -24
+        ]
+      ],
+      "hits": {}
+    },
+    {
+      "sign": -1,
+      "sz": 1,
+      "B": [
+        [
+          -60,
+          -36
+        ],
+        [
+          -3.6000000000000014,
+          19.6
+        ],
+        [
+          24,
+          32
+        ]
+      ],
+      "hits": {}
+    },
+    {
+      "sign": 1,
+      "sz": -1,
+      "B": [
+        [
+          36,
+          60
+        ],
+        [
+          -3.6000000000000014,
+          19.6
+        ],
+        [
+          -32,
+          -24
+        ]
+      ],
+      "hits": {}
+    },
+    {
+      "sign": 1,
+      "sz": 1,
+      "B": [
+        [
+          36,
+          60
+        ],
+        [
+          -3.6000000000000014,
+          19.6
+        ],
+        [
+          24,
+          32
+        ]
+      ],
+      "hits": {}
+    }
+  ],
+  "test": {
+    "parts": 190,
+    "oldRemove": [
+      "z-n-shell-rim0-h-1",
+      "z-n-shell-rim1-h-1",
+      "z-n-shell-corner-1--1",
+      "z-n-shell-corner-1--1a",
+      "z-n-shell-corner-1--1b",
+      "z-n-shell-corner-1-1",
+      "z-n-shell-corner-1-1a",
+      "z-n-shell-corner-1-1b",
+      "z-p-shell-rim0-h-1",
+      "z-p-shell-rim1-h-1",
+      "z-p-shell-corner-1--1",
+      "z-p-shell-corner-1--1a",
+      "z-p-shell-corner-1--1b",
+      "z-p-shell-corner-1-1",
+      "z-p-shell-corner-1-1a",
+      "z-p-shell-corner-1-1b"
+    ],
+    "retreat": 56,
+    "origLimit": 48,
+    "hits": {
+      "z-n-axial-end-stop": [
+        1544,
+        [
+          -25.224640000000004,
+          -18.95648,
+          -28.049999
+        ]
+      ],
+      "z-p-axial-end-stop": [
+        1544,
+        [
+          25.22463999999999,
+          -18.95648,
+          28.049999
+        ]
+      ]
+    },
+    "axial": []
+  },
+  "oldPoseExcept": {
+    "centerPalmSlide": -0.45,
+    "xCupSlides": 56,
+    "zCupSlides": 0,
+    "upperSlide": 64,
+    "lowerSlide": -64,
+    "rolls": 0
+  },
+  "idealCubeLargest": {
+    "X": [
+      -28.05,
+      28.05
+    ],
+    "Y": [
+      -28.4,
+      27.7
+    ],
+    "Z": [
+      -28.05,
+      28.05
+    ]
+  },
+  "qualification": "Complete true source positions at this trial, not an assembled design. Lower corner joints removed pending redesign; old stop retained and interferes largest gauge. 56mm retreat exceeds prior joint geometry; actual drive, travel, retention, radial support, actuators and mechanical handoff not validated."
+}
