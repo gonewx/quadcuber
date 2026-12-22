@@ -1,0 +1,299 @@
+{
+  "status": "REJECTED_AT_TESTED_POSE",
+  "units": "LDU",
+  "assetSource": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "pose": "(x,y,z)->(-240+y,320+z,160+x)",
+  "nativeCandidates": [
+    "32525.dat",
+    "32316.dat"
+  ],
+  "ribsAndEyes": "Use remote-cap-outer-rib-source.json",
+  "foundation": "64179 identity (-220,300,100)",
+  "checks": [
+    {
+      "beam": "32525.dat",
+      "name": "rib",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          211,
+          429
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 248,
+      "count": 0,
+      "first": null,
+      "w": [
+        -230,
+        327.56097,
+        154.8094
+      ]
+    },
+    {
+      "beam": "32525.dat",
+      "name": "eyeA",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          211,
+          429
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    },
+    {
+      "beam": "32525.dat",
+      "name": "eyeB",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          211,
+          429
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    },
+    {
+      "beam": "32525.dat",
+      "name": "foundation",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          211,
+          429
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 282,
+      "count": 386,
+      "first": [
+        -232.6088,
+        303.0616,
+        169
+      ],
+      "w": null
+    },
+    {
+      "beam": "32525.dat",
+      "name": "cap",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          211,
+          429
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    },
+    {
+      "beam": "32525.dat",
+      "name": "motor",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          211,
+          429
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    },
+    {
+      "beam": "32316.dat",
+      "name": "rib",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          271,
+          369
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 248,
+      "count": 0,
+      "first": null,
+      "w": [
+        -230,
+        327.56097,
+        154.8094
+      ]
+    },
+    {
+      "beam": "32316.dat",
+      "name": "eyeA",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          271,
+          369
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    },
+    {
+      "beam": "32316.dat",
+      "name": "eyeB",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          271,
+          369
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    },
+    {
+      "beam": "32316.dat",
+      "name": "foundation",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          271,
+          369
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 282,
+      "count": 290,
+      "first": [
+        -232.6088,
+        303.0616,
+        169
+      ],
+      "w": null
+    },
+    {
+      "beam": "32316.dat",
+      "name": "cap",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          271,
+          369
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    },
+    {
+      "beam": "32316.dat",
+      "name": "motor",
+      "bb": [
+        [
+          -250,
+          -230
+        ],
+        [
+          271,
+          369
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "count": 0,
+      "first": null,
+      "w": null
+    }
+  ],
+  "notes": [
+    "Strict counts are pairs of crossing triangles; not collision events.",
+    "X=-230 real opposing face witness on both candidates does not cure unintended exterior foundation interference.",
+    "No grounding or retention acceptance, no device use."
+  ]
+}
