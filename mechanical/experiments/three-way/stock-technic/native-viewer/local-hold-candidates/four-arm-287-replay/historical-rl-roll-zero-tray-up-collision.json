@@ -1,0 +1,53 @@
+{
+  "status": "HOLD, physically untested",
+  "revision": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "sourceBlobs": {
+    "candidate": "8d8afb59e15e700b29d38a89e32537cba37298ad",
+    "baselineModel": "aae1f20d27b32b565268c822996623e05d6a838f",
+    "trayInput": "a938ed2b40f1baabbe95a090f34df71fbeb98ead"
+  },
+  "fixedScene": "Tray up: all C.core_parts() with source role moving; closed F and B at zero roll; ideal56 cube centred [0,140,0]. Each R or L moving head from actual C.module(OPEN_S,theta) checked against that set. Does not check other fixed machine bodies or simultaneous moving R/L collisions.",
+  "transform": "C.world(p) already includes mm conversion and MODULE_DX. World p = p * ARM_ROT[arm].T * D.T + [0,140,0]; D=diag(1,-1,-1). For tray omit arm rotation.",
+  "method": "AABB prefilter followed by strict geometric triangle intersection against true stock/nominal model meshes; touching not counted.",
+  "angleSamplesDeg": [
+    0,
+    7.5,
+    15,
+    22.5,
+    30,
+    37.5,
+    45,
+    52.5,
+    60,
+    67.5,
+    75,
+    82.5,
+    90
+  ],
+  "strictPairsTotal": [
+    22,
+    29,
+    25,
+    9,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "firstWitness": {
+    "angle": 0,
+    "moving": "R original 32524",
+    "target": "x_locator_native32140",
+    "worldMm": [
+      47.76144938681663,
+      104.4,
+      -4
+    ]
+  },
+  "conclusion": "The tested tray-top zero start is already blocked. Zero counts at later isolated points are not continuous clearance or permission to skip an obstruction. Check actual historical 50° starting geometry separately."
+}
