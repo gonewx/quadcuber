@@ -1,0 +1,63 @@
+{
+  "status": "HOLD; exclude direct discrete clock use at W16 and W24",
+  "sources": [
+    "https://library.ldraw.org/parts/11841",
+    "https://library.ldraw.org/library/official/parts/s/6575s01.dat"
+  ],
+  "originLocalLDU": [
+    0,
+    -10
+  ],
+  "axis": "local Z (mapped to world U in the evaluated guide concept)",
+  "localExtremaLDU": {
+    "x": [
+      -19,
+      19
+    ],
+    "y": [
+      -26,
+      29
+    ],
+    "positiveYProof": "L144 transformed radius-9 quarter cylindrical cap centred at Y20 includes +Y extremum; straight face near Y26 is not the extremum."
+  },
+  "faceConvention": [
+    "-local Y",
+    "+local X",
+    "+local Y",
+    "-local X"
+  ],
+  "clocksDeg": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "radiusMm": [
+    6.4,
+    7.6,
+    15.6,
+    7.6
+  ],
+  "hardDatumCarriageW": 2.8,
+  "W16": {
+    "requiredRadius": 13.2,
+    "innerFaceAtClock": [
+      9.6,
+      8.4,
+      0.4,
+      8.4
+    ],
+    "gapSignedPositiveUnderreach": [
+      6.8,
+      5.6,
+      -2.4,
+      5.6
+    ]
+  },
+  "W24": {
+    "requiredRadius": 21.2,
+    "maximumClockRadius": 15.6,
+    "minimumUnderreach": 5.6
+  },
+  "scope": "Support projections from true source only. No continuous-clock indexing/lock or real follower compression measured. Negative gaps indicate rigid overtravel, not allowable deformation. Do not add this to the validated 287 geometry or command hardware."
+}
