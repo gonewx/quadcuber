@@ -76,5 +76,56 @@
     ],
     "checkedSamples": "three sizes times 29 poses, 87/87 0 strict crossings between the box and unmodified 117 cup, lift/descend 5 stations each and center pitch 19.",
     "hold": "No suspension, center pitch motor route, flip finger, backlash, contact force, or frame-to-A chain validated. Next look for lower rise and single-driving constraint with dynamic contact."
+  },
+  "shortCenteredSweep": {
+    "sameCup": "e75d8126 (117)",
+    "test": "Square box stayed exactly X=Y=0 at each sampled world-pitch degree; translated vertically before pitch, not physically engaged.",
+    "ranges": [
+      0,
+      90,
+      1
+    ],
+    "rows": [
+      {
+        "sizesMm": [
+          55.9,
+          56,
+          56.1,
+          57
+        ],
+        "upliftLdu": 32,
+        "upliftMm": 12.8,
+        "stationsEach": 91,
+        "strictHitsEach": 0
+      },
+      {
+        "sizesMm": [
+          58
+        ],
+        "upliftLdu": 32,
+        "upliftMm": 12.8,
+        "stations": 91,
+        "strictHits": 2,
+        "degrees": [
+          2,
+          88
+        ],
+        "example": [
+          74.986,
+          -59.0828,
+          -103.5744
+        ]
+      },
+      {
+        "sizesMm": [
+          58
+        ],
+        "upliftLdu": 34,
+        "upliftMm": 13.6,
+        "stations": 91,
+        "strictHits": 0
+      }
+    ],
+    "interpretation": "These are much shorter collision-free sampled pitch heights than the whole cube clearing all wheel crowns. They are not minimum possible height nor a continuous-body guaranteed clearance for unsampled angles. Full maker needs practical grounded gripper and transfer from floor to raised station."
   }
 }
