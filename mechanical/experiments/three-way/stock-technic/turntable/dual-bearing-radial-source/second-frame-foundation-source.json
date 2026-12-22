@@ -70,5 +70,186 @@
   "unverified": [
     "True foot/floor attachment, cross-axis resisting shear, hard opposite axial shoulders, positive locking or mounting path.",
     "No reconstruction of old Y349 D0a. Nominal fit is not a grounded or loaded assembly."
-  ]
+  ],
+  "fourSpacers": {
+    "part": "43857.dat",
+    "transform": "(x,y,z)->(z+centerX,y+280,centerZ-x)",
+    "centerX": [
+      -90,
+      -170
+    ],
+    "centerZ": [
+      140,
+      180
+    ],
+    "contactChecks": [
+      {
+        "x": -90,
+        "Z": 140,
+        "y": 270,
+        "w": [
+          -87.549295,
+          270,
+          145.384495
+        ]
+      },
+      {
+        "x": -90,
+        "Z": 140,
+        "y": 290,
+        "w": [
+          -84.89201371345,
+          290,
+          148.55058533145
+        ]
+      },
+      {
+        "x": -90,
+        "Z": 180,
+        "y": 270,
+        "w": [
+          -71.114685,
+          270,
+          179.674705
+        ]
+      },
+      {
+        "x": -90,
+        "Z": 180,
+        "y": 290,
+        "w": [
+          -71.114685,
+          290,
+          180.325295
+        ]
+      },
+      {
+        "x": -170,
+        "Z": 140,
+        "y": 270,
+        "w": [
+          -168.885315,
+          270,
+          140.325295
+        ]
+      },
+      {
+        "x": -170,
+        "Z": 140,
+        "y": 290,
+        "w": [
+          -168.885315,
+          290,
+          139.674705
+        ]
+      },
+      {
+        "x": -170,
+        "Z": 180,
+        "y": 270,
+        "w": [
+          -167.42822,
+          270,
+          173.81654
+        ]
+      },
+      {
+        "x": -170,
+        "Z": 180,
+        "y": 290,
+        "w": [
+          -164.89201371345,
+          290,
+          171.44941466855
+        ]
+      }
+    ],
+    "innerMotorChecks": [
+      {
+        "Z": 140,
+        "BB": [
+          [
+            -109,
+            -71
+          ],
+          [
+            270,
+            290
+          ],
+          [
+            131,
+            149
+          ]
+        ],
+        "part": "99550c01.dat",
+        "scope": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "Z": 140,
+        "BB": [
+          [
+            -109,
+            -71
+          ],
+          [
+            270,
+            290
+          ],
+          [
+            131,
+            149
+          ]
+        ],
+        "part": "99617c01.dat",
+        "scope": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "Z": 180,
+        "BB": [
+          [
+            -109,
+            -71
+          ],
+          [
+            270,
+            290
+          ],
+          [
+            171,
+            189
+          ]
+        ],
+        "part": "99550c01.dat",
+        "scope": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "Z": 180,
+        "BB": [
+          [
+            -109,
+            -71
+          ],
+          [
+            270,
+            290
+          ],
+          [
+            171,
+            189
+          ]
+        ],
+        "part": "99617c01.dat",
+        "scope": 0,
+        "count": 0,
+        "first": null
+      }
+    ],
+    "contactMethod": "True triangles; shared points in interior of opposite oriented faces at Y270/Y290; strict opening half-spaces exclude volumetric non-mating intrusion. No total area estimate."
+  }
 }
