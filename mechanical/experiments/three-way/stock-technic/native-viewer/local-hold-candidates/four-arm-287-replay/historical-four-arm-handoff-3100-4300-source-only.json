@@ -113,9 +113,9 @@
     "oemAlias": "https://library.ldraw.org/library/official/parts/50945.dat",
     "oemOriginal": "https://library.ldraw.org/library/official/parts/50951.dat",
     "closedBetaDeg": 3.84169511975,
-    "closedWheelCentres": "world x=0; y105.32 or 174.68; z=±12.089880982 mm. Wheel axes world ±X.",
+    "closedWheelCentres": "world x=0; y105.32 or 174.68; z=±24.089880982 mm; wheel axes world ±X. Corrects earlier omission of the final -12 mm module translation.",
     "nominalGeometry": "historical asset 50945_nominal.dat R7 mm, rigid nominal overlap 0.32 mm at ideal cube top and bottom, not measured compression.",
-    "frozenOemCounterfactual": "True 50951 barrel radius7.6 at local axial Z±2.8mm; replacing geometry with all old centres held increases rigid overlap to 0.92mm. Its finite 16-gon crown cut enters the nominal adjacent Z slice by 0.663 mm. X crown remains away from X slice boundary. This is not expected deformed contact patch or licence to change the tyre.",
+    "frozenOemCounterfactual": "True 50951 barrel radius7.6 rebuild at old centres increases nominal rigid overlap to 0.92 mm. Its 16-gon crown cut along |Z| is approximately 20.67016..27.50960 mm. It DOES NOT enter the centre slice at |Z|=9.333. It is about 0.4904 mm from the outside cube edge. The earlier 0.663 mm central-slice crossing was invalid because final MODULE_DX was omitted; not usable. Full tyre/body, real deformation and force still unknown.",
     "candidatePositionForNominalGeometryOnly": {
       "betaDeg": 4.70353509206,
       "extraPushrodMm": 0.873592946,
@@ -123,12 +123,15 @@
         104.72,
         175.28
       ],
-      "absCentreZ": 12.134706824,
+      "absCentreZ": 24.134706824,
       "crownIntersectionHalfWidthZ": 1.609250986,
-      "nearestCrownInsideEdgeAbsZ": 10.525455839,
-      "nominalDistanceFromSliceBoundary": 1.192122505,
-      "limits": "Not an original viewer key. Rebuild using the continuous historical jaw equations. Does not check wheel rims, all other solid parts, angular/elastic errors, allowable force, traction, real loaded support, servo limits or whole-layer motion."
-    }
+      "nearestCrownInsideEdgeAbsZ": 22.525455839,
+      "nominalDistanceFromSliceBoundary": 13.192122505,
+      "limits": "Not an original viewer key. Rebuild using the continuous historical jaw equations. Does not check wheel rims, all other solid parts, angular/elastic errors, allowable force, traction, real loaded support, servo limits or whole-layer motion.",
+      "outerCrownEdgeAbsZ": 25.74395781,
+      "nominalDistanceToCubeOuterEdgeZ": 2.25604219
+    },
+    "sourceFinalTranslation": "baseline_model.module applies MODULE_DX=-30 LDU to every part after local roll. This is required before ARM_ROT and the viewer frame D."
   },
   "trayHeldLayerRejection": {
     "status": "HOLD for first turn with tray held at top",
@@ -156,5 +159,13 @@
     },
     "topLayer": "Y+ ideal layer remains above Y149.333; one-pair tray separation is possible but no Y top rotor is established in the model.",
     "consequence": "Do not use tray=0 to circumvent handoff before first X-axis layer turn. Identify a real non-rotating lateral/anti-torsional hold after tray withdrawal instead."
+  },
+  "candidateHighTrayRLStage": {
+    "status": "HOLD: analytical nominal crown bounds only, not whole-scene clearance",
+    "stage0": "tray=0, all roll=0, R/L openings=12 while F/B openings=0; ideal cube centre [0,140,0].",
+    "stage1": "tray=0, R/L roll sweeps 0 to +90 and R/L openings stay12, F/B fixed closed; no model output pose inferred from old tray-down key.",
+    "stage2": "tray=0, R/L roll remain90 and openings close 12 to 0, F/B fixed; not yet an independent lateral capture.",
+    "fullOpenCrownBound": "At beta25°, true radius7.6, wheel axis local Z, wheel centre radius about rotary U/X axis is 32+40sin25°=48.904730 mm. Profile local radial distance in Y >=(48.904730-7.6)=41.304730mm. Any point in ideal static cube has YZ radius <=28sqrt(2)=39.597980mm. R/L roll about X preserves radius, so these four ideal crown bodies have at least 1.70675mm radial separation throughout this motion. Other rigid jaw parts and tray must be evaluated independently; do not generalise.",
+    "closingBoundary": "At 90°, fully closed wheels centre |Z|34.68, |X|24.08988, Y140. Same historic OEM counterfactual reaches |Z|27.08; side contact only enters ideal cube for beta < asin((28+7.6-32)/40) = 5.163607090846377 degrees, assuming rigid nominal geometry."
   }
 }
