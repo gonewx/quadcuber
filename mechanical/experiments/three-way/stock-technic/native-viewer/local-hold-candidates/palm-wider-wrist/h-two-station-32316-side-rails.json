@@ -2066,7 +2066,104 @@
         ]
       ],
       "test": "Per branch 4 true meshes. On all four Y/Z mirrors only 3 intended intersections (original anchor to expanded rotary ear, expanded ear to separated X-pin, X-pin to shifted short outer radial member). The old two pins now have a strict lateral non-contact gap; no crossings to tested 20T/X stationary ring. Yabs32 alternative is not a true 7L hole.",
-      "next": "X128 vertical rear web and its two X-axis reattachments move from Yabs16 to Yabs24, preserving exact spoke Yabs24 hole. Then full background, assembly, hard stop, grip, twenty-four orientations, six-face solve."
+      "next": "X128 vertical rear web and its two X-axis reattachments move from Yabs16 to Yabs24, preserving exact spoke Yabs24 hole. Then full background, assembly, hard stop, grip, twenty-four orientations, six-face solve.",
+      "fused74": {
+        "status": "HOLD",
+        "partCount": 74,
+        "counts": {
+          "withZNegative": 37,
+          "withZPositive": 37,
+          "intendedPairIntersectionsPerZ": 32,
+          "unintendedFirstFrame": 0
+        },
+        "additionsOverride": {
+          "rearWeb": {
+            "part": "32524",
+            "center": [
+              128,
+              "+/-24",
+              "+/-40"
+            ],
+            "basis": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ]
+            ]
+          },
+          "rearWebPins": {
+            "part": "2780",
+            "center": [
+              [
+                124,
+                "+/-24",
+                "+/-32"
+              ],
+              [
+                124,
+                "+/-24",
+                "+/-56"
+              ]
+            ],
+            "axis": "X"
+          },
+          "rearSpokes": {
+            "part": "32524",
+            "center": [
+              120,
+              "+/-40",
+              "+/-56"
+            ],
+            "basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                -1,
+                0
+              ]
+            ]
+          },
+          "rearOuterCornerPins": {
+            "part": "2780",
+            "center": [
+              120,
+              "+/-64",
+              "+/-60"
+            ],
+            "axis": "Z"
+          }
+        },
+        "sources": "XOuterStockFrame plus forebridge.sameFrameCrossCheck replacement, offsetEarY24 and these offsets; earlier relative Y16 rear anchors and wide 11L transverse spokes superseded.",
+        "verifiedScope": "Strict edge/triangle first-frame tests on actual four corner components: each half pair, opposing Y cross-pairs, two Z open-window groups individually, X-side translated real EV3, 20T pinion, X stationary 18939, and fixed centerline 64178. 32 actual intersections per Z are the designated 2780 mating pair surfaces or headed axle-to-thin-seat. Keyed 4519 intersections at nominal pose are not proof of seating. X rotating ring itself and most stock installed surroundings not included at this point.",
+        "notPassed": [
+          "continuous 0..48 and 24 orientations against full background",
+          "service sequence",
+          "bilateral mechanical axial retention",
+          "clamping force and sustained cube holding",
+          "across-axis actual layer turns",
+          "full six-face solve"
+        ]
+      }
     }
   }
 }
