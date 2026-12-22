@@ -2927,6 +2927,114 @@
             "axis": "Y"
           },
           "terminal": "4 actual X104 bolt openings to parent 18939 using surrounding OEM block and pin; true body mesh disjoint, pin shows intended stator and block contact. Needs a fixed rail-to-stator backbone that does not rotate and cannot borrow the X roll cage. No assembly or holding claim."
+        },
+        "statorFrontRoot": {
+          "status": "HOLD",
+          "rejectRadial": "Prior X104 blocks at Y±32/Z±16 and common 6558 pins cross actual revolving 18938 separately e.g. [104.912353,-28,-12.588508] and [101.675096,-20.562755,-17.110574]. Do not treat stator-alone mate checking as clearance.",
+          "rejectDeepAxial": "True 18939 axes X through Y±16/Z0; anchoring at X94 and X96 reaches real rotor X100..116, unsuitable. X92 pin seating was not yet proved by an insertion test.",
+          "localRoute": {
+            "crossPart": "32525",
+            "crossPosition": [
+              88,
+              0,
+              0
+            ],
+            "crossBasis": [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "ringPins": {
+              "part": "2780",
+              "centers": [
+                [
+                  92,
+                  "+/-16",
+                  0
+                ]
+              ],
+              "axis": "X"
+            },
+            "intermediate": {
+              "part": "32523",
+              "centers": [
+                [
+                  96,
+                  "+/-40",
+                  0
+                ]
+              ],
+              "basis": [
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "pins": [
+                [
+                  92,
+                  "+/-32",
+                  0
+                ],
+                [
+                  100,
+                  "+/-48",
+                  0
+                ]
+              ]
+            },
+            "longSide": {
+              "part": "32525",
+              "centers": [
+                [
+                  144,
+                  "+/-48",
+                  0
+                ]
+              ],
+              "basis": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          "validation": "Both local mirrors give six intended strict new intersections separately, no new interference with actual 18938 at sampled pose. Do not count existing mating rotor/stator nominal surface crossing as a new fastener collision or evidence about friction. Must still connect these slide-spine members to motor framework and test all roll angles against updated real cage and full world support, and provide retention and loading proof."
         }
       },
       "offsetGroundAndTravel": {
