@@ -83,5 +83,35 @@
   "pinAxis": "X",
   "terminal": "Four genuine matching two-hole joints. Strict OEM edge crossing found only at each pin's intended H and 32316 mates; neither side rail crossed tested original background, fixed ring, nominal rotor, relocated motor, pinion or front/rear support plates. This is a geometry screen, not compliance or retention.",
   "rejectedLongRail": "40490 at same stations: left hit motor and both 18938/18939.",
-  "fullAssemblyService": "With both H and both end carriers installed, 17 sampled positions each direction for each pin. All routes failed: inward first hits opposite H at 9 mm, outward first hits nominal corresponding 64179 end carrier at 1 mm. Must service via submodule, alternate configuration, or actual topology replacement. Neither 2780 nor existing middle 6558 supplies verified hard stop; rails still lack an independent closed return to both end carriers."
+  "fullAssemblyService": "With both H and both end carriers installed, 17 sampled positions each direction for each pin. All routes failed: inward first hits opposite H at 9 mm, outward first hits nominal corresponding 64179 end carrier at 1 mm. Must service via submodule, alternate configuration, or actual topology replacement. Neither 2780 nor existing middle 6558 supplies verified hard stop; rails still lack an independent closed return to both end carriers.",
+  "moduleService": {
+    "directions": "±Y, left and right four-piece modules separately with other side nominal",
+    "sampleCount": 100,
+    "sameFramesInstalled": "Every direction first hits F72 1mm from seated position.",
+    "diagnosticWithoutBothEndFrames": "No strict cross in any of the 100 module placements. Not a deleted-parts pass; still must establish complete sequence and mechanical retention.",
+    "separatelyLateFrames": {
+      "samplesPerDirection": 8,
+      "F72FromPositiveZ": 0,
+      "F104FromNegativeZ": 0,
+      "F72FromNegativeZFirst": [
+        12,
+        "18938",
+        [
+          18.062333,
+          18.39664,
+          56.645571
+        ]
+      ],
+      "F104FromPositiveZFirst": [
+        8,
+        "95658",
+        [
+          31.42595,
+          18.28585,
+          112.8
+        ]
+      ],
+      "limitation": "Individual frame sweeps omit opposite frame and preassembled Z72/Z104 pins, not a verified end-to-end assembly route."
+    }
+  }
 }
