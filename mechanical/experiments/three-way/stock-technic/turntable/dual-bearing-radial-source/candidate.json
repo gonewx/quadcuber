@@ -96,7 +96,7 @@
       "part": "3705.dat",
       "translation": [
         0,
-        194,
+        195,
         100
       ],
       "matrix": [
@@ -117,13 +117,14 @@
         ]
       ],
       "trueEndY": [
-        154.5,
-        233.5
+        155.5,
+        234.5
       ],
       "fullSectionY": [
-        156.5,
-        231.5
-      ]
+        157.5,
+        232.5
+      ],
+      "shiftD": 1
     },
     {
       "part": "69779.dat",
@@ -154,7 +155,7 @@
         150,
         170
       ],
-      "fullSectionNominalOverlapLDU": 13.5,
+      "fullSectionNominalOverlapLDU": 12.5,
       "minimumAxialGapToFirstBeamLDU": 0
     }
   ],
@@ -169,12 +170,12 @@
   },
   "historicalMotorInput": {
     "keywayYStart": 220,
-    "nominalFullSectionOverlap": 11.5,
+    "nominalFullSectionOverlap": 12.5,
     "actualHousingAndClocking": "not tested"
   },
   "gates": [
     "No positive axial separation from full 69779 envelope has been proved by layout; first beam face at Y170.",
-    "The proposed shaft misses first 6.5 LDU of the wheel bore with its full section. No minimum driving engagement established.",
+    "At d+1 the full cross section misses the first 7.5 LDU of the wheel bore. 10 LDU per interface is only an illustrative geometry threshold; no torque acceptance.",
     "Actual fixed frame ears and fasteners, shaft retention in both directions, operational mesh and full service sweep remain unverified.",
     "Current Y349 machine save not reconstructed."
   ],
@@ -182,5 +183,11 @@
     "https://library.ldraw.org/library/official/parts/69779.dat",
     "https://library.ldraw.org/library/official/parts/s/32523s01.dat",
     "https://library.ldraw.org/library/official/parts/3705.dat"
-  ]
+  ],
+  "axialRetention": {
+    "status": "HOLD",
+    "wheelFrontMayNotCatchAxisEnd": "axis is recessed 5.5 LDU",
+    "motorHardShoulder": "unverified",
+    "bushing": "not positive without independent capture; no groove on plain axle"
+  }
 }
