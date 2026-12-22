@@ -1930,6 +1930,68 @@
         "shiftDiagnostic": "Before 7L correction, forebridge station against scoped OEM surroundings also had zero new collision at inward X 0,0.05,0.1,0.4,0.8 mm individually; not proof of force or full closed geometry.",
         "pending": "Repeat comparable 7L correction for X120 rear, combine four stations with all modified OEM rear and stock scene, hard retention, actuation and true non-tabletop handoff."
       }
+    },
+    "rear7LCombined": {
+      "status": "REJECTED_AT_X_ROTOR_EAR_PENDING_REDESIGN",
+      "part": "32524",
+      "center": [
+        120,
+        "+/-40",
+        "+/-56"
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "outerCorner": {
+        "part": "2780",
+        "center": [
+          120,
+          "+/-64",
+          "+/-60"
+        ],
+        "axis": "Z"
+      },
+      "trueCollision": {
+        "xPin": [
+          116,
+          -16,
+          -16
+        ],
+        "zPin": [
+          112,
+          -16,
+          -12
+        ],
+        "parts": [
+          "2780",
+          "2780"
+        ],
+        "witness": [
+          112.81243,
+          -13.761732,
+          -15.187428
+        ],
+        "positiveZ": [
+          112.2,
+          -13.731717,
+          16.661797
+        ]
+      },
+      "scope": "Rear 7L fits scoped bridge mates and shares checked front outer rail, but both pin axes physically cross inside true frame. Dynamic previously scoped X ear/rear beams omitted this interfering adjacent pair. Does not invalidate isolated static front geometry; does invalidate assembly/solve readiness."
     }
   }
 }
