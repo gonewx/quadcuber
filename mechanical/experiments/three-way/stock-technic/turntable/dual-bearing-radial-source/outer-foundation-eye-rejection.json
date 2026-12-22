@@ -1,0 +1,169 @@
+{
+  "status": "REJECTED_NOMINAL",
+  "units": "LDU",
+  "source": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd"
+  },
+  "heldGeometry": {
+    "main64179Centers": [
+      [
+        -120,
+        260,
+        160
+      ],
+      [
+        -120,
+        300,
+        160
+      ]
+    ],
+    "outer64179Center": [
+      -220,
+      300,
+      160
+    ],
+    "framesRotation": "identity",
+    "posts43857": "(z+centerX,y+280,centerZ-x); centerX=-90/-170; centerZ=140/180",
+    "eyes15100": [
+      "(-180-y,260+x,140+z)",
+      "(-180+y,300-x,180+z)"
+    ],
+    "bracket32526": "(-200-y,260+x,100+z)"
+  },
+  "strictTriPairs": [
+    {
+      "n": "eye1",
+      "k": "frame260",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "k": "frame300",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "k": "foundation",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "k": "post-90:140",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "k": "post-90:180",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "k": "post-170:140",
+      "count": 24,
+      "first": [
+        -175.02700108860506,
+        285.8075574525034,
+        136.85030316815738
+      ]
+    },
+    {
+      "n": "eye1",
+      "k": "post-170:180",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "k": "brace",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "k": "eye2",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "k": "frame260",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "k": "frame300",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "k": "foundation",
+      "count": 252,
+      "first": [
+        -185.6115601035451,
+        305.6115601035451,
+        178.04657098063998
+      ]
+    },
+    {
+      "n": "eye2",
+      "k": "post-90:140",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "k": "post-90:180",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "k": "post-170:140",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "k": "post-170:180",
+      "count": 24,
+      "first": [
+        -184.97299891139534,
+        274.19244254749515,
+        176.85030316815795
+      ]
+    },
+    {
+      "n": "eye2",
+      "k": "brace",
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "k": "eye1",
+      "count": 0,
+      "first": null
+    }
+  ],
+  "distinctRejection": {
+    "pair": [
+      "eye2",
+      "foundation"
+    ],
+    "count": 252,
+    "first": [
+      -185.6115601035451,
+      305.6115601035451,
+      178.04657098063998
+    ]
+  },
+  "retention": "Intended post/peg meshes 24 pairs on each respective post are kept separate from the nonmating rejection; no fit inferred. Count is intersecting triangle pairs, not collision events."
+}
