@@ -1,0 +1,82 @@
+{
+  "schema": "quadcuber-four-arm-partial-v1",
+  "status": "HOLD",
+  "units": "mm",
+  "checks": {
+    "h": 0,
+    "q": [
+      0,
+      4.025
+    ],
+    "j": [
+      -1,
+      1
+    ],
+    "one_mirror_per_state": true,
+    "method": "strict triangle intersection after AABB filter",
+    "expected_native_count": 283,
+    "expected_partial_count": 287,
+    "new_6536_4519_checks": 16,
+    "new_strict_unintended": 0,
+    "pin48_positive_q0_contact_witness": [
+      49.90637211328899,
+      30.55308,
+      -1.3838142732889855
+    ],
+    "pin48_strict_existing_roles": [
+      "contact",
+      "back-liner",
+      "root"
+    ]
+  },
+  "upstream": {
+    "source_revision": "dd9887f89cb694b91a218a5c93368be3f4a5aa34",
+    "asset_revision": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+    "local_generator": "qc-four-arm-V104-ring-shear/verify_shear.py",
+    "local_dependency": "qc-four-arm-main-h-positive-stop",
+    "generator_sha256": "bc5412a7ac5977653102053cda67b8140f3b402718f71f47ed48e9afcbe96dfa",
+    "native_expression": "v.alternate_old(v.exact_pose(m,0.,{-1:q,1:q}))[0] | v.st.sleeves(m) | v.fixture(m,True)[0]",
+    "note": "Historical generator and source inputs must be supplied locally; this manifest does not redistribute part geometry or claim the parent generator is published here."
+  },
+  "overlay": {
+    "interpretation": "j is signed mirror, basis vectors X/Y/Z in world space; axes listed as matrix columns; apply entries in order",
+    "replace": [
+      [
+        "{j:+}:root",
+        "32525",
+        "[80,j*(40+q),0]",
+        "copy native root rotation"
+      ],
+      [
+        "{j:+}:pin48",
+        "32054",
+        "[48,j*(40+q),0]",
+        "[-j*Y,j*X,Z]"
+      ]
+    ],
+    "insertForU": [
+      104,
+      112
+    ],
+    "insert": [
+      [
+        "6536",
+        "[u,j*(56+q),0]",
+        "[j*Y,-j*Z,-X]"
+      ],
+      [
+        "4519",
+        "[u,j*(48+q),0]",
+        "[j*Y,-j*X,Z]"
+      ]
+    ]
+  },
+  "excluded": [
+    "60485 and its external LDraw dependency closure",
+    "60483",
+    "32140",
+    "two stop toes",
+    "floating stops",
+    "loop closure, continuous motion, hard retention, flex/loads, and hardware"
+  ]
+}
