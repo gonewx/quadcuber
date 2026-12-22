@@ -93,12 +93,30 @@
       36.4,
       43.6
     ],
-    "notes": "Mapping aligns round holes only. Dynamic 18938 rotor witness uses raw [42,-29.2388,3.8268] LDU, transformed axial X36.30448 mm, radius ~16.87. Thus no axial separation proof; no collision or bearing/retention clearance inferred."
+    "notes": "Round alignment only. Fully recursive frozen meshes expanded without missing sources. RH mapping (x,y,z)->(.4*x,-.4*y,-.4*z) then qZ−90 gives parent X=48−.4*rawY. The ring-fork plane envelope X36.4..43.6 excludes 18938 nominally by .4 mm for all angles; it does not exclude other rotating members, nor prove 18939 ear contact or retention."
   },
   "remaining": [
     "Solid swept-envelope clearance incl. original bracket and 18938 through full allowed rotation",
     "Independently captured fixed ring pins and two non-rotating carrier roots",
     "Join motor frame and ring fork on same sliding carrier; guide and clear 64 mm travel",
     "No physical fit, loads or Rubik cube solve tested."
-  ]
+  ],
+  "envelopes": {
+    "rotor18938": {
+      "vertexCountWithDuplicates": 12592,
+      "parentX": [
+        44,
+        60
+      ],
+      "maxRotationRadius": 30.701379574165966
+    },
+    "static18939": {
+      "vertexCountWithDuplicates": 6116,
+      "parentX": [
+        36,
+        50
+      ],
+      "maxRadius": 26.801653352891556
+    }
+  }
 }
