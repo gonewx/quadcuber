@@ -49,5 +49,64 @@
       -4
     ]
   },
-  "conclusion": "The tested tray-top zero start is already blocked. Zero counts at later isolated points are not continuous clearance or permission to skip an obstruction. Check actual historical 50° starting geometry separately."
+  "conclusion": "The tested tray-top zero start is already blocked. Zero counts at later isolated points are not continuous clearance or permission to skip an obstruction. Check actual historical 50° starting geometry separately.",
+  "historicalStartRecovery": {
+    "openRollSamplesDeg": [
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90
+    ],
+    "openIndex": 12,
+    "strictPairs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "closingAt90": {
+      "openingIndices": [
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "strictPairs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "finalPairs": "All four pair intersections are historical 50945_nominal tyre against ideal cube, not true rubber deformation. First R at [23.547966108530535,137.0003,28.0]. No strict non-mating tray/F-B pair was found in the sampled scope."
+    },
+    "unverified": "No continuous clearance; no R versus L moving-head pair test or other retained-base test in this run. No tyre preload force, restraint, or tray withdrawal verified."
+  }
 }
