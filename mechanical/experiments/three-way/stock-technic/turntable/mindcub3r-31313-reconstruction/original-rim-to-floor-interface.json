@@ -1,0 +1,73 @@
+{
+  "status": "PARTIAL_ORIGINAL_HOLD",
+  "reference": {
+    "physicalPages": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "images": [
+      1766,
+      1785,
+      1812
+    ],
+    "originalPdfSHA256": "eb6cee210e8502f32ab6805156ed49f6b2bf0026724f7561d303d221c40f0b6e"
+  },
+  "wallB": {
+    "ends": 4,
+    "blackTwinFeet": {
+      "part": "2780.dat",
+      "count": 8,
+      "perEnd": 2,
+      "pitchLDU": 20,
+      "role": "two noncoaxial holes at each lower end, not a single-pin moment connection",
+      "twinsAreParallel": true
+    },
+    "outerRedBrackets": {
+      "part": "42003.dat",
+      "count": 4,
+      "topology": "two parallel circular holes and one perpendicular cross-axle hole; seen as red side plates with a transverse blue tip"
+    },
+    "uprightBeam": "32140.dat",
+    "reinforcement": "32523.dat"
+  },
+  "anchorCandidate": {
+    "description": "At each end, the 32140 native short leg uses round hole centres x=0 and x=20, z=60, both along local Y; when upright, this gives locally horizontal 20 LDU spacing in the foot, not two stations on the same axis.",
+    "nativeAxes": [
+      {
+        "point": [
+          0,
+          0,
+          60
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "point": [
+          20,
+          0,
+          60
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "absolutePose": null
+  },
+  "step58": {
+    "part": "32316.dat",
+    "count": 4,
+    "role": "four 5L closure beams installed after walls are in position; in p57 twin black pins still visibly protrude, p58 no longer show pin tails in those stations",
+    "absolutePose": null
+  },
+  "hold": "Exact lower beam hole occupancy and edge coordinates not yet reconstructed. Local double pin topology does not constitute verified assembly. Rim capacity for a 140-LDU cube unverified."
+}
