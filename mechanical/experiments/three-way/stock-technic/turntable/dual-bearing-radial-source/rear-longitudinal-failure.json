@@ -1,0 +1,75 @@
+{
+  "status": "REJECTED_NOMINAL_HOLD",
+  "units": "LDU",
+  "source": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd"
+  },
+  "transforms": {
+    "beams": {
+      "part": "32525.dat",
+      "rotation": "identity",
+      "centers": [
+        [
+          -40,
+          240,
+          120
+        ],
+        [
+          40,
+          240,
+          120
+        ]
+      ]
+    },
+    "motor": {
+      "parts": [
+        "99550c01.dat",
+        "99617c01.dat"
+      ],
+      "xyz": "(y,250-x,100+z)"
+    },
+    "referenceFrame": {
+      "part": "64179.dat",
+      "xyz": "(x,y+220,z+120)",
+      "independentYHoleRowsZ": [
+        60,
+        180
+      ],
+      "bearingRowZ": 100
+    }
+  },
+  "method": "Expanded embedded OEM triangles; AABB narrow phase followed by bidirectional strict edge vs triangle-interior test; counts pairs rather than events.",
+  "results": [
+    {
+      "beamX": -40,
+      "motorPart": "99550c01.dat",
+      "candidateTriangles": 94,
+      "strictPairs": 1072,
+      "witness": [
+        -34.16586748038361,
+        233,
+        100.83413251961639
+      ]
+    },
+    {
+      "beamX": 40,
+      "motorPart": "99550c01.dat",
+      "candidateTriangles": 0
+    },
+    {
+      "beamX": -40,
+      "motorPart": "99617c01.dat",
+      "candidateTriangles": 0
+    },
+    {
+      "beamX": 40,
+      "motorPart": "99617c01.dat",
+      "candidateTriangles": 0
+    }
+  ],
+  "limits": [
+    "Single static clocking; no physical collision depth, complete chassis, or negative-clearance inference for unrelated parts.",
+    "No successful frame anchorage."
+  ]
+}
