@@ -1,0 +1,99 @@
+0 FILE simplified-cup-flat-low-rim-x.ldr
+0 Quadcuber independent stock-Technic low-speed cup floor cassette
+0 Named as new variant, NOT the David Gilday original. Z points downward.
+0 Centre gearbox datum X=Y=Z=0 held externally. This file models floor only.
+0 Actual 40490 hole axis native Y becomes world X, true hole stations from Y=-70 to +90.
+0 At Y=-50,+50 continuous 3708 passes all 9 coplanar floor beams without using gear shaft as a structural pin.
+0 Body X=-90..90, each 3713 full bushing X=[-110,-90] or [90,110].
+0 3708 axial length 240, tip X=±120. Each 20 LDU collar is fully on the reserved end.
+0 Nominal z=-69 plane. Rail/motor/retention fit still HOLD. A friction-held collar is not a measured hard lock.
+1 0 -80 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 -60 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 -40 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 -20 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 0 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 20 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 40 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 60 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 80 10 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 72 0 -50 -60 1 0 0 0 1 0 0 0 1 3708.dat
+1 72 0 70 -60 1 0 0 0 1 0 0 0 1 3708.dat
+0 Candidate: upper floor intact, 60483 outside its X edges. Four 6536 on lower gear rails.
+0 Four independent transverse bearing roots in two rows; no 32140-shaped interleaving.
+1 72 0 -50 -40 1 0 0 0 1 0 0 0 1 3708.dat
+1 4 -100 -50 -60 1 0 0 0 1 0 0 0 1 6536.dat
+1 14 -115 -50 -60 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 -115 -50 -40 0 0 1 1 0 0 0 1 0 32123a.dat
+1 4 100 -50 -60 1 0 0 0 1 0 0 0 1 6536.dat
+1 14 115 -50 -60 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 115 -50 -40 0 0 1 1 0 0 0 1 0 32123a.dat
+1 4 -20 -50 -20 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 4 20 -50 -20 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 72 0 70 -40 1 0 0 0 1 0 0 0 1 3708.dat
+1 4 -100 70 -60 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 14 -115 70 -60 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 -115 70 -40 0 0 1 1 0 0 0 1 0 32123a.dat
+1 4 100 70 -60 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 14 115 70 -60 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 115 70 -40 0 0 1 1 0 0 0 1 0 32123a.dat
+1 4 -20 70 -20 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 4 20 70 -20 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 32498.dat
+1 72 0 0 50 0 0 1 0 1 0 -1 0 0 55013.dat
+1 4 0 -20 -20 0 1 0 -1 0 0 0 0 1 32184.dat
+1 4 0 0 -20 0 1 0 -1 0 0 0 0 1 32184.dat
+1 4 0 20 -20 0 1 0 -1 0 0 0 0 1 32184.dat
+1 1 0 -20 -10 0 1 0 0 0 -1 -1 0 0 43093.dat
+1 1 0 20 -10 0 1 0 0 0 -1 -1 0 0 43093.dat
+1 72 -20 0 -20 0 -1 0 1 0 0 0 0 1 55013.dat
+1 72 20 0 -20 0 -1 0 1 0 0 0 0 1 55013.dat
+0 Independent guide-frame variant at X=0,Y=10,Z=-80; shifted Y pair purposefully spans Y=10+/-90.
+1 71 0 10 -80 1 0 0 0 0 1 0 -1 0 39790.dat
+0 Existing paired 60483 removed; upper floor axles now key true 6536 at frame grid, round port offsets Y by +/-20 without crossing the same axle.
+0 Lower driving axle loose in this version; this is an upper module fit and is not a drive-closed assembly.
+1 0 -100 -30 -60 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 -100 50 -60 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 100 -30 -60 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 100 50 -60 0 1 0 0 0 1 1 0 0 6558.dat
+0 Four genuine 6558 pins pass the frame and both actual offset 6536 bores. Peak fit and third-piece clearance checked separately; no claim of hard capture.
+1 4 -100 -50 -40 1 0 0 0 1 0 0 0 1 6536.dat
+1 4 -100 70 -40 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 4 100 -50 -40 1 0 0 0 1 0 0 0 1 6536.dat
+1 4 100 70 -40 1 0 0 0 -1 0 0 0 -1 6536.dat
+0 Ground and rotating elements in the same geometric source, not a physical release.
+0 Retain original broad-view upper and lower supports on two true separate 32278.
+0 Independent stator cross anchorage and gear phase are NOT specified.
+1 0 -20 0 20 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 -20 0 100 0 0 1 1 0 0 0 1 0 32278.dat
+1 14 0 0 35 1 0 0 0 1 0 0 0 1 32123a.dat
+1 71 0 0 60 1 0 0 0 1 0 0 0 1 4716.dat
+1 14 0 0 85 1 0 0 0 1 0 0 0 1 32123a.dat
+0 Stator concept: two independent 32524 pillars. Four native 15100 pegs face actual Z holes in upper/lower bearing beams.
+0 Their Y eyes share real vertical-column bores at world Z=40/80. Base foot and flip plane unverified.
+1 0 -100 20 60 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 -100 0 40 0 0 1 0 1 0 -1 0 0 15100.dat
+1 0 -100 10 40 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -100 0 80 0 0 -1 0 1 0 1 0 0 15100.dat
+1 0 -100 10 80 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 100 20 60 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 100 0 40 0 0 1 0 1 0 -1 0 0 15100.dat
+1 0 100 10 40 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 100 0 80 0 0 -1 0 1 0 1 0 0 15100.dat
+1 0 100 10 80 0 0 1 1 0 0 0 1 0 2780.dat
+0 Fixed base frame at (0,20,140), separate from rotating 39790 at Z=-80.
+0 Each column takes its lowest Y bore through a 15100; Z eye shares the native frame hole at X=+/-100, Y=0.
+1 71 0 20 140 1 0 0 0 0 1 0 -1 0 39790.dat
+1 0 -100 0 120 0 0 1 1 0 0 0 1 0 15100.dat
+1 0 -100 0 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 0 120 0 0 1 1 0 0 0 1 0 15100.dat
+1 0 100 0 130 0 1 0 0 0 1 1 0 0 2780.dat
+0 Nominal flat rim clamps require explicit bore source confirmation and 56.1mm coupon.
+1 0 -100 -50 -100 0 0 1 1 0 0 0 1 0 43857.dat
+1 0 -100 -50 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -100 70 -100 0 0 1 1 0 0 0 1 0 43857.dat
+1 0 -100 70 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -50 -100 0 0 -1 -1 0 0 0 1 0 43857.dat
+1 0 100 -50 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 70 -100 0 0 -1 -1 0 0 0 1 0 43857.dat
+1 0 100 70 -90 0 1 0 0 0 1 1 0 0 2780.dat
+0 NOFILE
