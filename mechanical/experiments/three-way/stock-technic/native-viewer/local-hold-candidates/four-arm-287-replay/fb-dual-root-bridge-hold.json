@@ -1,0 +1,86 @@
+{
+  "status": "HOLD",
+  "source_occupancy": "29c7739e594b885acefa5b78097d2085ca2bbee9",
+  "frame": "F or B compact head local coordinates mm relative to cube centre, mirror separately",
+  "front_axes": {
+    "part": "3705.dat",
+    "centres": [
+      [
+        36,
+        8,
+        32
+      ],
+      [
+        36,
+        16,
+        32
+      ]
+    ],
+    "axis": "X"
+  },
+  "blocks": {
+    "part": "6536.dat",
+    "x": [
+      40,
+      48
+    ],
+    "y": [
+      8,
+      16
+    ],
+    "z": 32,
+    "round_axis": "Y",
+    "round_eye_z_candidates": [
+      24,
+      40
+    ]
+  },
+  "return_beam": {
+    "part": "32524.dat",
+    "centres": [
+      [
+        56,
+        0,
+        24
+      ],
+      [
+        56,
+        0,
+        40
+      ]
+    ],
+    "note": "alternative terminal heights independently checked",
+    "length_direction": "X",
+    "hole_direction": "Y",
+    "used_hole_x": [
+      40,
+      48
+    ]
+  },
+  "return_pins": {
+    "part_candidates": [
+      "3705.dat",
+      "4519.dat"
+    ],
+    "x": [
+      40,
+      48
+    ],
+    "centre_y": 8,
+    "axis": "Y"
+  },
+  "checked": {
+    "strict_crossings_at_x48": 0,
+    "sets": [
+      "true local pairwise CAD",
+      "true closing geometry of remaining three heads in asymmetric occupancy"
+    ],
+    "rejected_x44": "6536 solid overlap",
+    "rejected_x52": "pin intersects beam wall"
+  },
+  "missing": [
+    "independent positive axial capture",
+    "mount X56 beam to F/B guide and servo rear interval",
+    "verify F/B own transitional parts, 13 trajectories and whole machine"
+  ]
+}
