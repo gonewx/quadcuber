@@ -1,0 +1,24 @@
+0 FILE stock-3706-high-lock-witness.mpd
+0 Stock LEGO Technic two-cheek lift lock; CONFIGURATION WITNESSES ONLY - NOT A SAFETY-RATED LOCK
+0 World Y is flip shaft; Z positive down. Reference shaft X0/Z-173. Coupon outside Y-360.
+0 32524 axis X; fixed outer cheek centers X+-20. Center same stock beam is translating carriage.
+0 Three side-by-side separate witnesses: pin retracted, nominal supported top, and released at bottom.
+0 !HOLD Cheeks and carriage have no true final frame/rack connection; lever and latch sensor omitted.
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 top-locked.ldr
+1 16 0 -190 0 1 0 0 0 1 0 0 0 1 top-open.ldr
+1 16 0 190 0 1 0 0 0 1 0 0 0 1 bottom-open.ldr
+0 FILE top-locked.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 cheeks.ldr
+1 25 0 -360 -173 0 1 0 -1 0 0 0 0 1 32524.dat
+1 14 -29.25 -360 -173 1 0 0 0 1 0 0 0 1 3706.dat
+0 FILE top-open.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 cheeks.ldr
+1 25 0 -360 -173 0 1 0 -1 0 0 0 0 1 32524.dat
+1 14 -69.75 -360 -173 1 0 0 0 1 0 0 0 1 3706.dat
+0 FILE bottom-open.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 cheeks.ldr
+1 25 0 -360 -139 0 1 0 -1 0 0 0 0 1 32524.dat
+1 14 -69.75 -360 -173 1 0 0 0 1 0 0 0 1 3706.dat
+0 FILE cheeks.ldr
+1 4 -20 -360 -173 0 1 0 -1 0 0 0 0 1 32524.dat
+1 4 20 -360 -173 0 1 0 -1 0 0 0 0 1 32524.dat
