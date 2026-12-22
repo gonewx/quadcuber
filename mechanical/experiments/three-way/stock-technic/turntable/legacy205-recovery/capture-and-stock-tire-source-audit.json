@@ -128,7 +128,130 @@
     ],
     "centersMM": "X±(35+j), Y8, Z±8, identity",
     "contactGeometry": "Centered ideal 56 cube. At j=.6 tire outer surface first reaches |X|28 (not finite grip claimed). At j=0 nominal rigid envelopes overlap .6 mm; this is not measured elastic deformation or grasp force. Contact tread near Y8 is inside middle layer.",
-    "hardStop": "OEM 32316 stop nearest side |X|28.4; no hard contact through signed linear range, no validated upper-two-layer torque reaction."
+    "hardStop": "OEM 32316 stop nearest side |X|28.4; no hard contact through signed linear range, no validated upper-two-layer torque reaction.",
+    "polygonCrossSections": {
+      "method": "Use exact frozen official 4-4cyli DAT vertex coordinates (not round), transform with canonical 50951 tread radius 19 LDU, and intersect its XY section with the ideal cube side x=b/2. Nominal settled centered pose; Z tread interval around each wheel center ±2.8 mm.",
+      "rows": [
+        {
+          "cube": 55.9,
+          "opening": 0,
+          "Y": [
+            5.23409986859396,
+            10.76590013140604
+          ],
+          "clearanceToBottomLayer": 14.550766535260626,
+          "crossesTop": true
+        },
+        {
+          "cube": 55.9,
+          "opening": 0.25,
+          "Y": [
+            6.491327201051251,
+            9.508672798948748
+          ],
+          "clearanceToBottomLayer": 15.807993867717919,
+          "crossesTop": true
+        },
+        {
+          "cube": 55.9,
+          "opening": 0.5,
+          "Y": [
+            7.748554533508547,
+            8.251445466491454
+          ],
+          "clearanceToBottomLayer": 17.065221200175213,
+          "crossesTop": false
+        },
+        {
+          "cube": 55.9,
+          "opening": 0.6,
+          "Y": null,
+          "clearanceToBottomLayer": null,
+          "crossesTop": null
+        },
+        {
+          "cube": 56,
+          "opening": 0,
+          "Y": [
+            5.059099852398525,
+            10.940900147601475
+          ],
+          "clearanceToBottomLayer": 14.392433185731859,
+          "crossesTop": true
+        },
+        {
+          "cube": 56,
+          "opening": 0.25,
+          "Y": [
+            6.2398817345597895,
+            9.76011826544021
+          ],
+          "clearanceToBottomLayer": 15.573215067893123,
+          "crossesTop": true
+        },
+        {
+          "cube": 56,
+          "opening": 0.5,
+          "Y": [
+            7.497109067017085,
+            8.502890932982915
+          ],
+          "clearanceToBottomLayer": 16.83044240035042,
+          "crossesTop": false
+        },
+        {
+          "cube": 56,
+          "opening": 0.6,
+          "Y": [
+            7.999999999999991,
+            8.000000000000009
+          ],
+          "clearanceToBottomLayer": 17.333333333333325,
+          "crossesTop": false
+        },
+        {
+          "cube": 56.1,
+          "opening": 0,
+          "Y": [
+            4.984284354243541,
+            11.015715645756458
+          ],
+          "clearanceToBottomLayer": 14.33428435424354,
+          "crossesTop": true
+        },
+        {
+          "cube": 56.1,
+          "opening": 0.25,
+          "Y": [
+            5.988436268068328,
+            10.011563731931673
+          ],
+          "clearanceToBottomLayer": 15.338436268068328,
+          "crossesTop": true
+        },
+        {
+          "cube": 56.1,
+          "opening": 0.5,
+          "Y": [
+            7.245663600525623,
+            8.754336399474377
+          ],
+          "clearanceToBottomLayer": 16.595663600525622,
+          "crossesTop": false
+        },
+        {
+          "cube": 56.1,
+          "opening": 0.6,
+          "Y": [
+            7.748554533508547,
+            8.251445466491454
+          ],
+          "clearanceToBottomLayer": 17.098554533508548,
+          "crossesTop": false
+        }
+      ],
+      "limits": "Tire meshes cross the cube-side plane in the undeformed model; where span reaches above b/6 it shows geometric penetration into top-layer side zone, not a finite real contact-force patch or positive lock. Bottom-layer analytical separation is geometric, not a loaded or rotated configuration."
+    }
   },
   "remaining": "Incomplete elastic/material/contact proof, no observed active completion, underside motion, independent catch or physical release. No actuator work."
 }
