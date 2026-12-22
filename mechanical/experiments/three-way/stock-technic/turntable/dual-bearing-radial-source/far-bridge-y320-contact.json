@@ -1,0 +1,314 @@
+{
+  "status": "HOLD_PARTIAL_SOURCE",
+  "units": "LDU",
+  "source": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "candidate": {
+    "part": "32526.dat",
+    "transform": "(x,y,z)->(-160-x,320+y,240-z)",
+    "seatYAxisOrigins": [
+      [
+        -160,
+        320,
+        220
+      ],
+      [
+        -180,
+        320,
+        160
+      ]
+    ],
+    "trueAABB": [
+      [
+        -209,
+        -151
+      ],
+      [
+        310,
+        330
+      ],
+      [
+        151,
+        249
+      ]
+    ]
+  },
+  "assemblyRefs": [
+    "independent-far-bridge-rejection.json",
+    "independent-near-bridge-source.json",
+    "outer-foundation-shift-audit.json",
+    "second-frame-foundation-source.json",
+    "diagonal-orthogonal-link-source.json"
+  ],
+  "checks": [
+    {
+      "n": "upper",
+      "ab": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "lower",
+      "ab": [
+        [
+          -170,
+          -70
+        ],
+        [
+          290,
+          310
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "candidates": 392,
+      "openHalfSpaces": true,
+      "opposedWitness": [
+        -166.18346,
+        310,
+        227.42822
+      ]
+    },
+    {
+      "n": "foundation",
+      "ab": [
+        [
+          -270,
+          -170
+        ],
+        [
+          290,
+          310
+        ],
+        [
+          30,
+          170
+        ]
+      ],
+      "candidates": 135,
+      "openHalfSpaces": true,
+      "opposedWitness": [
+        -171.114685,
+        310,
+        159.674705
+      ]
+    },
+    {
+      "n": "eye1",
+      "ab": [
+        [
+          -190,
+          -170
+        ],
+        [
+          251,
+          290
+        ],
+        [
+          131,
+          149
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "eye2",
+      "ab": [
+        [
+          -190,
+          -170
+        ],
+        [
+          270,
+          309
+        ],
+        [
+          171,
+          189
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "diag",
+      "ab": [
+        [
+          -210,
+          -190
+        ],
+        [
+          251,
+          309
+        ],
+        [
+          91,
+          189
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "near",
+      "ab": [
+        [
+          -209,
+          -151
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          31,
+          129
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "shell",
+      "ab": [
+        [
+          -109,
+          29.000718810000002
+        ],
+        [
+          200,
+          300
+        ],
+        [
+          -139,
+          129.00071881
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "hub",
+      "ab": [
+        [
+          -29,
+          29
+        ],
+        [
+          220,
+          280
+        ],
+        [
+          71,
+          129
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "post-170:140",
+      "ab": [
+        [
+          -189,
+          -151
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          131,
+          149
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "post-170:180",
+      "ab": [
+        [
+          -189,
+          -151
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          171,
+          189
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "post-90:140",
+      "ab": [
+        [
+          -109,
+          -71
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          131,
+          149
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    },
+    {
+      "n": "post-90:180",
+      "ab": [
+        [
+          -109,
+          -71
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          171,
+          189
+        ]
+      ],
+      "candidates": 0,
+      "openHalfSpaces": true,
+      "opposedWitness": null
+    }
+  ],
+  "method": "Frozen recursively expanded OEM triangles. All other actual meshes lie in Y<=310; new part entirely Y>=310: strictly separated open half-spaces. For two Y310 mating surfaces require opposite triangle orientation and a shared point strictly interior to both triangles; this proves positive local area only.",
+  "remaining": "No pin seating/insertion, two-sided retention, bent-body tolerance, real grounding, whole-machine model or powered test."
+}
