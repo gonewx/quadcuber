@@ -4092,6 +4092,160 @@
           }
         ],
         "note": "No original 198 mesh boundary into either open box (center palm -.45). Ideal 56.1 cube and nominal flat carriage independently separated geometrically. This higher layer co-occupies the earlier proposed X56 common cross-member (overlapping true envelopes), so not released as a combined frame; independently verify actual physical two-axis mounting when cross support is replaced. No antiroll load or hold."
+      },
+      "stackedZeroGapSecondGuide": {
+        "status": "HOLD_ZERO_GEOMETRIC_GAP_AND_CONTACT_ONLY",
+        "replacementUpperRails": {
+          "part": "32523.dat",
+          "worldCentres": [
+            [
+              48,
+              0,
+              20
+            ],
+            [
+              48,
+              16,
+              20
+            ]
+          ],
+          "positiveRightHandRawOrdering": "(z,-x,y)",
+          "planeZ": [
+            16,
+            24
+          ]
+        },
+        "newCrossbar": {
+          "part": "32523.dat",
+          "worldCentre": [
+            56,
+            8,
+            28
+          ],
+          "positiveRightHandRawOrdering": "(x,z,-y)",
+          "planeZ": [
+            24,
+            32
+          ]
+        },
+        "frozenFullSceneOpenBoxClip": [
+          {
+            "tag": "upper0",
+            "B": [
+              [
+                36.4,
+                59.6
+              ],
+              [
+                -3.6,
+                3.6
+              ],
+              [
+                16,
+                24
+              ]
+            ],
+            "hits": {}
+          },
+          {
+            "tag": "upper16",
+            "B": [
+              [
+                36.4,
+                59.6
+              ],
+              [
+                12.4,
+                19.6
+              ],
+              [
+                16,
+                24
+              ]
+            ],
+            "hits": {}
+          },
+          {
+            "tag": "cross",
+            "B": [
+              [
+                52.4,
+                59.6
+              ],
+              [
+                -3.6000000000000014,
+                19.6
+              ],
+              [
+                24,
+                32
+              ]
+            ],
+            "hits": {}
+          }
+        ],
+        "lowerRailStill": {
+          "part": "32449.dat",
+          "planeZ": [
+            12,
+            16
+          ]
+        },
+        "nominalTwoSeparateAxes": [
+          {
+            "axis": "Z",
+            "X": 40,
+            "Y": [
+              0,
+              16
+            ],
+            "solidStackMm": 12
+          },
+          {
+            "axis": "Z",
+            "X": 56,
+            "Y": [
+              0,
+              16
+            ],
+            "solidStackMm": 20
+          }
+        ],
+        "finiteCoplanarClipByWinding": [
+          {
+            "y": 0,
+            "z": 16,
+            "f": 284,
+            "g": 168,
+            "a": 23.85812118743302,
+            "b": 22.39000833922223
+          },
+          {
+            "y": 0,
+            "z": 24,
+            "f": 168,
+            "g": 168,
+            "a": 9.919657053857325,
+            "b": 0.000002420488485199712
+          },
+          {
+            "y": 16,
+            "z": 16,
+            "f": 284,
+            "g": 168,
+            "a": 23.858121187433028,
+            "b": 22.39000833922165
+          },
+          {
+            "y": 16,
+            "z": 24,
+            "f": 168,
+            "g": 168,
+            "a": 0.8942308996814177,
+            "b": 9.025428574664886
+          }
+        ],
+        "notVerified": "Finite overlap by winding groups only; don't sum or claim load-bearing. Positive retention, anti-roll with lateral play, actual structural guides under twist, complete new-block swept assembly, hold/handoff remain unverified."
       }
     }
   }
