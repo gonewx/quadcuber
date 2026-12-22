@@ -607,6 +607,90 @@
           ],
           "method": "Strict triangle edge to triangle interior point. .25 degree gives an observed collision; no claim about exact continuous first contact."
         }
+      },
+      "rearShortKeyCarrier": {
+        "status": "HOLD_LOCAL_SPACE_ONLY",
+        "parent": "upper",
+        "beams": {
+          "part": "32523.dat",
+          "centers": [
+            [
+              48,
+              32,
+              24
+            ],
+            [
+              48,
+              -32,
+              24
+            ]
+          ],
+          "boreAxis": "X",
+          "holeZ": [
+            16,
+            24,
+            32
+          ],
+          "trueMeshVertexCountWithDuplicates": 2400,
+          "positiveBox": [
+            [
+              44,
+              52
+            ],
+            [
+              28.4,
+              35.6
+            ],
+            [
+              12.4,
+              35.6
+            ]
+          ],
+          "nominalRadialLowerBoundMm": 30.9890303171945,
+          "movingRingMaxRadialMm": 30.701379574165966
+        },
+        "shafts": {
+          "part": "32062.dat",
+          "centers": [
+            [
+              44,
+              32,
+              24
+            ],
+            [
+              44,
+              -32,
+              24
+            ]
+          ],
+          "trueMeshVertexCountWithDuplicates": 512,
+          "axis": "X",
+          "actualLength": 16,
+          "extent": [
+            36,
+            52
+          ],
+          "radialLowerBound": 37.6,
+          "fit": "6536 and 32523 each nominally engaged by 8 mm; no physical insertion, nonmating triangle test at bore lips, or retention verified."
+        },
+        "boundaryClip": {
+          "positive": {
+            "ring18939": 0,
+            "connector6536": 0
+          },
+          "negative": {
+            "ring18939": 0,
+            "connector6536": 0
+          },
+          "insetEachFaceMm": 0.000001,
+          "method": "Clip complete stationary ring and matching connector against candidate rear seat open true AABB. Does not prove planar force."
+        },
+        "crossbeamPlan": {
+          "centreZ": 40,
+          "conservativeMinimumZ": 36.4,
+          "radialAxisRingGap": 5.698620425834033,
+          "status": "Necessary design clearance; no actual cross-member installed, ears/positive capture unverified."
+        }
       }
     }
   },
