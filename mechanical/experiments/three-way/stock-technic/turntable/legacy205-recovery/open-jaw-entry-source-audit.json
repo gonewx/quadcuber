@@ -1,0 +1,100 @@
+{
+  "status": "HOLD_LEGACY_VARIANT_ONLY",
+  "legacyCommit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "sources": {
+    "scene": "mechanical/experiments/three-way/turntable/scene.js",
+    "layout": "mechanical/experiments/three-way/turntable/assembly-layout.json",
+    "nativeExtra": "mechanical/experiments/three-way/turntable/assets/native-extra.mpd",
+    "mainNative": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+    "wheelRim": "https://library.ldraw.org/library/official/parts/42610.dat"
+  },
+  "pose": "scene whole-yaw frame 0, table0, clamp joints ±16 mm translations, all shafts parked, cube 56 at origin",
+  "verticalEntry": "Ideal cube center Y56→0, exact open swept volume X,Z(-28,28), Y(-28,84), in mm. Real scene quaternion chain applied; each native triangle clipped against six open-box sides. Candidate counts are clipped polygons, not impact counts.",
+  "clipResults": {
+    "out": [
+      {
+        "id": "jaw-servo",
+        "missing": "geekservo.dat"
+      },
+      {
+        "id": "jaw-wheel-left--8",
+        "missing": "42610.dat"
+      },
+      {
+        "id": "jaw-tire-left--8",
+        "missing": "50945_nominal.dat"
+      },
+      {
+        "id": "jaw-wheel-left-8",
+        "missing": "42610.dat"
+      },
+      {
+        "id": "jaw-tire-left-8",
+        "missing": "50945_nominal.dat"
+      },
+      {
+        "id": "jaw-wheel-right--8",
+        "missing": "42610.dat"
+      },
+      {
+        "id": "jaw-tire-right--8",
+        "missing": "50945_nominal.dat"
+      },
+      {
+        "id": "jaw-wheel-right-8",
+        "missing": "42610.dat"
+      },
+      {
+        "id": "jaw-tire-right-8",
+        "missing": "50945_nominal.dat"
+      },
+      {
+        "id": "scan-track-80",
+        "count": 2508,
+        "witness": [
+          3.3260400000000008,
+          76,
+          25.377720000000004
+        ]
+      },
+      {
+        "id": "scan-colour",
+        "count": 1718,
+        "witness": [
+          -4,
+          80,
+          -14.000000000000002
+        ]
+      }
+    ],
+    "missing": {
+      "geekservo.dat": 1,
+      "42610.dat": 1,
+      "50945_nominal.dat": 1
+    }
+  },
+  "rimConservativeResolution": {
+    "officialPart": "42610.dat",
+    "instances": 4,
+    "expandedRealTrianglesWithoutMissingDeps": 560,
+    "missingPrimitives": [
+      "4-4ring13.dat",
+      "4-4con6.dat",
+      "4-4con5.dat"
+    ],
+    "boundedMissingRadiiLDU": 14,
+    "parkedWheelCentersXMM": [
+      -51,
+      51
+    ],
+    "workingConservativeXExtentMM": 6.4,
+    "projectedCubeXGapMM": 16.6,
+    "scope": "Not a complete wheel mesh. Circular missing primitives conservatively separated."
+  },
+  "scanner": {
+    "articulation": "No scan joint or action in scene, both obstacles fixed to frame; no verified removal path.",
+    "optionalMarksAreNotMotion": true,
+    "newVariant": "Manual placement of prescanned cube in a variant that never installs optional scanner; supplied initial 54 facelets and orientation externally, no automatic loading/scanning claim; grip/retention and motions to be verified."
+  },
+  "hold": "50945_nominal x4 and Geekservo x1 are excluded from precision conclusions. No load, physical accuracy, or full candidate execution. Main untouched."
+}
