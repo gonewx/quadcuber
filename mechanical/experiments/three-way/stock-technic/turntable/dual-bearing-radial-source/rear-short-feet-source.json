@@ -1,0 +1,111 @@
+{
+  "status": "HOLD_PARTIAL",
+  "units": "LDU",
+  "assetSource": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "transforms": {
+    "foot": "32523: (x,y,z)->(z-60,y+240,stationZ-x)",
+    "frame": "64179: (x,y,z)->(x,y+220,z+120)",
+    "bearing": "32316: (x,y,z)->(z,y+200,100-x)",
+    "motor": "99550c01 and 99617c01: (x,y,z)->(y,250-x,100+z)"
+  },
+  "footHoleLines": {
+    "direction": [
+      0,
+      1,
+      0
+    ],
+    "X": [
+      -80,
+      -60,
+      -40
+    ],
+    "rootEndX": -80,
+    "frameEndX": -40
+  },
+  "sweep": [
+    {
+      "Z": 60,
+      "b": [
+        [
+          -89,
+          -31
+        ],
+        [
+          230,
+          250
+        ],
+        [
+          51,
+          69
+        ]
+      ],
+      "99550c01.dat": 238,
+      "99617c01.dat": 0,
+      "64179.dat": 126,
+      "32316.dat": 0,
+      "opposedFace": [
+        -48.885315000000006,
+        230,
+        60.325295000000004
+      ]
+    },
+    {
+      "Z": 140,
+      "b": [
+        [
+          -89,
+          -31
+        ],
+        [
+          230,
+          250
+        ],
+        [
+          131,
+          149
+        ]
+      ],
+      "99550c01.dat": 0,
+      "99617c01.dat": 0,
+      "64179.dat": 132,
+      "32316.dat": 0,
+      "opposedFace": [
+        -47.428219999999996,
+        230,
+        133.81654
+      ]
+    },
+    {
+      "Z": 180,
+      "b": [
+        [
+          -89,
+          -31
+        ],
+        [
+          230,
+          250
+        ],
+        [
+          171,
+          189
+        ]
+      ],
+      "99550c01.dat": 0,
+      "99617c01.dat": 0,
+      "64179.dat": 126,
+      "32316.dat": 0,
+      "opposedFace": [
+        -47.54929500000001,
+        230,
+        185.384495
+      ]
+    }
+  ],
+  "interpretation": [
+    "Numbers named by OEM part are actual triangle AABB candidates not intersections.",
+    "Z60 shell candidate set still requires narrow phase; not failure or pass.",
+    "Z140/Z180 no shell/hub/bearing AABB candidates and one strict shared-interior opposite-normal planar witness each, giving nonzero area but not measured area.",
+    "Frame planar contact alone is not full mounting or ground; current candidate non-mating mesh check, shell compliance, load and installation unverified."
+  ]
+}
