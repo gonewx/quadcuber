@@ -1,0 +1,23 @@
+0 FILE selector-26287-neutral-and-single-engagement.mpd
+0 Stock Techic two-output selector bench coupon; CASE, SELECTOR CAM AND MOTOR OMITTED
+0 !HOLD Raw phase A/B witnesses only; no ground, torque proof, center detent or drop safety.
+0 !HOLD New original stock 26287 3L plain hub, selected ring 18947 axis is Z. Relative ring rotation exactly +45 deg.
+0 !HOLD Both 35185 clutch tooth phases +15 deg when static/unloaded, Z +/-40. Neutral at 0; ends ±10. 1 LDU=.4 mm.
+0 !HOLD Three views separated far in X, not physically coupled.
+1 16 -150 0 0 1 0 0 0 1 0 0 0 1 first.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 neutral.ldr
+1 16 150 0 0 1 0 0 0 1 0 0 0 1 second.ldr
+0 FILE first.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 gear-pair.ldr
+1 25 0 0 -10 0.7071067811865476 -0.7071067811865476 0 0.7071067811865476 0.7071067811865476 0 0 0 1 18947.dat
+0 FILE neutral.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 gear-pair.ldr
+1 25 0 0 0 0.7071067811865476 -0.7071067811865476 0 0.7071067811865476 0.7071067811865476 0 0 0 1 18947.dat
+0 FILE second.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 gear-pair.ldr
+1 25 0 0 10 0.7071067811865476 -0.7071067811865476 0 0.7071067811865476 0.7071067811865476 0 0 0 1 18947.dat
+0 FILE gear-pair.ldr
+1 71 0 0 0 1 0 0 0 1 0 0 0 1 26287.dat
+1 71 0 0 -40 0.9659258262890683 -0.25881904510252074 0 0.25881904510252074 0.9659258262890683 0 0 0 1 35185.dat
+1 71 0 0 40 0.9659258262890683 -0.25881904510252074 0 0.25881904510252074 0.9659258262890683 0 0 0 1 35185.dat
+0 NOFILE
