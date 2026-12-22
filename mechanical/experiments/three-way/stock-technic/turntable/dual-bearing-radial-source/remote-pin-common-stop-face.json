@@ -1,0 +1,93 @@
+{
+  "status": "HOLD_FLOATING_CAP",
+  "units": "LDU",
+  "sources": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "native": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+    "pin": "mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd"
+  },
+  "pins": "See bridge-pin-source-audit.json, remote heads face Y350.",
+  "cap": {
+    "part": "32526.dat",
+    "transform": "(x,y,z)->(-160+dx-x,360+y,240-z)",
+    "nominalDx": 0,
+    "serviceSide": "+Y",
+    "planeY": 350
+  },
+  "checks": [
+    {
+      "dx": 0,
+      "x": -160,
+      "Z": 220,
+      "headY350Triangles": 88,
+      "frameY350Triangles": 186,
+      "w": [
+        -159.674705,
+        350,
+        228.885315
+      ]
+    },
+    {
+      "dx": 0,
+      "x": -180,
+      "Z": 160,
+      "headY350Triangles": 88,
+      "frameY350Triangles": 234,
+      "w": [
+        -179.674705,
+        350,
+        168.885315
+      ]
+    },
+    {
+      "dx": -10,
+      "x": -160,
+      "Z": 220,
+      "headY350Triangles": 88,
+      "frameY350Triangles": 186,
+      "w": [
+        -162.880502842,
+        350,
+        215.0088279072
+      ]
+    },
+    {
+      "dx": -10,
+      "x": -180,
+      "Z": 160,
+      "headY350Triangles": 88,
+      "frameY350Triangles": 218,
+      "w": [
+        -182.7181465621,
+        350,
+        154.84646795609999
+      ]
+    },
+    {
+      "dx": 10,
+      "x": -160,
+      "Z": 220,
+      "headY350Triangles": 88,
+      "frameY350Triangles": 186,
+      "w": [
+        -157.119497158,
+        350,
+        224.9911720928
+      ]
+    },
+    {
+      "dx": 10,
+      "x": -180,
+      "Z": 160,
+      "headY350Triangles": 88,
+      "frameY350Triangles": 179,
+      "w": [
+        -182.880502842,
+        350,
+        155.0088279072
+      ]
+    }
+  ],
+  "method": "Strict coincident interior points of opposite-oriented real triangles; nonzero local area by neighborhood, not total contact area. Cap body Y>=350; nominal head body Y<=350.",
+  "gate": "Not structurally attached. Two or more independently stabilized anchors required outside protected pin axes; no proof of capture, entire assembly, fit, service or load. Near pins need stagger compensation separately."
+}
