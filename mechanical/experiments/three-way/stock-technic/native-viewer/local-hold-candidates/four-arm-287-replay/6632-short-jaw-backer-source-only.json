@@ -62,5 +62,27 @@
     "The first pin fits a pair of round thin holes by geometry only; no positive torsional function inferred from pin lips. The second target connects two 4mm keyed layers plus the 8mm 6536 (16mm combined). A 32062 axle nominally covers the stack but ends flush; a sided cap would require a separately held structure, no locking is established.",
     "Two output axes W/V-offset geometry and symmetry are not actual host frame integration or servo travel. Check real U-axis catches, adequate interface overlap, full set of motion clearances, physical play and one-layer hold."
   ],
-  "alternative2Hole": "Consider genuine 60483 thick 1x2 opposite one round / one keyed, U40/48, but its 8mm thickness cannot directly replace 4mm 6632 without shifting V outputs and choosing new seat geometry. Do not treat 41677 pair of keyed holes as one round/one keyed."
+  "alternative2Hole": "Consider genuine 60483 thick 1x2 opposite one round / one keyed, U40/48, but its 8mm thickness cannot directly replace 4mm 6632 without shifting V outputs and choosing new seat geometry. Do not treat 41677 pair of keyed holes as one round/one keyed.",
+  "freezeReason": "No validated OEM side frame independently fixes both live axial restraints without borrowing the protected V axes, while preserving the guide and one-layer swept envelope. Do not treat another isolated cap as incremental release.",
+  "retention": {
+    "first15100": "Eye centre v30+q; physical shoulder v34+q; pin tip near v42+q. Shoulder resists +V only. To resist -V, capture the outside eye/back face with independently mounted hardware, not an obstruction beyond the v42 tip.",
+    "second32062": "OEM 16 mm axle nominally v34..50+q across 4+4+8 mm real stock layers. Both ends flush. The two narrow slots lie at v37.6..38.8+q and v45.2..46.4+q within the stack. No claim of independent end capture or accessible slot.",
+    "drive": "An actuator link could use the independent 32140 elbow pin only after actual servo mount, neutral horn angle and stroke are known; the protected pins and the removable caps are not servo roots."
+  },
+  "releaseGate": {
+    "status": "HOLD, no physical work authorised in this study",
+    "minimumGeometryInputs": [
+      "Coordinate-traceable as-built cube size and centre; gap/step at each layer face plus face chamfers",
+      "Finished jaw and guide assembled spacing, stamped part variants, original mounting plane and actuator horn position, measured retention shoulder engagement and U/V/W error",
+      "Free and applied-load jaw tip lateral drift, rotation about the actual axis, axial U deflection, repeatable direction reversal and intended end positions",
+      "Representative highest positive and negative working torque measured independently and any swing due to cable or opposite jaw"
+    ],
+    "minimumCadRun": [
+      "Freeze source, mesh closure/version, part transforms and intended mating pairs for both mirrors. Include full retained assembly and held cube. Verify q=0,2,4.025 checkpoints and continuous interpolation through open / approach / clamp / ± layer turn / release, no geometry switched out.",
+      "Stress the measured tolerance box; ±0.8 mm W and ±1 degree roll are earlier offline sensitivity examples, not measurements. Calculate rigid swept U clearance for backer and separate W layer-bound contact clearance for all loaded moving components.",
+      "Require min nominal U margin 0.4 mm strictly greater than positive safety margin plus worst measured approach error, deformation and rotation-induced sweep. If not, redesign more axial separation. Require positive measured separation to both neighbour layers for the full head, not a 7.2 mm pad-only envelope.",
+      "With retention candidates added, test independent axial translations along ±V and reversibility of whole removal sequence; not prior 287 acceptance."
+    ],
+    "physicalAcceptanceSpecification": "When separately authorised/available, record measured U, W, roll, contact load, neighbouring block drift, resistance while turning the intended layer and any adjacent-layer motion in both torque directions and across the full servo range; include repeatable nonzero safety clearances and evidence of no loosening. No test claimed here."
+  }
 }
