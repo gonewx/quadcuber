@@ -1,0 +1,110 @@
+{
+  "status": "HOLD",
+  "scope": "Source-backed nominal support-plane audit for one historical frame pair; no mechanical contact or solve release",
+  "revision": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "sourceBlobs": {
+    "mechanical/experiments/three-way/four-arm/build.py": "3830bf3074ca83852f7b887df1d5a4e57342d5f0",
+    "mechanical/candidate.py": "8d8afb59e15e700b29d38a89e32537cba37298ad",
+    "mechanical/inputs/assembly-integrated-R1.json": "a938ed2b40f1baabbe95a090f34df71fbeb98ead",
+    "mechanical/inputs/baseline-machine-899.mpd": "9ea870fb6f97c9602452e3d921e5938b91e83e79",
+    "mechanical/experiments/three-way/four-arm/r5-base.ldr": "779efb7d28311790916a2b8f9b334f58ea6feaf2"
+  },
+  "joints": {
+    "world": "RH_Y_UP, assembly translation [0,140,0], from native D=diag(1,-1,-1) and LDU-to-mm 0.4",
+    "tray": "Parent group tray, -world Y, roles from integrated R1. Travel 0..40.8 mm",
+    "openings": "Use parent build OPEN_S times k/12, not later 283-model q/h."
+  },
+  "frames": [
+    {
+      "ms": 3100,
+      "drop": 0,
+      "roll_RLFB": [
+        50,
+        50,
+        0,
+        0
+      ],
+      "openIndex_RLFB": [
+        12,
+        12,
+        0,
+        0
+      ],
+      "cubeCentre": [
+        0,
+        140,
+        0
+      ],
+      "idealCubeSide": 56
+    },
+    {
+      "ms": 4300,
+      "drop": 40.8,
+      "roll_RLFB": [
+        50,
+        50,
+        0,
+        0
+      ],
+      "openIndex_RLFB": [
+        12,
+        12,
+        0,
+        0
+      ],
+      "cubeCentre": [
+        0,
+        140,
+        0
+      ],
+      "idealCubeSide": 56
+    }
+  ],
+  "trayCheck": {
+    "sourcePart": "https://library.ldraw.org/library/official/parts/32524.dat",
+    "ids": [
+      "seat_deck_-8",
+      "seat_deck_0",
+      "seat_deck_8"
+    ],
+    "nativeCentresLDU": [
+      [
+        0,
+        80,
+        -20
+      ],
+      [
+        0,
+        80,
+        0
+      ],
+      [
+        0,
+        80,
+        20
+      ]
+    ],
+    "topFace": "local Y=-10 LDU; world's top y=140-0.4*(80-10)-drop",
+    "worldTopYs": [
+      112,
+      71.2
+    ],
+    "idealCubeBottomY": 112,
+    "centralRingWitnesses": "+Y-facing central press rings lie at world X=0, Z=+8/0/-8. True R8..9 LDU rings are entirely within ideal cube X/Z bounds and disjoint; each ring has 8.32719 mm² nominal projection.",
+    "atLeastCombinedNominalAreaMm2": 24.981574464793063,
+    "limits": "This is a source-proven finite contact-plane candidate for three OEM rings, not full triangle CAD, loaded contact, proof the jaws are holding, or a verified tray drive. At 4300 this three-part tray witness is 40.8 mm below the ideal cube bottom."
+  },
+  "reconstruction": {
+    "command": "From exact checkout python -B mechanical/experiments/three-way/four-arm/build.py (Python+NumPy+SciPy); generates mechanical review scene, not control.",
+    "needed": [
+      "mechanical/inputs/baseline_model.py",
+      "mechanical/inputs/baseline-machine-899.mpd",
+      "mechanical/inputs/assembly132.json",
+      "mechanical/inputs/assembly-integrated-R1.json",
+      "mechanical/inputs/asset-order.json",
+      "mechanical/parts/*.dat used by candidate.py",
+      "same folder r5-base.ldr"
+    ],
+    "next": "Run exact arm module transform and true OEM mesh with ideal cube contact clipping on both F and B; include retained load path, adjacent layers, no uncommanded movement and real force evidence. This provenance is historical, cannot fill new action-map rows."
+  }
+}
