@@ -180,5 +180,61 @@
       "strictTerminus": "Both alternatives cross both genuine H bores at final position, e.g. 32073 [34.297782,-2.297705,95.485956]; not a rigid clear axle or proven physically installable. No independent stop."
     },
     "overall": "HOLD; virtual path reversal is valid only for the sampled frame/motor trajectories and preconditions, not whole-module service with installed 6558/alternate axle, and not an independent spindle thrust stop."
+  },
+  "preseedSequence": {
+    "status": "HOLD",
+    "order": "One module nominal; insert original 6558 through open medial X side into first H; slide second module inward along X; place F72 from positive Z and F104 from negative Z in either order; EV3 from +Z last. Inverse samples apply only if no later ties are added.",
+    "pinPreseed": {
+      "samplesEachMirror": 14,
+      "thirdPartCrosses": 0,
+      "excludes": "only 6558/matching H hole"
+    },
+    "secondModule": {
+      "samplesEachMirror": 14,
+      "thirdPartCrosses": 0,
+      "excludes": "only 6558/matching H hole"
+    },
+    "frameWithCommonPinNominal": {
+      "totalSamplesAcrossBothOrders": 40,
+      "thirdPartCrosses": 0
+    },
+    "motor": {
+      "samples": 13,
+      "thirdPartCrosses": 0,
+      "limitation": "drive shaft mating not yet in path"
+    },
+    "commonPinTranslation": {
+      "strictRailCrossStartBracketsMillimetres": [
+        [
+          -1,
+          -0.4
+        ],
+        [
+          0.4,
+          1
+        ]
+      ],
+      "description": "Two rails meet the actual pin during attempted travel but each rail has a coaxial round through-hole. A strict rigid pin-rib/throat intersection is not a positive hard stop against real elastic removal. No verified independent end cap or shaft thrust stop."
+    },
+    "alternateAxles": {
+      "ids": [
+        "32073",
+        "3706"
+      ],
+      "clockPhases": [
+        0,
+        89,
+        1
+      ],
+      "total": 180,
+      "simultaneouslyFreeOfBothHBores": 0,
+      "nominalCircularRadius": 2.4,
+      "actualPrimitiveFacetedApothem": [
+        2.3539048433771037,
+        2.353912635566471
+      ],
+      "nominalMinusMinimumApothem": 0.046095156622896205,
+      "description": "From connhole.dat 6 LDU bore and 4-4cyli.dat 32 actual triangles; bounded polygon contribution only, not a tolerance or a penetration estimate. Neither axle is approved."
+    }
   }
 }
