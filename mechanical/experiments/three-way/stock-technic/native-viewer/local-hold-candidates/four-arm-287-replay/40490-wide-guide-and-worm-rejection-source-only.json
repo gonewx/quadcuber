@@ -1,0 +1,56 @@
+{
+  "status": "HOLD",
+  "scope": "New flat-guided carrier concept, not part of the tested 287-piece overlay",
+  "sources": {
+    "carriage": "https://library.ldraw.org/library/official/parts/40490.dat",
+    "rails": "https://library.ldraw.org/library/official/parts/32278.dat",
+    "worm": "https://library.ldraw.org/parts/5842"
+  },
+  "carriage": {
+    "part": 40490,
+    "centre": "[132,j*(64+q),0]",
+    "rotationColumns": "[Z,X,Y]",
+    "sidewalls": "True local X ±9 LDU rectangular quad, continuous local Z±80 and Y±10 LDU. At this placement W±3.6/U128..136 and signed V32+q..96+q. This part is a new use, not the historical 40490 orientation.",
+    "sharedAllQSignedV": [
+      36.025,
+      96
+    ],
+    "throughHoleAxis": "U",
+    "exampleMovingBoresSignedV": [
+      56,
+      72
+    ]
+  },
+  "guide": {
+    "reference": "Same prototype 8.8 mm slot between OEM 32278 sidewalls, independent static frame mounts not established.",
+    "sideGap": 0.8,
+    "fullNominalLateralPlay": 1.6,
+    "comparison": [
+      {
+        "carriage": 32524,
+        "stationsSignedV": [
+          48,
+          80
+        ],
+        "span": 32,
+        "yawDeg": 2.8624052261117474
+      },
+      {
+        "carriage": 40490,
+        "stationsSignedV": [
+          48,
+          88
+        ],
+        "span": 40,
+        "yawDeg": 2.2906100426385296
+      }
+    ],
+    "conclusion": "Changing span alone does not solve reversal or prevent adjacent-layer grip; yaw bounds are simple two-site geometry, not real measured error."
+  },
+  "wormRejection": "32905 is an OEM sliding worm gear with a straight keyed axial bore; no matching internal screw thread acts as a lead-screw nut. A separate gear drive and axial restraint would be needed; neither self-lock nor a long-axis screw advance has been established.",
+  "required": [
+    "Two truly fixed guide-imposed constraints including the other lateral axis, and separately accessible mounts for a moving clamp.",
+    "Run envelope and shell collisions in both mirrors, establish measured lateral lash and angular reversal while applying both torque signs, and re-evaluate the full jaw swept width against actual cube layer faces."
+  ],
+  "noHardware": true
+}
