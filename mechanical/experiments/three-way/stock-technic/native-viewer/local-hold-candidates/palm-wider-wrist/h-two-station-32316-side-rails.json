@@ -1892,7 +1892,44 @@
         ]
       ],
       "tests": "Four 8-part station meshes; exactly five intended strict hits per station (headed axle/seat, and the two round pins each at two intended holes). No unwanted crossings with scoped Z-window rebuild and tested EV3, pinion, stationary X ring, centerline palm. 4519 and the thin plates show no strict mesh crossings at keyed nominal positions; this was not verification of preload, key contact, or retention.",
-      "open": "No positive retention, end-to-end load seating, subassembly removal, torsional loading, or three-size contact. Opposing Y/Z pair full checks pending. 56.0 and 55.9 at the same X end position have 0.05 or 0.10 mm gap at an ideal centered cube."
+      "open": "No positive retention, end-to-end load seating, subassembly removal, torsional loading, or three-size contact. Opposing Y/Z pair full checks pending. 56.0 and 55.9 at the same X end position have 0.05 or 0.10 mm gap at an ideal centered cube.",
+      "sameFrameCrossCheck": {
+        "status": "HOLD",
+        "rejectedOriginal": "Both opposing 11L X64 spokes occupy the same layer, producing strict intersections at [65.3781,-11.325786,-56.802032] and [65.3781,-11.325786,55.197968] on Z mirrors. Supersede front spoke rows above.",
+        "replacement": {
+          "part": "32524",
+          "origin": [
+            64,
+            "+/-40",
+            "+/-56"
+          ],
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "measuredBounds": "X60.4..67.6, each sign-Y exterior abs12.4..67.6, absZ52..60",
+          "pinStationsAtYAbs": [
+            16,
+            64
+          ]
+        },
+        "result": "4 ten-part stations including outer X rail and corner pin: seven strict intended pair intersections per station and none in scoped OEM surroundings. Opposing Y halves checked pairwise on each mirror: zero. Opposing Z halves separated by disjoint Z intervals.",
+        "shiftDiagnostic": "Before 7L correction, forebridge station against scoped OEM surroundings also had zero new collision at inward X 0,0.05,0.1,0.4,0.8 mm individually; not proof of force or full closed geometry.",
+        "pending": "Repeat comparable 7L correction for X120 rear, combine four stations with all modified OEM rear and stock scene, hard retention, actuation and true non-tabletop handoff."
+      }
     }
   }
 }
