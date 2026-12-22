@@ -2669,7 +2669,121 @@
           }
         },
         "test": "Top shaft reaches outer shoe 32523 and each 32524 leg on separated X216/X232 stations in real meshes; separate four lower pins touch designated leg and 32278 rail only, no leg/rail strict intersection. No geometry of integration of both subassemblies, no hard retention or ground to original frame demonstrated.",
-        "pending": "Root rails must be genuinely braced through to original base (Xmax59.6), and the compact guides require an independently rooted motor carriage and positive end stops. No grip, antiroll force or real across-axis turns."
+        "pending": "Root rails must be genuinely braced through to original base (Xmax59.6), and the compact guides require an independently rooted motor carriage and positive end stops. No grip, antiroll force or real across-axis turns.",
+        "bridgeToOriginal": {
+          "status": "HOLD",
+          "centralLong": {
+            "part": "32278",
+            "centers": [
+              72,
+              -104,
+              "+/-24"
+            ],
+            "basis": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          "joinRear": {
+            "part": "2780",
+            "centers": [
+              [
+                "120 or 128",
+                -100,
+                "+/-24"
+              ]
+            ],
+            "axis": "Y"
+          },
+          "frontCrossMembers": {
+            "part": "32524",
+            "centers": [
+              [
+                "40 or 48",
+                -112,
+                "+/-40"
+              ]
+            ],
+            "basis": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ]
+            ]
+          },
+          "bottomCrossPin": {
+            "part": "2780",
+            "centers": [
+              [
+                "40 or 48",
+                -108,
+                "+/-24"
+              ]
+            ],
+            "axis": "Y"
+          },
+          "throughToOriginal": {
+            "part": "6558",
+            "centers": [
+              [
+                "40 or 48",
+                -104,
+                "+/-48"
+              ]
+            ],
+            "axis": "Y",
+            "sharedFullThicknessSpacer": {
+              "part": "32523",
+              "centers": [
+                40,
+                -104,
+                "+/-48"
+              ],
+              "basis": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          "test": "Both rear overlap pins, both independent X40/X48 front transfer stands, both mirrored full-thickness centre spacers checked in true OEM meshes; spacers add only designated through-pin boundary crossings and do not meet original foot. Two overlapping 3L spacers or the 5L option fail; single centred X40 spacer with round true X40/X48 stations accepted geometrically. Original foot/base shared geometry still gives a separate nominal mesh crossing; no new clearance release taken. Positive retention, disassembly, full mechanics and loads not verified."
+        }
       }
     }
   }
