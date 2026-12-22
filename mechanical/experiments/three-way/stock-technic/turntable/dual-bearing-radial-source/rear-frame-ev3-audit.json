@@ -1,0 +1,258 @@
+{
+  "status": "HOLD_PARTIAL_NOMINAL_GEOMETRY",
+  "units": "LDU",
+  "source": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+    "definitions": [
+      "64179.dat",
+      "99550c01.dat",
+      "99617c01.dat"
+    ]
+  },
+  "transforms": {
+    "frame": "(x,y,z) -> (x,y+220,z+120)",
+    "EV3Nominal": "(x,y,z) -> (y,250-x,100+z)",
+    "EV3Perturbed": "(x,y,z) -> (dx+cos(a)*y+sin(a)*z,250-x,100+cos(a)*z-sin(a)*y); a degrees"
+  },
+  "method": {
+    "triangles": {
+      "frame": 7728,
+      "case": 9374,
+      "hub": 3456
+    },
+    "candidateBox": [
+      [
+        -50,
+        50
+      ],
+      [
+        210,
+        230
+      ],
+      [
+        50,
+        190
+      ]
+    ],
+    "condition": "Expand embedded native mesh recursively; quads split 0-2; compare AABBs then test edges against opposite triangle interiors both ways, epsilon 1e-6 dimensionless barycentric/edge parameter, det 1e-8. Counts crossing triangle pairs, not penetration depth."
+  },
+  "checks": [
+    {
+      "dx": -1,
+      "ang": -1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -1,
+      "ang": -1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -1,
+      "ang": 0,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -1,
+      "ang": 0,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -1,
+      "ang": 1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -1,
+      "ang": 1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -0.5,
+      "ang": -1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -0.5,
+      "ang": -1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -0.5,
+      "ang": 0,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -0.5,
+      "ang": 0,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -0.5,
+      "ang": 1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": -0.5,
+      "ang": 1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0,
+      "ang": -1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0,
+      "ang": -1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0,
+      "ang": 0,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0,
+      "ang": 0,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0,
+      "ang": 1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0,
+      "ang": 1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0.5,
+      "ang": -1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0.5,
+      "ang": -1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0.5,
+      "ang": 0,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0.5,
+      "ang": 0,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0.5,
+      "ang": 1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 0.5,
+      "ang": 1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 1,
+      "ang": -1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 1,
+      "ang": -1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 1,
+      "ang": 0,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 1,
+      "ang": 0,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 1,
+      "ang": 1,
+      "part": "99550c01.dat",
+      "count": 0,
+      "first": null
+    },
+    {
+      "dx": 1,
+      "ang": 1,
+      "part": "99617c01.dat",
+      "count": 0,
+      "first": null
+    }
+  ],
+  "limits": [
+    "No first strict intersection among 15 tested combined poses for either motor piece.",
+    "No exact distance or solid containment computed; excludes coplanar contact, tangency and intersections at triangle seams. No continuous pose exclusion inferred.",
+    "Nominal window X bounds ±30 and hub envelope ±29 imply 1 LDU projected nominal allowance, not true minimum Euclidean separation.",
+    "No D0a reconstruction, loading, axial retention, motor routing, assembly or physical release."
+  ]
+}
