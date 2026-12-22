@@ -102,5 +102,23 @@
       "U-directed, W=0, signed V=72+q"
     ],
     "interface": "Require a separately co-designed two-site moving jaw interface; this replaces the bearing layer rather than stacking it."
+  },
+  "alternativeDiscreteFixedPads": {
+    "status": "HOLD",
+    "source": "https://library.ldraw.org/parts/8641",
+    "part": 43857,
+    "quantity": 2,
+    "pose": "[132,j*64,±8], columns [X,Z,-Y]",
+    "purpose": "Replaces fixed continuous 32278 rails in this variant, not stacked; mates with the 32524 true long side walls.",
+    "throughHoleAxes": "W, at U132 and signed V60/68",
+    "innerSupportPlanesW": [
+      -4,
+      4
+    ],
+    "effectiveChannelWidth": 8,
+    "nominal32524PerSideGap": 0.4,
+    "effectiveFaceModel": "Discrete OEM aperture annuli, not continuous rails and not initially touching when centred. V envelope of each annulus is [56.4,63.6] or [64.4,71.6], U128.4..135.6; inside real continuous 32524 wall U128..136 and shared full-stroke V44.025..88.",
+    "nominalEachAnnulusAreaMm2": 8.327191488264354,
+    "attachGate": "Outer W faces at ±12. At negative W this is flush to the known W=-12 bound; where the original return spans the holes, no normal external service clearance is established. Inserting from inside the 8.0 mm slot with 7.2 mm jaw in place leaves only 0.4 mm nominal, and any projecting pin/collar spoils bearing face. Require independently fixed frame outside this guarded footprint, or service procedure before attaching a separately grounded stock bracket."
   }
 }
