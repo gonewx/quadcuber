@@ -1,0 +1,77 @@
+{
+  "status": "SOURCE_CONSTRAINED_HOLD",
+  "references": {
+    "p40Step3": 1242,
+    "p41Step7": 1301,
+    "p42Step8": 1320,
+    "p43Step12": 1363,
+    "part": "https://library.ldraw.org/library/official/parts/92907.dat"
+  },
+  "frame": "Same as rotating cup MPD: +Z down, gear origin, two red cross axles centred X=±20, Z=−20, run Y.",
+  "officialGeometry": {
+    "squareSockets": [
+      {
+        "x": [
+          10,
+          20
+        ],
+        "y": 20,
+        "z": 0
+      },
+      {
+        "x": [
+          10,
+          20
+        ],
+        "y": 20,
+        "z": -20
+      }
+    ],
+    "independentRoundMouth": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "boreEndpoints": [
+        -10,
+        10
+      ]
+    }
+  },
+  "observation": "On each 92907 in p40/p42 both square holes are visible empty on the near side at installation; a perpendicular round mouth (and separate black pin) actually rests lower toward the floor root. Do not reuse both red longitudinal rails on one coupler, and do not read the screw-like silhouette as a drive gear.",
+  "firstCandidate": {
+    "matrix": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "origins": [
+      [
+        20,
+        -50,
+        -40
+      ],
+      [
+        -20,
+        20,
+        -40
+      ]
+    ],
+    "squareSelected": "native z0; global X=±20, Z=-20, Y=[-40,-30] or [30,40]",
+    "squareOther": "native z−20; global X=0/−40, Z=-20, not falsely matched to opposite driven rail",
+    "roundRoot": "X direction, Z=-40, Y=-50/20; existing floor pin row centres Z=-70, 30 LDU away. Needs actual second intermediate plane or different realized orientation; reject treating this one as direct closed connection."
+  },
+  "note": "Matrix is a legal pose hypothesis only; not original certainty. No forced mesh insertion or fictional pin needed."
+}
