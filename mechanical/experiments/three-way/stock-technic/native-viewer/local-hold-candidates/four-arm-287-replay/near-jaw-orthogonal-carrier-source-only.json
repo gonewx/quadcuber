@@ -1,0 +1,55 @@
+{
+  "status": "HOLD",
+  "scope": "Independent near-jaw replacement architecture, not stackable over old 283 or 287.",
+  "units": "mm",
+  "sources": {
+    "carriage": "https://library.ldraw.org/library/official/parts/40490.dat",
+    "railAndTie": "https://library.ldraw.org/library/official/parts/32523.dat",
+    "angleLink": "https://library.ldraw.org/library/official/parts/6536.dat",
+    "originalContactFamily": "https://library.ldraw.org/library/official/parts/11478.dat"
+  },
+  "preserve": [
+    "Existing motors and Geekservo as design inputs, not independently verified attachments",
+    "Single-layer requirement; use real narrow contact geometry and run full swept-layer tolerance tests"
+  ],
+  "replaceOrResolve": [
+    {
+      "id": "original U48 forward clip/32054 and old jaw back-liner",
+      "reason": "Retained original U48 occupies U44.4..51.6 and v28+q..52+q in recovered CAD. The new carriage spans U48..56 and true V32+q..96+q, so projections overlap. Do not assume it can stay; rebuild the interface with the jaw."
+    },
+    {
+      "id": "original fixed U56 guide family",
+      "reason": "The new base reaches U56. The original U56 fixed guide has documented real 55013 geometry, but individual native poses and real intersection with this relocated module were not rerun. Resolve by explicitly selecting the new fixed guide or prove full retained clearance, not by summing assembly scopes."
+    },
+    {
+      "id": "original U104/U112 lock bridge and detachable U long-shaft retention",
+      "reason": "Obsolete in this alternate architecture, not borrowed to transmit or fix the replacement."
+    }
+  ],
+  "newGeometry": {
+    "carriage": "40490 centre [52,j*(64+q),0], retains original profile rotated to have continuous W ±3.6 side walls; U48..56",
+    "fixedTrackSidewallIntervalsV": [
+      [
+        32,
+        48
+      ],
+      [
+        80,
+        96
+      ]
+    ],
+    "movingInputAxes": "Two U-direction axes at signed V56+q and V72+q, W0",
+    "orthogonalOutputAxes": "Two authentic 6536 turn proximal inputs into V-oriented outputs at U40 and U56, W+8 signed. Offset normal to the perpendicular axes is 8 mm and the two outputs are not coaxial.",
+    "movingTie": "32523 along U with true V holes U40/48/56 at signed W+8; nominal tie plane and actual stack depth must be chosen after collision and force route.",
+    "goalEdge": "Closest projected attachment axis U40 is 12 mm behind hypothetical layer envelope edge U28, not a completed contact-to-support load path."
+  },
+  "forbiddenInference": [
+    "No proof the old fixed U56 part collides from projection alone.",
+    "No claim retained original 11478 takes clamp torque or can act as keeper without independent shape lock.",
+    "7.2 mm nominal local contact profile is not whole dynamic face width or evidence of one-layer reliability."
+  ],
+  "required": [
+    "Source and check an actual V-axis stock contact arm rooted positively to at least two independent constraint directions on the moving tie; select its exact placement before actual CAD.",
+    "Verify fixed guide anchors, torque, anti-withdrawal, nominal and worst tolerance dynamic plane clearance, intermediate q, and original stock actuator linkage without hardware operation in this study."
+  ]
+}
