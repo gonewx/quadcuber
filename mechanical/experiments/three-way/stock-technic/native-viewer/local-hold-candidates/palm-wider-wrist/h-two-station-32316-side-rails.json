@@ -707,6 +707,57 @@
           "rotorSamplesEach": 24,
           "strictCrossFound": 0,
           "reasonHold": "Need new independent roots and a full late-install and reverse sequence; do not inherit attachment from earlier F72. Static ring anchor, thrust faces, OEM cube grips and front cup not completed."
+        },
+        "frame80TransverseRoots": {
+          "status": "HOLD",
+          "anchors": [
+            [
+              "2780",
+              [
+                20,
+                0,
+                80
+              ]
+            ],
+            [
+              "2780",
+              [
+                60,
+                0,
+                80
+              ]
+            ]
+          ],
+          "anchorAxis": "+X",
+          "mountedCounterparts": "F80 side-center circular ports and both 32316 side beams, not just F80 to F104",
+          "pinWitnesses": [
+            [
+              [
+                14.557037,
+                -1.904874,
+                78.613944
+              ],
+              [
+                20.170074,
+                2.410286,
+                77.958084
+              ]
+            ],
+            [
+              [
+                65.442963,
+                -1.904874,
+                78.613944
+              ],
+              [
+                59.829926,
+                2.410286,
+                77.958084
+              ]
+            ]
+          ],
+          "strictNonmateIntersections": 0,
+          "limits": "Two physically separate connections but the same line, therefore not torsion-fixed against rotation about X as standalone assembly. Need separate noncoaxial restraint/anchor, elastic pin seating and independent end retention. One initial 55615 orientation at sixteen poses is not a viable direct solid brace; all poses intersect H/side rails or existing drive parts, not an exhaustive part rejection."
         }
       }
     }
