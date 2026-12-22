@@ -2852,6 +2852,82 @@
           ],
           "test": "Moving foot from X56 to X64 eliminates old base/foot overlap; X footprint starts at 60 vs old base ends 59.6, only 0.4 nominal. Flat Z48 tie overlaps new foot; moving tie to Z56 with a Z-axis pin at X64 eliminates that interference but the tested base-side anchor bridge intersects the shared 32523 spacer. Foot relocated yet not fixed in an accepted topology."
         }
+      },
+      "directMotorCarrier": {
+        "status": "HOLD",
+        "motor": "real 99550c01 shell at [168,0,-40] + OEM relative basis [[-1,0,0],[0,0,1],[0,1,0]] (Z-slide independent).",
+        "transverse": {
+          "part": "32525",
+          "centres": [
+            [
+              "160 or 176",
+              -16,
+              -8
+            ]
+          ],
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "motorPins": {
+            "part": "2780",
+            "centres": [
+              [
+                "160 or 176",
+                -12,
+                -32
+              ]
+            ],
+            "axis": "Y"
+          },
+          "railPins": {
+            "part": "2780",
+            "centres": [
+              [
+                "160 or 176",
+                -20,
+                "+/-24"
+              ]
+            ],
+            "axis": "Y"
+          }
+        },
+        "tests": "11-piece assembly pairwise includes true shell, both rails, both structural crossmembers, 6 pins. 12 designated intersecting pairs; zero unintended static. With original fixed shoe two true terminal collision classes at X travel40/48 (cross176 into inside shoe and guide cross strip). Moving shoe from X224 to X240 and moving rail datum X184 to X192 passes the 7 prescribed stations for checked cage-guide interfaces; first closed overlap only 7.2mm, inadequate margin until updated. This test uses 4 shoe structural members each side, does not certify pins, all retained scene or true mechanical stops.",
+        "statorConnectionCandidate": {
+          "part": "32523",
+          "centres": [
+            [
+              104,
+              "+/-32",
+              "+/-16"
+            ]
+          ],
+          "pins": {
+            "part": "2780",
+            "centres": [
+              [
+                104,
+                "+/-28",
+                "+/-16"
+              ]
+            ],
+            "axis": "Y"
+          },
+          "terminal": "4 actual X104 bolt openings to parent 18939 using surrounding OEM block and pin; true body mesh disjoint, pin shows intended stator and block contact. Needs a fixed rail-to-stator backbone that does not rotate and cannot borrow the X roll cage. No assembly or holding claim."
+        }
       }
     }
   }
