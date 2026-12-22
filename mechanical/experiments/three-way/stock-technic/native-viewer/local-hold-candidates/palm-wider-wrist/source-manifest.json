@@ -822,7 +822,131 @@
           }
         }
       },
-      "limits": "Neither second link, installation, third parts, axial retention, compliance, mirror sign, force chain nor flip are established. A nominal 32062 spans two layers but lacks a hard head."
+      "limits": "Neither second link, installation, third parts, axial retention, compliance, mirror sign, force chain nor flip are established. A nominal 32062 spans two layers but lacks a hard head.",
+      "realPositiveCupTwoPinService": {
+        "part": "32062.dat",
+        "shafts": [
+          {
+            "X": 8,
+            "Y": 16
+          },
+          {
+            "X": -8,
+            "Y": -16
+          }
+        ],
+        "actualAxialRangeAtNominalZ": [
+          36,
+          52
+        ],
+        "suppliers": "Frozen 32062, 64179 stop/cup, fixed 18939 and moving 18938 source meshes",
+        "tests": [
+          {
+            "x": -8,
+            "y": -16,
+            "dir": -1,
+            "near": [
+              "z-p-cup-core",
+              "z-p-turntable-ring",
+              "z-p-turntable-base",
+              "newStop"
+            ],
+            "hits": {
+              "z-p-turntable-base": {
+                "d": 7.5,
+                "w": [
+                  -7.2,
+                  -16.8,
+                  44.15908021949308
+                ]
+              }
+            }
+          },
+          {
+            "x": -8,
+            "y": -16,
+            "dir": 1,
+            "near": [
+              "z-p-cup-core",
+              "z-p-turntable-ring",
+              "z-p-turntable-base",
+              "newStop"
+            ],
+            "hits": {
+              "z-p-turntable-ring": {
+                "d": 16,
+                "w": [
+                  -7.2,
+                  -16.8,
+                  61.75908021949308
+                ]
+              },
+              "z-p-turntable-base": {
+                "d": 15.5,
+                "w": [
+                  -7.2,
+                  -17.563835902795926,
+                  51.84091978050693
+                ]
+              }
+            }
+          },
+          {
+            "x": 8,
+            "y": 16,
+            "dir": -1,
+            "near": [
+              "z-p-cup-core",
+              "z-p-turntable-ring",
+              "z-p-turntable-base",
+              "newStop"
+            ],
+            "hits": {
+              "z-p-turntable-base": {
+                "d": 7.5,
+                "w": [
+                  8.8,
+                  15.2,
+                  44.15908021949308
+                ]
+              }
+            }
+          },
+          {
+            "x": 8,
+            "y": 16,
+            "dir": 1,
+            "near": [
+              "z-p-cup-core",
+              "z-p-turntable-ring",
+              "z-p-turntable-base",
+              "newStop"
+            ],
+            "hits": {
+              "z-p-turntable-ring": {
+                "d": 16,
+                "w": [
+                  8.91848,
+                  15.2,
+                  61.782639999999994
+                ]
+              },
+              "z-p-turntable-base": {
+                "d": 15.5,
+                "w": [
+                  8.8,
+                  13.895535036146677,
+                  51.84091978050692
+                ]
+              }
+            }
+          }
+        ],
+        "posesPerPath": 33,
+        "stepMm": 0.5,
+        "status": "REJECTED_DIRECT_ACCESS_BOTH_SIDES_WITH_RING_INSTALLED",
+        "qualification": "Observed strict intersections in each tested direction, despite distinct target holes. Preseeding/reordering and independent positive retention were not shown. An obstructed tool path is not a stop and would not prove a reachable retained assembly."
+      }
     }
   }
 }
