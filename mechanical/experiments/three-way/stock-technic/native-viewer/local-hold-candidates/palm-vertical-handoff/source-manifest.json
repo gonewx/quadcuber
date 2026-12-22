@@ -2788,5 +2788,536 @@
       "Bare axle only. Shape/contact cannot establish preload retention, required reaction, force or slip. No carrier, fastener, gripping sequence, load, releases or true dynamic collision proof.",
       "Source stock ideal cube, conditional roll tolerance not a measurement, Z13 safe only for listed motion hypotheses. Zero open-box boundary incursions are finite position checks. Full ideal overlap area only assumes flat side."
     ]
+  },
+  "sideGuideIntegratingCarrier": {
+    "status": "HOLD_NO_RIGID_DIAL_ATTACHMENT_OR_HARD_RETENTION",
+    "rejectedFixed11478": {
+      "centre": [
+        40,
+        8,
+        14
+      ],
+      "rawToParentAxes": "(z,x,y)",
+      "bbox": [
+        [
+          20.4,
+          59.6
+        ],
+        [
+          4.4,
+          11.6
+        ],
+        [
+          12,
+          16
+        ]
+      ],
+      "original198BoundaryTrianglesEnteringOpenBox": 0,
+      "rejection": "Continuous Y11.6 wall coincides with small pressure axle center; old-scene clearance alone does not validate combined side drive. One old dial anchor coaxial only."
+    },
+    "rejected6536Carriage": {
+      "centre": [
+        40,
+        8,
+        13
+      ],
+      "trueEyeOuterWitness": [
+        40,
+        -3.6,
+        9
+      ],
+      "expectedRailInnerY": [
+        3.6,
+        12.4
+      ],
+      "oppositeClockEyeExtremeY": 19.6,
+      "rejection": "Orthogonal integral circular ear leaves 8.8mm true planar slot in either permitted orientation."
+    },
+    "trueCollarComparisonsPositive": [
+      {
+        "cx": 36,
+        "id": "3713.dat",
+        "B": [
+          [
+            32,
+            40
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {
+          "z-p-shell-rim0-v-1": [
+            73,
+            [
+              33.37772,
+              11.32604,
+              16.5999999
+            ]
+          ]
+        }
+      },
+      {
+        "cx": 36,
+        "id": "32123a.dat",
+        "B": [
+          [
+            34,
+            38
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {
+          "z-p-shell-rim0-v-1": [
+            59,
+            [
+              34.545559999999995,
+              11.5999999,
+              16
+            ]
+          ]
+        }
+      },
+      {
+        "cx": 40,
+        "id": "3713.dat",
+        "B": [
+          [
+            36,
+            44
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ]
+      },
+      {
+        "cx": 40,
+        "id": "32123a.dat",
+        "B": [
+          [
+            38,
+            42
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ]
+      }
+    ],
+    "trueCollarVsAdjacentRailStrict": [
+      {
+        "cx": 36,
+        "id": "3713.dat",
+        "n": 0
+      },
+      {
+        "cx": 36,
+        "id": "32123a.dat",
+        "n": 38,
+        "w": [
+          35,
+          9.005781865965796,
+          16.400000000000006
+        ]
+      },
+      {
+        "cx": 40,
+        "id": "3713.dat",
+        "n": 0
+      },
+      {
+        "cx": 40,
+        "id": "32123a.dat",
+        "n": 0
+      }
+    ],
+    "retainedHalfBush40Clip2016": [
+      {
+        "sz": -1,
+        "sx": -1,
+        "sy": -1,
+        "d": 0,
+        "B": [
+          [
+            -42,
+            -38
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": -1,
+        "sx": -1,
+        "sy": -1,
+        "d": -0.65,
+        "B": [
+          [
+            -41.35,
+            -37.35
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": -1,
+        "sx": -1,
+        "sy": 1,
+        "d": 0,
+        "B": [
+          [
+            -42,
+            -38
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": -1,
+        "sx": -1,
+        "sy": 1,
+        "d": -0.65,
+        "B": [
+          [
+            -41.35,
+            -37.35
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": -1,
+        "sx": 1,
+        "sy": -1,
+        "d": 0,
+        "B": [
+          [
+            38,
+            42
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": -1,
+        "sx": 1,
+        "sy": -1,
+        "d": -0.65,
+        "B": [
+          [
+            37.35,
+            41.35
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": -1,
+        "sx": 1,
+        "sy": 1,
+        "d": 0,
+        "B": [
+          [
+            38,
+            42
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": -1,
+        "sx": 1,
+        "sy": 1,
+        "d": -0.65,
+        "B": [
+          [
+            37.35,
+            41.35
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            -16.6,
+            -9.4
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": -1,
+        "sy": -1,
+        "d": 0,
+        "B": [
+          [
+            -42,
+            -38
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": -1,
+        "sy": -1,
+        "d": -0.65,
+        "B": [
+          [
+            -41.35,
+            -37.35
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": -1,
+        "sy": 1,
+        "d": 0,
+        "B": [
+          [
+            -42,
+            -38
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": -1,
+        "sy": 1,
+        "d": -0.65,
+        "B": [
+          [
+            -41.35,
+            -37.35
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": 1,
+        "sy": -1,
+        "d": 0,
+        "B": [
+          [
+            38,
+            42
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": 1,
+        "sy": -1,
+        "d": -0.65,
+        "B": [
+          [
+            37.35,
+            41.35
+          ],
+          [
+            -11.6,
+            -4.4
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": 1,
+        "sy": 1,
+        "d": 0,
+        "B": [
+          [
+            38,
+            42
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      },
+      {
+        "sz": 1,
+        "sx": 1,
+        "sy": 1,
+        "d": -0.65,
+        "B": [
+          [
+            37.35,
+            41.35
+          ],
+          [
+            4.4,
+            11.6
+          ],
+          [
+            9.4,
+            16.6
+          ]
+        ],
+        "hits": {}
+      }
+    ],
+    "retainedHalfBush40": {
+      "part": "32123a.dat",
+      "centerYVariants": [
+        -8,
+        8
+      ],
+      "centerAbsZ": 13,
+      "parkedCenterAbsX": 40,
+      "closedCenterAbsX": 39.35,
+      "wholeOriginalSceneCount": 198,
+      "centerPalmSlide": -0.45,
+      "nominalContinuousOpenBoxPositiveTravel": {
+        "X": [
+          37.35,
+          42
+        ],
+        "Y": [
+          4.4,
+          11.6
+        ],
+        "Z": [
+          9.4,
+          16.6
+        ]
+      },
+      "status": "Clearance only. Round sleeve exterior not independent antiroll support; keyed hole does not prevent axial removal; 32062 true unheaded profile requires positive shoulders/real guide."
+    }
   }
 }
