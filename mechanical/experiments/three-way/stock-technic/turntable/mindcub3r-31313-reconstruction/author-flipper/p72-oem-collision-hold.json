@@ -1,0 +1,293 @@
+{
+  "schema": "owner-review",
+  "status": "FAILED_P72_OVERLAY_HOLD",
+  "officialLDraw2026_11ArchiveSha256": "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
+  "oemSource": "https://library.ldraw.org/updates",
+  "tripleModelCommit": "74cbbddb0791a8d6d006c50e74f792860dbe2d93",
+  "shapeCounts": {
+    "head": [
+      25,
+      38560
+    ],
+    "rails": [
+      20,
+      45652
+    ],
+    "nestedDiagnostic": [
+      13,
+      17094
+    ]
+  },
+  "method": "Flatten official ZIP type1 recursively, triangulate type4, per-instance AABB/both directions strict edge–triangle crossings. Excludes edge-only/coplanar; no volume claims. Samples in head shift only; p77 is not involved in the head/rail acceptance.",
+  "coarse": {
+    "-50/240": [
+      6,
+      6
+    ],
+    "-40/240": [
+      4,
+      4
+    ],
+    "pair_witness240": {
+      "AABB": 4,
+      "crossings": [
+        [
+          "head:2780.dat:11",
+          "rail:32278.dat:2",
+          [
+            -87.3906,
+            3.0617,
+            228.4811
+          ]
+        ],
+        [
+          "head:42003.dat:12",
+          "rail:32278.dat:2",
+          [
+            -81,
+            6.4544,
+            212
+          ]
+        ],
+        [
+          "head:2780.dat:17",
+          "rail:32278.dat:11",
+          [
+            87.4938,
+            2.5448,
+            228.5016
+          ]
+        ],
+        [
+          "head:42003.dat:18",
+          "rail:32278.dat:11",
+          [
+            81,
+            -6.4544,
+            212
+          ]
+        ]
+      ]
+    },
+    "-30/240": [
+      6,
+      6
+    ],
+    "-50/250": [
+      6,
+      6
+    ],
+    "-40/250": [
+      4,
+      4
+    ],
+    "pair_witness250": {
+      "AABB": 4,
+      "crossings": [
+        [
+          "head:2780.dat:11",
+          "rail:32278.dat:2",
+          [
+            -84.2426,
+            4.2425,
+            226.7692
+          ]
+        ],
+        [
+          "head:42003.dat:12",
+          "rail:32278.dat:2",
+          [
+            -81.3977,
+            6.6351,
+            222
+          ]
+        ],
+        [
+          "head:2780.dat:17",
+          "rail:32278.dat:11",
+          [
+            84.2426,
+            -4.2425,
+            226.7692
+          ]
+        ],
+        [
+          "head:42003.dat:18",
+          "rail:32278.dat:11",
+          [
+            81.3977,
+            -6.6351,
+            222
+          ]
+        ]
+      ]
+    },
+    "-30/250": [
+      6,
+      6
+    ],
+    "-50/260": [
+      0,
+      0
+    ],
+    "-40/260": [
+      0,
+      0
+    ],
+    "pair_witness260": {
+      "AABB": 0,
+      "crossings": []
+    },
+    "-30/260": [
+      0,
+      0
+    ]
+  },
+  "fineOnlyZero": {
+    "-53/259": [
+      6,
+      0
+    ],
+    "-50/259": [
+      6,
+      0
+    ],
+    "-47/259": [
+      6,
+      0
+    ],
+    "-44/259": [
+      6,
+      0
+    ],
+    "-41/259": [
+      4,
+      0
+    ],
+    "-38/259": [
+      4,
+      0
+    ],
+    "-35/259": [
+      4,
+      0
+    ],
+    "-32/259": [
+      4,
+      0
+    ],
+    "-29/259": [
+      4,
+      0
+    ],
+    "-53/260": [
+      0,
+      0
+    ],
+    "-50/260": [
+      0,
+      0
+    ],
+    "-47/260": [
+      0,
+      0
+    ],
+    "-44/260": [
+      0,
+      0
+    ],
+    "-41/260": [
+      0,
+      0
+    ],
+    "-38/260": [
+      0,
+      0
+    ],
+    "-35/260": [
+      0,
+      0
+    ],
+    "-32/260": [
+      0,
+      0
+    ],
+    "-29/260": [
+      0,
+      0
+    ],
+    "-53/261": [
+      0,
+      0
+    ],
+    "-50/261": [
+      0,
+      0
+    ],
+    "-47/261": [
+      0,
+      0
+    ],
+    "-44/261": [
+      0,
+      0
+    ],
+    "-41/261": [
+      0,
+      0
+    ],
+    "-38/261": [
+      0,
+      0
+    ],
+    "-35/261": [
+      0,
+      0
+    ],
+    "-32/261": [
+      0,
+      0
+    ],
+    "-29/261": [
+      0,
+      0
+    ],
+    "-53/262": [
+      0,
+      0
+    ],
+    "-50/262": [
+      0,
+      0
+    ],
+    "-47/262": [
+      0,
+      0
+    ],
+    "-44/262": [
+      0,
+      0
+    ],
+    "-41/262": [
+      0,
+      0
+    ],
+    "-38/262": [
+      0,
+      0
+    ],
+    "-35/262": [
+      0,
+      0
+    ],
+    "-32/262": [
+      0,
+      0
+    ],
+    "-29/262": [
+      0,
+      0
+    ]
+  },
+  "conclusion": "At reconstructed P72 pose [0,-40,240], the combination intersects in 4 nonmating pairs. 259 LDU is the first strict-surface-zero sample across the scanned Y poses; at 260 even AABBs separate, without a load-bearing joint. Do not interpret collision zero in this incomplete model as an actual fixed assembly proof. Inspect unknown clearances and hidden offsets."
+}
