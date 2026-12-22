@@ -1,0 +1,29 @@
+{
+  "status": "HOLD",
+  "scope": "Source-only near-jaw support; not merged into either historical model",
+  "sources": {
+    "part": "https://library.ldraw.org/library/official/parts/32140.dat",
+    "finger": "https://library.ldraw.org/library/official/parts/11478.dat",
+    "turn": "https://library.ldraw.org/library/official/parts/6536.dat"
+  },
+  "basis": {
+    "coordinates": "Unsigned mirror j=+1. Mirror by applying diag(1,j,j) to origin and rotation, and add same q to signed V.",
+    "originTemplate": "[u0,j*(20+q),0]",
+    "rotationColumns": "[jZ,X,jY], right-handed",
+    "selection": "Local (X,Z)=(0,40) and (20,60) LDU; both actual Y-directed circular bores",
+    "worldAxisLines": "U, at (signed V,W)=(36+q,0) and (44+q,8j)",
+    "separationMm": 11.313708498984761,
+    "thirdAxis": "Elbow U direction (V=44+q,W=0); not a proven actuator attachment or redundant anchor"
+  },
+  "material": {
+    "U": "u0±4 from full 20 LDU axial thickness; a candidate u0=44 gives U40..48, touching but not overlapping the upstream 40490 U48..56 projection. Do not infer mate contact or all-part clearance from one box.",
+    "signedV": "16.4+q..47.6+q",
+    "signedW": "-3.6..11.6",
+    "keepBeyondTarget": "u0=44 keeps all 32140 material beyond U28; does not establish the full head's layer clearance."
+  },
+  "gates": [
+    "32140 and 6536 deliberately share second bore axis (V44+q,W8); both need real axial positions before merge. Second turn 6536 centered U48 has axially extended round-eye material approximately U44..52, so 32140 at U40..48 overlaps that mate's U depth by 4 mm. Cannot call this a two-block face-to-face fit; move the seat behind/ahead or redesign stack and check true triangles.",
+    "First 15100 axis position along U and complete pose have not been verified. Each U axis needs separately serviceable positive retention; no retention currently verified.",
+    "The central elbow bore may be a separate stock actuator linkage pin if independent clearances and force path are established. Geekservo model and true lever reach/backdrive limits are unavailable. No servo installation, CAD or hardware tested."
+  ]
+}
