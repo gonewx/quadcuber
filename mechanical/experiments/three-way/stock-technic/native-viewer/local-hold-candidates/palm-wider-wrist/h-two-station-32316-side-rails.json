@@ -2194,6 +2194,177 @@
           "passiveXNegAtZero": "True original cup side minimum opening edge abs(Y or Z)=28.4 mm; ideal 56.1 cube 28.05 mm half-width, so lateral gap ≥0.35. Old central open end-stop spans x=-36..-28; does not establish bilateral preload, antiroll contact or load of the pair."
         }
       }
+    },
+    "shortOuterRailAndDoubleLayerCad": {
+      "status": "HOLD",
+      "rail": {
+        "part": "32524",
+        "pose": [
+          96,
+          "+/-64",
+          "+/-64"
+        ],
+        "stationRangeX": [
+          72,
+          120
+        ],
+        "boundsX": [
+          68.4,
+          123.6
+        ],
+        "test": "Four rails times 7 travel bins (0,8,16,24,32,40,48) times 24 roll angles, strict mesh no intersections against rebuilt Z and retained original scene plus correctly translating EV3, static ring, 20T. This is not the connected subsystem sweep."
+      },
+      "front": {
+        "partCoordinates": [
+          [
+            "32316",
+            [
+              72,
+              "+/-16",
+              "+/-32"
+            ]
+          ],
+          [
+            "32524",
+            [
+              80,
+              "+/-16",
+              "+/-48"
+            ]
+          ],
+          [
+            "32524",
+            [
+              72,
+              "+/-40",
+              "+/-56"
+            ]
+          ],
+          [
+            "2780",
+            [
+              76,
+              "+/-16",
+              "+/-40"
+            ]
+          ],
+          [
+            "2780",
+            [
+              76,
+              "+/-16",
+              "+/-48"
+            ]
+          ],
+          [
+            "2780",
+            [
+              76,
+              "+/-16",
+              "+/-56"
+            ]
+          ],
+          [
+            "2780",
+            [
+              72,
+              "+/-64",
+              "+/-60"
+            ]
+          ]
+        ],
+        "basisForVerticalAndTransverse": [
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        ],
+        "sameFrame": "10 strict designated intersections on each station incl old thin-front bridge; no additional group intersections in the 10-part local checks. Earlier long X72 vertical conflicts with X72 transverse; this 5L ends 0.4 mm away in Z nominal."
+      },
+      "rear": {
+        "partCoordinates": [
+          [
+            "32316",
+            [
+              112,
+              0,
+              "+/-16"
+            ]
+          ],
+          [
+            "32524",
+            [
+              120,
+              0,
+              "+/-16"
+            ]
+          ],
+          [
+            "2780",
+            [
+              112,
+              "+/-16",
+              "+/-12"
+            ]
+          ],
+          [
+            "2780",
+            [
+              116,
+              "+/-8",
+              "+/-16"
+            ]
+          ],
+          [
+            "2780",
+            [
+              124,
+              "+/-24",
+              "+/-16"
+            ]
+          ],
+          [
+            "32316",
+            [
+              128,
+              "+/-24",
+              "+/-32"
+            ]
+          ]
+        ],
+        "evidence": "Each rear station 6 scoped designated pair crossings (true rotor anchor included), no other strict crossing. Wide ear alone at X116 or X120 gives zero 72 angles per mirror versus 20T. X120 is preferred standard pitch. X axis exists at two Y±8 stations, separated from Y±16 rotor pins. No axial hard retention or actuator preload proven."
+      },
+      "pending": "Tail web now needs adjacent X136 root and connection to unchanged X120 cross spoke. Rerun integrated previous static checks and all motion after that. No concurrent handoff, R U R' U' or solve established."
     }
   }
 }
