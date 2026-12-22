@@ -236,5 +236,59 @@
       "nominalMinusMinimumApothem": 0.046095156622896205,
       "description": "From connhole.dat 6 LDU bore and 4-4cyli.dat 32 actual triangles; bounded polygon contribution only, not a tolerance or a penetration estimate. Neither axle is approved."
     }
+  },
+  "runningConfigurationCorrection": {
+    "status": "REJECT centered common cross-pin in powered configuration",
+    "commonPin": [
+      "6558",
+      [
+        40,
+        0,
+        96
+      ]
+    ],
+    "driveShaft": [
+      "3707",
+      [
+        40,
+        0,
+        84
+      ],
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "shaftBounds": [
+      [
+        37.6,
+        -2.4,
+        52
+      ],
+      [
+        42.4,
+        2.4,
+        116
+      ]
+    ],
+    "strictNonmateIntersection": [
+      37.6,
+      0,
+      94.400143
+    ],
+    "interpretation": "The staged common-pin installation tests are valid only as unpowered assembly probes; the common pin itself occupies the real powered shaft volume and must be removed/replaced. Tested original 32123a additional bushing at Z74/Z76 had zero strict conflicts in twelve clock angles; Z92/Z94/Z96/Z98/Z100 each hit the invalid common pin in all twelve angles. These were free-volume checks, not dedicated thrust stops. Retain verified rail-to-H submodules but redesign offset connection."
   }
 }
