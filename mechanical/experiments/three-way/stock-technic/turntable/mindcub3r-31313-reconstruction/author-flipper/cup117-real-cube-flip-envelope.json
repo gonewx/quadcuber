@@ -1,0 +1,80 @@
+{
+  "status": "HOLD_SOLID_CUBE_PATHS_PROVED_CUP_ONLY_NO_LIFTING_GRIPPER",
+  "cup": "e75d81262f3e8114fdb3c16d7e169f22419d30d2, active-117-eight-rollers-ladder-braced.mpd",
+  "mount": "Shared world gear origin, +Z down. Cup bottom plane z−69 LDU, highest X-side true 6600 rollers and OEM peg heads z−110. Pivot directions ±Y; yaw=0.",
+  "baseline": {
+    "test": "Rigid rectangular box around one initial lower edge at X±halfwidth, no artificial sticker motion.",
+    "result": "56 and 57 0/2/4° initial clean, first sampled 8° strict collision in both directions. Example 56 plus side `6600.dat:92/94` at [74.3046,-56.6238,-99.6288] and paired positive-Y match.",
+    "exclusion": "Cannot just withdraw head and pivot the known old-style without moving cup structure or lifting."
+  },
+  "fixedEdgeLift": {
+    "samples": "56/58 mm, 0 to 90° with 5° pitch step, fixed edge X+; complete model stock 117",
+    "testRowsLdu": [
+      {
+        "lift": 10,
+        "hits": [
+          16,
+          18
+        ]
+      },
+      {
+        "lift": 20,
+        "hits": [
+          15,
+          17
+        ]
+      },
+      {
+        "lift": 30,
+        "hits": [
+          9,
+          14
+        ]
+      },
+      {
+        "lift": 35,
+        "hits": [
+          4,
+          4
+        ]
+      },
+      {
+        "lift": 40,
+        "hits": [
+          1,
+          1
+        ]
+      },
+      {
+        "lift": 41.1,
+        "hits": [
+          0,
+          0
+        ]
+      }
+    ],
+    "proof": "When fixed pivot stays on same floor-horizontal lowest cube edge through 0..90°, highest downward cube vertex never passes beyond pivot Z−69−41.1=−110.1, separated from highest guide by 0.1 LDU. 41.1 LDU=16.44mm.",
+    "notReturn": "After quarter-flip around that fixed edge, box center shifted one side length to outside cup. Path is not a runnable flip/drop cycle."
+  },
+  "wholePath": {
+    "method": "Keep puzzle centered in X,Y; unrotated vertical raise; turn captured around center +Y only after lifted; exactly reverse descent with new face down.",
+    "floorToAllGuideContinuousUpliftLduFormula": "41 + (sqrt(2)−1) × cubeHalfLdu (plus explicit tolerance; listed at +2.5 LDU/+1mm). Height theorem covers all angles in [0,90] for pitch portion.",
+    "testedSizes": [
+      56,
+      57,
+      58
+    ],
+    "theoreticalLdu": [
+      69.9949493661,
+      70.5127163191,
+      71.030483272
+    ],
+    "testedMmWith1mm": [
+      28.9979797464,
+      29.2050865276,
+      29.4121933088
+    ],
+    "checkedSamples": "three sizes times 29 poses, 87/87 0 strict crossings between the box and unmodified 117 cup, lift/descend 5 stations each and center pitch 19.",
+    "hold": "No suspension, center pitch motor route, flip finger, backlash, contact force, or frame-to-A chain validated. Next look for lower rise and single-driving constraint with dynamic contact."
+  }
+}
