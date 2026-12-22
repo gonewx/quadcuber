@@ -762,6 +762,67 @@
         }
       ],
       "verdict": "Reject all four studied static positions; does not establish a shorter local attachment, and the shifted 64179 remains unrestrained."
+    },
+    "reclockedEndStopShortLink": {
+      "status": "HOLD_ONE_NOMINAL_LINK_ONLY",
+      "reclockedPositiveStop": {
+        "part": "64179.dat",
+        "centre": [
+          0,
+          0,
+          40
+        ],
+        "rawToWorldAxes": "(z,x,y)",
+        "bbox": [
+          [
+            -28,
+            28
+          ],
+          [
+            -20,
+            20
+          ],
+          [
+            36,
+            44
+          ]
+        ],
+        "openBoxAgainstAllRemainingFrozenSceneAndNewUprights": {}
+      },
+      "sameCupCore": "Retained original frozen z-p-cup-core at Z48, adjacent true Z44 boundary",
+      "matchedZBoresInFiniteFace": [
+        {
+          "X": 8,
+          "Y": 16,
+          "foundTrueMouthContourVertices": 96
+        },
+        {
+          "X": -8,
+          "Y": -16,
+          "toVerifyMirror": true
+        }
+      ],
+      "z44OneReal32062": {
+        "nominalCenter": [
+          8,
+          16,
+          44
+        ],
+        "rawToWorldAxes": "(z,y,-x)",
+        "trueSpanZ": [
+          36,
+          52
+        ],
+        "meshNominalIntersections": {
+          "stop": {
+            "n": 0
+          },
+          "core": {
+            "n": 0
+          }
+        }
+      },
+      "limits": "Neither second link, installation, third parts, axial retention, compliance, mirror sign, force chain nor flip are established. A nominal 32062 spans two layers but lacks a hard head."
     }
   }
 }
