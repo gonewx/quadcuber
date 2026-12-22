@@ -1,0 +1,40 @@
+{
+  "status": "HOLD",
+  "source": "0b74d290fef951d03e5f953fbbd76957b29640f2",
+  "coordinates": {
+    "units": "LDU; each 0.4 mm",
+    "positiveZ": "downward",
+    "cubeIdealBaseZ": -69,
+    "mainPitchCenter": [
+      0,
+      0,
+      0
+    ],
+    "intended12Ts": [
+      [
+        -60,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "driveMotorOrigin": [
+      60,
+      0,
+      60
+    ],
+    "primaryBearingCenterZ": [
+      20,
+      100
+    ]
+  },
+  "notes": [
+    "For theoretical gearing 36T output rotates q while both 12T rotate -3q, independent of whether official CAD tooth profiles are conjugate.",
+    "The active 12T's axle is present; the -60 counterpart is an unloaded idler CAD body and its physical axle and retention are not yet in this model.",
+    "Nominal fixed model has only X outside anchors. No held piece capture or loaded angle result can be inferred."
+  ]
+}
