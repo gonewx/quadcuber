@@ -75,5 +75,32 @@
     "Original fixed members, conductor, drives and service no new full CAD; neither 287 evidence nor this envelope proves actual support or non-adjacent-layer grasp."
   ],
   "retention": "Choose independent fixed rails/pads and true end stops; no U-axis removable 60485 latch chain is reused.",
-  "jaw": "Retain concept of narrow OEM 11478 contact region; new carrier-to-jaw connection, force retention, full motion sweep, and 18.67mm one-layer tolerance budget not verified."
+  "jaw": "Retain concept of narrow OEM 11478 contact region; new carrier-to-jaw connection, force retention, full motion sweep, and 18.67mm one-layer tolerance budget not verified.",
+  "matingSurfaceFinding": {
+    "status": "No continuous matching planar bearing surface demonstrated on the 64179 in this orientation",
+    "evidence": "U128..136 maps to local Z0..20 LDU. Local Y±10/W±4 includes a real connhole at X40,Z20 and relief near Z0..8. The continuous local X50 side becomes V-normal; some observed Y±9 faces are 0.4 mm behind the desired W±4 face. Do not model outline as solid.",
+    "addOnRejected": "An added 4 mm thick shoe over the 8 mm frame would require at least 12 mm vs the existing 8.8 mm gap."
+  },
+  "shortShoeCandidate": {
+    "part": 32524,
+    "source": "https://library.ldraw.org/library/official/parts/32524.dat",
+    "pose": "[132,j*(64+q),0] with columns [Z,X,Y]",
+    "continuousWPlanes": [
+      -3.6,
+      3.6
+    ],
+    "fullContinuousU": [
+      128,
+      136
+    ],
+    "fullContinuousSignedV": "40+q..88+q",
+    "gapInExisting8_8": 0.8,
+    "disclaimer": "True solid long-side flange is 7.2 mm wide, not 8; 0.8 mm/side is not fit acceptance. Preserving 0.4 mm/side would require a new 8.0 mm rail gap, with collision checks.",
+    "truePinAxis": "U; width is achieved by orienting X local wall normals along W, while the other cross-section dimension is 8 mm",
+    "candidateMovingRootAxes": [
+      "U-directed, W=0, signed V=56+q",
+      "U-directed, W=0, signed V=72+q"
+    ],
+    "interface": "Require a separately co-designed two-site moving jaw interface; this replaces the bearing layer rather than stacking it."
+  }
 }
