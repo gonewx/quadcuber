@@ -1,0 +1,5 @@
+# Fixed true motor model / guide constraints
+
+Canonical fixture model 0b74d290fef951d03e5f953fbbd76957b29640f2 has 98 named references, including real EV3, two 12T, two stator feet and four double-pin X outer anchors. The rotating frame's actual origins are native X lateral and local Y=10 fore/aft, frame top at Z=-90. Pillar brackets and motor stays are separately grounded to the lower 39790 at Z140.
+
+For the nominal 56.1 mm maximum, cube half-width is 70.125 LDU. The existing 32140 anchor's open-side face is no closer than about X=±91. It therefore permits 20.875 LDU slip per side if not shaped. An effective strip needs an actual finite inward face no closer than X=±70.125, and preferably near 74–80 LDU rather than accepting the full 91. Preserve a separate physical root on each axis at staggered pin stations. A 32063 strap can provide nominal 10-LDU thickness, but its native holes are transverse, not the Z through-holes of the outer frame. It is not an evidence of direct attachment. Current motor/shaft check is independent of guide clearance and upper cube restraint.
