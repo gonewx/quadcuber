@@ -253,5 +253,39 @@
       "limits": "Tire meshes cross the cube-side plane in the undeformed model; where span reaches above b/6 it shows geometric penetration into top-layer side zone, not a finite real contact-force patch or positive lock. Bottom-layer analytical separation is geometric, not a loaded or rotated configuration."
     }
   },
-  "remaining": "Incomplete elastic/material/contact proof, no observed active completion, underside motion, independent catch or physical release. No actuator work."
+  "remaining": "Incomplete elastic/material/contact proof, no observed active completion, underside motion, independent catch or physical release. No actuator work.",
+  "hardStopCounterfactual": {
+    "jointLimitsMM": [
+      0,
+      16
+    ],
+    "gearDegLimits": [
+      0,
+      153
+    ],
+    "demandBeyondLimit": {
+      "translationMM": -0.4,
+      "additionalGearDeg": -3.819718634205488,
+      "context": "6 mm nominal rack pitch radius. Not a permitted command or proven mechanical service."
+    },
+    "nativeWall": {
+      "part": "32316 / s/32316s01",
+      "reference": "rect2p patch at source local X=-9, spans native Y±10 and Z±40 LDU (mirrored wall other side)",
+      "closedWorldX": [
+        -28.4,
+        28.4
+      ],
+      "verticalMM": [
+        4,
+        12
+      ],
+      "straightZMM": [
+        -16,
+        16
+      ],
+      "opposedMoments": "If independent supports can move wall to |X|28 while holding it rigid, paired contacts at both signs of Z can oppose both yaw signs. No OEM attachment has yet achieved that 0.4 mm reach."
+    },
+    "bottomLayerSeparationMM": 13.333333333333334,
+    "scope": "Pure nominal rotation about world Y maintains bottom layer Y levels; this only certifies these sidewalls remain above the bottom layer, not the motion of the apparatus or its force acceptance."
+  }
 }
