@@ -68,10 +68,83 @@
   "test": {
     "lDraw": "official 2026-11, sha256 5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
     "trueStock": "Seat bodies and 32271 outer links had 14 AABB candidates / 0 strict crossings versus current rail skeleton. For the hypothesized identical upper axis planes, shared lower round axis needs stock elbows counter-clocked +/-6.911227 degrees. Unscaled 4519 crossed 32271 keyed entry when using fixed rail clock or 32184 round lip when using outer elbow clock.",
-    "individualClockSweep": "−35°…35° by 1°; 0° is only strict-clear pose per side. Their lower x-parallel lines differ in Z by 32 LDU, so complete 55013 shaft assembly not proved. No volume or elastic measurement."
+    "mirrorHypothesisSuperseded": true,
+    "mirrorSweepObsolete": "−35°…35° by 1°; 0° is only strict-clear pose per side. Their lower x-parallel lines differ in Z by 32 LDU, so complete 55013 shaft assembly not proved. No volume or elastic measurement."
   },
   "limits": [
     "Not a new 3D assembly release, torque or hold proof.",
     "Ground and motor crank direct registration remain pending."
-  ]
+  ],
+  "sameClock": {
+    "witness": "author-flipper-p79-stock-joints-witness.ldr",
+    "matrix": [
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0
+      ]
+    ],
+    "upper": [
+      [
+        -60,
+        20,
+        40
+      ],
+      [
+        60,
+        20,
+        40
+      ]
+    ],
+    "lower": [
+      [
+        -60,
+        152,
+        24
+      ],
+      [
+        60,
+        152,
+        24
+      ]
+    ],
+    "lower657Disambiguation": "P74 raw xref2196 close view puts axle through near short-end penultimate hole; adjacent keyed extreme visibly open. 32271 native bore [16,0,132] retained. Do not alter 3D socket location simply to make a CAD test pass.",
+    "geometry": {
+      "stockSeatsPivotBodiesVsRails": [
+        14,
+        0
+      ],
+      "shaft4519VersusSeatsAndKeyedHoles": [
+        4,
+        0
+      ],
+      "common55013Versus32271": [
+        2,
+        2
+      ],
+      "firstWitnessLDU": [
+        [
+          -68,
+          157.6023,
+          26
+        ],
+        [
+          52,
+          157.6023,
+          26
+        ]
+      ],
+      "diagnosticOnly": "Trimming 55013 cross section 2% removes mesh crossing, not a permissible assembly geometry and not a measurement of real clearance."
+    }
+  }
 }
