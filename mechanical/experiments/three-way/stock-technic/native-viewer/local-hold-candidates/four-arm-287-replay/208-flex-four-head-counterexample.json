@@ -1,0 +1,39 @@
+{
+  "status": "REJECTED as four-head operating candidate; HOLD as single F/B bench",
+  "source": "70c67f5a0b7efd50e4e848ca684681a900db057e",
+  "near_head_sweep": {
+    "state_convention": {
+      "RL_roll": 90,
+      "FB_roll": 0,
+      "held_other_pair": "closed, nominal then extra closure .4 for centered 56 cube"
+    },
+    "counts_per_neighbor": {
+      "closed": 6,
+      "RL_open_state_1": 16,
+      "RL_open_state_2": 22,
+      "RL_open_state_3": 22,
+      "FB_open_states_1_through_3": 6
+    },
+    "closed_colliding_categories": [
+      [
+        "R/L shoe 32523",
+        "F/B orthogonal front 6536"
+      ],
+      [
+        "R/L shoe 32523",
+        "F/B short guide-root 32062"
+      ],
+      [
+        "R/L 87083",
+        "F/B elastomer 45590"
+      ]
+    ],
+    "example_world_mm": [
+      20.8,
+      -30.876762431562906,
+      -34.71167804933115
+    ],
+    "notes": "No force/reliable contact/release. Actual −0.4 mm added closure did not remove closed neighbor strikes."
+  },
+  "next": "Rebuild with rearward compliance at axial X>=40; use rigid compact nose and preserve separate sliding shoes, but do not reuse front roots of rejected proposal."
+}
