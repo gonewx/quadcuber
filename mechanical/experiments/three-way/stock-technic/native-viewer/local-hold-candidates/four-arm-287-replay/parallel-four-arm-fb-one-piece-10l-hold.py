@@ -7,6 +7,7 @@ p.add_argument('ldraw',type=Path,help='LDraw library root containing official pa
 p.add_argument('--pose',type=int,default=0,choices=range(13))
 p.add_argument('--fb-crossbar-hold',action='store_true',help='Install two-axis X96 F/B crossbar design; experimental only')
 p.add_argument('--emit-overlay-poses',action='store_true',help='Emit JSON lines for all geometry poses without validation')
+p.add_argument('--virtual-close-mm',type=float,default=0,help='CAD only; extra shoe closure in mm')
 p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
 p.add_argument('--asymmetric-closed-probe',action='store_true',help='All six pairs in unmounted asymmetric closing occupancy')
 p.add_argument('--fb-open-13',action='store_true',help='Experimental true 80-part F/B 13 mm stroke, unresolved central coupling')
@@ -91,6 +92,9 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
  if not (args.scan or args.emit_overlay_poses) and k!=args.pose: continue
  ys=(-10,10)
  reset()
+ if args.virtual_close_mm and k==0:
+  RR0=np.sqrt(40**2-(71.750716-40)**2)
+  x=40+np.sqrt(40**2-(RR0-args.virtual_close_mm)**2)
  travel=np.sqrt(40**2-(x-40)**2)-np.sqrt(40**2-(71.750716-40)**2)
  out=platform(travel)+outputs(travel); ll=links(x,ys)
  R=D@C.m.ARM_ROT['R']
@@ -205,6 +209,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
  if (k==args.pose or args.emit_overlay_poses) and args.fb_open_13:
   n0=len(placements)
   xb=108.66060555964672-9.110650931734899*k/12
+  if args.virtual_close_mm and k==0:xb=72+np.sqrt(40**2-(16-args.virtual_close_mm)**2)
   dz=float(np.sqrt(40**2-(xb-72)**2)-16)
   XQ=np.array([[0,0,1],[0,1,0],[-1,0,0]])
   YQ=np.array([[0,0,1],[1,0,0],[0,1,0]])
