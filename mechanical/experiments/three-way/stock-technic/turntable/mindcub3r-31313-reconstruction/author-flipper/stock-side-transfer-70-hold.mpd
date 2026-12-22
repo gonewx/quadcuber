@@ -1,0 +1,39 @@
+0 FILE stock-side-transfer-70-hold.mpd
+0 Quadcuber candidate stock Y-axis lifting handoff grip, plus both X heads at 70 degrees
+0 !HOLD Not a grounded actuator, actual torque, vertical suspension or automation. This is a single static OEM pose only.
+0 !FRAME Shared center gear (0,0,0), +Z down. 56 mm box carried center z=-173 (13.6 mm up), cup hardware separately referenced in evidence, not in this LDraw.
+0 !HOLD Both 45590 pads per Y face have axial nominal fit; no non-OEM material, no imposed flex tolerance.
+0 !HOLD 70 degrees required by current 156 cup + true upper yaw/fold obstructions. These subfiles are serialized proper transforms of actual components.
+1 16 0 0 -173 1 0 0 0 1 0 0 0 1 y-grip-one.ldr
+1 16 0 0 -173 -1 0 0 0 -1 0 0 0 1 y-grip-one.ldr
+1 16 120.82457877639987 0 -227.44461865502888 0.3420201433256688 0 -0.9396926207859083 0 1 0 0.9396926207859083 0 0.3420201433256688 x-hold-with-cheeks.ldr
+1 16 -120.82457877639987 0 -227.44461865502888 -0.3420201433256688 0 0.9396926207859083 0 -1 0 0.9396926207859083 0 0.3420201433256688 x-hold-with-cheeks.ldr
+0 FILE y-grip-one.ldr
+0 Coordinate origin at cube centre. Negative Y pad closes inward.
+1 0 -10 -80 -20 1 0 0 0 0 1 0 -1 0 45590.dat
+1 0 -10 -100 -20 0 0 1 0 -1 0 1 0 0 60483.dat
+1 71 -10 -103 -20 0 -1 0 1 0 0 0 0 1 4519.dat
+1 71 10 -103 -20 0 -1 0 1 0 0 0 0 1 4519.dat
+1 0 -10 -80 20 1 0 0 0 0 1 0 -1 0 45590.dat
+1 0 -10 -100 20 0 0 1 0 -1 0 1 0 0 60483.dat
+1 71 -10 -103 20 0 -1 0 1 0 0 0 0 1 4519.dat
+1 71 10 -103 20 0 -1 0 1 0 0 0 0 1 4519.dat
+0 FILE x-hold-with-cheeks.ldr
+0 True wide cheeks and long shafts at unrotated datum.
+1 4 -82 -40 -160 1 0 0 0 0 -1 0 1 0 32184.dat
+1 4 -102 -40 -160 1 0 0 0 0 -1 0 1 0 32184.dat
+1 72 -110 -40 -180 1 0 0 0 1 0 0 0 1 87083.dat
+1 14 -117 -40 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 72 -110 -40 -140 1 0 0 0 1 0 0 0 1 87083.dat
+1 14 -117 -40 -140 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 4 -82 40 -160 1 0 0 0 0 -1 0 1 0 32184.dat
+1 4 -102 40 -160 1 0 0 0 0 -1 0 1 0 32184.dat
+1 72 -110 40 -180 1 0 0 0 1 0 0 0 1 87083.dat
+1 14 -117 40 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 72 -110 40 -140 1 0 0 0 1 0 0 0 1 87083.dat
+1 14 -117 40 -140 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 72 -82 0 -160 0 -1 0 1 0 0 0 0 1 3708.dat
+1 72 -102 0 -160 0 -1 0 1 0 0 0 0 1 3708.dat
+1 0 -102 -100 -240 1 0 0 0 1 0 0 0 1 32526.dat
+1 0 -102 100 -240 1 0 0 0 1 0 0 0 1 32526.dat
+0 NOFILE
