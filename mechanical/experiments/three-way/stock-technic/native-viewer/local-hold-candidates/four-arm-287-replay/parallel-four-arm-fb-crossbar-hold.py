@@ -229,7 +229,8 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     RQ=np.array([[0,1,0],[-1,0,0],[0,0,1]])
     for idx,x in enumerate([64,80]):
      out.append(('rear6536',M('6536',R0 if idx==0 else R1,[x,y,z])))
-     out.append(('rearYaxle',M('3705',YQ,[x,y/2,z])))
+     if not args.fb_crossbar_hold:out.append(('rearYaxle-historical-reference',M('3705',YQ,[x,y/2,z])))
+     elif x==64 and y>0:out.append(('rearYaxle-shared',M('3706',YQ,[x,0,z])))
      out.append(('rearXaxle',M('3705',np.eye(3),[84,y,z+(8 if idx==0 else -8)])))
     out.append(('rear32523',M('32523',RQ,[88,y,z])))
 
@@ -280,7 +281,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      rr=np.array([[1,0,0],[0,0,sz],[0,-sz,0]])
      N.append(('second6536',M('6536',rr,[80,y,z])))
      N.append(('commonX3705',M('3705',np.eye(3),[88,y,z])))
-    N.append(('secondY4519',M('4519',YY,[80,0,z-8*sz])))
+    N.append(('secondY3706',M('3706',YY,[80,0,z-8*sz])))
    OLD=[]
    fh=C.module(0,0)
    ff=D@C.m.ARM_ROT['F']
