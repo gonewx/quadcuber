@@ -6,6 +6,7 @@ p.add_argument('mechanical',type=Path);p.add_argument('strict_path',type=Path)
 p.add_argument('ldraw',type=Path,help='LDraw library root containing official parts/32063.dat, parts/3737.dat, p/axleend2.dat')
 p.add_argument('--pose',type=int,default=0,choices=range(13))
 p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
+p.add_argument('--layer-budget',action='store_true',help='Bound neighbor-layer axial clearance using every original mesh triangle vertex')
 args=p.parse_args()
 for f,h in [('candidate.py','8d8afb59e15e700b29d38a89e32537cba37298ad'),('inputs/baseline_model.py','aae1f20d27b32b565268c822996623e05d6a838f')]:
  raw=(args.mechanical/f).read_bytes(); assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==h
@@ -101,6 +102,21 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
   chosen=dict(status='HOLD',arms='R-only, historical roll90',origin_mm=[0,140,0],source='c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f',pose=k,
               removals=sorted(skip|{115,154,155,156,157,162}),travel_mm=travel,parts=fixed+placements.copy(),
               missing=['static 39793 attachment (not validated / not buildable yet)','physical pivot fit','hard captures','grounding rear guide','axis service path','whole-machine continuous motion'])
+ if k==args.pose and args.layer_budget:
+  chosen['layer_budget']=[]
+  for angle in (0,0.5,1,2,3,5,7,9,10):
+   r=np.deg2rad(angle); gaps=[]
+   for part in chosen['parts']:
+    if part.get('group')=='STATIC_UNMOUNTED': continue
+    t=C.mesh(part['part'])*.4@np.asarray(part['rotation']).T+part['position_mm']
+    gap=float(np.min(t[:,:,0]*np.cos(r)-np.hypot(t[:,:,1],t[:,:,2])*np.sin(r))-56/6)
+    gaps.append((gap,part['part'],part['position_mm']))
+   limiting=min(gaps)
+   chosen['layer_budget'].append(dict(tilt_deg=angle,nominal_gap_mm=limiting[0],
+      at_0p5mm_offset_and_57mm_cube=limiting[0]-0.5-1/6,
+      at_0p8mm_offset_and_57mm_cube=limiting[0]-0.8-1/6,
+      at_1mm_offset_and_57mm_cube=limiting[0]-1-1/6,
+      limiting_part=limiting[1],limiting_position_mm=limiting[2]))
  if not args.scan: continue
  for i,(n,V) in enumerate(ll):
   hit=[]
