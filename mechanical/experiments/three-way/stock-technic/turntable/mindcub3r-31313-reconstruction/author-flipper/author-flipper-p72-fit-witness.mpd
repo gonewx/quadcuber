@@ -1,0 +1,100 @@
+0 FILE author-flipper-p72-fit-witness.mpd
+0 Author-style 31313 stock flipper static registration experiment
+0 !HOLD Failed nominal P72 overlay. 4 strict intersections on head vs rail. This is NOT an assemblable design.
+0 !HOLD Nested link placement is demonstrative FROM p79 image orientation, no geometry clearance established.
+0 !HOLD OEM part references are exact names. Source geometry is from LDraw official parts library. Nothing custom.
+1 16 0 -40 240 1 0 0 0 0 1 0 -1 0 head-p71.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 rail-p65.ldr
+1 16 -10 20 35 1 0 0 0 1 0 0 0 1 cradle-p77.ldr
+0 FILE head-p71.ldr
+0 MindCub3r 31313 - flipper U-head, original PDF physical pages 68–71 step 8
+0 Name: author-flipper-head-p71.ldr
+0 !HOLD P71 viewed part identities and reconstructed hole grid; not assembly or contact certification.
+0 !HOLD Depth of long axles into 6538c, end-stop fit, crank, cup engagement and tolerances unverified.
+0 !REFERENCE David Gilday 2013 MindCub3r v1.0, physical pages 68–71.
+0 !AXES LDU. X across head, Y from rear to front jaw plate, Z downward in this local reference pose.
+0 !AXES X=Y=Z=0 is midpoint between the two bridge beams, at bridge top row.
+0 !INTERFACE Upright inner holes nominal X=+-80 LDU, Z=0,20,40,60,80. Top bridge mounting not full arm.
+0 !FILEMETA Colour 0 black, colour 1 blue. OEM meshes from the separate LDraw library.
+1 0 0 -20 0 0 0 1 1 0 0 0 1 0 40490.dat
+1 0 -80 0 80 1 0 0 0 -1 0 0 0 -1 32526.dat
+1 0 80 0 80 -1 0 0 0 1 0 0 0 -1 32526.dat
+1 0 0 20 0 0 0 1 1 0 0 0 1 0 40490.dat
+1 1 -60 0 0 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -40 0 0 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 40 0 0 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 0 0 0 -1 0 1 0 0 0 0 1 6558.dat
+0 !HOLD Axial lengths and centre collar origin are an engineering reconstruction; check against Section p71 before treating endpoints as measured.
+1 4 -80 0 0 0 1 0 -1 0 0 0 0 1 32054.dat
+1 4 -80 0 80 0 1 0 -1 0 0 0 0 1 32054.dat
+1 0 -80 10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 -80 20 40 1 0 0 0 0 -1 0 1 0 42003.dat
+1 0 -80 -20 60 1 0 0 0 1 0 0 0 1 60483.dat
+1 72 -80 -10 60 0 -1 0 1 0 0 0 0 1 87083.dat
+1 4 80 0 0 0 -1 0 1 0 0 0 0 1 32054.dat
+1 4 80 0 80 0 1 0 -1 0 0 0 0 1 32054.dat
+1 0 80 10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 80 20 40 1 0 0 0 0 -1 0 1 0 42003.dat
+1 0 80 -20 60 1 0 0 0 1 0 0 0 1 60483.dat
+1 72 80 -10 60 0 -1 0 1 0 0 0 0 1 87083.dat
+1 0 -60.25 20 20 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 60.25 20 20 1 0 0 0 1 0 0 0 1 3706.dat
+1 4 0 20 20 0 0 1 0 1 0 -1 0 0 59443.dat
+1 14 -54 20 20 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 54 20 20 0 0 1 0 1 0 -1 0 0 32123a.dat
+0
+0 NOFILE
+0 FILE rail-p65.ldr
+0 MindCub3r 31313 - p60 to p65 flipper main rails reference
+0 Name: author-flipper-rails-p65.ldr
+0 !HOLD Structural rail skeleton. Missing p62-65 transverse joints and p66-73 grab head linkage.
+0 !HOLD Bridge installation layer depth is explicitly nominal; not assembly, motion, or torque verification.
+0 !AXES +Z toward cup, +X across rail, +Y down; top black rail hole plane Y=0.
+0 !LAYOUT Rail X=+-90, from the independently calibrated PDF p65 transverse 9-hole interval. Long 15L rail Z=-60..220 pitch20. Red 11L Z=-200..0.
+0 !REFERENCE MindCub3r v1.0 (2013), physical pp.60-65. See local notes for blocked positions.
+1 0 -90 40 0 -1 0 0 0 -1 0 0 0 1 32271.dat
+1 0 -90 0 80 1 0 0 0 1 0 0 0 1 32278.dat
+1 4 -90 20 -100 1 0 0 0 1 0 0 0 1 32525.dat
+1 1 -90 30 0 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -90 20 80 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -90 20 100 0 1 0 -1 0 0 0 0 1 6558.dat
+1 71 -90 20 20 0 -1 0 1 0 0 0 0 1 4519.dat
+1 71 -90 20 60 0 -1 0 1 0 0 0 0 1 4519.dat
+1 71 -90 20 120 0 -1 0 1 0 0 0 0 1 4519.dat
+1 0 90 40 0 1 0 0 0 1 0 0 0 1 32271.dat
+1 0 90 0 80 1 0 0 0 1 0 0 0 1 32278.dat
+1 4 90 20 -100 1 0 0 0 1 0 0 0 1 32525.dat
+1 1 90 30 0 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 90 20 80 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 90 20 100 0 1 0 -1 0 0 0 0 1 6558.dat
+1 71 90 20 20 0 -1 0 1 0 0 0 0 1 4519.dat
+1 71 90 20 60 0 -1 0 1 0 0 0 0 1 4519.dat
+1 71 90 20 120 0 -1 0 1 0 0 0 0 1 4519.dat
+1 0 0 0 100 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 0 40 100 0 0 1 0 1 0 -1 0 0 32524.dat
+0
+0 NOFILE
+0 FILE cradle-p77.ldr
+0 MindCub3r 31313 - flipper crank-end nested stock link
+0 Name: author-flipper-cradle-link-p77.ldr
+0 !HOLD Reconstruction of p74–77 step 8. Upper/lower pins on the large EV3 crank and frame are not in this file.
+0 !HOLD Native hole/axis fits and registration listed; rocker phase visually estimated, no angular acceptance.
+0 !AXES X across assembly at lower 8L shaft; Y/Z are side-view coordinates.
+0 !DATUM Outer 32271 primary lower pivot is native [16,0,132], the round short-side penultimate hole. The outer arm is NOT keyed to the main shaft.
+0 !DATUM Inner two candidate 32271 rotate on this common shaft; hole clock in this pose remains a study.
+0 !HOLD SWING_DIAGRAM_ONLY: two inner rockers are clocked a nominal 90 degrees from the outer link. Do not use this pose to plan motion.
+1 0 -60 0 0 0 1 0 0 0 1 1 0 0 32271.dat
+1 0 -10 148 -116 0 1 0 -1 0 0 0 0 1 32271.dat
+1 0 30 148 -116 0 1 0 -1 0 0 0 0 1 32271.dat
+1 72 10 132 16 -1 0 0 0 1 0 0 0 -1 55013.dat
+1 71 -60 0 0 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -20 0 0 0 0 1 0 1 0 -1 0 0 32034.dat
+1 4 40 0 0 0 0 1 0 1 0 -1 0 0 32034.dat
+1 4 10 0 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 -40 112 16 0 1 0 0 0 -1 -1 0 0 32068.dat
+1 71 0 112 16 0 1 0 0 0 -1 -1 0 0 32068.dat
+1 71 40 112 16 0 1 0 0 0 -1 -1 0 0 32068.dat
+1 14 -45 132 16 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 65 132 16 0 0 1 0 1 0 -1 0 0 32123a.dat
+0
+0 NOFILE
