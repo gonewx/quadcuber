@@ -113,5 +113,72 @@
       ],
       "limitation": "Individual frame sweeps omit opposite frame and preassembled Z72/Z104 pins, not a verified end-to-end assembly route."
     }
+  },
+  "integratedFrameOrder": {
+    "kept": "both assembled 14720+32316 modules, all four 2780 pins, existing static/nominal rotor geometry and 20T; the already installed opposite frame was retained",
+    "samplesPerFrame": [
+      0,
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "bothOrdersStrictIntersections": [
+      0,
+      0
+    ],
+    "motorLastPositiveZ": {
+      "samples": [
+        0,
+        0.5,
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        16,
+        20,
+        24,
+        32
+      ],
+      "withCommonPinNominal": true,
+      "strictThirdPartWitnesses": 0,
+      "limitation": "Motor-only path does not validate key/drive shaft engagement or stress."
+    },
+    "lateCommon6558": {
+      "samplesPerDirection": 21,
+      "eachDirectionCollisionSamples": 20,
+      "firstLeft": [
+        1,
+        27.2,
+        -0.4,
+        93.4796
+      ],
+      "firstRight": [
+        1,
+        52.8,
+        -0.4,
+        93.4796
+      ],
+      "counterpart": "respective 32316 side rail coaxial throat; account for physical pin elasticity before identifying any elastically allowed alternative"
+    },
+    "alternativeCrossAxles": {
+      "ids": [
+        "32073",
+        "3706"
+      ],
+      "pathsPerAxle": 2,
+      "samplesPerPath": 12,
+      "nonmateIntersections": 0,
+      "strictTerminus": "Both alternatives cross both genuine H bores at final position, e.g. 32073 [34.297782,-2.297705,95.485956]; not a rigid clear axle or proven physically installable. No independent stop."
+    },
+    "overall": "HOLD; virtual path reversal is valid only for the sampled frame/motor trajectories and preconditions, not whole-module service with installed 6558/alternate axle, and not an independent spindle thrust stop."
   }
 }
