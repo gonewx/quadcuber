@@ -69,7 +69,7 @@ def platform(travel):
    for k in [16,32]:
     y=k*sy;sgn=(-1 if k==16 else 1)*sy
     out.append(('block',M('6536',np.diag([1.,sgn,sgn]),[40,y,z])))
-    out.append(('xaxle',M('3707',np.eye(3),[40,y,z])))
+    out.append(('xaxle',M('3707',np.eye(3),[48,y,z])))
     out.extend(('xbush',M('32123a',Xb,[x,y,z]))for x in ([18,30,34,62] if k==16 else [18,30,34,54,58,62]))
  return out
 def outputs(travel):
@@ -96,10 +96,11 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
  ('retainer-',M('32123a',S,[x+16,-14,0])),('retainer+',M('32123a',S,[x+16,14,0]))]
  g=C.module(0,90)[115]
  guide=M('39793',R@g.rot,R@g.pos*.4+[16,0,0])
+ placements[-1].update(group='STATIC_UNMOUNTED', caution='not attached; excluded from rotating group; optional static candidate only')
  if k==args.pose:
   chosen=dict(status='HOLD',arms='R-only, historical roll90',origin_mm=[0,140,0],source='c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f',pose=k,
               removals=sorted(skip|{115,154,155,156,157,162}),travel_mm=travel,parts=fixed+placements.copy(),
-              missing=['physical pivot fit','hard captures','grounding rear guide','axis service path','whole-machine continuous motion'])
+              missing=['static 39793 attachment (not validated / not buildable yet)','physical pivot fit','hard captures','grounding rear guide','axis service path','whole-machine continuous motion'])
  if not args.scan: continue
  for i,(n,V) in enumerate(ll):
   hit=[]
