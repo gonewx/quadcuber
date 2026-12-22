@@ -147,5 +147,369 @@
     "Ideal cube not actual piece mesh. No real force, torque, elastic compliance or tolerance inferred.",
     "No contact/holding certification under flip or power loss. Positive restraint and non-target layer protection not verified.",
     "Rear upper carrier remains HOLD; no new permission for assembly or device use."
-  ]
+  ],
+  "sideContactShoeExperiment": {
+    "part": "3713.dat",
+    "status": "HOLD_REJECTED_FOR_UNDERSIZED_CUBE_FIXED_STOP_INTERFERENCE",
+    "dialParent": "z-p-dial / z-n-dial with both closed and roll zero; all source handoff geometry retained",
+    "shoeWorldCentersAtClosedFace28": {
+      "absoluteX": 32,
+      "absoluteZ": 27.8,
+      "Y": [
+        -12.4,
+        11.6
+      ],
+      "clock": "site-symmetric raw map X'=signed(32+0.4 raw Z), Y'=Y0+0.4 raw Y, Z'=signed cup*27.8 - signed X*0.4 raw X"
+    },
+    "shoeFootprintPerContact": [
+      {
+        "size": 55.9,
+        "contactFaceCount": 56,
+        "area": 13.733308946141236
+      },
+      {
+        "size": 56,
+        "contactFaceCount": 56,
+        "area": 13.85330894614117
+      },
+      {
+        "size": 56.1,
+        "contactFaceCount": 56,
+        "area": 13.97330894614123
+      }
+    ],
+    "positiveCupWholeOpenBoxDiagnostics": [
+      {
+        "sign": 1,
+        "h": 11.6,
+        "d": 0.6,
+        "hits": {}
+      },
+      {
+        "sign": 1,
+        "h": 11.6,
+        "d": 0,
+        "hits": {}
+      },
+      {
+        "sign": 1,
+        "h": 11.6,
+        "d": -0.05,
+        "hits": {
+          "z-p-axial-end-stop": 50
+        }
+      },
+      {
+        "sign": 1,
+        "h": -12.4,
+        "d": 0.6,
+        "hits": {}
+      },
+      {
+        "sign": 1,
+        "h": -12.4,
+        "d": 0,
+        "hits": {}
+      },
+      {
+        "sign": 1,
+        "h": -12.4,
+        "d": -0.05,
+        "hits": {
+          "z-p-axial-end-stop": 55
+        }
+      },
+      {
+        "sign": -1,
+        "h": 11.6,
+        "d": 0.6,
+        "hits": {}
+      },
+      {
+        "sign": -1,
+        "h": 11.6,
+        "d": 0,
+        "hits": {}
+      },
+      {
+        "sign": -1,
+        "h": 11.6,
+        "d": -0.05,
+        "hits": {
+          "z-p-axial-end-stop": 50
+        }
+      },
+      {
+        "sign": -1,
+        "h": -12.4,
+        "d": 0.6,
+        "hits": {}
+      },
+      {
+        "sign": -1,
+        "h": -12.4,
+        "d": 0,
+        "hits": {}
+      },
+      {
+        "sign": -1,
+        "h": -12.4,
+        "d": -0.05,
+        "hits": {
+          "z-p-axial-end-stop": 55
+        }
+      }
+    ],
+    "exactEdgesToOtherMeshInteriorVsOriginalEndStop": [
+      {
+        "s": -1,
+        "sx": -1,
+        "y": -12.4,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": -1,
+        "sx": -1,
+        "y": -12.4,
+        "d": -0.025,
+        "n": 86,
+        "w": [
+          -27.975,
+          -14.314586219831721,
+          -29.17156000000001
+        ]
+      },
+      {
+        "s": -1,
+        "sx": -1,
+        "y": -12.4,
+        "d": -0.05,
+        "n": 86,
+        "w": [
+          -27.95,
+          -14.314586219831721,
+          -29.17156000000001
+        ]
+      },
+      {
+        "s": -1,
+        "sx": -1,
+        "y": 11.6,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": -1,
+        "sx": -1,
+        "y": 11.6,
+        "d": -0.025,
+        "n": 78,
+        "w": [
+          -27.975,
+          10.262720000000002,
+          -29.737280000000005
+        ]
+      },
+      {
+        "s": -1,
+        "sx": -1,
+        "y": 11.6,
+        "d": -0.05,
+        "n": 78,
+        "w": [
+          -27.95,
+          10.262720000000002,
+          -29.737280000000005
+        ]
+      },
+      {
+        "s": -1,
+        "sx": 1,
+        "y": -12.4,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": -1,
+        "sx": 1,
+        "y": -12.4,
+        "d": -0.025,
+        "n": 81,
+        "w": [
+          27.975,
+          -14.314579719676528,
+          -29.171559999999992
+        ]
+      },
+      {
+        "s": -1,
+        "sx": 1,
+        "y": -12.4,
+        "d": -0.05,
+        "n": 81,
+        "w": [
+          27.95,
+          -14.314579719676528,
+          -29.171559999999992
+        ]
+      },
+      {
+        "s": -1,
+        "sx": 1,
+        "y": 11.6,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": -1,
+        "sx": 1,
+        "y": 11.6,
+        "d": -0.025,
+        "n": 80,
+        "w": [
+          27.975,
+          13.514586219831731,
+          -29.171559999999992
+        ]
+      },
+      {
+        "s": -1,
+        "sx": 1,
+        "y": 11.6,
+        "d": -0.05,
+        "n": 80,
+        "w": [
+          27.95,
+          13.514586219831731,
+          -29.171559999999992
+        ]
+      },
+      {
+        "s": 1,
+        "sx": -1,
+        "y": -12.4,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": 1,
+        "sx": -1,
+        "y": -12.4,
+        "d": -0.025,
+        "n": 81,
+        "w": [
+          -27.975,
+          -14.314579719676516,
+          29.17156000000001
+        ]
+      },
+      {
+        "s": 1,
+        "sx": -1,
+        "y": -12.4,
+        "d": -0.05,
+        "n": 81,
+        "w": [
+          -27.95,
+          -14.314579719676516,
+          29.17156000000001
+        ]
+      },
+      {
+        "s": 1,
+        "sx": -1,
+        "y": 11.6,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": 1,
+        "sx": -1,
+        "y": 11.6,
+        "d": -0.025,
+        "n": 80,
+        "w": [
+          -27.975,
+          13.514586219831724,
+          29.171560000000003
+        ]
+      },
+      {
+        "s": 1,
+        "sx": -1,
+        "y": 11.6,
+        "d": -0.05,
+        "n": 80,
+        "w": [
+          -27.95,
+          13.514586219831724,
+          29.171560000000003
+        ]
+      },
+      {
+        "s": 1,
+        "sx": 1,
+        "y": -12.4,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": 1,
+        "sx": 1,
+        "y": -12.4,
+        "d": -0.025,
+        "n": 86,
+        "w": [
+          27.975,
+          -14.314586219831732,
+          29.171559999999992
+        ]
+      },
+      {
+        "s": 1,
+        "sx": 1,
+        "y": -12.4,
+        "d": -0.05,
+        "n": 86,
+        "w": [
+          27.95,
+          -14.314586219831732,
+          29.171559999999992
+        ]
+      },
+      {
+        "s": 1,
+        "sx": 1,
+        "y": 11.6,
+        "d": 0,
+        "n": 0
+      },
+      {
+        "s": 1,
+        "sx": 1,
+        "y": 11.6,
+        "d": -0.025,
+        "n": 78,
+        "w": [
+          27.975,
+          10.262720000000002,
+          29.73727999999999
+        ]
+      },
+      {
+        "s": 1,
+        "sx": 1,
+        "y": 11.6,
+        "d": -0.05,
+        "n": 78,
+        "w": [
+          27.95,
+          10.262720000000002,
+          29.73727999999999
+        ]
+      }
+    ],
+    "limits": "At ideal X28.0 all eight strict pairs against original endstop zero. Before choosing stock-thickness allowable range, true inward .025 and .05 collide on both cups. Whole adjacent OEM open AABB screening applies to positive Z cup only, negative exact test only to matched stop. No mounted dial driver, no pressure/friction or actual grip."
+  }
 }
