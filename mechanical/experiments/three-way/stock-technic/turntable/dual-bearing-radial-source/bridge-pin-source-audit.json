@@ -224,5 +224,144 @@
     "Corrected seats screened upper/lower frames, new outer footprint, near and far braces, eyes and four posts; no other strict pairs found.",
     "Positive common face at far (X-160,Z220) observed on opposite orientation planes only; does not close opposing extraction.",
     "No independent opposite stop or loading tested; keep original assembly physically held."
-  ]
+  ],
+  "serviceChecks": {
+    "sampling": "Y service offset 45→0 inclusive, 1 LDU; other 3 pins held only at their nominal meshes (not certified seated), not a validated physical sequence",
+    "retained": [
+      "upper/lower native frames",
+      "new outer foundation",
+      "correct near/far bridges",
+      "diagonal brace",
+      "both eyes",
+      "four posts",
+      "EV3 shell and dual hub"
+    ],
+    "pathResults": [
+      {
+        "i": 2,
+        "nominal": [
+          -160,
+          220,
+          330,
+          -1
+        ],
+        "firsts": {
+          "far": {
+            "step": 37,
+            "h": [
+              -165.9714625,
+              327,
+              219.85648750000001
+            ],
+            "expected": true
+          },
+          "bottom": {
+            "step": 17,
+            "h": [
+              -157.51258089022215,
+              308,
+              226.00503400973025
+            ],
+            "expected": true
+          }
+        },
+        "countSamples": 46,
+        "otherPins": "three at nominal seat"
+      },
+      {
+        "i": 0,
+        "nominal": [
+          -160,
+          100,
+          250,
+          1
+        ],
+        "firsts": {
+          "top": {
+            "step": 37,
+            "h": [
+              -165.5434,
+              253,
+              97.7038
+            ],
+            "expected": true
+          },
+          "near": {
+            "step": 17,
+            "h": [
+              -159,
+              272,
+              106.301
+            ],
+            "expected": true
+          }
+        },
+        "countSamples": 46,
+        "otherPins": "three at nominal seat"
+      },
+      {
+        "i": 1,
+        "nominal": [
+          -180,
+          120,
+          270,
+          1
+        ],
+        "firsts": {
+          "near": {
+            "step": 37,
+            "h": [
+              -179,
+              272,
+              126.301
+            ],
+            "expected": true
+          },
+          "foundation": {
+            "step": 17,
+            "h": [
+              -174.4566,
+              293,
+              122.2962
+            ],
+            "expected": true
+          }
+        },
+        "countSamples": 46,
+        "otherPins": "three at nominal seat"
+      },
+      {
+        "i": 3,
+        "nominal": [
+          -180,
+          160,
+          330,
+          -1
+        ],
+        "firsts": {
+          "far": {
+            "step": 37,
+            "h": [
+              -179,
+              328,
+              153.699
+            ],
+            "expected": true
+          },
+          "foundation": {
+            "step": 17,
+            "h": [
+              -181,
+              308,
+              166.301
+            ],
+            "expected": true
+          }
+        },
+        "countSamples": 46,
+        "otherPins": "three at nominal seat"
+      }
+    ],
+    "interpretation": "Each pin only hit its two intended mate meshes, offset 37 for first and 17 for second, no nonmating pair strictly crossing among samples; no elastic insertion or hard locking inferred."
+  }
 }
