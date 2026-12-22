@@ -1,0 +1,36 @@
+{
+  "status": "HOLD",
+  "pivot": "Original R/L stock 87083 in 32523 original contact shoe",
+  "position_mm_at_nominal_first_seating": 35.2,
+  "contact_geometry": {
+    "rx_counterbore_near_x": 20,
+    "rx_counterbore_step_x": 20.8,
+    "nominal_counterbore_radius_mm": [
+      3.1385,
+      3.2
+    ],
+    "nominal_bore_radius_after_step_mm": 2.4,
+    "new_to_old_first_strict_witness_at_shift_0_9_mm": [
+      20.9,
+      24.90412875,
+      34.22021375
+    ]
+  },
+  "geometry": {
+    "87083_shaft_in_original_shoe": {
+      "0.8": 0,
+      "0.9": 1,
+      "1.0": 1
+    },
+    "R-L_versus_F-B_outer_6536_at_q10_and_q11": {
+      "0.75": 2,
+      "0.9": 0
+    },
+    "four_arms_staggered_104_sample_check_at_1_0": {
+      "local_head_pair_strict_lines": 0,
+      "physically_unassemblable": true
+    }
+  },
+  "decision": "No separating shift exists between the sampled outside clearance threshold and the original hole depth. Change the F/B outer Y16 X48 branch or the shoe architecture, not original axle insertion force.",
+  "notes": "Only tested static angular family. Does not include other machine body, loaded cube, or continuous interpolation. Original F/B mother replacement at d785054."
+}
