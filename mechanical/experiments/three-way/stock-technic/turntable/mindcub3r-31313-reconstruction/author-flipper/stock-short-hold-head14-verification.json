@@ -1,0 +1,87 @@
+{
+  "status": "HOLD_STATIC_TRUE_GAP_NOT_FULL_ROBOT",
+  "build": "stock-short-hold-head14.ldr commit acc4b6723958670cd0a6263b60ff96fef4ae31f3",
+  "frame": "+X into cube, +Z down; origin cup 32498 centre",
+  "cupCommit": "29be957a51fb7a48cfd6c243eee69c650dea6a77",
+  "allStock": {
+    "32184": 4,
+    "55013": 2,
+    "87083": 4,
+    "32123a": 4
+  },
+  "trueMeshes": {
+    "librarySha": "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
+    "selfCrossings": 0,
+    "headVsCupAABB": 0,
+    "headVsCupCrossings": 0,
+    "atMm": [
+      56,
+      57,
+      58
+    ],
+    "foreAftOffsetLdu": [
+      0,
+      -1.25,
+      -2.5
+    ]
+  },
+  "contact": {
+    "cubePlaneX": -70,
+    "faceStationsYZ": [
+      [
+        -40,
+        -180
+      ],
+      [
+        40,
+        -180
+      ],
+      [
+        -40,
+        -140
+      ],
+      [
+        40,
+        -140
+      ]
+    ],
+    "allNominalNormals": [
+      1,
+      0,
+      0
+    ],
+    "leverArmsNmPerN": [
+      0.016,
+      -0.016,
+      0.016,
+      -0.016
+    ],
+    "lowestHeadZ": -131,
+    "bottomLayerTopZ": [
+      -115.66666666666666,
+      -116.5,
+      -117.33333333333334
+    ],
+    "bottomClearanceMm": [
+      6.133333333333337,
+      5.800000000000001,
+      5.466666666666663
+    ],
+    "coverage": "Exact full continuous bottom-layer 0..90 degree head-subassembly-only clearance follows from preserved non-overlapping Z intervals for a pure turn about +Z. This does not check cup, mainarm or lower contact surfaces."
+  },
+  "retention": {
+    "stockPositionsX": {
+      "frontBody": -82,
+      "rearBody": -102,
+      "axles": -110,
+      "rearBushes": -117
+    },
+    "tests": "Each axle and friction-seated rear bush moved together along ±0.01 LDU in the actual mesh, four pads outwards and four inwards, 8/8 positive shoulder reaction witnesses. At -0.01 shaft shoulder meets front housing; at +0.01 rear bush meets rear housing; neutral 0 strict crossing.",
+    "shiftsLdu": [
+      -0.01,
+      0.01
+    ],
+    "remaining": "32123a can itself slide axially on the shaft under overload, and the two 55013 cross-shafts are not yet mounted to a rigid mechanism. Do not call fail-safe."
+  },
+  "equilibrium": "Same-side +X normals give only opposing *moment signs* at Y±40. An independent opposing −X contact on each of the retained upper layers or proven friction/reaction is still needed to constrain bulk +X translation; lower cup drag isn't such proof. Connector mount and passive flip switch remain HOLD."
+}
