@@ -1,0 +1,360 @@
+{
+  "status": "HOLD_PARTIAL_SOURCE",
+  "units": "LDU",
+  "source": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "candidate": {
+    "part": "32523.dat",
+    "transform": "(x,y,z)->(-240+y,340+z,160+x)",
+    "bounds": [
+      [
+        -250,
+        -230
+      ],
+      [
+        311,
+        369
+      ],
+      [
+        151,
+        169
+      ]
+    ],
+    "realXAxialY": [
+      320,
+      340,
+      360
+    ]
+  },
+  "meshChecks": [
+    {
+      "name": "rib",
+      "realBB": [
+        [
+          -230,
+          -210
+        ],
+        [
+          311,
+          349
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 248,
+      "w": [
+        -230,
+        327.56097,
+        154.8094
+      ]
+    },
+    {
+      "name": "eyeA",
+      "realBB": [
+        [
+          -190,
+          -170
+        ],
+        [
+          311,
+          350
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "eyeB",
+      "realBB": [
+        [
+          -210,
+          -190
+        ],
+        [
+          310,
+          349
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "foundation",
+      "realBB": [
+        [
+          -270,
+          -170
+        ],
+        [
+          290,
+          310
+        ],
+        [
+          30,
+          170
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "cap",
+      "realBB": [
+        [
+          -209,
+          -151
+        ],
+        [
+          350,
+          370
+        ],
+        [
+          151,
+          249
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "far",
+      "realBB": [
+        [
+          -209,
+          -151
+        ],
+        [
+          310,
+          330
+        ],
+        [
+          151,
+          249
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "diag",
+      "realBB": [
+        [
+          -210,
+          -190
+        ],
+        [
+          251,
+          309
+        ],
+        [
+          91,
+          189
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "shell",
+      "realBB": [
+        [
+          -109,
+          29.000718810000002
+        ],
+        [
+          200,
+          300
+        ],
+        [
+          -139,
+          129.00071881
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "hub",
+      "realBB": [
+        [
+          -29,
+          29
+        ],
+        [
+          220,
+          280
+        ],
+        [
+          71,
+          129
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "upper",
+      "realBB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "lower",
+      "realBB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          290,
+          310
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "near",
+      "realBB": [
+        [
+          -209,
+          -151
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          31,
+          129
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "post-170:140",
+      "realBB": [
+        [
+          -189,
+          -151
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          131,
+          149
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "post-170:180",
+      "realBB": [
+        [
+          -189,
+          -151
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          171,
+          189
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "post-90:140",
+      "realBB": [
+        [
+          -109,
+          -71
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          131,
+          149
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    },
+    {
+      "name": "post-90:180",
+      "realBB": [
+        [
+          -109,
+          -71
+        ],
+        [
+          270,
+          290
+        ],
+        [
+          171,
+          189
+        ]
+      ],
+      "candidates": 0,
+      "w": null
+    }
+  ],
+  "contact": "The rib and mother beam are in disjoint open X half spaces and have opposed triangle interior overlap at plane X=-230.",
+  "fullLengthEnvelope": [
+    {
+      "axisY": 340,
+      "fromX": -190,
+      "toX": -250,
+      "requiredLDU": 60,
+      "previousOEM2780": 40
+    },
+    {
+      "axisY": 320,
+      "fromX": -170,
+      "toX": -250,
+      "requiredLDU": 80,
+      "previousOEM6558": 60
+    }
+  ],
+  "limitations": [
+    "Only one independent unused bore (Y360). No second ground or positive hold verified.",
+    "Longer bare pins do not supply grounding, but would extend existing narrow interference/service assumptions.",
+    "No loaded or device tests."
+  ]
+}
