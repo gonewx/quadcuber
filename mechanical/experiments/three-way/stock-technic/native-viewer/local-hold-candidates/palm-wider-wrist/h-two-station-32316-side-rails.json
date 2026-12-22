@@ -809,7 +809,122 @@
             ]
           ],
           "nominalThirdPartIntersectionsForSixNewPoses": 0,
-          "clock": "All listed pins axis X. Frame joints on two distinct X lines 24mm apart. H-side rails connect to both frames, but neither frame is individually rotationally anchored with merely a coaxial pair. Need longitudinal closure/independent restraint and hard retention; do not infer fully stiff frame."
+          "clock": "All listed pins axis X. Frame joints on two distinct X lines 24mm apart. H-side rails connect to both frames, but neither frame is individually rotationally anchored with merely a coaxial pair. Need longitudinal closure/independent restraint and hard retention; do not infer fully stiff frame.",
+          "headedReplacement": {
+            "status": "HOLD",
+            "replaces": "Four 2780 frame-to-rail pins only; retains relocated H-rail pins Z96",
+            "part": "32054",
+            "left": [
+              [
+                16,
+                0,
+                80
+              ],
+              [
+                16,
+                0,
+                104
+              ]
+            ],
+            "right": [
+              [
+                64,
+                0,
+                80
+              ],
+              [
+                64,
+                0,
+                104
+              ]
+            ],
+            "leftBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "rightBasis": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "leftOutboardBounds": [
+              4,
+              12
+            ],
+            "rightOutboardBounds": [
+              68,
+              76
+            ],
+            "sampledOutsideService_mm": [
+              0,
+              0.05,
+              0.4,
+              1,
+              2,
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "strictThirdPartIntersections": 0,
+            "inboardHeadTest": {
+              "inwardDisplacements": [
+                0.05,
+                0.1
+              ],
+              "hitsEachDisplacement": 4,
+              "witnesses": [
+                [
+                  12,
+                  3.174101,
+                  78.394932
+                ],
+                [
+                  12,
+                  3.174101,
+                  102.394932
+                ],
+                [
+                  68,
+                  3.174101,
+                  78.394932
+                ],
+                [
+                  68,
+                  3.174101,
+                  102.394932
+                ]
+              ],
+              "nominalAndOutwardHeadContact": 0
+            },
+            "limitation": "Inward rigid stop only. Outward withdrawal still open; no independently anchored capture of the 32054 head backs, longitudinal anti-racking assembly, load check or cup."
+          }
         }
       }
     }
