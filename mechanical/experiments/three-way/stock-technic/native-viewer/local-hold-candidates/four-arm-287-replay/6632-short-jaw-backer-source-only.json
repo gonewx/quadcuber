@@ -1,0 +1,66 @@
+{
+  "status": "HOLD",
+  "sources": {
+    "shortBacker": "https://library.ldraw.org/library/official/parts/6632.dat",
+    "frontFinger": "https://library.ldraw.org/library/official/parts/11478.dat",
+    "outputTurn1": "https://library.ldraw.org/library/official/parts/15100.dat",
+    "outputTurn2": "https://library.ldraw.org/library/official/parts/6536.dat"
+  },
+  "scope": "New source-only near-jaw module. No assumed compatibility with historical assembled models.",
+  "geometry": {
+    "shortBacker": {
+      "origin": "[32,j*(40+q),0]",
+      "rotationColumns": "[-jZ,jY,X]",
+      "part": 6632,
+      "U": [
+        28.4,
+        51.6
+      ],
+      "signedV": "38..42 + q",
+      "signedW": [
+        -3.6,
+        3.6
+      ],
+      "VAxisHoles": [
+        {
+          "U": 32,
+          "type": "cross"
+        },
+        {
+          "U": 40,
+          "type": "round"
+        },
+        {
+          "U": 48,
+          "type": "cross"
+        }
+      ]
+    },
+    "nominalToWorkLimit": {
+      "workMaxU": 28,
+      "gapU": 0.4,
+      "warning": "Not a fabrication/assembly tolerance or enough by itself; also fails stricter front edge U≥36.4. Check complete arm path and margin."
+    },
+    "outputs": [
+      {
+        "part": 15100,
+        "origin": "[40,j*(30+q),0]",
+        "VInputU": 40,
+        "UOutputSignedV": "30+q",
+        "signedW": 0
+      },
+      {
+        "part": 6536,
+        "origin": "[48,j*(46+q),0]",
+        "VInputU": 48,
+        "UOutputSignedV": "46+q",
+        "signedW": 8
+      }
+    ]
+  },
+  "gates": [
+    "The first pin fits a pair of round thin holes by geometry only; no positive torsional function inferred from pin lips. The second target connects two 4mm keyed layers plus the 8mm 6536 (16mm combined). A 32062 axle nominally covers the stack but ends flush; a sided cap would require a separately held structure, no locking is established.",
+    "Two output axes W/V-offset geometry and symmetry are not actual host frame integration or servo travel. Check real U-axis catches, adequate interface overlap, full set of motion clearances, physical play and one-layer hold."
+  ],
+  "alternative2Hole": "Consider genuine 60483 thick 1x2 opposite one round / one keyed, U40/48, but its 8mm thickness cannot directly replace 4mm 6632 without shifting V outputs and choosing new seat geometry. Do not treat 41677 pair of keyed holes as one round/one keyed."
+}
