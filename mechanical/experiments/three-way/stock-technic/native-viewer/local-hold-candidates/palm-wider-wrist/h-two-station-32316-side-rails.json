@@ -1117,7 +1117,53 @@
               ]
             ],
             "terminal": "Two outer stations per cap take load through 15100 to transverse OEM 64178 ends, not to the four middle pins being protected. All four independent ties had only the intended eye and cap rigid intersections when individually tested. Inner options Z64/120 intersect the protected pins; ruled out.",
-            "limits": "Cap ties can still pull out unless an actual independent positive restraint or cross-axis capture is provided. Complete multi-step service path and reaction/loaded testing remain. Molded spacing and 0.4mm are nominal."
+            "limits": "Cap ties can still pull out unless an actual independent positive restraint or cross-axis capture is provided. Complete multi-step service path and reaction/loaded testing remain. Molded spacing and 0.4mm are nominal.",
+            "service": {
+              "thirdPartSamplesPerPin": 10,
+              "outerPinsThreePathsClear": [
+                "X32/Z48",
+                "X32/Z136",
+                "X64/Z136"
+              ],
+              "blockedPath": {
+                "pin": "X64/Z48",
+                "sign": -1,
+                "firstSample_mm": 12,
+                "against": "x-p-shell-rim0-v1",
+                "witness": [
+                  64.22962,
+                  -13.64566,
+                  35.6
+                ]
+              },
+              "protectedPinConditionallyStopped": {
+                "headTravelTest_mm": [
+                  0.2,
+                  0.39,
+                  0.4,
+                  0.41,
+                  0.45,
+                  0.5,
+                  0.6,
+                  0.8,
+                  1
+                ],
+                "noStrictCrossThrough": 0.4,
+                "firstStrictCrossForAllFour": 0.41,
+                "frontWitness": [
+                  31.999019,
+                  -18.399805,
+                  59.599805
+                ],
+                "rearWitness": [
+                  31.999019,
+                  -13.600195,
+                  124.400195
+                ],
+                "limitation": "Presupposes caps and own ties physically retained; load and compliance not measured."
+              },
+              "status": "HOLD, no complete monotonic installed service path for forward X64 cap pin with full X cup kept."
+            }
           }
         }
       }
