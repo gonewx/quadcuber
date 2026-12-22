@@ -1,0 +1,40 @@
+{
+  "status": "HOLD",
+  "sources": {
+    "flex": "https://library.ldraw.org/parts/9043",
+    "bracket": "https://library.ldraw.org/library/official/parts/32524.dat"
+  },
+  "scope": "Positive-W rebuild only; not tested and not the old clamp/287-part scene",
+  "flex": {
+    "part": 45590,
+    "quantity": 2,
+    "localHoleLines": "X0/20 and Y0 LDU; Z-axis through thickness -10..10 LDU",
+    "layout": "Put local X along +W and local Z along U; each site U132 and V48 or V80, inner eye W6.4 and outer W14.4",
+    "outerProjectedW": 18,
+    "conservativeHalfWidthV": 9.472,
+    "observation": "The source itself identifies this as flexible; magnitude and sign of usable deformation, hold under load, creep, long-term durability and retained stroke require measurement. The nominal leaf touches only at the carriage's negative-datum extreme; this is not a positive preload setting, and that endpoint uses simplified rigid projection."
+  },
+  "anchor": {
+    "part": 32524,
+    "centre": "[140,64,14.4]",
+    "rotationColumns": "[Z,X,Y]",
+    "independentFlexConnections": [
+      "V48/W14.4 along U",
+      "V80/W14.4 along U"
+    ],
+    "candidateSeparateFrameRoots": [
+      "V40/W14.4 along U",
+      "V88/W14.4 along U"
+    ],
+    "realBoundingW": [
+      10.8,
+      18
+    ],
+    "blocking": "These U holes are true but no independently grounded old frame at W14.4 is established and that station is off the ordinary 8 mm frame lattice. Need real complete new wall/adaptor and anti-pull, not assumed fixed from hole alignment."
+  },
+  "checks": [
+    "Old positive W region at W12..18 not proven open; if occupied the wall must be redesigned without moving unverified shared parts.",
+    "Very specifically measure spring-facing clearance and max/min forces at both sites across 4.025mm movement and ±torque; both contacts must remain loaded and the hard datum, not rubber, bears the twist.",
+    "Verify all contacts, tool accessibility, lateral stops, approach/service paths, and actual component stock before any physical design release."
+  ]
+}
