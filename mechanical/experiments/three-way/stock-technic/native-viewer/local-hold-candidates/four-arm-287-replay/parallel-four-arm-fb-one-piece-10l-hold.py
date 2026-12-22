@@ -227,7 +227,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
    z=sz*(32+dz);z2=z-8*sz
    out.append(('32524_central',M('32524',XQ,[56,0,z2])))
    for x in ([56,64] if args.fb_crossbar_hold else [40,48]):
-    n=('32073' if x==56 else '3706') if args.fb_crossbar_hold else '3707'
+    n='32073' if args.fb_crossbar_hold else '3707'
     out.append(('front_cross',M(n,YQ,[x,0,z2])))
 
   for sz in [-1,1]:
@@ -319,8 +319,9 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     OLD.append((str(idx)+'-'+p.name,C.world(p)@ff.T@CM))
    N+=pins
    assembly_hits=[]
-   for ii,(n,T) in enumerate([] if args.emit_overlay_poses else N):
-    for m,V in out+N[:ii]+OLD:
+   cand=out+N
+   for ii,(n,T) in enumerate([] if args.emit_overlay_poses else cand):
+    for m,V in cand[:ii]+OLD:
      if h:=G.strict(T,V):assembly_hits.append([n,m,h['world_mm']])
    chosen['fb_crossbar_hold']=dict(added_part_count=len(N),total_part_count=len(N)+len(out),
        removed_original_fb_carrier_indices=[98,99,100,101,102,103,104,107,108,109,110,111,112,113], strict_crossbar_witnesses=assembly_hits, axle_intervals=axles, coincident_axle_intervals=overlaps,
