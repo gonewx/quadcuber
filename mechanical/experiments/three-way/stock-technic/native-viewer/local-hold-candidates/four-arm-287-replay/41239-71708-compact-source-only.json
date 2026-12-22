@@ -1,0 +1,83 @@
+{
+  "status": "HOLD",
+  "scope": "Separate source-only alternative; not part of the verified 287-piece replay.",
+  "units": "mm",
+  "sources": {
+    "carrier": "https://library.ldraw.org/library/official/parts/41239.dat",
+    "bridge": "https://library.ldraw.org/library/official/parts/71708.dat",
+    "bridgeSubpart": "https://library.ldraw.org/library/official/parts/s/71708s01.dat",
+    "bore": "https://library.ldraw.org/library/official/p/axl3hole.dat",
+    "pin": "https://library.ldraw.org/library/official/parts/4519.dat",
+    "pinShaft": "https://library.ldraw.org/library/official/p/axlehol8.dat"
+  },
+  "layout": {
+    "carrier41239": {
+      "origin": "[88,j*(40+q),0]",
+      "rotation": "same as native 40490",
+      "uHoles": [
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ],
+      "uExtent": [
+        36.4,
+        139.6
+      ]
+    },
+    "bridge71708": {
+      "origin": "[120,j*(48+q),0]",
+      "rotationColumns": "[-j*Z,j*Y,X]",
+      "bores": [
+        {
+          "u": 120,
+          "w": 0,
+          "axis": "V",
+          "profile": "cross; 4519 nominal clock must align"
+        },
+        {
+          "u": 120,
+          "w": -8,
+          "axis": "V",
+          "profile": "round; aligns with 60483 keyed bore"
+        },
+        {
+          "u": 128,
+          "w": 0,
+          "axis": "V",
+          "profile": "round; aligned with 41239 round bore"
+        },
+        {
+          "u": 136,
+          "w": 0,
+          "axis": "V",
+          "profile": "round; aligned with 41239 round bore"
+        }
+      ],
+      "uMax": 139.6,
+      "signedWMin": -11.6,
+      "nearestKnownGuardSignedW": -12,
+      "nominalSingleGuardWGap": 0.4
+    },
+    "axis4519": {
+      "orientationColumns": "[j*Y,-j*X,Z]",
+      "clockEvidence": "The axle primitive extends along local X/Z before part transforms; the final 4519 body cross lies along U/W at the proposed V-axis pose. The final 71708 bore cross also lies along U/W (relative clock 0 modulo 90 degrees). At matching clock both nominal tip radii are 6 LDU (2.4 mm); hole concave corner coordinate 2.5 LDU versus axle arm-side coordinate 2 LDU. This checks orientation and a few sectional landmarks only. It establishes no strictly positive minimum profile clearance, no full exact containment, and no measured fit."
+    }
+  },
+  "validation": [
+    "Rebuild true OEM geometry with exact dependency revision and check both mirrors across q; examine fixed return at 0.4 mm nominal and entire local mechanism, not just two projections.",
+    "Sweep V-axis installation/removal and clock error for 4519 in the newly introduced key at U120/W0, plus U120/W-8 short axle; classify intended seating contact separately from non-pair interference.",
+    "Verify two independent U128/U136 fasteners have bilateral mechanical retention, an accessible reversible release sequence, and positive contacts rather than round-hole alignment or friction.",
+    "Demonstrate load transfer from 60483 through 71708 and both new roots, without transmitting through the protected 60485; verify continuous adjacent-layer, wiring and load interaction separately."
+  ],
+  "verified": "public source hole table and nominal outermost projected dimensions only; no locally executed mesh fit, no CAD collision or physical validation"
+}
