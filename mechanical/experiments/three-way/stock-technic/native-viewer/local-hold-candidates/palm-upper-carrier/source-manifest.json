@@ -930,6 +930,110 @@
               "Z": 40
             },
             "status": "HOLD_SOURCE_WALL_COVERAGE_ONLY_NO_INDEPENDENT_FRAME_OR_SERVICE"
+          },
+          "gridCapUpperBridgeCandidate": {
+            "status": "HOLD_POSITIVE_STOP_SURFACE_AND_LOCAL_NONMATING_SCREEN_ONLY",
+            "parent": "upper",
+            "corrected15100": {
+              "position": [
+                72,
+                24,
+                40
+              ],
+              "rawAxisOrdering": "(x,y,z) -> (-x,-z,-y)",
+              "ringEyeAxis": {
+                "axis": "Z",
+                "X": 72,
+                "Y": 24
+              },
+              "studExtentX": [
+                60,
+                68
+              ],
+              "meshTriangles": 738,
+              "precedingP68Orientation": "retracted (eye misses target)"
+            },
+            "transfer43857": {
+              "position": [
+                76,
+                24,
+                48
+              ],
+              "rawAxisOrdering": "(x,y,z) -> (z,x,y)",
+              "holeAxes": {
+                "axis": "Z",
+                "X": [
+                  72,
+                  80
+                ],
+                "Y": 24
+              },
+              "meshTriangles": 696
+            },
+            "cap32525": {
+              "position": [
+                80,
+                0,
+                40
+              ],
+              "rawAxisOrdering": "(x,y,z) -> (x,z,-y)",
+              "nearWallX": 76.4,
+              "meshTriangles": 4620
+            },
+            "testedPositivePairStrictTriangleInteriorIntersections": {
+              "pinBeam": {
+                "n": 24,
+                "w": [
+                  61.67697701903992,
+                  25.259878732753112,
+                  41.98919956454724
+                ]
+              },
+              "pinHead": {
+                "n": 0
+              },
+              "pinBridge": {
+                "n": 0
+              },
+              "pinCap": {
+                "n": 0
+              },
+              "bridgeCap": {
+                "n": 0
+              },
+              "bridgeHead": {
+                "n": 0
+              },
+              "capDisplacements": [
+                {
+                  "dx": 0,
+                  "n": 0
+                },
+                {
+                  "dx": 0.4,
+                  "n": 0
+                },
+                {
+                  "dx": 0.45,
+                  "n": 88,
+                  "w": [
+                    76.4,
+                    32,
+                    42.4
+                  ]
+                },
+                {
+                  "dx": 0.5,
+                  "n": 88,
+                  "w": [
+                    76.4,
+                    32,
+                    42.4
+                  ]
+                }
+              ]
+            },
+            "caveat": "Known initial 15100/mother circular mouth intersects; nominal intended pressure fit not equivalent to practical insertion. All stops/bridge parts still need independent axial capture of Z pins, verified service access and another anchored constraint or real frame. No equipped motor collision/loads/negative mirror/hardware."
           }
         }
       }
