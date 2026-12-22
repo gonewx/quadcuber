@@ -1,0 +1,68 @@
+{
+  "status": "HOLD",
+  "baseline_split_revision": "dbe58a443119c372d3fcedaf407078ddeaadbf4e",
+  "coordinate": "XYZ, both y and z may be mirrored, q added outward in z",
+  "changes": [
+    [
+      "retain_side_input",
+      "32523",
+      48,
+      24,
+      16
+    ],
+    [
+      "keep_branch_outboard",
+      "6536",
+      56,
+      32,
+      24
+    ],
+    [
+      "keep_branch_snap",
+      "2780",
+      56,
+      28,
+      16
+    ],
+    [
+      "add_Z_staggered_return",
+      "6536",
+      56,
+      24,
+      32
+    ],
+    [
+      "add_rotor_side_snap",
+      "2780",
+      56,
+      28,
+      24
+    ],
+    [
+      "add_distinct_X_axis",
+      "3706",
+      76,
+      24,
+      32
+    ],
+    [
+      "replace_X96_common_beam",
+      "32525",
+      96,
+      0,
+      32
+    ]
+  ],
+  "basis": [
+    "Original 32524 to 32525 swap adds existing OEM grid holes at Y±24 (X-oriented) without removing original Y±8/16.",
+    "Coupled return 3706 nominal shaft depth through X56 support and X96 bridge ~7.8 mm each, no customized machining.",
+    "Existing direct rigid shoe through axle 3737 is removed in the spring branch. The stock outer 32062 and inner 4519 remain separate.",
+    "Trial endpoint truth: newly added staggered connector, 3706 and wider common bar showed only intended original 2780/subpart coincident-joint witnesses. Full neutral complete side assembly, simultaneous opposite springs, physical scale tolerance, hard capture and loaded run are separate gates."
+  ],
+  "required": [
+    "Independently secure front/rear axle travel and 1mm separate shoe normal compliance",
+    "Preserve stiff tangent anti-rotation path without allowing it to carry normal travel under nominal deflection",
+    "Evaluate entire head as well as all adjacent heads with real supported axis class",
+    "Verify contact normals and load before withdrawing tray or turning R layer"
+  ]
+}
