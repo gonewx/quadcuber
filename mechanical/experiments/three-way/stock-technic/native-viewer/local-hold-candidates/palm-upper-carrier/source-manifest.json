@@ -180,7 +180,57 @@
           20
         ]
       ],
-      "status": "HOLD_NO_POSITIVE_BIDIRECTIONAL_RETENTION"
+      "status": "HOLD_NO_POSITIVE_BIDIRECTIONAL_RETENTION",
+      "independentTieAxles": {
+        "part": "32073.dat",
+        "parent": "upper",
+        "axis": "Z",
+        "axisCentersXY": [
+          [
+            40,
+            24
+          ],
+          [
+            40,
+            -24
+          ]
+        ],
+        "bboxPositive": {
+          "X": [
+            37.6,
+            42.4
+          ],
+          "Y": [
+            21.6,
+            26.4
+          ],
+          "Z": [
+            -20,
+            20
+          ]
+        },
+        "bboxNegative": {
+          "X": [
+            37.6,
+            42.4
+          ],
+          "Y": [
+            -26.4,
+            -21.6
+          ],
+          "Z": [
+            -20,
+            20
+          ]
+        },
+        "staticRingTriangles": 2916,
+        "staticRingBoundaryTriangleIntersectionsPositive": 0,
+        "staticRingBoundaryTriangleIntersectionsNegative": 0,
+        "movingUpperDialPairCount": 18,
+        "minimumAxialGapMm": 1.6,
+        "rareBasis": "Static ring triangles clipped against closed axle AABBs. All moving solids use exact axial exclusion only.",
+        "limitation": "Axles are flush, not load closure. Both ends lack independently anchored physical stops; no positive capture or force proof."
+      }
     }
   },
   "remaining": [
