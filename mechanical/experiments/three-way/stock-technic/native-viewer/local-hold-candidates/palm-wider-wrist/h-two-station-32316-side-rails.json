@@ -2364,7 +2364,103 @@
         ],
         "evidence": "Each rear station 6 scoped designated pair crossings (true rotor anchor included), no other strict crossing. Wide ear alone at X116 or X120 gives zero 72 angles per mirror versus 20T. X120 is preferred standard pitch. X axis exists at two Y±8 stations, separated from Y±16 rotor pins. No axial hard retention or actuator preload proven."
       },
-      "pending": "Tail web now needs adjacent X136 root and connection to unchanged X120 cross spoke. Rerun integrated previous static checks and all motion after that. No concurrent handoff, R U R' U' or solve established."
+      "pending": "Tail web now needs adjacent X136 root and connection to unchanged X120 cross spoke. Rerun integrated previous static checks and all motion after that. No concurrent handoff, R U R' U' or solve established.",
+      "rearWeb136": {
+        "status": "HOLD",
+        "parts": [
+          [
+            "32524",
+            [
+              136,
+              "+/-24",
+              "+/-40"
+            ]
+          ],
+          [
+            "32523",
+            [
+              128,
+              "+/-24",
+              "+/-64"
+            ]
+          ],
+          [
+            "2780",
+            [
+              132,
+              "+/-24",
+              "+/-32"
+            ]
+          ],
+          [
+            "2780",
+            [
+              132,
+              "+/-24",
+              "+/-48"
+            ]
+          ],
+          [
+            "6558",
+            [
+              128,
+              "+/-24",
+              "+/-56"
+            ]
+          ],
+          [
+            "2780",
+            [
+              132,
+              "+/-24",
+              "+/-64"
+            ]
+          ]
+        ],
+        "scope": "Four stations, nine designated strict intersections each including X120 spoke → 6558 → X128 and X136. 6558 gives 3-layer longitudinal alignment, not verified hard retention."
+      },
+      "extendedDynamicRejection": {
+        "status": "REJECTED_WITH_ORIGINAL_FIXED_X_GUIDES",
+        "firstWitnesses": [
+          {
+            "Xslide": 0,
+            "roll": 150,
+            "part": "outer80",
+            "fixed": "x-guide1-1",
+            "mm": [
+              76.912905,
+              44,
+              51.410236
+            ]
+          },
+          {
+            "Xslide": 0,
+            "roll": 165,
+            "part": "spoke72",
+            "fixed": "x-guide1-1",
+            "mm": [
+              75.6,
+              44,
+              44.624351
+            ]
+          }
+        ],
+        "trueBounds": {
+          "originalXGuideRadii": [
+            62.508879,
+            73.256809
+          ],
+          "correctedForeSpokeRadii": [
+            53.458021,
+            90.386725
+          ],
+          "correctedOuter80Radii": [
+            25.322395,
+            77.304576
+          ]
+        },
+        "positiveZscope": "52 moving pieces with 54 strict designated internal crossings, plus 2 original rotor hole crossings per that Z side. Scoped motor, stationary ring, front/back fixed X guides and Z reconstruction passed first frame. Negative Z full-pair comparison was not claimed; environment OOM."
+      }
     }
   }
 }
