@@ -608,6 +608,106 @@
           "strictFixedPartAndMatchedRingCross": 0
         },
         "limitation": "Wrist face in this reconstruction can physically block motion toward -Z by contact geometry, not verified as a working thrust bearing or verified durable. The +Z movement remains geometrically unrestrained in every measured point, so axial tooth-band overlap can degrade before any stop. The EV3 output is not a fixed axial stop."
+      },
+      "reframedJointShift": {
+        "status": "HOLD",
+        "commonShiftedParts": [
+          "18938",
+          "18939",
+          "32269"
+        ],
+        "shiftZ": 3.2,
+        "pinionZ": 60.8,
+        "turntableZ": 59.2,
+        "axialGapToShaftHead": 4,
+        "gearOuterBandOverlap": 3.600184,
+        "oldF72CollisionAngles": [
+          55,
+          61
+        ],
+        "first": [
+          0.6,
+          [
+            12.005953,
+            -16.029938,
+            68.017536
+          ]
+        ],
+        "gearToothStrictCrossAt61": 0,
+        "frontCandidateSplit": {
+          "parts": [
+            "32523",
+            "32523"
+          ],
+          "origins": [
+            [
+              40,
+              -16,
+              72
+            ],
+            [
+              40,
+              16,
+              72
+            ]
+          ],
+          "localBasis": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "rotorSamples": 24,
+          "strictCrossFound": 0,
+          "retained": false,
+          "reason": "No validated load connection to H mounts."
+        },
+        "frontCandidateSingle": {
+          "part": "64179",
+          "origins": [
+            [
+              40,
+              0,
+              76
+            ],
+            [
+              40,
+              0,
+              80
+            ]
+          ],
+          "localBasis": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "rotorSamplesEach": 24,
+          "strictCrossFound": 0,
+          "reasonHold": "Need new independent roots and a full late-install and reverse sequence; do not inherit attachment from earlier F72. Static ring anchor, thrust faces, OEM cube grips and front cup not completed."
+        }
       }
     }
   }
