@@ -563,6 +563,51 @@
           ]
         },
         "limits": "Actual spindle and EV3 only for isolated late assembly. Clocking is sensitivity in frozen CAD, not a measured fit/tolerance, load capacity or verified hard stop."
+      },
+      "singleSidedThrust": {
+        "status": "HOLD",
+        "fixedWrist": [
+          "40490",
+          "wrist-extension48-48",
+          [
+            40,
+            -4,
+            48
+          ]
+        ],
+        "testClock": {
+          "ring": 4,
+          "spindle": -12,
+          "pinion": -3
+        },
+        "negativeWitness": [
+          -0.05,
+          "wrist-extension48-48",
+          [
+            37.45444,
+            0.541075,
+            51.95
+          ]
+        ],
+        "nominalNoStrictCross": true,
+        "pushPositive": {
+          "samples": [
+            0.05,
+            0.2,
+            0.4,
+            0.8,
+            1.2,
+            2,
+            3,
+            4,
+            4.8,
+            5.6,
+            6.4
+          ],
+          "axleAndPinionBothAdvanced": true,
+          "strictFixedPartAndMatchedRingCross": 0
+        },
+        "limitation": "Wrist face in this reconstruction can physically block motion toward -Z by contact geometry, not verified as a working thrust bearing or verified durable. The +Z movement remains geometrically unrestrained in every measured point, so axial tooth-band overlap can degrade before any stop. The EV3 output is not a fixed axial stop."
       }
     }
   }
