@@ -349,13 +349,13 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
    N+=pins
    assembly_hits=[]
    cand=out+N
-   for ii,(n,T) in enumerate([] if args.emit_overlay_poses else cand):
+   for ii,(n,T) in enumerate([] if args.emit_overlay_poses or args.guide_flex_hold else cand):
     for m,V in cand[:ii]+OLD:
      if h:=G.strict(T,V):assembly_hits.append([n,m,h['world_mm']])
    chosen['fb_crossbar_hold']=dict(added_part_count=len(N),total_part_count=len(N)+len(out),
        removed_original_fb_carrier_indices=[98,99,100,101,102,103,104,107,108,109,110,111,112,113], strict_crossbar_witnesses=assembly_hits, axle_intervals=axles, coincident_axle_intervals=overlaps,
        status='HOLD: check hard axle captures, complete whole-machine geometry and physically validate reaction forces')
-   out+=N
+   if not args.guide_flex_hold:out+=N
   if args.guide_flex_hold:
     flex_by_side=[]
     placed_before_flex=len(placements)
@@ -363,7 +363,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     for sz,sy in itertools.product([-1,1],repeat=2):
      z=sz*(32+dz)
      RR=RUB if sz>0 else C.m.rot_x(180)@RUB
-     R=M('45590',RR,[32,16*sy,z])
+     flexible_body=M('45590',RR,[32,16*sy,z])
      sho=M('32523',Q,[24,16*sy,z])
      V=M('32062',np.eye(3),[28,16*sy,z])
      QV=np.array([[0,1,0],[-1,0,0],[0,0,1]])
@@ -373,9 +373,9 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      XP=np.array([[0,0,1],[0,1,0],[-1,0,0]])
      extensions=[]
      for xx in [40,48]:
-      S=M('6536',np.array([[1,0,0],[0,0,sz],[0,-sz,0]]),[xx,8*sy,z-8*sz])
+      inner_trial_body=M('6536',np.array([[1,0,0],[0,0,sz],[0,-sz,0]]),[xx,8*sy,z-8*sz])
       Pin=M('32062',C0,[xx,12*sy,z-16*sz])
-      extensions.extend([('inner_bracket6536',S),('new_mediumY32062',Pin)])
+      extensions.extend([('inner_bracket6536',inner_trial_body),('new_mediumY32062',Pin)])
      for xx in [40,48]:
       J=M('6536',np.array([[1,0,0],[0,0,sz],[0,-sz,0]]),[xx,16*sy,z-8*sz]); extensions.append(('input-6536',J))
      RY=np.array([[0,0,1],[0,1,0],[-1,0,0]])
@@ -391,7 +391,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      J=M('2780',C0,[56,28*sy,z-8*sz])
      XA=M('3706',np.eye(3),[76,24*sy,z]);
      AB=M('32525',CY,[96,0,z])
-     own=[('45590',R),('shoe',sho),('short32062-shoe',V),('separate4519',T),('true_outside_3L',T0)]+extensions+extP+[('branch-to-return6536',A4),('branch-pin2780',P4),('stagger6536',K),('stagger-Pin2780',J),('rear_X3706',XA),('new_wider_X96_32525',AB)]
+     own=[('45590',flexible_body),('shoe',sho),('short32062-shoe',V),('separate4519',T),('true_outside_3L',T0)]+extensions+extP+[('branch-to-return6536',A4),('branch-pin2780',P4),('stagger6536',K),('stagger-Pin2780',J),('rear_X3706',XA),('new_wider_X96_32525',AB)]
      flex_by_side.extend(own if sy==-1 else [(nm,mm)for nm,mm in own if nm!='new_wider_X96_32525'])
     base_keep=[(n,T) for n,T in out+N if n not in ('crossbar32524','fb_integrated_X3737','innerFB3706')]
     for sz,sy in itertools.product([-1,1],repeat=2):
@@ -467,15 +467,14 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     bounds=[(l,T,T.min(axis=(0,1)),T.max(axis=(0,1))) for l,T in allv]
     posts=[(l,T,T.min(axis=(0,1)),T.max(axis=(0,1))) for l,T in OLD]
     for jj,(n,V,lo,hi) in enumerate([] if args.emit_overlay_poses else bounds):
-     for m,W,L,H in bounds[:jj]+posts:
+     for m,other_mesh,L,H in bounds[:jj]+posts:
       if np.any(lo>H) or np.any(L>hi):continue
-      if a:=G.strict(V,W):pairs.append([n,m,a['world_mm']])
+      if a:=G.strict(V,other_mesh):pairs.append([n,m,a['world_mm']])
     chosen['guide_flex_hold']['parts']=[dict(geom_placements[id(mesh)],role=name) for name,mesh in allv]
     chosen['guide_flex_hold']['strict_witnesses']=pairs
     chosen['guide_flex_hold']['required']=['independent bidirectional captures','full moving vs fixed guides','actual elastic load measurement','whole robot roll and loaded handoff','real solve']
-    if args.guide_flex_hold:
-     print(json.dumps(chosen,ensure_ascii=False,separators=(',',':') if args.emit_overlay_poses else None))
-     continue
+    print(json.dumps(chosen,ensure_ascii=False,separators=(',',':') if args.emit_overlay_poses else None))
+    continue
   pairs=[]
   for i,(n,V) in enumerate([] if args.emit_overlay_poses else out):
    for m,T in out[:i]:
