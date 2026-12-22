@@ -1,0 +1,5 @@
+# Real material constraints on lower-cup rollers
+
+The actual complete 2026-11 LDraw source for tyre 50951 (alias 50945) plus 42610 was expanded in a 119-instance test. At axis centre ±100 LDU its maximum X radius is 19.0008, giving nearest material at ±80.9992 rather than the ±73 target; it cannot meet the lost turn target without a mechanically located offset. On the first unmounted horizontal axle trial the true tire spans Z[-119.0008,-80.9992] at center Z=-100, which extends below the layer separation target but also upward past the lowest-layer upper boundary (around Z=-115.6) by 3.4 LDU. Do not reuse that horizontal orientation.
+
+Next use vertical axis so its operative OD is in the XY plane and only 16 LDU true width is vertical. Choose an OEM part with measured radial limit 26–29 LDU at actual 39790 transverse mount X±100; preserve actual finite same-layer penetrations, independent roots and no lossy axle slop assumption. The bottom layer remains the only intersection allowed once upper pressure is seated; no load proof from a datum.
