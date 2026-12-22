@@ -1,0 +1,6 @@
+# Simplified stock cup floor: exact service and centre mounting gate
+
+- 15-piece source f13fc1e2076f762a46d59ab40b0c70e54870ce74. Service script c69e0b6ff3ee35796bee4245c58800a95a0eb56f.
+- Two genuine 3708 axles independently travelled from +220 LDU to zero in 2 LDU increments, 111 samples each. The other axle and both of its collars remained present. Removed only the two collars belonging to the moving axle. 15 true OEM closures and no missing primitive. Zero strict surface crossings in both paths. Reversing the same sampled transforms gives removal with same caveats; not a loaded hard-retention proof.
+- Existing floor axle axes are world X at Y=-50/+50, Z=-60. Author-inspired centre red spine drive axle axes are world Y at X=-20/+20, Z=-20. Do not run one pin through an orthogonal crossing or move the shaft itself to meet the floor.
+- 60483 is not a single adapter: its two axes are parallel, one keyed and one round, and only 20 LDU apart. 6536 is orthogonal but changes axis by one genuine 20-LDU pitch while the layers differ 40 LDU and have different X/Y station grids. Neither may be called an absolute direct mount. A new two-ended lower saddle with independent cross-bracing requires exact stock hole transforms and full ZIP collision clearance.
