@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "status": "HOLD_REJECTED_SINGLE_6536_BRIDGE",
+  "referenceCommit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "coordinates": "upper parent RH mm; LDraw preprocessing maps raw [x,y,z] to .4*[x,-y,-z]",
+  "source": [
+    "mechanical/experiments/three-way/in-hand/model.js",
+    "mechanical/inputs/baseline-machine-899.mpd",
+    "https://library.ldraw.org/parts/15118",
+    "https://library.ldraw.org/parts/15130",
+    "https://library.ldraw.org/parts/15127"
+  ],
+  "placements": {
+    "motor": {
+      "part": "99455.dat",
+      "position": [
+        40,
+        0,
+        -40
+      ],
+      "quaternion": [
+        0,
+        0.7071067811865476,
+        0,
+        0.7071067811865476
+      ],
+      "reason": "Only alignment candidate, negative Y-axis angle reverses source shell depth."
+    },
+    "existingPinion": {
+      "part": "3648b.dat",
+      "position": [
+        48,
+        0,
+        -40
+      ],
+      "quaternion": [
+        0,
+        0.7071067811865476,
+        0,
+        0.7071067811865476
+      ]
+    },
+    "shaftBridgeDiagnostic": {
+      "part": "3706.dat",
+      "center": [
+        40,
+        16,
+        -20
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "actualEndsZ": [
+        -43.8,
+        3.8
+      ],
+      "clock": "not selected"
+    }
+  },
+  "holes": {
+    "mediumAxialFrontCenters": [
+      [
+        40,
+        0,
+        -32
+      ],
+      [
+        40,
+        8,
+        -40
+      ],
+      [
+        40,
+        -8,
+        -40
+      ]
+    ],
+    "mediumAxialDirection": [
+      1,
+      0,
+      0
+    ],
+    "stationaryRingAxesOrigins": [
+      [
+        40,
+        16,
+        0
+      ],
+      [
+        40,
+        -16,
+        0
+      ]
+    ],
+    "stationaryRingAxesDirection": [
+      0,
+      0,
+      1
+    ]
+  },
+  "rejections": [
+    "6536 true orthogonal hole offset 8 mm aligns infinite axes only. Center X40 would overlap the motor-side axial occupied interval by 4 mm; moving to X44 eliminates that axial overlap but misaligns real ring line X40 by 4 mm. No verified same-grid half-offset restoration.",
+    "3706 axle with arm normal clocked to a 16-gon connhol3 flat has approx 0.046 mm geometric overlap. This one clock does not rule out all other clocks or establish compliant fit.",
+    "No proof of independent dual mounting on stationary upper, physical retention, shell clearance, alignment under load, simultaneous motion or torque."
+  ],
+  "next": "Find a genuinely fixed independent wrist-frame support or a physically validated half-offset stock topology; do not stretch the coaxial shaft to resolve a lateral offset."
+}
