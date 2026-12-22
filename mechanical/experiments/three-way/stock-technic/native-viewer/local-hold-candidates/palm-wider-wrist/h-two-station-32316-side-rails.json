@@ -1411,5 +1411,170 @@
       ]
     },
     "method": "Strict noncoplanar OEM triangle-edge intersections against diagnostic first-frame geometry; one collision is sufficient to reject the fixed roll pose. Does not test loads, grip, or a park-before-roll sequence."
+  },
+  "X0PalmFixedRootCandidate": {
+    "status": "HOLD",
+    "reference": "9bb5b011a217180fb24baedebac448d047749903",
+    "frame": {
+      "part": "64178",
+      "centers": [
+        [
+          0,
+          -64,
+          -48
+        ],
+        [
+          0,
+          -64,
+          48
+        ]
+      ],
+      "basis": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bounds": [
+        [
+          -4,
+          -107.6
+        ],
+        [
+          4,
+          -20.4
+        ]
+      ],
+      "nominal": "First frame with new Z halves and old retained background, no reported unintended intersections."
+    },
+    "firstDirectRoot": {
+      "part": "2780",
+      "centers": [
+        [
+          0,
+          -92,
+          -48
+        ],
+        [
+          0,
+          -92,
+          48
+        ]
+      ],
+      "basis": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "result": "Strict intersections only in named 64178/frame and corresponding original wrist-x-beam geometric mates. No load, install-path or hard retention passed."
+    },
+    "secondPath": {
+      "part": "32523",
+      "centers": [
+        [
+          8,
+          -88,
+          -56
+        ],
+        [
+          8,
+          -88,
+          56
+        ]
+      ],
+      "basis": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "pin": {
+        "part": "2780",
+        "centers": [
+          [
+            4,
+            -88,
+            -64
+          ],
+          [
+            4,
+            -88,
+            64
+          ]
+        ],
+        "basis": "identity"
+      },
+      "result": "Mirrored [-8,+8] tested: strict intersections only pin-vs-64178 and pin-vs-32523 intended locations. Candidate 15100 down into original rail at [8,-88,+/-48] hits 32523 solid, not accepted. An independent second load path to chassis and positive pullout stops still required."
+    },
+    "rejectShortRail": {
+      "part": "32524",
+      "center": [
+        72,
+        -48,
+        -48
+      ],
+      "basis": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "closedZ": true,
+      "firstRecorded": {
+        "Xtravel": 0,
+        "Xroll": 20,
+        "obstacle": "negative Z rear bridge",
+        "pointMm": [
+          44.441659,
+          -27.933131,
+          -64.2095
+        ]
+      }
+    }
   }
 }
