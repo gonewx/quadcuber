@@ -690,6 +690,61 @@
           "conservativeMinimumZ": 36.4,
           "radialAxisRingGap": 5.698620425834033,
           "status": "Necessary design clearance; no actual cross-member installed, ears/positive capture unverified."
+        },
+        "positiveX44LocalContact": {
+          "meshClipping": {
+            "first": "6536",
+            "second": "32523",
+            "coplanarTriangleCounts": [
+              56,
+              168
+            ],
+            "oppositeWindingAreaMm2": 8.327364238088649,
+            "sameWindingAreaMm2": 0.000002420488385723729
+          },
+          "status": "Actual positive planar facing overlap only, not fit or load."
+        },
+        "offsetCarrierCandidate": {
+          "part": "43857.dat",
+          "positivePosition": [
+            56,
+            32,
+            36
+          ],
+          "negativePosition": [
+            56,
+            -32,
+            36
+          ],
+          "parent": "upper",
+          "nominalBoreAxes": {
+            "axis": "X",
+            "Z": [
+              32,
+              40
+            ]
+          },
+          "outerBounds": {
+            "X": [
+              52,
+              60
+            ],
+            "absoluteY": [
+              28.4,
+              35.6
+            ],
+            "Z": [
+              28.4,
+              43.6
+            ]
+          },
+          "radiusConservativeLowerBoundMm": 40.1636651713959,
+          "nextCrossMember": {
+            "atXMin": 60,
+            "zCentre": 40,
+            "status": "Proposed, not mesh tested; common axial edge at X60 needs radial clearance separately."
+          },
+          "status": "HOLD_SOURCE_BORE_AXIS_AND_BOX_ONLY"
         }
       }
     }
