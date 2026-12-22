@@ -758,6 +758,58 @@
           ],
           "strictNonmateIntersections": 0,
           "limits": "Two physically separate connections but the same line, therefore not torsion-fixed against rotation about X as standalone assembly. Need separate noncoaxial restraint/anchor, elastic pin seating and independent end retention. One initial 55615 orientation at sixteen poses is not a viable direct solid brace; all poses intersect H/side rails or existing drive parts, not an exhaustive part rejection."
+        },
+        "frame80To104RailAnchors": {
+          "status": "HOLD",
+          "rejected": "Add 2780 at Z104 without replacing pre-existing H/rail pins; overlapping nonmate pin witness [22.993475,1.836851,105.487703].",
+          "retainOriginalHFrontPins": [
+            [
+              28,
+              0,
+              72
+            ],
+            [
+              52,
+              0,
+              72
+            ]
+          ],
+          "relocatedInnerH2780": [
+            [
+              28,
+              0,
+              96
+            ],
+            [
+              52,
+              0,
+              96
+            ]
+          ],
+          "newFrameRail2780": [
+            [
+              20,
+              0,
+              80
+            ],
+            [
+              60,
+              0,
+              80
+            ],
+            [
+              20,
+              0,
+              104
+            ],
+            [
+              60,
+              0,
+              104
+            ]
+          ],
+          "nominalThirdPartIntersectionsForSixNewPoses": 0,
+          "clock": "All listed pins axis X. Frame joints on two distinct X lines 24mm apart. H-side rails connect to both frames, but neither frame is individually rotationally anchored with merely a coaxial pair. Need longitudinal closure/independent restraint and hard retention; do not infer fully stiff frame."
         }
       }
     }
