@@ -1,0 +1,39 @@
+{
+  "status": "HOLD_TERMINAL_REDESIGN_REQUIRED",
+  "units": "mm",
+  "legacyCommit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "source": "mechanical/experiments/three-way/turntable/scene.js",
+  "original": {
+    "pins": "four 2780 per side at X=±40, Y=16 and 32, Z=±8; axis X, actual axial span 16 mm",
+    "jawRod": {
+      "part": "32525",
+      "centersX": [
+        -44,
+        44
+      ],
+      "thicknessXMM": 8,
+      "nominalInnerFacesX": [
+        -40,
+        40
+      ]
+    },
+    "nearestStopXMM": 28.4
+  },
+  "trial": {
+    "transplant": "whole original OEM gripper end inboard 8 mm to preserve tread and stop relationship",
+    "pinCenterAbsX": 32,
+    "outerTipAbsX": 40,
+    "legacyMountPositiveAxialEngagementMM": 0,
+    "nominalHardWallContactOpeningMM": 7.6,
+    "sourceLegalOpening": [
+      0,
+      16
+    ],
+    "scope": "No full terminal transplant to original rods; cannot assert a real attachment merely because the virtual jaw would now reach the ideal cube."
+  },
+  "limits": [
+    "Need a real two-point stock terminal anchor with physical shoulders and phase/static/service validation.",
+    "Do not replace with custom piece, extend servo past prior limit, or add unspecified long pins through extra layers.",
+    "Original bowl, gear, upper grip load and real overthrow not certified. No hardware."
+  ]
+}
