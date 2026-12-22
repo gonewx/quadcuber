@@ -1769,6 +1769,130 @@
       },
       "status": "HOLD",
       "terminal": "Stock key in the second hole at Y=front tip root +/-8, Z=+/-16 reaches two local seats. No strict crossings with selected Z-window parts in scoped per-finger checks. The next seat's structural root, assembly, independent axial retention and clip force remain absent; 4519 no-crossing was only a nominal shape comparison. Y=-0.4 is the current ideal cube datum, not a manufactured spacer."
+    },
+    "forebridge": {
+      "status": "HOLD",
+      "coordinates": "Per t and s in {-1,1}, all millimetres. Geometry only at ideal cube maximal X=28.05, with y=8*t (no previous -0.4 datum mixed in).",
+      "parts": [
+        [
+          "87083",
+          [
+            43.85,
+            "8*t",
+            "16*s"
+          ]
+        ],
+        [
+          "41677",
+          [
+            57.05,
+            "8*t",
+            "16*s"
+          ],
+          "second key outward in Y"
+        ],
+        [
+          "4519",
+          [
+            62,
+            "16*t",
+            "16*s"
+          ]
+        ],
+        [
+          "11478",
+          [
+            66,
+            "16*t",
+            "32*s"
+          ],
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ]
+        ],
+        [
+          "32524",
+          [
+            72,
+            "16*t",
+            "40*s"
+          ],
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ]
+        ],
+        [
+          "32525",
+          [
+            64,
+            "32*t",
+            "56*s"
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        ],
+        [
+          "2780",
+          [
+            68,
+            "16*t",
+            "32*s"
+          ]
+        ],
+        [
+          "2780",
+          [
+            68,
+            "16*t",
+            "56*s"
+          ]
+        ]
+      ],
+      "tests": "Four 8-part station meshes; exactly five intended strict hits per station (headed axle/seat, and the two round pins each at two intended holes). No unwanted crossings with scoped Z-window rebuild and tested EV3, pinion, stationary X ring, centerline palm. 4519 and the thin plates show no strict mesh crossings at keyed nominal positions; this was not verification of preload, key contact, or retention.",
+      "open": "No positive retention, end-to-end load seating, subassembly removal, torsional loading, or three-size contact. Opposing Y/Z pair full checks pending. 56.0 and 55.9 at the same X end position have 0.05 or 0.10 mm gap at an ideal centered cube."
     }
   }
 }
