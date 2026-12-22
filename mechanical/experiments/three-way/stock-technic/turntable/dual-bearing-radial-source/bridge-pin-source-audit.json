@@ -1,0 +1,228 @@
+{
+  "status": "HOLD_STATIC_ONLY",
+  "units": "LDU",
+  "meshSources": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "native": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+    "pin": "mechanical/experiments/three-way/stock-technic/turntable/independent-dock/carrier51-zero.mpd"
+  },
+  "poseDefinition": "Candidate given x,Z,Y,s maps official 32054 local (u,v,w) to (x-s*v,Y+s*(u+10),Z+w). Y is collar plane; s is insertion sign.",
+  "correctedSeatChecks": [
+    {
+      "x": -160,
+      "Z": 100,
+      "Y": 250,
+      "s": 1,
+      "BB": [
+        [
+          -169,
+          -151
+        ],
+        [
+          230,
+          290
+        ],
+        [
+          91,
+          109
+        ]
+      ],
+      "found": [
+        {
+          "n": "top",
+          "count": 112,
+          "first": [
+            -156.60496393200296,
+            268,
+            95.19096393200296
+          ]
+        },
+        {
+          "n": "near",
+          "count": 112,
+          "first": [
+            -156.429,
+            272,
+            104.985
+          ]
+        }
+      ]
+    },
+    {
+      "x": -180,
+      "Z": 120,
+      "Y": 270,
+      "s": 1,
+      "BB": [
+        [
+          -189,
+          -171
+        ],
+        [
+          250,
+          310
+        ],
+        [
+          111,
+          129
+        ]
+      ],
+      "found": [
+        {
+          "n": "foundation",
+          "count": 112,
+          "first": [
+            -175.23406971677753,
+            303.6173,
+            123.45953568322246
+          ]
+        },
+        {
+          "n": "near",
+          "count": 112,
+          "first": [
+            -184.76593028322247,
+            276.3827,
+            123.45953568322247
+          ]
+        }
+      ]
+    },
+    {
+      "x": -160,
+      "Z": 220,
+      "Y": 330,
+      "s": -1,
+      "BB": [
+        [
+          -169,
+          -151
+        ],
+        [
+          290,
+          350
+        ],
+        [
+          211,
+          229
+        ]
+      ],
+      "found": [
+        {
+          "n": "bottom",
+          "count": 112,
+          "first": [
+            -156.60496393200296,
+            308,
+            224.80903606799703
+          ]
+        },
+        {
+          "n": "far",
+          "count": 112,
+          "first": [
+            -156.429,
+            312,
+            215.015
+          ]
+        }
+      ]
+    },
+    {
+      "x": -180,
+      "Z": 160,
+      "Y": 330,
+      "s": -1,
+      "BB": [
+        [
+          -189,
+          -171
+        ],
+        [
+          290,
+          350
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "found": [
+        {
+          "n": "foundation",
+          "count": 112,
+          "first": [
+            -183.571,
+            308,
+            164.985
+          ]
+        },
+        {
+          "n": "far",
+          "count": 112,
+          "first": [
+            -184.76593028322247,
+            323.6173,
+            156.54046431677753
+          ]
+        }
+      ]
+    }
+  ],
+  "earlierShoulderSampling": [
+    {
+      "X": -160,
+      "Z": 220,
+      "Y": 330,
+      "range": [
+        290,
+        350
+      ],
+      "outsidePositiveFaceWitness": [
+        -159.674705,
+        330,
+        228.885315
+      ],
+      "faceTriangleCount": 72
+    },
+    {
+      "X": -180,
+      "Z": 160,
+      "Y": 330,
+      "range": [
+        290,
+        350
+      ],
+      "outsidePositiveFaceWitness": null,
+      "faceTriangleCount": 72
+    },
+    {
+      "X": -160,
+      "Z": 100,
+      "Y": 290,
+      "range": [
+        250,
+        310
+      ],
+      "outsidePositiveFaceWitness": null,
+      "faceTriangleCount": 72
+    },
+    {
+      "X": -180,
+      "Z": 120,
+      "Y": 290,
+      "range": [
+        250,
+        310
+      ],
+      "outsidePositiveFaceWitness": null,
+      "faceTriangleCount": 72
+    }
+  ],
+  "interpretation": [
+    "112 strict pairs per designated feature are model mating overlaps; not insertion certification or evidence of shoulder on all sites.",
+    "Corrected seats screened upper/lower frames, new outer footprint, near and far braces, eyes and four posts; no other strict pairs found.",
+    "Positive common face at far (X-160,Z220) observed on opposite orientation planes only; does not close opposing extraction.",
+    "No independent opposite stop or loading tested; keep original assembly physically held."
+  ]
+}
