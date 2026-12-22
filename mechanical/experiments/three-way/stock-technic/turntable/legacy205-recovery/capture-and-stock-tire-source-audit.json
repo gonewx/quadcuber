@@ -1,0 +1,134 @@
+{
+  "status": "HOLD_CAPTURE",
+  "legacyCommit": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "legacyPose": "scene turn-bottom t230 CAPTURE, jawLeft=jawRight=0, table=0; linear prismatic open=16→0",
+  "actualOEMHardSurfaces": [
+    {
+      "id": "jaw-stop-left",
+      "closedBB": [
+        [
+          -35.6,
+          -28.4
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          -19.6,
+          19.6
+        ]
+      ],
+      "minSideGap": 0.3999999999999986,
+      "contactWitness": null
+    },
+    {
+      "id": "jaw-finger-left--8",
+      "closedBB": [
+        [
+          -43.6,
+          -36.4
+        ],
+        [
+          4.399999999999999,
+          43.6
+        ],
+        [
+          -12.000000000000004,
+          -3.9999999999999964
+        ]
+      ],
+      "minSideGap": 8.399999999999999,
+      "contactWitness": null
+    },
+    {
+      "id": "jaw-finger-left-8",
+      "closedBB": [
+        [
+          -43.6,
+          -36.4
+        ],
+        [
+          4.399999999999999,
+          43.6
+        ],
+        [
+          3.9999999999999964,
+          12.000000000000004
+        ]
+      ],
+      "minSideGap": 8.399999999999999,
+      "contactWitness": null
+    },
+    {
+      "id": "jaw-stop-right",
+      "closedBB": [
+        [
+          28.4,
+          35.6
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          -19.6,
+          19.6
+        ]
+      ],
+      "minSideGap": 0.3999999999999986,
+      "contactWitness": null
+    },
+    {
+      "id": "jaw-finger-right--8",
+      "closedBB": [
+        [
+          36.4,
+          43.6
+        ],
+        [
+          4.399999999999999,
+          43.6
+        ],
+        [
+          -12.000000000000004,
+          -3.9999999999999964
+        ]
+      ],
+      "minSideGap": 8.399999999999999,
+      "contactWitness": null
+    },
+    {
+      "id": "jaw-finger-right-8",
+      "closedBB": [
+        [
+          36.4,
+          43.6
+        ],
+        [
+          4.399999999999999,
+          43.6
+        ],
+        [
+          3.9999999999999964,
+          12.000000000000004
+        ]
+      ],
+      "minSideGap": 8.399999999999999,
+      "contactWitness": null
+    }
+  ],
+  "tire": {
+    "sourceAlias": "https://library.ldraw.org/library/official/parts/50945.dat",
+    "canonical": "https://library.ldraw.org/library/official/parts/50951.dat",
+    "rawOuterPrimitive": "Native 4-4cyli matrix radius 19 LDU, source axis Z -7 to +7 LDU; radius 7.6 mm; tread axial interval ±2.8 mm",
+    "missingInnerPrimitives": [
+      "4-4con6.dat",
+      "4-4ring7.dat"
+    ],
+    "centersMM": "X±(35+j), Y8, Z±8, identity",
+    "contactGeometry": "Centered ideal 56 cube. At j=.6 tire outer surface first reaches |X|28 (not finite grip claimed). At j=0 nominal rigid envelopes overlap .6 mm; this is not measured elastic deformation or grasp force. Contact tread near Y8 is inside middle layer.",
+    "hardStop": "OEM 32316 stop nearest side |X|28.4; no hard contact through signed linear range, no validated upper-two-layer torque reaction."
+  },
+  "remaining": "Incomplete elastic/material/contact proof, no observed active completion, underside motion, independent catch or physical release. No actuator work."
+}
