@@ -106,5 +106,28 @@
       "same folder r5-base.ldr"
     ],
     "next": "Run exact arm module transform and true OEM mesh with ideal cube contact clipping on both F and B; include retained load path, adjacent layers, no uncommanded movement and real force evidence. This provenance is historical, cannot fill new action-map rows."
+  },
+  "historicalTire": {
+    "sourceModelBlob": "aae1f20d27b32b565268c822996623e05d6a838f",
+    "sourceModel": "mechanical/inputs/baseline_model.py",
+    "oemAlias": "https://library.ldraw.org/library/official/parts/50945.dat",
+    "oemOriginal": "https://library.ldraw.org/library/official/parts/50951.dat",
+    "closedBetaDeg": 3.84169511975,
+    "closedWheelCentres": "world x=0; y105.32 or 174.68; z=±12.089880982 mm. Wheel axes world ±X.",
+    "nominalGeometry": "historical asset 50945_nominal.dat R7 mm, rigid nominal overlap 0.32 mm at ideal cube top and bottom, not measured compression.",
+    "frozenOemCounterfactual": "True 50951 barrel radius7.6 at local axial Z±2.8mm; replacing geometry with all old centres held increases rigid overlap to 0.92mm. Its finite 16-gon crown cut enters the nominal adjacent Z slice by 0.663 mm. X crown remains away from X slice boundary. This is not expected deformed contact patch or licence to change the tyre.",
+    "candidatePositionForNominalGeometryOnly": {
+      "betaDeg": 4.70353509206,
+      "extraPushrodMm": 0.873592946,
+      "centreY": [
+        104.72,
+        175.28
+      ],
+      "absCentreZ": 12.134706824,
+      "crownIntersectionHalfWidthZ": 1.609250986,
+      "nearestCrownInsideEdgeAbsZ": 10.525455839,
+      "nominalDistanceFromSliceBoundary": 1.192122505,
+      "limits": "Not an original viewer key. Rebuild using the continuous historical jaw equations. Does not check wheel rims, all other solid parts, angular/elastic errors, allowable force, traction, real loaded support, servo limits or whole-layer motion."
+    }
   }
 }
