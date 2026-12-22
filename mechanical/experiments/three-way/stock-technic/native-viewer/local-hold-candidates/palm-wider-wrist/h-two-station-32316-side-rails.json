@@ -1256,5 +1256,118 @@
       "strictCrossAgainstClosedZ": 0,
       "limits": "One key captures rotation of the 4519 in CAD but neither axial stop nor second noncoaxial root from this candidate to an installed actual front cup has been demonstrated; Y and Z tip station are provisional and not certified original-part stack."
     }
+  },
+  "firstFrameCombinedCandidate": {
+    "status": "HOLD",
+    "pose": {
+      "xCupParkedNominal": 48,
+      "zSlides": 0,
+      "palmLowered": -0.45
+    },
+    "note": "No whole assembly or motion approval. Original fixed wrist remains incompatible with new Z 7L and is not solved by the candidate lower palm frame; physical hold is untested.",
+    "newPalm": {
+      "id": "64178",
+      "centers": [
+        [
+          64,
+          -56,
+          -48
+        ],
+        [
+          64,
+          -56,
+          48
+        ]
+      ],
+      "basis": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "independentAnchors": "none verified"
+    },
+    "X": {
+      "tip": "87083",
+      "tipCenterX": 43.85,
+      "tipY": [
+        -8.4,
+        7.6
+      ],
+      "tipZ": [
+        -16,
+        16
+      ],
+      "tipSeat": "41677",
+      "tipSeatX": 57.05,
+      "tipSeatBasis": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "ear": "32316 [112,0,+/-16]",
+      "earPin": "2780 [112,+/-16,+/-12] along Z",
+      "bridge": "32316 [120,+/-16,+/-32]",
+      "bridgePin": "2780 [116,+/-16,+/-16] along X",
+      "pinion": [
+        "32269",
+        [
+          105.6,
+          0,
+          -40
+        ],
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "relocateExistingLargeEV3": [
+        32,
+        -20,
+        0
+      ],
+      "missing": "positive transmission from rear links to front tip seat, preload, mechanical stops, side anchor and movement"
+    },
+    "Z": {
+      "perCupNewPieces": 25,
+      "note": "See separate reconstruction list; it is the +X window side study, not a complete reinforced bilateral cup"
+    },
+    "checks": "At the sampled pose, X rear module and connecting pins against new lower frame, 25-piece Z-side per mirrored test, new four 87083 tips with seats, corrected X pinion/EV3 and native X stator yield zero strict intersections. Not a global pairwise or sequence clearance guarantee."
   }
 }
