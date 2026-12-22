@@ -1,0 +1,60 @@
+{
+  "status": "HOLD",
+  "source": "cfe2547c23b4f6b10b69270209c17f4254f40525",
+  "priorGates": "d48bc3c3cdde0b2a67d2be72e0fb1e752d3c57a2",
+  "model": "active-578-x80-ground-and-short-saddles.mpd",
+  "units": "LDU=0.4mm",
+  "verification": {
+    "engagedFullTurn": {
+      "samples": 73,
+      "stepDeg": 5,
+      "range": [
+        0,
+        360
+      ],
+      "bothWrist2026": "fixed rear shafts, both 26287 keyed sleeves and current wrist shafts geometrically transformed together at q; selector shifter fixed, not a powered A simulation.",
+      "exactNominalMateTrianglePairs": 292,
+      "nonmating": 0
+    },
+    "retractAtIndices": {
+      "indicesDeg": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "bothSides": true,
+      "values": [
+        {
+          "retreatLDU": 0,
+          "axialGapLDU": -19.5
+        },
+        {
+          "retreatLDU": 19,
+          "axialGapLDU": -0.5
+        },
+        {
+          "retreatLDU": 19.5,
+          "axialGapLDU": 0
+        },
+        {
+          "retreatLDU": 20,
+          "axialGapLDU": 0.5
+        },
+        {
+          "retreatLDU": 21,
+          "axialGapLDU": 1.5
+        }
+      ],
+      "forbidden": "21 first clashes with rear journal in prior OEM full-axis witness; 19 is still axial overlap despite zero static mesh crossing at tip; near changing Z collisions actually found. Do not set between nineteen and twenty, do not assume plastic tolerance at 0.2mm."
+    },
+    "sequenceRequired": [
+      "High latch positively seated from both sides; press hold and horizontal wrist motors stationary",
+      "Release torque load; positively check both Y couplings in commanded state",
+      "Rotate only at high dwell using verified common A output and actual zero/phase relation; verify both encoders",
+      "Stop within measured load limits before Y coupling withdrawal; both sides independent clearance must be confirmed",
+      "Engage lift path and support weight before unlatching. Lower only after both couplings cleared, both latches clear and drive selector safe.",
+      "Cube seat on physical datum, not open-loop step count; keep held until seating verified; upper clamp geometry and proof of applied load remain required."
+    ]
+  }
+}
