@@ -1,0 +1,19 @@
+{
+  "status": "HOLD_SHIFTING_COUPON_ONLY_NO_FORK_CASE_OR_POWER_STATE",
+  "stock": [
+    "18947 sliding ring",
+    "26287 smooth 3L cross hub",
+    "35185 two double clutch gears",
+    "35188 investigated rotary catch"
+  ],
+  "orientation": "Z coaxial; hub centered, true Z positions gear ±40; ring radial+45deg to hub, gear phase +15deg to world, strictly stationary before shift.",
+  "geometry": {
+    "mainPositive": "Unscaled OEM geometry, ring sweep −10..+10 LDU by .25 across smooth 26287 gives 81/81 no strict surface intersection with either clutch at gear 15deg phase.",
+    "oldHub": "18948 ridges cause strict surfaces in common nominal phases; this may be intended detent spring but is not a clearance certificate; no resize by tester.",
+    "wrongPhase": "With both gears at 0deg, ring coordinate only between -3.25,+3.25 in same scan; first teeth jam outside at ±3.5.",
+    "engagement": "At ±10 midpoint, selected ±40 gear has nominal axial AABB overlap 8 LDU; nonselected has 12 LDU end gap. At neutral both gaps exactly 2 LDU. Not key depth or measured torque.",
+    "angularComments": "With ring +10 and gear −/+, 35185 body begins strict surface intersection near lower 10deg/upper83deg boundaries (one-degree coarse). Do not report backlash or accept torque on that basis. Rigid surfaces expected to meet under load."
+  },
+  "selectorFork": "35188 stock cam observed ring shift/contact windows near center at one face, but no root placement constrained drive full −10..+10 and positively latched. Standard skinny LEGO 87994 bar pairs make geometric fork groove witness at ±18 radius, explicitly NOT an approved Technic-only structural solution here.",
+  "next": "Build fixed bearings, separate gears idler outputs, independent mechanical lift and grip latches; require stationary and load bypass before moving servo detent. Neutral cannot be a holding action. No user hardware has been operated."
+}
