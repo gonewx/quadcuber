@@ -2461,6 +2461,131 @@
         },
         "positiveZscope": "52 moving pieces with 54 strict designated internal crossings, plus 2 original rotor hole crossings per that Z side. Scoped motor, stationary ring, front/back fixed X guides and Z reconstruction passed first frame. Negative Z full-pair comparison was not claimed; environment OOM."
       }
+    },
+    "compactRearShoe": {
+      "status": "HOLD",
+      "rail": {
+        "part": "32525",
+        "center": [
+          184,
+          -24,
+          "+/-24"
+        ],
+        "basis": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "motion": "+X 0..48, same translation as EV3/stator, no X roll",
+        "closedX": [
+          140.4,
+          227.6
+        ],
+        "openX": [
+          188.4,
+          275.6
+        ]
+      },
+      "shoe": {
+        "sideRails": {
+          "part": "32523",
+          "center": [
+            [
+              224,
+              -32,
+              "+/-24"
+            ],
+            [
+              224,
+              -16,
+              "+/-24"
+            ]
+          ]
+        },
+        "top": {
+          "part": "32316",
+          "center": [
+            216,
+            -24,
+            "s*24 +8"
+          ],
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        },
+        "bottom": {
+          "part": "32316",
+          "center": [
+            232,
+            -24,
+            "s*24 -8"
+          ],
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        },
+        "pins": {
+          "part": "2780",
+          "centers": [
+            [
+              "216",
+              "-32 or -16",
+              "s*24 +4"
+            ],
+            [
+              "232",
+              "-32 or -16",
+              "s*24 -4"
+            ]
+          ],
+          "axis": "Z"
+        },
+        "minimumAxialOverlap": 15.2,
+        "nominalYeachSideGap": 0.8,
+        "nominalZplaneGap": 0
+      },
+      "result": "Mirrors per Z 8 intended strict pin intersections. In 14 7-station tests total 112 moving-rail/shoe pair checks with zero strict hits. Same-X top/bottom pins failed true intersection; separation by 16mm X avoids it.",
+      "stillOpen": "No mounting to original ground, motor carriage connections, axial hard stops, tolerances/load, rotation-and-clamp whole assembly or solve. Moving rails may be on top of cage boundaries and require integrated sweep; this is isolated guide evidence only."
     }
   }
 }
