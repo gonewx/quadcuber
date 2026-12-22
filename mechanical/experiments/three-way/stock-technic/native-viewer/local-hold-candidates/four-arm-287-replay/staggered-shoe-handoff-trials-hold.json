@@ -1,0 +1,72 @@
+{
+  "status": "HOLD",
+  "fb_outer_brace_source": "d7850543066bd307318862692c3b230cca4363cc",
+  "fb_outer_brace": {
+    "retained_original_turning_root_indices": [
+      96,
+      97,
+      105,
+      106
+    ],
+    "replacement_bars": [
+      [
+        "32524.dat",
+        [
+          64,
+          -32,
+          0
+        ]
+      ],
+      [
+        "32524.dat",
+        [
+          64,
+          32,
+          0
+        ]
+      ]
+    ],
+    "standard_pin": "2780.dat centered Y±28, nominal full depth through Y20..36",
+    "hole_z_mm": [
+      -24,
+      -8,
+      8,
+      24
+    ],
+    "purpose": "Remove collisions between genuine 5L travel shaft and retired inner spreaders; full engagement, insertion and positive pin retention remain to be tested"
+  },
+  "adjacent_strokes": {
+    "initial_r_to_closed_f_at_12": 22,
+    "fb_two_8mm_further_back_stations_and_shorter_real_transverse_axles_with_original_r_shoe": "6 at step 12; not sufficient",
+    "headed_root_RL": {
+      "part": "87083.dat",
+      "axle_axis": "X",
+      "near_placements_mm": [
+        35.2,
+        36.2
+      ],
+      "farther_closed_root": "nominal 1 mm forward shoulder clearance at X36.2; not captured both ways",
+      "negative_evidence_at_near_placement": {
+        "step10": 2,
+        "step11": 2,
+        "step12": 0
+      },
+      "farther_placement_retest_representative_RF": {
+        "step9": 0,
+        "step10": 0,
+        "step11": 0,
+        "step12": 0
+      },
+      "warning": "representative sampled adjacent pair only. Does not certify whole-machine geometry, self-collisions, end capture, or actual cube load."
+    },
+    "all_F_X56_X64": {
+      "hits_on_representative_R_to_F_samples_9_10_11_12": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "local_failure": "At X64 the new first-stage 6536 and pre-existing return 6536 bodies occupy the same Y±16 region; longitudinal shafts also overlap. Cannot accept the sampled exterior clearance."
+    }
+  }
+}
