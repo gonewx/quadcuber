@@ -6,6 +6,7 @@ p.add_argument('mechanical',type=Path);p.add_argument('strict_path',type=Path)
 p.add_argument('ldraw',type=Path,help='LDraw library root containing official parts/32063.dat, parts/3737.dat, p/axleend2.dat')
 p.add_argument('--pose',type=int,default=0,choices=range(13))
 p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
+p.add_argument('--asymmetric-closed-probe',action='store_true',help='Screen all six arm-arm pairs in deliberately unmounted asymmetric closed occupancy')
 p.add_argument('--layer-budget',action='store_true',help='Bound neighbor-layer axial clearance using every original mesh triangle vertex')
 args=p.parse_args()
 for f,h in [('candidate.py','8d8afb59e15e700b29d38a89e32537cba37298ad'),('inputs/baseline_model.py','aae1f20d27b32b565268c822996623e05d6a838f')]:
@@ -117,6 +118,46 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
       at_0p8mm_offset_and_57mm_cube=limiting[0]-0.8-1/6,
       at_1mm_offset_and_57mm_cube=limiting[0]-1-1/6,
       limiting_part=limiting[1],limiting_position_mm=limiting[2]))
+ if k==args.pose and args.asymmetric_closed_probe:
+  assert args.pose==0, 'Closed frame only, not a mechanism'
+  V=[(p['part'],p['position_mm'],C.mesh(p['part'])*.4@np.array(p['rotation']).T+p['position_mm'])
+       for p in chosen['parts'] if p['part']!='39793.dat' and p['position_mm'][0]<90]
+  P0=D@C.m.ARM_ROT['R']
+  C.files['87083.dat']=read_part('parts/87083.dat')
+
+
+  # Four-arm closed occupancy screen; not an assembly because rear support and forward/cross transfer are still absent.
+  geo={}
+  assembly_by_arm={}
+  for arm,roll in [('R',90),('L',90),('F',0),('B',0)]:
+   T0=D@C.m.ARM_ROT[arm]@C.m.rot_x(roll-90)@P0.T
+   geo[arm]=[]
+   assembly_by_arm[arm]=[]
+   for n,p,U in V:
+    x,y,z=p; q=np.array(p,dtype=float); U=U.copy()
+    if arm in ('R','L'):
+     if abs(y)==32 and (n=='32123a.dat' or (n=='3707.dat' and x==48)):
+      U=U+[0,-8*np.sign(y),0]; q[1]-=8*np.sign(y)
+    else:
+     if n=='3707.dat' and x==48:
+      y1=(8 if abs(y)<30 else 16)*np.sign(y)
+      U=M('87083',np.eye(3),[36,y1,z]); n='87083.dat';q=np.array([36,y1,z])
+     elif n=='32123a.dat' and x in [18,30,34,62]:continue
+     elif n=='32523.dat' and x==24:
+      U=U+[0,-8*np.sign(y),0];q[1]-=8*np.sign(y)
+     elif x>=34:U=U+[32,0,0];q[0]+=32
+    geo[arm].append((n,q,U@T0.T))
+    original=next((p0 for p0 in chosen['parts'] if p0['part']==n and p0['position_mm']==p),None)
+    local_r=np.eye(3) if n=='87083.dat' else np.array(original['rotation'])
+    assembly_by_arm[arm].append(dict(part=n,position_mm=(T0@q).tolist(),rotation=(T0@local_r).tolist()))
+  pairs=[]
+  for a0,b0 in itertools.combinations(geo,2):
+   hits=[]
+   for n,pa,T in geo[a0]:
+    for m,pb,U in geo[b0]:
+     if h:=G.strict(T,U):hits.append((n,m,h['world_mm']))
+   pairs.append(dict(arms=[a0,b0],count=len(hits),examples=hits[:5]))
+  chosen['asymmetric_closed_occupancy_only']=dict(pairs=pairs,placements=assembly_by_arm,warning='Unsustained component occupancy only: rear frame and drive deliberately repositioned, no rigid connection, fixed robot/frame/cube unintended fits not checked.')
  if not args.scan: continue
  for i,(n,V) in enumerate(ll):
   hit=[]
