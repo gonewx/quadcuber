@@ -401,6 +401,72 @@
           ],
           "caveat": "Rejects this positive placement; no physical deformation, loading, or separate mirror assembly verified."
         }
+      },
+      "positiveOrthogonalCarrierRoot": {
+        "status": "HOLD_VERIFIED_LOCAL_SPACE_AND_CONTACT_CANDIDATE_ONLY",
+        "part": "6536.dat",
+        "position": [
+          40,
+          32,
+          24
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "parent": "upper",
+        "positiveCircularAxisZ": {
+          "X": 40,
+          "Y": 24
+        },
+        "positiveKeyedAxisX": {
+          "Y": 32,
+          "Z": 24
+        },
+        "bbox": {
+          "X": [
+            36,
+            44
+          ],
+          "Y": [
+            20.4,
+            35.6
+          ],
+          "Z": [
+            20,
+            28
+          ]
+        },
+        "nTriangles": 868,
+        "staticRingOpenedBoxClip": {
+          "insetMm": 0.000001,
+          "nStaticTriangles": 2916,
+          "count": 0
+        },
+        "rotorAxialBoundaryScreens": {
+          "X": [
+            36,
+            44
+          ],
+          "newPartBoundaryMinimumRadialMm": 34.96741340162294,
+          "ringMaxRadialMm": 30.701379574165966,
+          "paddleMaxRadialMm": 32.77766324801083,
+          "otherMovingPartsMaxX": 32
+        },
+        "forkCoplanarZ20": {
+          "connectorUniqueTriangles": 32,
+          "forkUniqueTriangles": 440,
+          "oppositeWindingOverlapMm2": 8.32736302784457,
+          "sameWindingOverlapMm2": 0.00000121024430655
+        },
+        "remaining": [
+          "X key axis lacks an independently anchored upper mother frame",
+          "No positive retention of Z through bore or either fastener",
+          "No source-mesh insertion or actuation sweep of added axis/fasteners",
+          "Negative mirror not checked; no tolerances or load proof"
+        ]
       }
     }
   },
