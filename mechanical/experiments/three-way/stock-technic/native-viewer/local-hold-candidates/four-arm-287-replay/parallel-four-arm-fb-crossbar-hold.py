@@ -6,6 +6,7 @@ p.add_argument('mechanical',type=Path);p.add_argument('strict_path',type=Path)
 p.add_argument('ldraw',type=Path,help='LDraw library root containing official parts/32063.dat, parts/3737.dat, p/axleend2.dat')
 p.add_argument('--pose',type=int,default=0,choices=range(13))
 p.add_argument('--fb-crossbar-hold',action='store_true',help='Install two-axis X96 F/B crossbar design; experimental only')
+p.add_argument('--emit-overlay-poses',action='store_true',help='Emit JSON lines for all geometry poses without validation')
 p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
 p.add_argument('--asymmetric-closed-probe',action='store_true',help='All six pairs in unmounted asymmetric closing occupancy')
 p.add_argument('--fb-open-13',action='store_true',help='Experimental true 80-part F/B 13 mm stroke, unresolved central coupling')
@@ -87,7 +88,7 @@ def outputs(travel):
 fixed=list(placements)
 print_lines=[]
 for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
- if not args.scan and k!=args.pose: continue
+ if not (args.scan or args.emit_overlay_poses) and k!=args.pose: continue
  ys=(-10,10)
  reset()
  travel=np.sqrt(40**2-(x-40)**2)-np.sqrt(40**2-(71.750716-40)**2)
@@ -102,7 +103,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
  g=C.module(0,90)[115]
  guide=M('39793',R@g.rot,R@g.pos*.4+[16,0,0])
  placements[-1].update(group='STATIC_UNMOUNTED', caution='not attached; excluded from rotating group; optional static candidate only')
- if k==args.pose:
+ if k==args.pose or args.emit_overlay_poses:
   chosen=dict(status='HOLD',arms='R-only, historical roll90',origin_mm=[0,140,0],source='c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f',pose=k,
               removals=sorted(skip|{115,154,155,156,157,162}),travel_mm=travel,parts=fixed+placements.copy(),
               missing=['static 39793 attachment (not validated / not buildable yet)','physical pivot fit','hard captures','grounding rear guide','axis service path','whole-machine continuous motion'])
@@ -201,7 +202,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      if h:=G.strict(T,U):hits.append((n,m,h['world_mm']))
    pairs.append(dict(arms=[a0,b0],count=len(hits),examples=hits[:5]))
   chosen['asymmetric_closed_occupancy_only']=dict(pairs=pairs,placements=assembly_by_arm,warning='Unsustained component occupancy only: rear frame and drive deliberately repositioned, no rigid connection, fixed robot/frame/cube unintended fits not checked.')
- if k==args.pose and args.fb_open_13:
+ if (k==args.pose or args.emit_overlay_poses) and args.fb_open_13:
   n0=len(placements)
   xb=108.66060555964672-9.110650931734899*k/12
   dz=float(np.sqrt(40**2-(xb-72)**2)-16)
@@ -219,7 +220,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
   for sz in [-1,1]:
    z=sz*(32+dz);z2=z-8*sz
    out.append(('32524_central',M('32524',XQ,[56,0,z2])))
-   for x in [40,48]:out.append(('3707_cross',M('3707',YQ,[x,0,z2])))
+   for x in [40,48]:out.append(('front_cross',M('3706' if args.fb_crossbar_hold else '3707',YQ,[x,0,z2])))
 
   for sz in [-1,1]:
    z=sz*(32+dz)-8*sz
@@ -272,7 +273,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     z=sz*(32+dz)
     N.append(('crossbar32524',M('32524',CY,[96,0,z])))
     for y in [-16,16]:
-     N.append(('rear-to-common-X-3706',M('3706',np.eye(3),[80,y,z])))
+     N.append(('rear-to-common-X-32073',M('32073',np.eye(3),[80,y,z])))
     for y in [-8,8]:
      r=np.array([[1,0,0],[0,0,sz],[0,-sz,0]])
      N.append(('drive-cross6536',M('6536',r,[88,y,z])))
@@ -303,7 +304,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     if idx in skip or idx in (115,116,117,118,119,154,155,156,157,162): continue
     OLD.append((str(idx)+'-'+p.name,C.world(p)@ff.T@CM))
    assembly_hits=[]
-   for ii,(n,T) in enumerate(N):
+   for ii,(n,T) in enumerate([] if args.emit_overlay_poses else N):
     for m,V in out+N[:ii]+OLD:
      if h:=G.strict(T,V):assembly_hits.append([n,m,h['world_mm']])
    chosen['fb_crossbar_hold']=dict(added_part_count=len(N),total_part_count=len(N)+len(out),
@@ -311,11 +312,14 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
        status='HOLD: check hard axle captures, complete whole-machine geometry and physically validate reaction forces')
    out+=N
   pairs=[]
-  for i,(n,V) in enumerate(out):
+  for i,(n,V) in enumerate([] if args.emit_overlay_poses else out):
    for m,T in out[:i]:
     if h:=G.strict(V,T):pairs.append([n,m,h['world_mm']])
   chosen['fb_open_13_hold']=dict(parts=placements[n0:].copy(),stroke_mm=dz,input_x_mm=xb,local_strict_pairs=pairs,
           warning='Experimental geometry only; verify guided static mount, independent axle capture, complete machine and hardware.')
+ if args.emit_overlay_poses:
+  print(json.dumps(chosen,ensure_ascii=False,separators=(',',':')))
+  continue
  if not args.scan: continue
  for i,(n,V) in enumerate(ll):
   hit=[]
@@ -328,4 +332,4 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     if h:=G.strict(V,C.world(p)@P.T):hit.append((a,j,p.name,h['world_mm']))
   print_lines.append(dict(pose=k,link=i,hits=hit))
 if args.scan:chosen['link_scan']=print_lines
-print(json.dumps(chosen,ensure_ascii=False,indent=2))
+if not args.emit_overlay_poses: print(json.dumps(chosen,ensure_ascii=False,indent=2))
