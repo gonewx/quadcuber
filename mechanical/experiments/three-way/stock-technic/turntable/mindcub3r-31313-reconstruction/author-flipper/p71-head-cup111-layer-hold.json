@@ -1,0 +1,140 @@
+{
+  "status": "HOLD_ORIGINAL_HEAD_ON_NEW_111_CUP_NOT_LAYER_SELECTIVE",
+  "cup": {
+    "commit": "663ef9ca80f1ae6956660d06d200f2b801a6293b",
+    "file": "../active-111-y-l32056-frame-guides.mpd",
+    "tableFrame": "gear center (0,0,0), +Z down; nominal box rests on Z=-69; arm local X→world Y, +Y→+Z, +Z→+X",
+    "originalHead": "author-flipper-head-p71.ldr, corrected P72 registration; source paper does not certify our combination"
+  },
+  "staticHeadCup": {
+    "nominalBackContactXmm": -28,
+    "box56Center": [
+      0,
+      0,
+      -139
+    ],
+    "axisToSurfaceRule": "59443 contact edge local station 268.7244, align to X=-70 LDU. For complete head note blue pins reach station270.",
+    "centeredYZ": [
+      [
+        0,
+        -180,
+        0
+      ],
+      [
+        0,
+        -170,
+        0
+      ],
+      [
+        0,
+        -160,
+        0
+      ],
+      [
+        0,
+        -150,
+        5
+      ],
+      [
+        0,
+        -140,
+        6
+      ]
+    ],
+    "plus10ModelShiftedToActualLeadingContact": [
+      [
+        10,
+        -150,
+        0
+      ],
+      [
+        10,
+        -140,
+        0
+      ],
+      [
+        10,
+        -138,
+        2
+      ],
+      [
+        10,
+        -136,
+        4
+      ]
+    ],
+    "closestHardwareConflict": "at Y0,Zoffset−150 lower head parts intersect new cup 32140 and 2780, not author original."
+  },
+  "selectivity": {
+    "method": "Exact triangle polygon clipping to squared cube's lateral range and each of 3 individual Z-layer bars; report largest +X among points, no decals or facelet CAD. Same-X first contact on the lower layer is a selective-hold failure even if devices don't yet overlap.",
+    "centeredHolds": [
+      {
+        "y": 0,
+        "z": -180,
+        "upperReach": 269,
+        "middle": "no intersecting Y/Z window",
+        "bottom": "no intersecting Y/Z window"
+      },
+      {
+        "y": 0,
+        "z": -170,
+        "upperReach": 270,
+        "middle": "no intersecting Y/Z window",
+        "bottom": "no intersecting Y/Z window"
+      }
+    ],
+    "shiftedCandidates": [
+      {
+        "millimetres": 56,
+        "y": 10,
+        "z": -150,
+        "reaches": [
+          270,
+          270,
+          270
+        ],
+        "parts": [
+          "6558",
+          "87083/42003",
+          "32054"
+        ]
+      },
+      {
+        "millimetres": 56,
+        "y": 10,
+        "z": -140,
+        "reaches": [
+          270,
+          270,
+          270
+        ],
+        "parts": [
+          "6558",
+          "87083/42003",
+          "87083/42003/32054"
+        ]
+      },
+      {
+        "millimetres": 57,
+        "y": 10,
+        "z": -140,
+        "reaches": [
+          270,
+          270,
+          270
+        ]
+      },
+      {
+        "millimetres": 58,
+        "y": 10,
+        "z": -140,
+        "reaches": [
+          270,
+          270,
+          270
+        ]
+      }
+    ]
+  },
+  "implication": "This is a failure for the candidate reconstruction/nominal rectangular cube/hold-pose tested, not a claim that the author’s demonstrated robot cannot solve. Upper-two contact plus lower clearance with independent opposing torque signs is the next original-Technic redesign gate."
+}
