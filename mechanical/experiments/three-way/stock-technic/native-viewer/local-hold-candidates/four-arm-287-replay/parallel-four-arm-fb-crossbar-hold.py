@@ -231,7 +231,8 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      out.append(('rear6536',M('6536',R0 if idx==0 else R1,[x,y,z])))
      if not args.fb_crossbar_hold:out.append(('rearYaxle-historical-reference',M('3705',YQ,[x,y/2,z])))
      elif x==64 and y>0:out.append(('rearYaxle-shared',M('3706',YQ,[x,0,z])))
-     out.append(('rearXaxle',M('3705',np.eye(3),[84,y,z+(8 if idx==0 else -8)])))
+     if not args.fb_crossbar_hold:out.append(('rearXaxle',M('3705',np.eye(3),[84,y,z+(8 if idx==0 else -8)])))
+     elif idx==(1 if sz>0 else 0):out.append(('rearXaxle',M('3705',np.eye(3),[84,y,z-8*sz])))
     out.append(('rear32523',M('32523',RQ,[88,y,z])))
 
   for sz in [-1,1]:
@@ -271,7 +272,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     z=sz*(32+dz)
     N.append(('crossbar32524',M('32524',CY,[96,0,z])))
     for y in [-16,16]:
-     N.append(('rear-to-common-X-32062',M('32062',np.eye(3),[92,y,z])))
+     N.append(('rear-to-common-X-3706',M('3706',np.eye(3),[80,y,z])))
     for y in [-8,8]:
      r=np.array([[1,0,0],[0,0,sz],[0,-sz,0]])
      N.append(('drive-cross6536',M('6536',r,[88,y,z])))
@@ -282,6 +283,19 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      N.append(('second6536',M('6536',rr,[80,y,z])))
      N.append(('commonX3705',M('3705',np.eye(3),[88,y,z])))
     N.append(('secondY3706',M('3706',YY,[80,0,z-8*sz])))
+   axles=[]
+   for part in placements[n0:]:
+    if part['part'] not in {f'{x}.dat' for x in [3705,3706,3707,32062,32073,4519,3737,87083]}:continue
+    R=np.asarray(part['rotation']); q=np.asarray(part['position_mm']); T=C.mesh(part['part'])*.4@R.T+q
+    axis=np.argmax(np.abs(R[:,0])); lo=np.min(T[:,:,axis]);hi=np.max(T[:,:,axis])
+    axles.append([part['part'],int(axis),q.tolist(),float(lo),float(hi)])
+   overlaps=[]
+   for i,(p0,a,q,w,u) in enumerate(axles):
+    for p1,b,r,v,t in axles[:i]:
+     if a!=b:continue
+     if any(abs(q[f]-r[f])>1e-6 for f in range(3) if f!=a):continue
+     s=min(u,t)-max(w,v)
+     if s>1e-6:overlaps.append([p0,p1,q,r,s])
    OLD=[]
    fh=C.module(0,0)
    ff=D@C.m.ARM_ROT['F']
@@ -293,7 +307,7 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     for m,V in out+N[:ii]+OLD:
      if h:=G.strict(T,V):assembly_hits.append([n,m,h['world_mm']])
    chosen['fb_crossbar_hold']=dict(added_part_count=len(N),total_part_count=len(N)+len(out),
-       strict_crossbar_witnesses=assembly_hits,
+       strict_crossbar_witnesses=assembly_hits, axle_intervals=axles, coincident_axle_intervals=overlaps,
        status='HOLD: check hard axle captures, complete whole-machine geometry and physically validate reaction forces')
    out+=N
   pairs=[]
