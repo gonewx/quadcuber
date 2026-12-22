@@ -3968,7 +3968,61 @@
               }
             }
           ],
-          "qualification": "No strict edge-to-triangle-interior intersection detected at any of four nominal positions. No claim about minimum clearance, true seating, continuous installation, positive pin/rail retention, secondary antiroll plane, actual symmetry or load."
+          "qualification": "No strict edge-to-triangle-interior intersection detected at any of four nominal positions. No claim about minimum clearance, true seating, continuous installation, positive pin/rail retention, secondary antiroll plane, actual symmetry or load.",
+          "realIngress": {
+            "fixedOriginalScene": 198,
+            "guideAndOuterCrossMemberAlsoPresent": true,
+            "otherPinsKeptAtNominalNotClaimedPhysicallyLocked": true,
+            "entryDirection": "+Z side toward seat",
+            "offsetMm": [
+              16,
+              0
+            ],
+            "incrementMm": 0.5,
+            "positionsPerPin": 33,
+            "totalPositions": 132,
+            "firstStrictIntersectionByPin": [
+              {
+                "x": 32,
+                "y": 0,
+                "hits": {},
+                "sweptParts": [
+                  "guide",
+                  "z-p-shell-rim0-v-1",
+                  "z-p-shell-rim1-v-1"
+                ]
+              },
+              {
+                "x": 32,
+                "y": 16,
+                "hits": {},
+                "sweptParts": [
+                  "guide",
+                  "z-p-shell-rim0-v-1",
+                  "z-p-shell-rim1-v-1"
+                ]
+              },
+              {
+                "x": 56,
+                "y": 0,
+                "hits": {},
+                "sweptParts": [
+                  "guide",
+                  "cross"
+                ]
+              },
+              {
+                "x": 56,
+                "y": 16,
+                "hits": {},
+                "sweptParts": [
+                  "guide",
+                  "cross"
+                ]
+              }
+            ],
+            "verdict": "No strict intersections throughout selected samples, including in intended round/keyed holes. Reversing uses same sampled positions, demonstrating no positive retention in the outward service direction, not physical proof of insertion."
+          }
         }
       }
     }
