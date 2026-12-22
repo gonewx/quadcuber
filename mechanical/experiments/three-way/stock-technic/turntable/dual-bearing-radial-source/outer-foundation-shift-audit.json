@@ -1,0 +1,125 @@
+{
+  "status": "HOLD_PARTIAL",
+  "units": "LDU",
+  "source": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd"
+  },
+  "lockedPoseRef": "outer-foundation-eye-rejection.json",
+  "sameHoleRelocationsRejected": [
+    {
+      "Z": 120,
+      "count": 337,
+      "first": [
+        -172,
+        297.64683281464863,
+        185.68092804428045
+      ]
+    },
+    {
+      "Z": 160,
+      "count": 252,
+      "first": [
+        -185.6115601035451,
+        305.6115601035451,
+        178.04657098063998
+      ]
+    },
+    {
+      "Z": 200,
+      "count": 156,
+      "first": [
+        -172.6088,
+        308.3912,
+        176.9384
+      ]
+    }
+  ],
+  "separateHoleRelocation": {
+    "part": "64179.dat",
+    "worldCenter": [
+      -220,
+      300,
+      100
+    ],
+    "orientation": "identity",
+    "trueAABB": [
+      [
+        -270,
+        -170
+      ],
+      [
+        290,
+        310
+      ],
+      [
+        30,
+        170
+      ]
+    ],
+    "referenceNewYHoleLines": [
+      [
+        -180,
+        300,
+        120
+      ],
+      [
+        -180,
+        300,
+        160
+      ],
+      [
+        -260,
+        300,
+        120
+      ],
+      [
+        -260,
+        300,
+        160
+      ]
+    ],
+    "meshResults": [
+      {
+        "name": "eye1",
+        "candidates": 112,
+        "count": 0,
+        "first": null
+      },
+      {
+        "name": "eye2",
+        "candidates": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "name": "shell",
+        "candidates": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "name": "hub",
+        "candidates": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "name": "secondframe",
+        "candidates": 242,
+        "count": 0,
+        "first": null
+      },
+      {
+        "name": "diag",
+        "candidates": 0,
+        "count": 0,
+        "first": null
+      }
+    ]
+  },
+  "remaining": [
+    "Z120/160 differs from existing Z140/180 by -20 LDU; no bridging or ground claimed.",
+    "Strict triangulated surface screen does not measure real gaps, side-plane face area, deformation, loading, positive retention or assembled tolerances."
+  ]
+}
