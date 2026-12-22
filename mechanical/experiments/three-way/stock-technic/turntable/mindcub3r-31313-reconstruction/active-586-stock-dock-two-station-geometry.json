@@ -1,0 +1,78 @@
+{
+  "status": "HOLD: passive holding, servo mount, fixed return, sequential recheck and physical force unverified",
+  "basis": "3f0d4dc65837116a9c568a8e44a61b749db6e92e",
+  "body": "Dimensional probes only. Loaded/position-controlled transmission not qualified.",
+  "opening": {
+    "poses": 84,
+    "pairChecks": 1344,
+    "unplannedCrossings": 0
+  },
+  "emptyReturn": {
+    "sizeMm": [
+      55.9,
+      56,
+      56.1
+    ],
+    "posesBySize": [
+      337,
+      337,
+      335
+    ],
+    "pieceSurfaceEntry": 0,
+    "source": "caf8d8e43e8e0f866fa4caee9edcb25805a7c3ab"
+  },
+  "dock": {
+    "qDegrees": [
+      0,
+      90
+    ],
+    "pinApproaches": [
+      {
+        "part": "4274.dat",
+        "q0Center": "(40, ±(140+opening), -139)",
+        "signedApproach": "+local X out",
+        "positions": 64,
+        "intendedEyeCrossings": 40,
+        "extra": 0
+      },
+      {
+        "part": "2780.dat",
+        "q0Center": "(50, ±(140+opening), -139)",
+        "signedApproach": "+local X out",
+        "positions": 64,
+        "intendedEyeCrossings": 24,
+        "extra": 0,
+        "qualifiedForRelease": false
+      }
+    ],
+    "shortBeam": {
+      "part": "32523.dat",
+      "q0Center": "(50,±(160+opening),-139)",
+      "matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "pinAxis": "local X",
+      "worldQ90": "R_y(90°) around (0,0,-139)",
+      "poses": 48,
+      "thirdPartyMeshCandidates": 0
+    }
+  },
+  "reject": {
+    "part": "2780.dat",
+    "reason": "Pin centered in actual eye at X30 extends into 32184 and 32062. Don't substitute centered long pin or bring back rotating 6536 lever at X50/60."
+  }
+}
