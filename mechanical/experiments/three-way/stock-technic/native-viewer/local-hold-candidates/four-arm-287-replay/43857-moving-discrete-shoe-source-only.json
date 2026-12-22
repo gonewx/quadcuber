@@ -1,0 +1,56 @@
+{
+  "status": "HOLD",
+  "scope": "Source-only alternative, replacing rather than adding to the 7.2 mm carriage. Not part of validated 287 model.",
+  "sources": {
+    "shoe": "https://library.ldraw.org/parts/8641",
+    "ring": "https://library.ldraw.org/library/official/p/connhole.dat",
+    "rail": "https://library.ldraw.org/library/official/parts/32278.dat"
+  },
+  "layout": {
+    "shoeOrigins": [
+      "[132,j*(48+q),0]",
+      "[132,j*(88+q),0]"
+    ],
+    "shoeRotationColumns": "[X,Z,-Y] in unsigned view; mirror by applying diag(1,j,j) to the full transform",
+    "padPlanesW": [
+      -4,
+      4
+    ],
+    "trueWHoleCentres": {
+      "U": 132,
+      "signedV": "44+q,52+q,84+q,92+q"
+    },
+    "padFaceBounds": {
+      "U": [
+        128.4,
+        135.6
+      ],
+      "signedVWholeStroke": [
+        40.4,
+        99.625
+      ]
+    },
+    "railFace": {
+      "U": [
+        128,
+        136
+      ],
+      "absoluteV": [
+        8,
+        120
+      ],
+      "WInner": [
+        -4.4,
+        4.4
+      ]
+    },
+    "nominalProjectionAreaPerShoePerFaceMm2": 16.65438297652871,
+    "areaMeaning": "Two disjoint 16-gon ring8 annuli each 8.327191mm², projected to fixed plane, not actual pressure/contact or qualified structural capacity.",
+    "nominalOneSideGapMm": 0.4
+  },
+  "rootFinding": {
+    "status": "Rejected as stand-alone independently mounted shoe for this unrelieved slot",
+    "reason": "All two bores lie in the same W direction; both W faces are required simultaneously as guide datums. A standard added beam or head on either surface exceeds the permitted nominal channel; a flush pin still must connect to another independently retained moving body. No actual distinct U or V axis in one 43857."
+  },
+  "next": "Use a real different carrier, or an open/recessed pair of guide tracks so that integral attachment layers protrude at U/V regions never swept by the finite pad contact faces during full travel. Verify the swept interval [40.4,99.625] and complete assembly separately."
+}
