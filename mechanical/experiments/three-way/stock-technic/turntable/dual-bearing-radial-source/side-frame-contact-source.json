@@ -1,0 +1,254 @@
+{
+  "status": "HOLD_PARTIAL",
+  "units": "LDU",
+  "source": {
+    "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+    "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd"
+  },
+  "parts": {
+    "frame": "64179 identity translated (-120,260,160)",
+    "foot": "32523 (x,y,z)->(z-60,y+240,Z-x)",
+    "motor": "99550c01/99617c01 (x,y,z)->(y,250-x,100+z)"
+  },
+  "checks": [
+    {
+      "Z": 120,
+      "BB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          50,
+          190
+        ]
+      ],
+      "part": "99550c01.dat",
+      "scope": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "Z": 120,
+      "BB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          50,
+          190
+        ]
+      ],
+      "part": "99617c01.dat",
+      "scope": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "Z": 160,
+      "BB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "part": "99550c01.dat",
+      "scope": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "Z": 160,
+      "BB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "part": "99617c01.dat",
+      "scope": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "Z": 200,
+      "BB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          130,
+          270
+        ]
+      ],
+      "part": "99550c01.dat",
+      "scope": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "Z": 200,
+      "BB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          130,
+          270
+        ]
+      ],
+      "part": "99617c01.dat",
+      "scope": 0,
+      "count": 0,
+      "first": null
+    }
+  ],
+  "footContactChecks": [
+    {
+      "Z": 140,
+      "footAABB": [
+        [
+          -89,
+          -31
+        ],
+        [
+          230,
+          250
+        ],
+        [
+          131,
+          149
+        ]
+      ],
+      "frameAABB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "opposedFaceInterior": [
+        -71.114685,
+        250,
+        139.674705
+      ],
+      "volumetricOverlap": "excluded by Y half-spaces"
+    },
+    {
+      "Z": 180,
+      "footAABB": [
+        [
+          -89,
+          -31
+        ],
+        [
+          230,
+          250
+        ],
+        [
+          171,
+          189
+        ]
+      ],
+      "frameAABB": [
+        [
+          -170,
+          -70
+        ],
+        [
+          250,
+          270
+        ],
+        [
+          90,
+          230
+        ]
+      ],
+      "opposedFaceInterior": [
+        -75.10798628655,
+        250,
+        171.44941466855
+      ],
+      "volumetricOverlap": "excluded by Y half-spaces"
+    }
+  ],
+  "holes": {
+    "allInThisRecordDirection": [
+      0,
+      1,
+      0
+    ],
+    "inboard": [
+      [
+        -80,
+        260,
+        140
+      ],
+      [
+        -80,
+        260,
+        180
+      ]
+    ],
+    "outboard": [
+      [
+        -160,
+        260,
+        140
+      ],
+      [
+        -160,
+        260,
+        180
+      ]
+    ]
+  },
+  "candidateGroundApproach": "Two outboard Y axes can meet original stock 32523 at (-160,280,160), identity, with real terminal Z±20 holes. That beam is a transfer element, not a stationary chassis. No Y349 root verified. Seek a frame with second noncollinear axes and independent hold before release.",
+  "method": "Expand frozen embedded true part triangles. Body/foot solid overlap excluded by disjoint open Y intervals. For each Y250 site find common point in strict interiors of opposite-oriented triangles, guaranteeing local nonzero area without estimating total contact area. Motor tests use true vertex/triangle AABBs, with strict bidirectional face checks if candidate triangles overlap.",
+  "limitations": [
+    "No physical fit/loading, CAD volume containment outside demonstrated half-spaces, axial retention or assembly paths.",
+    "Contact patches do not prove a bolted or grounded joint. No actual fit of service pins assumed."
+  ]
+}
