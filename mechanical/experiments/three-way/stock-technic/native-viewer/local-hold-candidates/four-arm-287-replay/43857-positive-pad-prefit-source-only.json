@@ -1,0 +1,50 @@
+{
+  "status": "HOLD",
+  "scope": "Positive-W-side-only prefit module for the discrete-pad carrier concept. Do not mirror to negative W or combine with the historical 287-piece CAD.",
+  "sources": {
+    "bracket": "https://library.ldraw.org/library/official/parts/15100.dat",
+    "padAndShortGroundInterface": "https://library.ldraw.org/parts/8641"
+  },
+  "pad": {
+    "part": 43857,
+    "centre": "[132,j*64,8]",
+    "throughHoleAxes": "W",
+    "holeCentres": [
+      "[132,j*60,8]",
+      "[132,j*68,8]"
+    ],
+    "outerFaceW": 12,
+    "innerContactFaceW": 4
+  },
+  "turns": {
+    "part": 15100,
+    "count": 2,
+    "axisFamily": "integral stud along -W; offset zero between axis lines; circular eye along U",
+    "eyeCentres": [
+      "[132,j*60,16]",
+      "[132,j*68,16]"
+    ],
+    "requiredOuterW": "approximately 19.6, verify complete stock geometry and mount fasteners"
+  },
+  "groundInterface": {
+    "part": 43857,
+    "centre": "[140,j*64,16]",
+    "UAxisHoleLines": [
+      "V=j*60, W=16",
+      "V=j*68, W=16"
+    ],
+    "independence": "Two non-collinear axes on a proposed stock interface. They are not independently anchored to any currently verified fixed machine feature."
+  },
+  "sequence": [
+    "With no mechanical load and outside the machine, join both 15100 studs to the guide pad from +W; do not assume fit from nominal axes.",
+    "Outside the machine, join both U-direction eye axes to the same stock fixed-side interface, keeping its ability to detach from the main grounded frame. No pin head may protrude into the internal pad bearing planes.",
+    "Evaluate introducing the preassembled module from an open U side; route must be verified without moving preserved structure or mounting against the slide.",
+    "Remove by disconnecting distinct fixed frame attachment points and withdrawing the intact module along the independently checked U corridor. Never use the slide to fix its own pads."
+  ],
+  "blocking": [
+    "Actual high-positive-W original estate and U service corridor are not verified, and ordinary flexible stud/bore fitting is not a positive axial locking mechanism by itself.",
+    "The mirrored negative-W side would reach approximately -19.6 and violates the -12 guard boundary if guard is present in the same U/V footprint; no mirrored installation claimed.",
+    "A sideways-installed pad does not eliminate need for two real noncollinear permanent frame roots and separate U restraint."
+  ],
+  "verification": "OEM source geometry alignment only; no physical assembly, CAD sweep, full force path, or module installation established."
+}
