@@ -495,6 +495,74 @@
         "strictGearTooth": 0,
         "strictHeadPinionFixedCounterparts": 0,
         "limits": "No side force, preload, continuous-angle proof, motor co-rotating key interface, dedicated fixed thrust surface or cup loads. 0.8 gap is nominal not tolerance."
+      },
+      "ev3SplitDrive": {
+        "housing": "99550c01",
+        "rotatingHubPair": "99617c01",
+        "origin": [
+          40,
+          0,
+          120
+        ],
+        "localBasis": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "usedHub": "2nd hub omitted from rotations by requiring all vertices z<120.5; it cannot touch spindle ending z115.8",
+        "sameClocking": {
+          "samples": 61,
+          "range": [
+            0,
+            -18
+          ],
+          "housesAndActiveHubStrictCross": 0
+        },
+        "lateFilteredAssembly": {
+          "samples": 16,
+          "translationsPositiveZ": [
+            0,
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            16,
+            24,
+            32
+          ],
+          "housingAndWholeOutputPairVsAxleStrictCross": 0
+        },
+        "offsetClocking": {
+          "offsetDegrees": 0.5,
+          "samples": 4,
+          "strictHubContact": 4,
+          "firstWitness": [
+            37.761769,
+            -0.79847,
+            115.00585
+          ]
+        },
+        "limits": "Actual spindle and EV3 only for isolated late assembly. Clocking is sensitivity in frozen CAD, not a measured fit/tolerance, load capacity or verified hard stop."
       }
     }
   }
