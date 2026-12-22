@@ -137,7 +137,7 @@ def overlay(scene, samples, C):
                     for zz in [-1,1]:
                         z=zz*(32+v["fb_open_13_hold"]["stroke_mm"])
                         parts.append(dict(part="32523.dat",position_mm=[24,y,z],rotation=shoe_q.tolist()))
-                removed=set(v["removals"])|{116,117,118,119}
+                removed=set(v["removals"])|{116,117,118,119}|set(v['fb_crossbar_hold'].get('removed_original_fb_carrier_indices',[]))
             series.append(parts)
         repl[arm]=removed
         for n,base in enumerate(series[0]):
