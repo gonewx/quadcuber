@@ -833,7 +833,104 @@
             "status": "Through/flush pins, no positive end retention or entry motion proven."
           },
           "otherExclusions": "Full 18 moving body axial and radial conservative separation; stationary ring X<=50; nearby or replacement motor shell/guide/hardware not validated.",
-          "status": "HOLD_MOTHER_BEAM_INTERFACE_NOT_PHYSICALLY_FIXED"
+          "status": "HOLD_MOTHER_BEAM_INTERFACE_NOT_PHYSICALLY_FIXED",
+          "headed32054PositiveCandidate": {
+            "part": "32054.dat",
+            "position": [
+              64,
+              32,
+              40
+            ],
+            "quaternion": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "meshTriangles": 2016,
+            "shaftX": [
+              52,
+              68
+            ],
+            "fullX": [
+              52,
+              76
+            ],
+            "flangeX": 68,
+            "externalPlaneOverlap": {
+              "oppositeWindingMm2": 0.0000012102442497052834,
+              "sameWindingMm2": 8.327363027844626,
+              "method": "Actual slice X68, winding not normalized across constituent references."
+            },
+            "actualHardShoulderChallenge": {
+              "test": "Only triangles of the external head whose original min-X is >=68; excludes bore lips and insertion body; strict interior-segment vs interior-triangle.",
+              "movingXmm": [
+                -0.1,
+                -0.05,
+                0,
+                0.05,
+                0.1
+              ],
+              "pairs": [
+                11,
+                5,
+                0,
+                0,
+                0
+              ],
+              "sharedWitness": [
+                68,
+                28.67396,
+                41.37772
+              ],
+              "directionProven": "Nominal head blocks travel toward negative X; positive X remains unblocked.",
+              "notVerified": "No compliant insertion, positive direction latch, evidence on negative-Y insertion, or load."
+            }
+          },
+          "shared11LCap": {
+            "part": "32525.dat",
+            "position": [
+              79.6,
+              0,
+              40
+            ],
+            "rawAxisOrdering": "raw (x,y,z)->(x,z,-y)",
+            "trueInnerWall": {
+              "X": 76,
+              "Y": [
+                -40,
+                40
+              ],
+              "Z": [
+                36,
+                44
+              ]
+            },
+            "coveredHeadRadialBoundsPerSide": {
+              "absoluteY": [
+                28.4,
+                35.6
+              ],
+              "Z": [
+                36.4,
+                43.6
+              ]
+            },
+            "boreAxis": "Z",
+            "proposedAnchorY": [
+              -16,
+              16
+            ],
+            "unchangedMotherHoles": {
+              "axis": "X",
+              "Y": [
+                -24,
+                24
+              ],
+              "Z": 40
+            },
+            "status": "HOLD_SOURCE_WALL_COVERAGE_ONLY_NO_INDEPENDENT_FRAME_OR_SERVICE"
+          }
         }
       }
     }
