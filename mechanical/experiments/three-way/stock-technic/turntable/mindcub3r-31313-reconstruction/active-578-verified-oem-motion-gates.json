@@ -1,0 +1,45 @@
+{
+  "model": "active-578-x80-ground-and-short-saddles.mpd",
+  "sha": "cfe2547c23b4f6b10b69270209c17f4254f40525",
+  "status": "HOLD",
+  "units": "1 LDU=0.4 mm",
+  "tested": [
+    {
+      "name": "Full assembly high rotor envelope, BOTH Y connections retracted by 20",
+      "stepDeg": 5,
+      "angle": [
+        0,
+        360
+      ],
+      "nPoses": 73,
+      "aabbCandidates": 146,
+      "expectedMates": 146,
+      "unintendedStrictCrossings": 0
+    },
+    {
+      "name": "Full assembly vertical travel Cartesian d after dual coupling detached and latch clear; wrist index 0",
+      "stepLDU": 1,
+      "d": [
+        0,
+        41
+      ],
+      "nPoses": 42,
+      "unintendedStrictCrossings": 0
+    },
+    {
+      "name": "Full assembly high latch insertion/retraction, each axle 0…80 LDU outward; scopes against all currently modeled OEM parts",
+      "stepLDU": 1,
+      "bothSidesTotal": 162,
+      "expectedPinBoreCrossings": 222,
+      "unintendedStrictCrossings": 0
+    },
+    {
+      "name": "X80 rod-eye saddle assembly including 4L axle and controls swept against static actual LA shell+outer support",
+      "stepLDU": 1,
+      "nPoses": 42,
+      "unintendedStrictCrossings": 0
+    }
+  ],
+  "seating": "Stock surface Z-69; centerZ=−69−sizeMM/.8 LDU, descend d=111−sizeMM/.8. For 56.1 nominal d40.875, not 41; surveyed reference poses q0/±90.",
+  "staticLatchOnly": "No verified force retention, actual cam engagement tolerance, high input condition, driven synchronous power, physical interlock, clamp or whole solve."
+}
