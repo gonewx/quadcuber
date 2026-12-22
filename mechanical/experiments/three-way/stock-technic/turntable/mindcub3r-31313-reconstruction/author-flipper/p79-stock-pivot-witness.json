@@ -1,0 +1,77 @@
+{
+  "status": "HOLD_NOMINAL_PIVOT_SUPPORTS_NOT_ACTUATOR_OR_RUN",
+  "frame": "Reconstructed p65 local frame; X cross rail, +Y down, +Z toward cup; top rail centerplane Y=0. Not placed in p59 common frame.",
+  "source": {
+    "p62": "Stock red 32184 x4. Native outer keys ±20 on local Y, axes on local X; central round Ø12 LDU along native Z.",
+    "p78": "Step 11 exact raw target [311.06,326.42] (xref2316).",
+    "p80": "Step 13 exact raw target [699.85,431.95] (xref2362). 4519 outward end visible through that same 32184 round bore."
+  },
+  "geometry": {
+    "railXCandidate": [
+      -80,
+      80
+    ],
+    "seatLocations": [
+      [
+        -80,
+        20,
+        40
+      ],
+      [
+        80,
+        20,
+        40
+      ],
+      [
+        -80,
+        20,
+        140
+      ],
+      [
+        80,
+        20,
+        140
+      ]
+    ],
+    "seatMatrixIfSideS": [
+      [
+        0,
+        0,
+        "s"
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        "s",
+        0
+      ]
+    ],
+    "rearMovingOuterStock": "32271 at X ±60; upper first keyed hole, length to native [16,0,132] cave round 132.966161 LDU",
+    "lowerShaftCandidate": [
+      [
+        0,
+        152.966161,
+        40
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "upper": "4519 horizontal through round 32184 and keyed only by 32271"
+  },
+  "test": {
+    "lDraw": "official 2026-11, sha256 5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
+    "trueStock": "Seat bodies and 32271 outer links had 14 AABB candidates / 0 strict crossings versus current rail skeleton. For the hypothesized identical upper axis planes, shared lower round axis needs stock elbows counter-clocked +/-6.911227 degrees. Unscaled 4519 crossed 32271 keyed entry when using fixed rail clock or 32184 round lip when using outer elbow clock.",
+    "individualClockSweep": "−35°…35° by 1°; 0° is only strict-clear pose per side. Their lower x-parallel lines differ in Z by 32 LDU, so complete 55013 shaft assembly not proved. No volume or elastic measurement."
+  },
+  "limits": [
+    "Not a new 3D assembly release, torque or hold proof.",
+    "Ground and motor crank direct registration remain pending."
+  ]
+}
