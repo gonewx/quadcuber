@@ -1708,6 +1708,67 @@
     },
     "continuousSeparationNote": "Z-window candidate axial X ends at 51.6; X64 spoke begins 60.4, nominal 8.8. This is not a verified total-system tolerance or grip test. 11L rail is longer than previously screened 7L and must be retested against the translated motor shells.",
     "kinematics": "X-sliding gear, motor and static ring translate with the rotating group; spokes rotate relative to these. Scans keeping these fixed during translation are not acceptance evidence.",
-    "pending": "Front grip and positive retention, outer frame pair exclusions, full dynamic including kept original surroundings, installation path, loads and across-axis solve."
+    "pending": "Front grip and positive retention, outer frame pair exclusions, full dynamic including kept original surroundings, installation path, loads and across-axis solve.",
+    "continuousSpokeAxialProof": {
+      "spoke": [
+        [
+          60.4,
+          67.6
+        ],
+        [
+          116.4,
+          123.6
+        ]
+      ],
+      "sameSlide": [
+        [
+          101.6,
+          109.6
+        ],
+        [
+          92,
+          106
+        ],
+        [
+          148,
+          188
+        ]
+      ],
+      "sameSlideLabels": [
+        "20T gear",
+        "18939 stator",
+        "relocated EV3 housing"
+      ],
+      "world": [
+        [
+          -4,
+          4
+        ],
+        [
+          4,
+          51.6
+        ]
+      ],
+      "worldLabels": [
+        "centerline palm candidate",
+        "only 25+25 OEM Z-window rebuild parts"
+      ],
+      "proof": "X roll preserves X; X slide adds same d in [0,48] to spokes and same-slide targets. World X intervals stay fixed. All stated intervals are disjoint across d. This is not clearance against other background, pins or drive under load."
+    },
+    "frontSecondaryKeyCandidates": {
+      "part": "32062",
+      "alternate": "87083",
+      "Xcenter": 61,
+      "frontSeat": {
+        "part": "41677",
+        "X": 57.05
+      },
+      "nextThinSeat": {
+        "part": "41677",
+        "X": 65
+      },
+      "status": "HOLD",
+      "terminal": "Stock key in the second hole at Y=front tip root +/-8, Z=+/-16 reaches two local seats. No strict crossings with selected Z-window parts in scoped per-finger checks. The next seat's structural root, assembly, independent axial retention and clip force remain absent; 4519 no-crossing was only a nominal shape comparison. Y=-0.4 is the current ideal cube datum, not a manufactured spacer."
+    }
   }
 }
