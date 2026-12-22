@@ -1,0 +1,56 @@
+{
+  "status": "HOLD",
+  "solution_claim": false,
+  "cube_nominal_mm": 56,
+  "nominal_closed_original_gaps_mm": [
+    0.4,
+    0.4
+  ],
+  "fixed_layer_width_mm": 18.666666666666668,
+  "patches": {
+    "R_and_L_each_shoe": {
+      "area_mm2": 96,
+      "axes_mm": {
+        "X": [
+          20,
+          28
+        ],
+        "abs_Y": [
+          16,
+          28
+        ],
+        "abs_Z": 28.4
+      }
+    },
+    "F_and_B_each_shoe": {
+      "area_mm2": 128,
+      "axes_mm": {
+        "X": [
+          20,
+          28
+        ],
+        "abs_Y": [
+          8,
+          24
+        ],
+        "abs_Z": 28.4
+      }
+    }
+  },
+  "minimum_elastic_travel_mm": {
+    "at_0_5mm_lateral_offset": "1.0 mm differential follow; far-side extra closure may require 0.95 mm covering 55.9 to 56.1 mm total cube width"
+  },
+  "centred_56_cube_single_side_0_4_extra_closure": {
+    "R_L": {
+      "x_input_before_mm": 71.750716,
+      "x_input_after_mm": 72.05325305753132,
+      "x_input_delta_mm": 0.30253705753132465
+    },
+    "F_B": {
+      "x_input_before_mm": 108.66060555964673,
+      "x_input_after_mm": 108.83259426106176,
+      "x_input_delta_mm": 0.17198870141503164
+    }
+  },
+  "note": "Finite real 32523 triangles clipped to ideal 56 cube face X>56/6. Quantities describe potential hard patch after geometrical closing, not support force. No tolerance or mechanism release."
+}
