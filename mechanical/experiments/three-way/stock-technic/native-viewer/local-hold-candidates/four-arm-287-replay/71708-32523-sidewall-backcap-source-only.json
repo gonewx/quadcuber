@@ -1,0 +1,68 @@
+{
+  "status": "HOLD",
+  "scope": "Separate source-only continuous head-back cap alternative, not part of verified 287 assembly",
+  "unit": "mm",
+  "sources": {
+    "cap": "https://library.ldraw.org/library/official/parts/32523.dat",
+    "capUnbrokenSide": "https://library.ldraw.org/library/official/parts/s/32523s01.dat",
+    "heads": "https://library.ldraw.org/library/official/parts/32054.dat"
+  },
+  "geometry": {
+    "part": "32523",
+    "centre": "[132,j*(63.6+q),0]",
+    "rotationColumns": "[j*Y, j*Z, X]",
+    "determinant": "(jY × jZ)·X = j² = 1",
+    "axialFrontFace": "local X=-9 LDU; world signed v=60+q, outward normal -jY; source subpart rect2p at local x=-9 with in-plane local Y=±10 and Z=±20 LDU",
+    "otherParallelFace": "local X=+9 LDU from top-level part quad; signed v=67.2+q",
+    "frontRectangle": {
+      "U": [
+        124,
+        140
+      ],
+      "W": [
+        -4,
+        4
+      ]
+    },
+    "headFootprints": [
+      {
+        "U": [
+          124.4,
+          131.6
+        ],
+        "W": [
+          -3.6,
+          3.6
+        ]
+      },
+      {
+        "U": [
+          132.4,
+          139.6
+        ],
+        "W": [
+          -3.6,
+          3.6
+        ]
+      }
+    ],
+    "coveredAreaPerHeadMm2": "At least the full real 32054 ring8 head-back annulus: 8 sin(22.5°) (9²−8²) × 0.4² = 8.327191488264354",
+    "WGuideConstraint": "Known w=-12 guard is 8 mm from cap when seated; only a single-pair projected clearance, not a service-path check",
+    "mountingHoles": {
+      "U": [
+        124,
+        132,
+        140
+      ],
+      "signedV": "63.6+q",
+      "axis": "W",
+      "warning": "No direct coaxial connection to 41239 V bores; protected U128/U136 32054s cannot form the cap mounting roots."
+    }
+  },
+  "unverified": [
+    "Independent true non-collinear side-frame roots with mechanical capture at the W-axis interfaces.",
+    "Unloaded full W-side assembly and inverse-removal path with all preserved fixed elements and both real head geometries.",
+    "True paired contact/material compliance and load transfer, plus continuous machine interference and tolerances."
+  ],
+  "note": "Source planes and coverage only. No new CAD sweep, no physical installation, no release."
+}
