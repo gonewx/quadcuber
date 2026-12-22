@@ -1992,6 +1992,81 @@
         ]
       },
       "scope": "Rear 7L fits scoped bridge mates and shares checked front outer rail, but both pin axes physically cross inside true frame. Dynamic previously scoped X ear/rear beams omitted this interfering adjacent pair. Does not invalidate isolated static front geometry; does invalidate assembly/solve readiness."
+    },
+    "offsetEarY24": {
+      "status": "HOLD",
+      "parts": [
+        [
+          "32524",
+          [
+            112,
+            0,
+            "+/-16"
+          ],
+          [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          "2780",
+          [
+            112,
+            "+/-16",
+            "+/-12"
+          ],
+          "Z-axis original rotor pins kept"
+        ],
+        [
+          "2780",
+          [
+            116,
+            "+/-24",
+            "+/-16"
+          ],
+          "X-axis"
+        ],
+        [
+          "32316",
+          [
+            120,
+            "+/-24",
+            "+/-32"
+          ],
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ]
+        ]
+      ],
+      "test": "Per branch 4 true meshes. On all four Y/Z mirrors only 3 intended intersections (original anchor to expanded rotary ear, expanded ear to separated X-pin, X-pin to shifted short outer radial member). The old two pins now have a strict lateral non-contact gap; no crossings to tested 20T/X stationary ring. Yabs32 alternative is not a true 7L hole.",
+      "next": "X128 vertical rear web and its two X-axis reattachments move from Yabs16 to Yabs24, preserving exact spoke Yabs24 hole. Then full background, assembly, hard stop, grip, twenty-four orientations, six-face solve."
     }
   }
 }
