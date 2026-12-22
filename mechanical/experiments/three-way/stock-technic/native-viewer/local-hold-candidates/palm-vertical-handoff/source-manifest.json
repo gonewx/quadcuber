@@ -3877,7 +3877,99 @@
           },
           "scope": "Positive side 198 old parts open box excluded. Common near-plane Z16 not yet validated as positive bearing/retention."
         },
-        "limits": "Guide nominal near walls only span Z12..16. Secondary slide key at Z21 remains unconstrained. No force, preload, axial shoulder, installation, negative mirrored carrier or complete motion verified."
+        "limits": "Guide nominal near walls only span Z12..16. Secondary slide key at Z21 remains unconstrained. No force, preload, axial shoulder, installation, negative mirrored carrier or complete motion verified.",
+        "nominalPositivePinMesh": {
+          "part": "32062.dat",
+          "rawToWorldAxes": "(z,-y,x)",
+          "centers": [
+            [
+              32,
+              0,
+              20
+            ],
+            [
+              32,
+              16,
+              20
+            ],
+            [
+              56,
+              0,
+              20
+            ],
+            [
+              56,
+              16,
+              20
+            ]
+          ],
+          "trueExtentsZ": [
+            12,
+            28
+          ],
+          "thinRailKeyedLayer": [
+            12,
+            16
+          ],
+          "stationaryPlacementOnly": true,
+          "sourceTrianglePairsByFixedAxis": [
+            {
+              "x": 32,
+              "y": 0,
+              "others": [
+                "z-p-shell-rim0-v-1"
+              ],
+              "guide": {
+                "n": 0
+              },
+              "cross": {
+                "n": 0
+              },
+              "z-p-shell-rim0-v-1": {
+                "n": 0
+              }
+            },
+            {
+              "x": 32,
+              "y": 16,
+              "others": [
+                "z-p-shell-rim0-v-1"
+              ],
+              "guide": {
+                "n": 0
+              },
+              "cross": {
+                "n": 0
+              },
+              "z-p-shell-rim0-v-1": {
+                "n": 0
+              }
+            },
+            {
+              "x": 56,
+              "y": 0,
+              "others": [],
+              "guide": {
+                "n": 0
+              },
+              "cross": {
+                "n": 0
+              }
+            },
+            {
+              "x": 56,
+              "y": 16,
+              "others": [],
+              "guide": {
+                "n": 0
+              },
+              "cross": {
+                "n": 0
+              }
+            }
+          ],
+          "qualification": "No strict edge-to-triangle-interior intersection detected at any of four nominal positions. No claim about minimum clearance, true seating, continuous installation, positive pin/rail retention, secondary antiroll plane, actual symmetry or load."
+        }
       }
     }
   }
