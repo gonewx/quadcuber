@@ -946,6 +946,87 @@
         "stepMm": 0.5,
         "status": "REJECTED_DIRECT_ACCESS_BOTH_SIDES_WITH_RING_INSTALLED",
         "qualification": "Observed strict intersections in each tested direction, despite distinct target holes. Preseeding/reordering and independent positive retention were not shown. An obstructed tool path is not a stop and would not prove a reachable retained assembly."
+      },
+      "preseedMountedRingsContradiction": {
+        "beforeRings": {
+          "tests": [
+            {
+              "x": -8,
+              "y": -16,
+              "dir": -1,
+              "near": [
+                "z-p-cup-core",
+                "newStop"
+              ],
+              "hits": {}
+            },
+            {
+              "x": 8,
+              "y": 16,
+              "dir": -1,
+              "near": [
+                "z-p-cup-core",
+                "newStop"
+              ],
+              "hits": {}
+            }
+          ],
+          "positionsPerPin": 33,
+          "testAxisOffsetMm": [
+            16,
+            0
+          ],
+          "stepMm": 0.5
+        },
+        "stationaryRingAfterPreseeding": {
+          "stationaryPart": "18939.dat",
+          "axleCentresChecked": [
+            [
+              8,
+              16,
+              44
+            ]
+          ],
+          "realTestBothAxes": [
+            {
+              "sign": 1,
+              "witness": {
+                "d": 7.5,
+                "w": [
+                  8.8,
+                  15.2,
+                  51.65908021949308
+                ]
+              }
+            },
+            {
+              "sign": -1,
+              "witness": {
+                "d": 15.5,
+                "w": [
+                  8.8,
+                  13.895535036146677,
+                  36.34091978050692
+                ]
+              }
+            }
+          ],
+          "testOffsetMm": [
+            16,
+            0
+          ],
+          "stepMm": 0.5
+        },
+        "pinWithIntegratedHeadInnerFailure": {
+          "part": "32054.dat",
+          "rayWitnessInsideIdeal56p1": [
+            10.217311999999993,
+            16.91844,
+            28
+          ]
+        },
+        "status": "REJECTED_SIMPLE_PRESEED_AND_AXIAL_FIXED_RING_REASSEMBLY",
+        "notes": "Two actual pins pass staged inlet when both original bearing rings are absent; either tested straight ring reassembly path subsequently contacts one real installed pin. The original rotating ring alone is nominally axially separable from wheel-side subassembly up to Z=52, not proof of snap fit. Inner headed pin intrudes max gauge; no load or capture."
       }
     }
   }
