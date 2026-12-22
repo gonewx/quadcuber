@@ -60,7 +60,21 @@
         41,
         "already intersected at -5"
       ]
-    ]
+    ],
+    "completeCohort": {
+      "strictFullAt0": [
+        4,
+        0
+      ],
+      "strictFirstTestBothDirectionsDeg": 0.0001,
+      "reportedPriorToGrayForBothSigns": true,
+      "collisionPair": "unscaled nominal 55013 cross-axle vs outer 32271 connhole close-ended radius6 cylindrical walls",
+      "notClaimed": "code cannot certify any finite angular freedom with this mesh. The nominal primitive is exactly radius 6 LDU on both the circular bore vertices and the shaft's longest tip; cylinder proxy is a 16-gon, worst gap between true nominal circle and inscribed polygon 0.11529 LDU = 0.04612 mm. This is a mesh discretization bound, not actual physical clearance or interference. Do not resize part or mask pair to claim mechanical PASS."
+    }
   },
-  "consequence": "One unilateral stop can reduce 5R mobility to one DOF only while the commanded or passive load actually presses toward the observed stop. Free travel still has a second DOF; requires evidence gravity/preload direction, assembly rail fit and full continuous contact replacement through flip/hold phases. Do not jump the forbidden angular gap. This is strict surface contact screening, not penetration depth."
+  "consequence": "One unilateral stop can reduce 5R mobility to one DOF only while the commanded or passive load actually presses toward the observed stop. Free travel still has a second DOF; requires evidence gravity/preload direction, assembly rail fit and full continuous contact replacement through flip/hold phases. Do not jump the forbidden angular gap. This is strict surface contact screening, not penetration depth.",
+  "gravitySensitivity": {
+    "description": "Exploratory only. If W is held but inner assembly free to roll, and +Y is gravity, the area-weighted mesh estimates relative z of one inner 32271=-66.5504 and one grey32068=+17.6327 LDU. Local positive-direction bias needs individual mass ratio m32271/m32068>0.397429; does not specify full 5R torque under G constraint or real contact."
+  },
+  "replay": "p79-passive-stock-verify.py"
 }
