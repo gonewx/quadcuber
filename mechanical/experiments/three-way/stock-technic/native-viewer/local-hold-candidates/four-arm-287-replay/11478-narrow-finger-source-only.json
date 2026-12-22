@@ -39,5 +39,16 @@
     "knownConnector": "15100 has a true orthogonal intersecting layout but one end is its integral round pin and the other a round eye. It may supply one round orientation referral only if verified and axially captured. It does not mate the 11478 keyed station as a rigid rotational key merely by alignment.",
     "requiredSecond": "Need a different stock connector/rigid structure with a real keyed or constrained noncoaxial second direction, and independent bilateral hard retention. A simple aligned round pin is not evidence of either.",
     "keepBehindWorkZone": "Any 6536 route based around W8 must stay at U where its entire W11.6 extent is outside the target contact zone, not adjacent layers."
+  },
+  "first15100Rejection": {
+    "status": "Rejected at the tested source coordinate; separate from historical 287 scene",
+    "sources": [
+      "https://library.ldraw.org/library/official/parts/15100.dat",
+      "https://library.ldraw.org/library/official/parts/s/15100s01.dat"
+    ],
+    "pose": "[40,j*(36+q),0] columns [jY,X,-jZ]; integral stud points toward increasing signed V",
+    "partGeometry": "Eye axis U and thickness U36..44; integral pin starts 4 mm along signed V from the eye centre.",
+    "nominalCases": "At V36+q, positive-V pin first starts at V40+q; 11478 occupies V34..38+q, so gap is 2 mm and insertion overlap is zero. If the pin points toward negative V it first starts at V32+q and is also 2 mm outside. At this U station eye width overlaps 32140 U36..44 as a full interval. This last is a projection, not a strict triangle result.",
+    "requiredFaceSeat": "With unchanged nominal finger V36+q, a positive pin requires the eye centre at V30+q or a negative pin at V42+q; neither equals the old V36 U-axis."
   }
 }
