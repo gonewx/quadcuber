@@ -1,0 +1,124 @@
+{
+  "status": "HOLD_BARE_ENTRY_AND_LIFT_CLEAR_BUT_ATTACHED_STEM_ENTRY_AND_CO_PITCH_FAIL",
+  "cup": {
+    "ref": "b0266f63b3546993a638954d49636e9a7aa498c9",
+    "parts": 146
+  },
+  "frame": "common cup world, +Z down, approach from -Y",
+  "bare": {
+    "part": "11478.dat",
+    "matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "centreInUse": [
+      0,
+      -45,
+      -64
+    ],
+    "leadTipTopY": 4,
+    "faceZ": -69,
+    "entryStationsPerLane": 187,
+    "latOffsetsLdu": [
+      -0.4,
+      0,
+      0.4
+    ],
+    "sampledGate": "561/561 no strict crossings",
+    "lift": "35/35 no strict crossings for fixed XY then Z negative raise 0..34 LDU"
+  },
+  "realStem": {
+    "parts": {
+      "60483": {
+        "t": [
+          0,
+          -85,
+          -120
+        ],
+        "R": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "87083": {
+        "t": [
+          0,
+          -85,
+          -97
+        ],
+        "R": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "32123a": {
+        "t": [
+          0,
+          -85,
+          -135
+        ],
+        "R": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "nominal": "Zero own collisions and zero to cup in seat and during 0..34 LDU vertical lift.",
+    "entryFail": "Translated fully attached assembly toward seat from Y offset -185 through 0, each 1LDU; 31/186 strict failing stations -70..-40 when vertical 87083 hits stock 39790 near transverse frame.",
+    "takeover": "Co-pitch at raise 34 around centered cube Y-axis was tested at 9 positions. At 30° tongue hits OEM 6600, and at 60/75/85/90 it hits opposite X-coupon 32184 kept closed in source. The first wheel failure is distinct from the latter (movable-coupon) study; do not delete fixtures silently."
+  },
+  "alternate4586": "Wider fore–aft support hardly helps: proper long stripe through slot butt part hits 39790 during straight lift from 2–30 LDU; around its actual rear hole Y−165, lifting angular movement negative 2° already hits 39790.",
+  "outlook": "Use an attachable mechanical shoulder only after low translation, or a truly load-bearing gate. Opposed Y-axis rotating grip or controlled support transfer needed before withdrawing the tongue. 4 LDU underside coverage beyond centre is not confinement."
+}
