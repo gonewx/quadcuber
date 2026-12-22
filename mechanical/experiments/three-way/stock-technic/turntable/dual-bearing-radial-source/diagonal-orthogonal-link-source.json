@@ -95,7 +95,95 @@
   },
   "limits": [
     "Both true local beamhole directives preserve local Y as normal, though the second rotates in its plane.",
-    "Only fit of nominal axes and projected plane; dimensional seating, simultaneous static mesh, finite positive contact area, service and capture still unverified.",
+    "See trueMeshReadback for opposed planar contact observations. Full assembly and capture not verified.",
     "Relative to known complete motor shell Xmin=-109, even the nearest X=-190 link plane is separated by 81 LDU. No general chassis or floor attachment proof."
-  ]
+  ],
+  "trueMeshReadback": {
+    "source": {
+      "ref": "5a8ff1d9105ad455d52b531b47dac928615194ac",
+      "path": "mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd"
+    },
+    "eyes": [
+      "(-180-y,260+x,140+z)",
+      "(-180+y,300-x,180+z)"
+    ],
+    "checks": [
+      {
+        "Y": 260,
+        "Z": 140,
+        "eyeBox": [
+          [
+            -190,
+            -170
+          ],
+          [
+            251,
+            290
+          ],
+          [
+            131,
+            149
+          ]
+        ],
+        "linkBox": [
+          [
+            -210,
+            -190
+          ],
+          [
+            251,
+            309
+          ],
+          [
+            91,
+            189
+          ]
+        ],
+        "w": [
+          -190,
+          268.885315,
+          140.325295
+        ]
+      },
+      {
+        "Y": 300,
+        "Z": 180,
+        "eyeBox": [
+          [
+            -190,
+            -170
+          ],
+          [
+            270,
+            309
+          ],
+          [
+            171,
+            189
+          ]
+        ],
+        "linkBox": [
+          [
+            -210,
+            -190
+          ],
+          [
+            251,
+            309
+          ],
+          [
+            91,
+            189
+          ]
+        ],
+        "w": [
+          -190,
+          299.674705,
+          188.885315
+        ]
+      }
+    ],
+    "method": "True triangles with a shared point strictly interior to opposite-facing triangles at X=-190. Open X half-spaces are disjoint.",
+    "boundary": "Mating eye-to-brace plane only; no positive pin fit, installation or axial retention."
+  }
 }
