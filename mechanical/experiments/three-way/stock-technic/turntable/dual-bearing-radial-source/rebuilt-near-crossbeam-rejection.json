@@ -1,0 +1,163 @@
+{
+  "status": "REJECTED_TESTED_POSITION",
+  "units": "LDU",
+  "source": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "candidate": {
+    "part": "32316.dat",
+    "transform": "(x,y,z)->(-200+z,300+y,120-x)",
+    "realAxes": [
+      [
+        -240,
+        300,
+        120
+      ],
+      [
+        -180,
+        300,
+        120
+      ]
+    ]
+  },
+  "fullChecks": {
+    "bb": [
+      [
+        -249,
+        -151
+      ],
+      [
+        290,
+        310
+      ],
+      [
+        111,
+        129
+      ]
+    ],
+    "out": [
+      {
+        "n": "newB",
+        "candidateTriangles": 126,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "baseEye1",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "baseEye2",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "vertical",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "capEye",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "cap",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "far",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "near",
+        "candidateTriangles": 420,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "top",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "bottom",
+        "candidateTriangles": 354,
+        "count": 467,
+        "first": [
+          -168,
+          304.26791175928696,
+          124.20472576239531
+        ]
+      },
+      {
+        "n": "diag",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "oldDiagEye1",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "oldDiagEye2",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "shell",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "hub",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "post-170:140",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "post-170:180",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "post-90:140",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      },
+      {
+        "n": "post-90:180",
+        "candidateTriangles": 0,
+        "count": 0,
+        "first": null
+      }
+    ]
+  },
+  "nextSymmetricRealIndex": {
+    "transform": "(x,y,z)->(-220+z,300+y,120-x)",
+    "holesAtSameWorldAxes": "local z=-20,+40 (instead of -40,+20)",
+    "necessaryBounds": "positive-X support end expected -171 while actual retained lower-frame starts at -170; this axis separator does not certify other parts or full attachment"
+  },
+  "limitations": "Strict count is triangle pairs not impact count; no old D0a or grounding. Main/hardware untouched."
+}
