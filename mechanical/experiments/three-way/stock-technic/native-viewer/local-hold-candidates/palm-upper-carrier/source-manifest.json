@@ -280,7 +280,7 @@
         "stopStatus": "Candidate surface only. No physical force, compliance, fastener/polyhedral collision, or positive mounting to carrier verified."
       },
       "gridShiftedCapWithOnePieceAdapter": {
-        "status": "HOLD_FINITE_MATERIAL_AND_FASTENER_FIT_UNVERIFIED",
+        "status": "HOLD_REJECTED_POSITIVE_64179_ADAPTER_INTERFERES_WITH_CAP",
         "cap": {
           "part": "11478.dat",
           "positiveCenter": [
@@ -353,7 +353,54 @@
           ],
           "notes": "Forces the adapter to overlap cap X range38..42 unless genuine face and hole profile provide separated mounting. Removes all previously proven .4 axial room at both edges; touching is not release. Static triangulation, compliant insertion, occupied collar area and tool/service checks not yet done."
         },
-        "risk": "Independent X pin center Z23.6 vs protected Z axle tip Z20 leaves3.6mm center-to-end boundary; at nominal R3.2 pin only .4mm projected clearance, not an actual tolerance or first-collision proof."
+        "risk": "Independent X pin center Z23.6 vs protected Z axle tip Z20 leaves3.6mm center-to-end boundary; at nominal R3.2 pin only .4mm projected clearance, not an actual tolerance or first-collision proof.",
+        "verifiedPositiveCollision": {
+          "method": "Complete embedded source triangulation and strict edge-to-triangle-interior intersection. Coordinates in upper parent mm.",
+          "triangles": {
+            "frame64179": 7728,
+            "cap11478": 1684
+          },
+          "w": [
+            42,
+            38.75628206642066,
+            26.800000000000004
+          ],
+          "U": [
+            [
+              42.26272,
+              37.73728,
+              26.800000000000004
+            ],
+            [
+              41.69704,
+              38.30296,
+              26.800000000000004
+            ],
+            [
+              42.21736,
+              39.08152,
+              26.800000000000004
+            ]
+          ],
+          "V": [
+            [
+              42,
+              40,
+              27.200000000000003
+            ],
+            [
+              42,
+              38.62228,
+              26.92604
+            ],
+            [
+              42,
+              37.45444,
+              26.145560000000003
+            ]
+          ],
+          "caveat": "Rejects this positive placement; no physical deformation, loading, or separate mirror assembly verified."
+        }
       }
     }
   },
