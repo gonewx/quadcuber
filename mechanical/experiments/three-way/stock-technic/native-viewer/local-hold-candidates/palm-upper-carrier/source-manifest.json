@@ -230,6 +230,54 @@
         "minimumAxialGapMm": 1.6,
         "rareBasis": "Static ring triangles clipped against closed axle AABBs. All moving solids use exact axial exclusion only.",
         "limitation": "Axles are flush, not load closure. Both ends lack independently anchored physical stops; no positive capture or force proof."
+      },
+      "sharedThinAxleCap": {
+        "part": "11478.dat",
+        "parent": "upper",
+        "centers": [
+          [
+            40,
+            20,
+            23.6
+          ],
+          [
+            40,
+            -20,
+            -23.6
+          ]
+        ],
+        "proof": "Original 11478 rect2p walls at raw X ±9 LDU; set raw Y (thickness) along parent X, raw Z along parent Y. Near sided wall at parent Z±20; cap planar coverage X [38,42], positive Y [4,36], negative Y [-36,-4]. True 32073 axle.dat center square raw XY±2 LDU contains radius 0.8 mm disk at any clock.",
+        "protectsYPerPositiveCap": [
+          16,
+          24
+        ],
+        "guaranteedNominalCoveredAreaPerAxleEndMm2": 2.0106192982974678,
+        "minimumNominalGapToAnyUpperDialSolidMm": 2,
+        "desiredIndependentCapBores": {
+          "direction": "X",
+          "positiveYZ": [
+            [
+              12,
+              23.6
+            ],
+            [
+              28,
+              23.6
+            ]
+          ],
+          "negativeYZ": [
+            [
+              -12,
+              -23.6
+            ],
+            [
+              -28,
+              -23.6
+            ]
+          ]
+        },
+        "fixedToCarrier": false,
+        "stopStatus": "Candidate surface only. No physical force, compliance, fastener/polyhedral collision, or positive mounting to carrier verified."
       }
     }
   },
