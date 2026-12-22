@@ -7,6 +7,7 @@ p.add_argument('ldraw',type=Path,help='LDraw library root containing official pa
 p.add_argument('--pose',type=int,default=0,choices=range(13))
 p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
 p.add_argument('--asymmetric-closed-probe',action='store_true',help='All six pairs in unmounted asymmetric closing occupancy')
+p.add_argument('--fb-open-13',action='store_true',help='Experimental true 80-part F/B 13 mm stroke, unresolved central coupling')
 p.add_argument('--fb-return',action='store_true',help='Include new F/B front and rear return construction (not restrained/actuated)')
 p.add_argument('--layer-budget',action='store_true',help='Bound neighbor-layer axial clearance using every original mesh triangle vertex')
 args=p.parse_args()
@@ -199,6 +200,73 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      if h:=G.strict(T,U):hits.append((n,m,h['world_mm']))
    pairs.append(dict(arms=[a0,b0],count=len(hits),examples=hits[:5]))
   chosen['asymmetric_closed_occupancy_only']=dict(pairs=pairs,placements=assembly_by_arm,warning='Unsustained component occupancy only: rear frame and drive deliberately repositioned, no rigid connection, fixed robot/frame/cube unintended fits not checked.')
+ if k==args.pose and args.fb_open_13:
+  n0=len(placements)
+  xb=108.66060555964672-9.110650931734899*k/12
+  dz=float(np.sqrt(40**2-(xb-72)**2)-16)
+  XQ=np.array([[0,0,1],[0,1,0],[-1,0,0]])
+  YQ=np.array([[0,0,1],[1,0,0],[0,1,0]])
+  P0=D@C.m.ARM_ROT['R']
+  CM=D@C.m.ARM_ROT['F']@C.m.rot_x(-90)@P0.T
+  out=[]
+  for sz,sy in itertools.product([-1,1],repeat=2):
+   z=sz*(32+dz);z2=z-8*sz
+   r=np.array([[1,0,0],[0,0,sz],[0,-sz,0]])
+   for y in [8*sy,16*sy]:
+    out.append(('3705_X',M('3705',np.eye(3),[40,y,z])))
+    for x in [40,48]:out.append(('6536',M('6536',r,[x,y,z])))
+  for sz in [-1,1]:
+   z=sz*(32+dz);z2=z-8*sz
+   out.append(('32524_central',M('32524',XQ,[56,0,z2])))
+   for x in [40,48]:out.append(('3707_cross',M('3707',YQ,[x,0,z2])))
+
+  for sz in [-1,1]:
+   z=sz*(32+dz)-8*sz
+   for y in [-16,16]:
+    R0=np.array([[0,0,1],[1,0,0],[0,1,0]])
+    R1=np.array([[0,0,-1],[1,0,0],[0,-1,0]])
+    RQ=np.array([[0,1,0],[-1,0,0],[0,0,1]])
+    for idx,x in enumerate([64,80]):
+     out.append(('rear6536',M('6536',R0 if idx==0 else R1,[x,y,z])))
+     out.append(('rearYaxle',M('3705',YQ,[x,y/2,z])))
+     out.append(('rearXaxle',M('3705',np.eye(3),[84,y,z+(8 if idx==0 else -8)])))
+    out.append(('rear32523',M('32523',RQ,[88,y,z])))
+
+  for sz in [-1,1]:
+   z=sz*(16+dz)
+   u=np.array([(xb-72)/40,0,-z/40]); w=np.array([0.,1.,0.])
+   out.append(('new32063',M('32063',np.column_stack((np.cross(w,u),w,u)),[72,6*sz,z]+u*20)))
+   rb=np.array([[0,0,1],[1,0,0],[0,1,0]])
+   out.append(('new4519output',M('4519',rb,[72,0,z])))
+  old=C.module(0,0); ff=D@C.m.ARM_ROT['F']
+  Qc=CM.T@ff@old[154].rot
+  out.append(('new32013',M('32013',Qc,[xb,0,0])))
+  rb=np.array([[0,0,1],[1,0,0],[0,1,0]])
+  out.append(('new4519input',M('4519',rb,[xb,0,0])))
+  for y in [-10,10]:
+   z0=np.array([[1,0,0],[0,0,-1],[0,1,0]])
+   out.append(('new32123a',M('32123a',z0,[xb,y,0])))
+
+  for sz in [-1,1]:
+   z=sz*(16+dz)
+   R=np.array([[0,0,1],[0,1,0],[-1,0,0]])
+   if sz==1:R=C.m.rot_x(180)@R
+   out.append(('centre32140',M('32140',R,[72,0,z])))
+  for sz in [-1,1]:
+   z=sz*(32+dz)
+   for ys in [-1,1]:
+    R=np.array([[1,0,0],[0,0,-sz],[0,sz,0]])
+    for y in [8,16]:
+     out.append(('outer6536',M('6536',R,[56,y*ys,z])))
+   out.append(('outer32524',M('32524',XQ,[56,0,z+8*sz])))
+   out.append(('outer3707',M('3707',YQ,[56,0,z+8*sz])))
+
+  pairs=[]
+  for i,(n,V) in enumerate(out):
+   for m,T in out[:i]:
+    if h:=G.strict(V,T):pairs.append([n,m,h['world_mm']])
+  chosen['fb_open_13_hold']=dict(parts=placements[n0:].copy(),stroke_mm=dz,input_x_mm=xb,local_strict_pairs=pairs,
+          warning='True candidate part poses, not connected centrally; excludes guided static mount, independent end capture, whole machine and hardware.')
  if not args.scan: continue
  for i,(n,V) in enumerate(ll):
   hit=[]
