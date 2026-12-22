@@ -1,0 +1,7 @@
+# Original cup image-coordinate ledger (HOLD)
+
+Used unchanged raster objects in the fixed original PDF (p48 xref1514, 528x527; p49 xref1533; p58 xref1812, 660x645), x/y are left/right and top/down pixels in each raw image, not page coordinates. The document has no embedded CAD. Do not substitute the early 9L-cheek placement for this evidence.
+
+On p48, the near exterior 40490 row outer circular centres are approximately (16,89) and (280,198), giving 264x109 px over 8 Technic pitches; the far parallel row independently shows the rightmost visible centre around (482,140). On p49, near 32140-like upright hole centres at (283,235) and (283,317) differ vertically by about 82 px over two pitches. These are manually picked with several-pixel uncertainty. The common main shaft line projects vertically near x=263 in p48. Under the provisional same-view/shift assumption, the approximate floor-row centre falls more than 60 LDU above the main wheel centre; a value near -80 LDU is plausible, not a verified pose.
+
+Open: far row's occluded end, outline-derived main gear centre depth, perspective/orthographic residual, exact top of each support beam, and fit with guide lip/flipper. Until reconstructed from additional correspondences, X/Y mounting and Z remain HOLD. A 56 mm cube is 140 LDU; scale derived from a real hole pitch must be recovered on both axes before claiming passage. Files in this directory separately identify actual part references and hypothesis transforms.
