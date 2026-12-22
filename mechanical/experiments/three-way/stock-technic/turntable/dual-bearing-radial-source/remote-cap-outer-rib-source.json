@@ -1,0 +1,223 @@
+{
+  "status": "HOLD_PARTIAL",
+  "units": "LDU",
+  "source": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "rib": {
+    "part": "43857.dat",
+    "transform": "(x,y,z)->(-220-y,330+z,160-x)",
+    "realBounds": [
+      [
+        -230,
+        -210
+      ],
+      [
+        311,
+        349
+      ],
+      [
+        151,
+        169
+      ]
+    ],
+    "holeAxes": [
+      [
+        -220,
+        320,
+        160
+      ],
+      [
+        -220,
+        340,
+        160
+      ]
+    ],
+    "direction": [
+      1,
+      0,
+      0
+    ]
+  },
+  "eyeTransforms": {
+    "A": "(-180-y,320+x,160+z)",
+    "B": "(-200+y,340-x,160+z)"
+  },
+  "checks": [
+    {
+      "n": "eyeA",
+      "box": [
+        [
+          -190,
+          -170
+        ],
+        [
+          311,
+          350
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "q": 0,
+      "w": null
+    },
+    {
+      "n": "eyeB",
+      "box": [
+        [
+          -210,
+          -190
+        ],
+        [
+          310,
+          349
+        ],
+        [
+          151,
+          169
+        ]
+      ],
+      "q": 96,
+      "w": [
+        -210,
+        348.885315,
+        159.674705
+      ]
+    },
+    {
+      "n": "foundation",
+      "box": [
+        [
+          -270,
+          -170
+        ],
+        [
+          290,
+          310
+        ],
+        [
+          30,
+          170
+        ]
+      ],
+      "q": 0,
+      "w": null
+    },
+    {
+      "n": "cap",
+      "box": [
+        [
+          -209,
+          -151
+        ],
+        [
+          350,
+          370
+        ],
+        [
+          151,
+          249
+        ]
+      ],
+      "q": 0,
+      "w": null
+    },
+    {
+      "n": "far",
+      "box": [
+        [
+          -209,
+          -151
+        ],
+        [
+          310,
+          330
+        ],
+        [
+          151,
+          249
+        ]
+      ],
+      "q": 0,
+      "w": null
+    },
+    {
+      "n": "diag",
+      "box": [
+        [
+          -210,
+          -190
+        ],
+        [
+          251,
+          309
+        ],
+        [
+          91,
+          189
+        ]
+      ],
+      "q": 0,
+      "w": null
+    },
+    {
+      "n": "longPin",
+      "box": [
+        [
+          -230,
+          -170
+        ],
+        [
+          312.199,
+          327.801
+        ],
+        [
+          151.9994692,
+          168.0005308
+        ]
+      ],
+      "q": 824,
+      "w": null
+    },
+    {
+      "n": "shortPin",
+      "box": [
+        [
+          -230,
+          -190
+        ],
+        [
+          332.199,
+          347.801
+        ],
+        [
+          151.9994692,
+          168.0005308
+        ]
+      ],
+      "q": 824,
+      "w": null
+    }
+  ],
+  "potentialIndependentMotherFrameInterface": {
+    "frame": "existing 64179 identity (-220,300,100)",
+    "realYHoleLines": [
+      [
+        -260,
+        300,
+        120
+      ],
+      [
+        -260,
+        300,
+        160
+      ]
+    ],
+    "note": "Two source axes are independent of protected pins but no rigid link to the new rib or grounded ends was demonstrated. Do not count plant ground or motor/annulus."
+  },
+  "limits": [
+    "Zero AABB candidates certifies separation only for reported checked parts at nominal transform.",
+    "Opposite face witness gives positive area, no force estimate. Pins only length/scope screening, not inserted, collision cleared or positively retained.",
+    "No old D0a or entire machine assembly was reconstructed."
+  ]
+}
