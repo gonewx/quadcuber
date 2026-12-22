@@ -1,0 +1,73 @@
+{
+  "status": "HOLD",
+  "scope": "Source-only new windowed guide. Not part of any running mechanical model.",
+  "sources": {
+    "carriage": "https://library.ldraw.org/library/official/parts/40490.dat",
+    "rail": "https://library.ldraw.org/library/official/parts/32523.dat",
+    "headedPin": "https://library.ldraw.org/library/official/parts/32054.dat"
+  },
+  "carriage": {
+    "part": 40490,
+    "centre": "[132,j*(64+q),0]",
+    "columns": "[Z,X,Y] with signed mirror applied consistently",
+    "trueSidewallsW": [
+      -3.6,
+      3.6
+    ],
+    "trueSidewallsU": [
+      128,
+      136
+    ],
+    "signedV": "32+q..96+q",
+    "movingPinAxes": "U through V56+q and V72+q"
+  },
+  "fixedTracks": {
+    "part": 32523,
+    "count": 4,
+    "centres": "[132,j*40,±8] and [132,j*88,±8]",
+    "columns": "[Z,X,Y] with signed mirror applied consistently",
+    "trueInnerW": [
+      -4.4,
+      4.4
+    ],
+    "trueInnerSidewallV": [
+      [
+        32,
+        48
+      ],
+      [
+        80,
+        96
+      ]
+    ],
+    "actualOverlapWithMovingWall": [
+      "[32+q,48], length 16 down to 11.975 mm",
+      "[80,96], full 16 mm"
+    ],
+    "twoAlwaysCoveredStations": [
+      40,
+      88
+    ],
+    "note": "fixed frame mounts and second constraint axis are not established"
+  },
+  "pinHeadProjection": {
+    "material": "32054 top-level physical head radius 9 LDU",
+    "headMaxRadiusMm": 3.6,
+    "twoHeadSweptV": [
+      52.4,
+      79.625
+    ],
+    "fixedWindowV": [
+      48,
+      80
+    ],
+    "minNominalMarginMm": 0.375,
+    "assemblyDirection": "U, not V; axis location alone does not supply tool space, face contact, or positive retention",
+    "proposedIndependentMovingMate": "32523 source holes V56/64/72 can be placed along U to align two 40490 moving stations. Coupling to the independently grounded moving jaw and back cap remains unverified."
+  },
+  "validation": [
+    "Scan the full OEM CAD in both mirrors including physically realistic clock and head geometry in the window; check sizing and tool corridor for U-axis release.",
+    "Validate real mating shoulders and independently grounded jaw attachment plus bilateral mechanical retention; pin-lip friction does not count.",
+    "Verify reaction under both torque directions, real lateral backlash, anti-buckling and adjacent-layer clearance; nominal W-side gap remains 0.8 mm per side."
+  ]
+}
