@@ -1262,6 +1262,67 @@
               "status": "HOLD_ONE_WAY_POSITIVE_SHOULDER_ONLY",
               "remaining": "No demonstrated compliant assembly or independent +Z positive retention. Do not add a floating cap to solve the recurring load-path gap. New carrier must supply an independent non-coaxial retaining root."
             }
+          },
+          "singlePieceRearFrame39790": {
+            "status": "REJECTED_NO_BACKSTOP_MATERIAL_AT_HEAD_WINDOWS",
+            "part": "39790.dat",
+            "parent": "upper",
+            "position": [
+              72,
+              0,
+              80
+            ],
+            "rawToParentAxes": "(y,z,x)",
+            "exactBbox": {
+              "X": [
+                68,
+                76
+              ],
+              "Y": [
+                -60,
+                60
+              ],
+              "Z": [
+                36,
+                124
+              ]
+            },
+            "tested": {
+              "headWindows": {
+                "XCentres": [
+                  72,
+                  80
+                ],
+                "YCentres": [
+                  -24,
+                  24
+                ],
+                "halfWidthXY": 3.6,
+                "Z": [
+                  59.9,
+                  60.1
+                ]
+              },
+              "frozenTriangleClip": {
+                "n": 19032,
+                "miss": [],
+                "o": {
+                  "-1,72": 0,
+                  "-1,80": 0,
+                  "1,72": 0,
+                  "1,80": 0
+                }
+              }
+            },
+            "anchoringGeometry": {
+              "motherHolesAxis": "X",
+              "motherY": [
+                -8,
+                8
+              ],
+              "motherZ": 40
+            },
+            "remaining": "Candidate complete frame has no stopper wall inside four target head windows despite enclosing their span as an open bbox. Do not build this rear capture. Reuse proven local geometry only; new independent frame with real continuous walls required."
           }
         }
       }
