@@ -2784,6 +2784,74 @@
           },
           "test": "Both rear overlap pins, both independent X40/X48 front transfer stands, both mirrored full-thickness centre spacers checked in true OEM meshes; spacers add only designated through-pin boundary crossings and do not meet original foot. Two overlapping 3L spacers or the 5L option fail; single centred X40 spacer with round true X40/X48 stations accepted geometrically. Original foot/base shared geometry still gives a separate nominal mesh crossing; no new clearance release taken. Positive retention, disassembly, full mechanics and loads not verified."
         }
+      },
+      "nextRoots": {
+        "status": "HOLD",
+        "motorMate": {
+          "part": "32523",
+          "centers": [
+            [
+              "160 or 176",
+              -16,
+              -32
+            ]
+          ],
+          "basis": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "pin": {
+            "part": "2780",
+            "centers": [
+              [
+                "160 or 176",
+                -12,
+                -32
+              ]
+            ],
+            "axis": "Y"
+          },
+          "test": "Both EV3 shell static checks give strict intersection at designated 2780/real housing mesh only, plus 2780 short beam mate. Short beam body has no strict housing intersection. Needs verified hole insertion and axial retention. Adding a second 2780 along same Y line fails true interference, [161.836851,-14.993475,-33.487703] on X160 station."
+        },
+        "footReplacement": {
+          "part": "32278",
+          "center": [
+            "64",
+            -104,
+            "+/-48"
+          ],
+          "basis": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "test": "Moving foot from X56 to X64 eliminates old base/foot overlap; X footprint starts at 60 vs old base ends 59.6, only 0.4 nominal. Flat Z48 tie overlaps new foot; moving tie to Z56 with a Z-axis pin at X64 eliminates that interference but the tested base-side anchor bridge intersects the shared 32523 spacer. Foot relocated yet not fixed in an accepted topology."
+        }
       }
     }
   }
