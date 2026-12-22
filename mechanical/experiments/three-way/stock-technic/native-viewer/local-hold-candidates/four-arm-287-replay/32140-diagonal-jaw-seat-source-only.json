@@ -25,5 +25,43 @@
     "32140 and 6536 deliberately share second bore axis (V44+q,W8); both need real axial positions before merge. Second turn 6536 centered U48 has axially extended round-eye material approximately U44..52, so 32140 at U40..48 overlaps that mate's U depth by 4 mm. Cannot call this a two-block face-to-face fit; move the seat behind/ahead or redesign stack and check true triangles.",
     "First 15100 axis position along U and complete pose have not been verified. Each U axis needs separately serviceable positive retention; no retention currently verified.",
     "The central elbow bore may be a separate stock actuator linkage pin if independent clearances and force path are established. Geekservo model and true lever reach/backdrive limits are unavailable. No servo installation, CAD or hardware tested."
-  ]
+  ],
+  "stackAlternatives": {
+    "status": "Source-only interval screen, no strict triangle classification",
+    "u40": {
+      "seat": [
+        36,
+        44
+      ],
+      "second6536Eye": [
+        44,
+        52
+      ],
+      "carriage40490": [
+        48,
+        56
+      ],
+      "finding": "Second eye merely abuts in U. Carriage has 4 mm U separation. The proposed retained 11478 layer (W ±3.6, signed V34..38+q) and the first hole envelope at V36+q W0 overlap in projected coordinates. First 15100 U-eye must not occupy the same U36..44 stack interval; possible location U28..36 is not verified."
+    },
+    "u56": {
+      "seat": [
+        52,
+        60
+      ],
+      "second6536Eye": [
+        44,
+        52
+      ],
+      "carriage40490": [
+        48,
+        56
+      ],
+      "finding": "Second eye merely abuts in U but seat projects 4 mm into carriage interval. Not preferred; no exact triangle conclusion."
+    },
+    "replayInputs": [
+      "Current source-file revisions, exact instance identifiers and transforms of possible 11478 and 15100 relative to u0=40 32140, in both mirrors at q0 and q4.025.",
+      "True OEM 11478,15100,32140 closure; classify actual intended plane/shaft matches separately from all non-mating interference.",
+      "Hold 6536 and 40490 as fixed input parts of the local study; verify recess, two independent routes of axial retention, and actual insertion/removal. Previously saved native 283 pose is only an input reference, not this alternative assembly."
+    ]
+  }
 }
