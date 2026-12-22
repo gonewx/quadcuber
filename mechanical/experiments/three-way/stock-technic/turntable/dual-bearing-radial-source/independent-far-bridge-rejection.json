@@ -1,0 +1,151 @@
+{
+  "status": "REJECTED_NOMINAL",
+  "units": "LDU",
+  "source": "5a8ff1d9105ad455d52b531b47dac928615194ac:mechanical/experiments/three-way/stock-technic/turntable/correction/bottom-D-study/bottom-D-minus3p0-shaft-collision.mpd",
+  "candidate": {
+    "part": "32526.dat",
+    "transform": "(x,y,z)->(-160-x,280+y,240-z)",
+    "nativeHolePair": [
+      [
+        0,
+        0,
+        20
+      ],
+      [
+        20,
+        0,
+        80
+      ]
+    ],
+    "trueWorldYAxisPair": [
+      [
+        -160,
+        280,
+        220
+      ],
+      [
+        -180,
+        280,
+        160
+      ]
+    ],
+    "bbox": [
+      [
+        -209,
+        -151
+      ],
+      [
+        270,
+        290
+      ],
+      [
+        151,
+        249
+      ]
+    ]
+  },
+  "retainedOuterPost": {
+    "part": "43857.dat",
+    "transform": "(x,y,z)->(-170+z,280+y,180-x)"
+  },
+  "strictTrianglePairs": [
+    {
+      "n": "upper",
+      "q": 392,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "lower",
+      "q": 368,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "foundation",
+      "q": 147,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye1",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "eye2",
+      "q": 454,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "diag",
+      "q": 410,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "near",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "shell",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "hub",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "post-170:140",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "post-170:180",
+      "q": 696,
+      "count": 50,
+      "first": [
+        -156.55558575685038,
+        278,
+        171.68497634992244
+      ]
+    },
+    {
+      "n": "post-90:140",
+      "q": 0,
+      "count": 0,
+      "first": null
+    },
+    {
+      "n": "post-90:180",
+      "q": 0,
+      "count": 0,
+      "first": null
+    }
+  ],
+  "firstRejectedPair": {
+    "part": "43857.dat",
+    "postCenter": [
+      -170,
+      280,
+      180
+    ],
+    "pairs": 50,
+    "witness": [
+      -156.55558575685038,
+      278,
+      171.68497634992244
+    ]
+  },
+  "scope": "Keep all four posts, both eyes, tested first bridge and Z100 foundation. Pair count is not event count.",
+  "gate": "Do not omit the already retained post or force-fit; nominal design rejected."
+}
