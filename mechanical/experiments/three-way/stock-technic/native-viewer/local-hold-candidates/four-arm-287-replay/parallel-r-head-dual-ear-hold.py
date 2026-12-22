@@ -6,13 +6,13 @@ p.add_argument('mechanical',type=Path);p.add_argument('strict_path',type=Path)
 p.add_argument('ldraw',type=Path,help='LDraw library root containing official parts/32063.dat, parts/3737.dat, p/axleend2.dat')
 p.add_argument('--pose',type=int,default=0,choices=range(13))
 p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
-a=p.parse_args()
+args=p.parse_args()
 for f,h in [('candidate.py','8d8afb59e15e700b29d38a89e32537cba37298ad'),('inputs/baseline_model.py','aae1f20d27b32b565268c822996623e05d6a838f')]:
- raw=(a.mechanical/f).read_bytes(); assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==h
-sys.path[:0]=[str(a.mechanical),str(a.strict_path)]
+ raw=(args.mechanical/f).read_bytes(); assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==h
+sys.path[:0]=[str(args.mechanical),str(args.strict_path)]
 import candidate as C,geometry as G
 def read_part(f):
- return (a.ldraw/f).read_text().splitlines()
+ return (args.ldraw/f).read_text().splitlines()
 placements=[]
 def reset():
  placements.clear()
@@ -82,7 +82,7 @@ def outputs(travel):
 fixed=list(placements)
 print_lines=[]
 for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
- if not a.scan and k!=a.pose: continue
+ if not args.scan and k!=args.pose: continue
  ys=(-10,10)
  reset()
  travel=np.sqrt(40**2-(x-40)**2)-np.sqrt(40**2-(71.750716-40)**2)
@@ -96,11 +96,11 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
  ('retainer-',M('32123a',S,[x+16,-14,0])),('retainer+',M('32123a',S,[x+16,14,0]))]
  g=C.module(0,90)[115]
  guide=M('39793',R@g.rot,R@g.pos*.4+[16,0,0])
- if k==a.pose:
+ if k==args.pose:
   chosen=dict(status='HOLD',arms='R-only, historical roll90',origin_mm=[0,140,0],source='c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f',pose=k,
               removals=sorted(skip|{115,154,155,156,157,162}),travel_mm=travel,parts=fixed+placements.copy(),
               missing=['physical pivot fit','hard captures','grounding rear guide','axis service path','whole-machine continuous motion'])
- if not a.scan: continue
+ if not args.scan: continue
  for i,(n,V) in enumerate(ll):
   hit=[]
   for m,T in news+out+ll[:i]+head+[('newguide',guide)]:
@@ -111,5 +111,5 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
     if a=='R' and (j in skip or j in (115,154,155,156,157,162)):continue
     if h:=G.strict(V,C.world(p)@P.T):hit.append((a,j,p.name,h['world_mm']))
   print_lines.append(dict(pose=k,link=i,hits=hit))
-if a.scan:chosen['link_scan']=print_lines
+if args.scan:chosen['link_scan']=print_lines
 print(json.dumps(chosen,ensure_ascii=False,indent=2))
