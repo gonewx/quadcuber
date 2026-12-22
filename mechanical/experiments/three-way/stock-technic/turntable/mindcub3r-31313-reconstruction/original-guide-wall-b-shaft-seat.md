@@ -1,0 +1,10 @@
+# Guide B original part-fit limit (HOLD)
+
+Original p54–56 depicts a black/dark 4L axle with stop and a tan 4L axle with a cylindrical middle shoulder. Relevant true LDraw parts: [87083](https://library.ldraw.org/parts/13103), [99008](https://library.ldraw.org/library/official/parts/99008.dat), [59443 inline joiner](https://library.ldraw.org/library/official/parts/59443.dat), [3713 bush](https://library.ldraw.org/library/official/parts/3713.dat).
+
+Local rail stack: true joiner body X=[−20,20], useful side bore nominal 19.75 LDU long to its ±0.25 centre partition; 3713 bushes occupy [−40,−20] and [20,40], respective L-leg spans [−60,−40] and [40,60]. Do not model 59443 as an unrestricted through-shaft.
+
+* A left 87083 with head outside at X=[−62,−60] and tip at X=18 would cross the centre stop. Translation to end at X≈−0.25 instead leaves its head almost 18 LDU outside the nominal upright. Therefore an unmodified **80 LDU** shaft cannot run from the outer upright plane to the **60 LDU** deep blind bore and be head-flush within the current three-piece fit. Do not add a rigid shaft to this fit simply because its centre axes align.
+* Tan 99008 has the long cross stem on local X=−40..0 and a cylindrical stop at 0..20; the nominal short keyed tip is only local X=20..40. Whichever clock, do not send cylinder into the blind 59443 key. The long cross end can approach a 19.75 LDU socket, with remaining straight stem approximately 20 LDU used in the adjacent bush; the cylindrical stop must be positioned in whatever original element accepts it, not hidden inside another cross hole.
+
+The PDF has different left/right shaft assembly alternatives and an additional 3L upright each. Original absolute positions and whether the additional upright adds another true 20 LDU thickness are still open. If it provides a coaxially adjacent layer spanning to X=±80, then one end-stop head can sit outside it and the approximately 80 LDU path matches the real stopped axle. This is a discrete reconstruction test, not a license to place a floating spacer or rename the author assembly.
