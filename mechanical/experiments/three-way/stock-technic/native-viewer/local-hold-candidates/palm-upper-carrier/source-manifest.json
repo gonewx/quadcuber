@@ -1033,7 +1033,156 @@
                 }
               ]
             },
-            "caveat": "Known initial 15100/mother circular mouth intersects; nominal intended pressure fit not equivalent to practical insertion. All stops/bridge parts still need independent axial capture of Z pins, verified service access and another anchored constraint or real frame. No equipped motor collision/loads/negative mirror/hardware."
+            "caveat": "Known initial 15100/mother circular mouth intersects; nominal intended pressure fit not equivalent to practical insertion. All stops/bridge parts still need independent axial capture of Z pins, verified service access and another anchored constraint or real frame. No equipped motor collision/loads/negative mirror/hardware.",
+            "sharedZ44": {
+              "sourceTriangles": {
+                "eye15100": 32,
+                "transfer43857": 100,
+                "cap32525": 712
+              },
+              "actualAreas": {
+                "eyeToTransfer": {
+                  "oppositeWindingMm2": 8.327363027844967,
+                  "sameWindingMm2": 0.0000012102441360184457
+                },
+                "capToTransfer": {
+                  "oppositeWindingMm2": 10.81388674329537,
+                  "sameWindingMm2": 0.6980679673089298
+                }
+              },
+              "caveat": "Do not sum winding groups or treat as verified force-bearing area."
+            },
+            "auxiliaryZPins": {
+              "part": "2780.dat",
+              "trianglesPerPin": 1504,
+              "centers": [
+                [
+                  72,
+                  24,
+                  44
+                ],
+                [
+                  80,
+                  24,
+                  44
+                ]
+              ],
+              "trueEndsZ": [
+                36,
+                52
+              ],
+              "nominalStrictPairs": {
+                "72": {
+                  "I": {
+                    "n": 128,
+                    "w": [
+                      73.22474263861396,
+                      26.95641140551323,
+                      43.2000556366499
+                    ]
+                  },
+                  "H": {
+                    "n": 128,
+                    "w": [
+                      73.22474263861396,
+                      26.95641140551323,
+                      44.7999443633501
+                    ]
+                  },
+                  "C": {
+                    "n": 0
+                  },
+                  "M": {
+                    "n": 0
+                  },
+                  "V": {
+                    "n": 0
+                  },
+                  "other": {
+                    "n": 0
+                  }
+                },
+                "80": {
+                  "I": {
+                    "n": 0
+                  },
+                  "H": {
+                    "n": 128,
+                    "w": [
+                      81.22474263861396,
+                      26.95641140551323,
+                      44.7999443633501
+                    ]
+                  },
+                  "C": {
+                    "n": 128,
+                    "w": [
+                      81.22474263861396,
+                      26.95641140551323,
+                      43.2000556366499
+                    ]
+                  },
+                  "M": {
+                    "n": 0
+                  },
+                  "V": {
+                    "n": 0
+                  },
+                  "other": {
+                    "n": 0
+                  }
+                }
+              },
+              "positiveZService": {
+                "offsetInterval": [
+                  16,
+                  0
+                ],
+                "stepMm": 0.5,
+                "sampleCountPerPin": 33,
+                "otherPinAtNominalGeometryNotPhysicalFit": true,
+                "firstPairByPart": {
+                  "72": {
+                    "H": {
+                      "dz": 15,
+                      "h": [
+                        74.5204,
+                        23.6,
+                        51.2
+                      ]
+                    },
+                    "I": {
+                      "dz": 7,
+                      "h": [
+                        74.5204,
+                        23.6,
+                        43.2
+                      ]
+                    }
+                  },
+                  "80": {
+                    "H": {
+                      "dz": 15,
+                      "h": [
+                        82.5204,
+                        23.6,
+                        51.2
+                      ]
+                    },
+                    "C": {
+                      "dz": 7,
+                      "h": [
+                        82.5204,
+                        23.6,
+                        43.2
+                      ]
+                    }
+                  }
+                },
+                "nonMatingStrictIntersectionCount": 0
+              },
+              "limitations": "Designed mouth/press-fit mesh intersections persist, no actual compliant insertion. No independent positive cap retention; reverse release, full adjacent motor/hardware and physical loads untested."
+            }
           }
         }
       }
