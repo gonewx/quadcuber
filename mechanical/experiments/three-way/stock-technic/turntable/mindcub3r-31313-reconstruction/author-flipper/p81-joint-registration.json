@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "assemblyPdf": "https://github.com/Pedro-Beirao/mindcuber-python/blob/f6692636d40c3d56b03a9c5f3672ec587105fa1f/MindCub3r-v1p0.pdf",
+    "pages": [
+      24,
+      25,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      65,
+      71,
+      72,
+      73,
+      74,
+      77,
+      78,
+      79,
+      80,
+      81,
+      83,
+      114,
+      115,
+      116
+    ],
+    "video": "https://www.youtube.com/watch?v=MQvG6IgrgYQ"
+  },
+  "status": "HOLD_no_registered_pivot_world_pose_or_force_model",
+  "common": {
+    "table": [
+      0,
+      0,
+      0
+    ],
+    "tableAxis": [
+      0,
+      0,
+      1
+    ],
+    "parallelFlipperAxes": [
+      0,
+      1,
+      0
+    ],
+    "nominalDirectionFromFlipperMotorTowardCup": [
+      1,
+      0,
+      0
+    ],
+    "coordinateSystem": "LDU; origin p59 in true 32498 pitch plane; +Z down"
+  },
+  "registers": [
+    {
+      "id": "A0",
+      "role": "fixed flipper motor output",
+      "certainty": "verified role and direction, XYZ pending",
+      "proof": "p24–25 set large EV3 and 44294 axle through its output bore"
+    },
+    {
+      "id": "A1-L/R",
+      "role": "crank-to-red longitudinal arm lower attachment",
+      "certainty": "paired joint centers seen; world transform pending",
+      "proof": "p27–34 red 41678 + black 32348 bilateral cranks; p81 two purple arrows to attachments near tan 32556 and gray 48989; p115 near joint is in the second red 11L hole counted from the exposed motor-end tip, not the end hole"
+    },
+    {
+      "id": "R-W",
+      "role": "lower transverse internal 55013 shaft",
+      "certainty": "shape and exact local named bore verified; no grounds assigned",
+      "proof": "p74 and 114–115 show 32271 penultimate circular hole native [16,0,132]; keyed [32,0,144] end empty"
+    },
+    {
+      "id": "R-U",
+      "role": "outer long links to moving main arm red cross-tie",
+      "certainty": "top native 32271 [0,0,0] cross hole and axis verified locally; bearing occurs where inserted into main arm; full mate coordinates pending",
+      "proof": "p74 y-directed 4519 seated; p78/p80 mirrored arm enclosure"
+    },
+    {
+      "id": "G-candidate",
+      "role": "separate frame/coupler-axis region",
+      "certainty": "p81 third purple arrow verified; do not equate the 4519 accessory with p77 main shaft; ground identity unverified",
+      "proof": "p81 extra 4519 at keyed black limb close to stiff box; p114–115 show the other axes and brace with open holes"
+    }
+  ],
+  "invariants": {
+    "railInsideSpanLDU": 180,
+    "uHeadPostSpanLDU": 160,
+    "outerLinkToPenultimateCenterDistanceLDU": 132.9661611087573,
+    "spanDifferenceRequiresRealSideOffsets": true,
+    "faceLayerMotion": "B revolution only when A has established a verified upper-section constraint; the head and tray pose must not be driven as independent show animations"
+  },
+  "exclusions": [
+    "Three light-gray 32068 lugs are mounted on the cross-shaft; p114 shows visible upper round bores empty, so do not silently complete a second pivot with a fictitious axle.",
+    "Exposed p67 blue 43093 are still projecting after head installation p72 and accept p73 side T parts. Do not use them as p72 primary head locks.",
+    "No stock material/pad force, phasing curve, collision path, physical load or no-contact demonstration is implied."
+  ]
+}
