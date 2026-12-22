@@ -2950,6 +2950,103 @@
         "endStopSurfacesOnly": {
           "geometricMargin0p8": "32523 shapes at X168 (forward) and X264 (rear), Y-16,Z±24. Strict first overlaps at -0.81 forward and 48.81 retreat, no strict overlaps at -0.80 and 48.80. These shapes were floating when tested and cannot be reported as verified stops.",
           "pending": "Both components must be independently attached to a permanently moving carrier. Rear end at X264 does not reach actual current 11L guide X243.6; use separate real carrier or reject. Need physical axial retention, stator spine, two completed holding cups and across-axis actions."
+        },
+        "lowerReturnGeometry": {
+          "status": "HOLD",
+          "backRail": {
+            "part": "32278",
+            "centers": [
+              200,
+              -96,
+              "+/-24"
+            ]
+          },
+          "middleRail": {
+            "part": "32278",
+            "centers": [
+              96,
+              -104,
+              "+/-24"
+            ]
+          },
+          "basis": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "overlapPins": {
+            "part": "2780",
+            "centers": [
+              [
+                "144 or 152",
+                -100,
+                "+/-24"
+              ]
+            ],
+            "axis": "Y"
+          },
+          "legs": {
+            "part": "32524",
+            "centers": [
+              [
+                "224 or 256",
+                -64,
+                "+/-24"
+              ]
+            ],
+            "basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                -1,
+                0
+              ]
+            ]
+          },
+          "legFeet": {
+            "part": "2780",
+            "centers": [
+              [
+                "224 or 256",
+                -92,
+                "+/-24"
+              ]
+            ],
+            "axis": "Y"
+          },
+          "originalStandPins": {
+            "part": "2780",
+            "centers": [
+              [
+                "40 or 48",
+                -108,
+                "+/-24"
+              ]
+            ],
+            "axis": "Y"
+          },
+          "checked": "24 strict intended intersections in 12-piece lower subgroups per sign, no other mesh intersections. Existing original X40/X48 spacer/true frame reference unchanged. Main departure: both lower rails moved far enough to support X256 and remain anchored X40/X48. Does not verify combined entire assembly or inclined real load."
         }
       }
     }
