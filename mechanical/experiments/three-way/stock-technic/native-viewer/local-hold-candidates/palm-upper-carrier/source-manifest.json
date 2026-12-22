@@ -514,6 +514,99 @@
         "radialBoundaryLowerBoundMm": 34.9674134016,
         "nominalMovingSeparation": "Shared X36/44 boundary excluded by true max radial values as positive side; other 16 moving items X<=32.",
         "notVerified": "Negative Z end, axles, positive retention, shared independent support, tolerances/physical fit."
+      },
+      "forwardBeamLongShaft": {
+        "status": "REJECTED_LONG_X_SHAFT_INTERSECTS_ROTATING_CAGE",
+        "beam": {
+          "part": "40490.dat",
+          "position": [
+            0,
+            0,
+            24
+          ],
+          "quaternion": [
+            -0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "bbox": [
+            [
+              -4,
+              4
+            ],
+            [
+              -35.6,
+              35.6
+            ],
+            [
+              20.4,
+              27.6
+            ]
+          ],
+          "axes": "X lines at Y±32,Z24"
+        },
+        "shaft": {
+          "part": "3706.dat",
+          "positiveCenter": [
+            20,
+            32,
+            24
+          ],
+          "axis": "X",
+          "physicalEnds": [
+            -3.8,
+            43.8
+          ]
+        },
+        "cageTest": {
+          "rotatingPart": "40490.dat",
+          "nMovingTriangles": 3748,
+          "nShaftTriangles": 176,
+          "angleAxis": "positive X in upper",
+          "movingCageBeamMaxRadiusMm": 48.8547994718,
+          "k": 0.25,
+          "w": [
+            19.2,
+            31.2,
+            21.876501733757607
+          ],
+          "U": [
+            [
+              19.2,
+              31.908938549940775,
+              20.93942789610317
+            ],
+            [
+              19.2,
+              31.90544790251298,
+              21.739420280679756
+            ],
+            [
+              19.2,
+              30.986179730972832,
+              21.918050929766736
+            ]
+          ],
+          "V": [
+            [
+              43,
+              31.2,
+              23.2
+            ],
+            [
+              -3,
+              31.2,
+              21.75908
+            ],
+            [
+              43,
+              31.2,
+              21.75908
+            ]
+          ],
+          "method": "Strict triangle edge to triangle interior point. .25 degree gives an observed collision; no claim about exact continuous first contact."
+        }
       }
     }
   },
