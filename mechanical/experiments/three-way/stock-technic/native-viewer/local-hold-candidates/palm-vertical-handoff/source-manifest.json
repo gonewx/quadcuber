@@ -1,0 +1,151 @@
+{
+  "status": "HOLD_IDEAL_VERTICAL_SUPPORT_GEOMETRY_ONLY",
+  "frozenRef": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "sources": [
+    "mechanical/experiments/three-way/in-hand/model.js",
+    "mechanical/inputs/baseline-machine-899.mpd"
+  ],
+  "worldCoordinates": "RH millimetres; LDraw geometry preprocessed .4*[x,-y,-z]; recursively apply frozen local quaternions/offsets. Prismatic axes rotate by node quaternion before parent propagation, angles zero.",
+  "oemCount": 198,
+  "movingCenterPalmCount": 13,
+  "otherOEMCount": 185,
+  "sourceTriangleCount": 532598,
+  "missingMeshSources": [],
+  "test": {
+    "idealCube": {
+      "side": 56,
+      "X": [
+        -28,
+        28
+      ],
+      "Y": [
+        -28.4,
+        27.6
+      ],
+      "Z": [
+        -28,
+        28
+      ],
+      "center": [
+        0,
+        -0.4,
+        0
+      ]
+    },
+    "jointCommands": {
+      "center-palm-slide": -0.4,
+      "lower-slide": -64,
+      "upper-slide": 64,
+      "x-p-slide": 48,
+      "x-n-slide": 48,
+      "z-p-slide": 0,
+      "z-n-slide": 0
+    },
+    "anglesAllZero": true,
+    "openBoxInsetEachFaceMm": 0.000001,
+    "nominalMinSupportPlaneY": -28.4,
+    "collisionsAtNominal": [],
+    "firstSupportAreasMm2": {
+      "center-cap--4--4": 26.74661789228222,
+      "center-axle--4--4": 12.290559999999978,
+      "center-cap--4-4": 26.7466178922822,
+      "center-axle--4-4": 12.290559999999976,
+      "center-cap-4--4": 26.74661789228222,
+      "center-axle-4--4": 12.290559999999981,
+      "center-cap-4-4": 26.74661789228221,
+      "center-axle-4-4": 12.29055999999998,
+      "z-n-shell-rim0-h-1": 448.0000000000001,
+      "z-n-shell-rim1-h-1": 223.99999999999983,
+      "z-p-shell-rim0-h-1": 448.00000000000006,
+      "z-p-shell-rim1-h-1": 223.99999999999991
+    },
+    "approachSweep": {
+      "idealCubeCenterY": [
+        0,
+        -0.4
+      ],
+      "centerPalmSameTranslation": true,
+      "anyPointOfOther185OriginalMeshesInOpenSweep": false,
+      "method": "True OEM triangle clipping against combined swept box X/Z±28,Y−28.4..28 with inward 1e−6mm per face; relative translation fixed for 13 centre components."
+    },
+    "furtherRelease": {
+      "centerPalmSlideMm": -0.45,
+      "cubeRemainsAtCenterY": -0.4,
+      "topOfEachCenterGroupMesh": {
+        "center-cap--4--4": -28.45,
+        "center-axle--4--4": -28.45,
+        "center-retainer--4--4": -118.45,
+        "center-cap--4-4": -28.45,
+        "center-axle--4-4": -28.45,
+        "center-retainer--4-4": -118.45,
+        "center-cap-4--4": -28.45,
+        "center-axle-4--4": -28.45,
+        "center-retainer-4--4": -118.45,
+        "center-cap-4-4": -28.45,
+        "center-axle-4-4": -28.45,
+        "center-retainer-4-4": -118.45,
+        "center-crossmember": -112.45
+      },
+      "nominalCapAndAxleVerticalGapMm": 0.05,
+      "cubeBottomCoincidentFiniteAreasMm2": {
+        "z-n-shell-rim0-h-1": 448.0000000000001,
+        "z-n-shell-rim1-h-1": 223.99999999999983,
+        "z-p-shell-rim0-h-1": 448.00000000000006,
+        "z-p-shell-rim1-h-1": 223.99999999999991
+      },
+      "otherBottomCoplanarContactAreaMm2": 0
+    },
+    "supportPolygon": {
+      "intervalsZ": [
+        [
+          -28,
+          -24
+        ],
+        [
+          -16,
+          -8
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "allIntervalsX": [
+        -28,
+        28
+      ],
+      "convexHullXZ": [
+        [
+          -28,
+          -28
+        ],
+        [
+          28,
+          -28
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          -28,
+          28
+        ]
+      ],
+      "centerOfMassProjectionAssumption": [
+        0,
+        0
+      ],
+      "minimumNominalEdgeGapMm": 28
+    }
+  },
+  "limits": [
+    "Ideal cube not actual piece mesh. No real force, torque, elastic compliance or tolerance inferred.",
+    "No contact/holding certification under flip or power loss. Positive restraint and non-target layer protection not verified.",
+    "Rear upper carrier remains HOLD; no new permission for assembly or device use."
+  ]
+}
