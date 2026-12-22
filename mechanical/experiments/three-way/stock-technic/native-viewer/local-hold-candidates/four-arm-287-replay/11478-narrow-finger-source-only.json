@@ -1,0 +1,43 @@
+{
+  "status": "HOLD",
+  "scope": "Source-only narrow contact finger; separate from historical and 287 models",
+  "sources": {
+    "finger": "https://library.ldraw.org/library/official/parts/11478.dat",
+    "zeroOffsetConnector": "https://library.ldraw.org/library/official/parts/15100.dat",
+    "offsetConnector": "https://library.ldraw.org/library/official/parts/6536.dat"
+  },
+  "pose": {
+    "centre": "[32,j*36,0] or [32,j*44,0], then apply same measured live q if co-moving",
+    "rotationColumns": "[-j*Z,j*Y,X]",
+    "U": [
+      12.4,
+      51.6
+    ],
+    "W": [
+      -3.6,
+      3.6
+    ],
+    "trueVAxisHoleExamples": [
+      {
+        "U": 40,
+        "type": "round"
+      },
+      {
+        "U": 48,
+        "type": "cross-keyed"
+      }
+    ]
+  },
+  "layerBudget": {
+    "nominalTarget": "56/3 = 18.6667 mm",
+    "fingerEnvelopeWidth": 7.2,
+    "nominalSideRoom": 5.733333333333333,
+    "warning": "This is not a whole gripping head, true layer separation, or measured deformation. Recompute full moving geometry including approach, loss of centring, twist and side load."
+  },
+  "connectionGate": {
+    "input": "Upstream candidate supplies two U-directed output lines at separate V positions; the finger requires V-directed bores.",
+    "knownConnector": "15100 has a true orthogonal intersecting layout but one end is its integral round pin and the other a round eye. It may supply one round orientation referral only if verified and axially captured. It does not mate the 11478 keyed station as a rigid rotational key merely by alignment.",
+    "requiredSecond": "Need a different stock connector/rigid structure with a real keyed or constrained noncoaxial second direction, and independent bilateral hard retention. A simple aligned round pin is not evidence of either.",
+    "keepBehindWorkZone": "Any 6536 route based around W8 must stay at U where its entire W11.6 extent is outside the target contact zone, not adjacent layers."
+  }
+}
