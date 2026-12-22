@@ -415,6 +415,87 @@
         },
         "decision": "Slim collars have room but no existing opposing thrust faces; the large rim that could reach the stock H faces does not clear. Neither is an independent spindle thrust stop."
       }
+    },
+    "integralFrontHeadAlternative": {
+      "status": "HOLD",
+      "source": "https://library.ldraw.org/parts/10160",
+      "spindle55013": {
+        "origin": [
+          40,
+          0,
+          84
+        ],
+        "localBasis": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "meshTriangles": 168,
+        "outerBounds": [
+          [
+            36.8,
+            -3.2,
+            52
+          ],
+          [
+            43.2,
+            3.2,
+            115.8
+          ]
+        ],
+        "headZ": [
+          52,
+          52.8
+        ],
+        "nominalMotorKeyOverlap": [
+          108,
+          115.8
+        ]
+      },
+      "originalGearZ56": "strict head-hub crossing [37.443019,0,52.8], rejected",
+      "recenteredPinion32269": {
+        "origin": [
+          40,
+          0,
+          57.6
+        ],
+        "nativeCenterDistance": 40,
+        "headGapNominal": 0.8,
+        "outerAxialBounds": [
+          53.6,
+          61.6
+        ],
+        "outerToothMeshZ": [
+          54.4,
+          60.8
+        ],
+        "ringOuterToothZ": [
+          52,
+          58.000184
+        ],
+        "outerBandOverlap": 3.600184,
+        "scope": "Tooth band measured as vertex AABB of triangles all beyond r9/r29 respectively; this is a conservative geometric band, not engaged flank area/torque."
+      },
+      "densePhaseProbe": {
+        "angles": "0–6° ring in inclusive .1° steps; pinion 9−3θ, shaft −3θ",
+        "anglesTested": 61,
+        "strictHeadPinion": 0,
+        "strictGearTooth": 0,
+        "strictHeadPinionFixedCounterparts": 0,
+        "limits": "No side force, preload, continuous-angle proof, motor co-rotating key interface, dedicated fixed thrust surface or cup loads. 0.8 gap is nominal not tolerance."
+      }
     }
   }
 }
