@@ -1,0 +1,186 @@
+{
+  "schema": "quadcuber.radial-bearing-source.v1",
+  "status": "HOLD_SOURCE_ONLY",
+  "units": "LDU (0.4 mm/LDU)",
+  "transformConvention": "world = matrix * local + translation; row-major; bare asset references only",
+  "commonAxis": {
+    "origin": [
+      0,
+      160,
+      100
+    ],
+    "direction": [
+      0,
+      1,
+      0
+    ]
+  },
+  "parts": [
+    {
+      "part": "32523.dat",
+      "translation": [
+        0,
+        180,
+        100
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "holeAxis": [
+        0,
+        1,
+        0
+      ],
+      "planesY": [
+        170,
+        190
+      ],
+      "endHoleX": [
+        -20,
+        20
+      ]
+    },
+    {
+      "part": "32523.dat",
+      "translation": [
+        0,
+        200,
+        100
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "holeAxis": [
+        0,
+        1,
+        0
+      ],
+      "planesY": [
+        190,
+        210
+      ],
+      "endHoleX": [
+        -20,
+        20
+      ]
+    },
+    {
+      "part": "3705.dat",
+      "translation": [
+        0,
+        194,
+        100
+      ],
+      "matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "trueEndY": [
+        154.5,
+        233.5
+      ],
+      "fullSectionY": [
+        156.5,
+        231.5
+      ]
+    },
+    {
+      "part": "69779.dat",
+      "translation": [
+        0,
+        160,
+        100
+      ],
+      "axisAlignmentOnlyMatrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "clocking": "not validated",
+      "sourceBoreAxialRangeY": [
+        150,
+        170
+      ],
+      "fullSectionNominalOverlapLDU": 13.5,
+      "minimumAxialGapToFirstBeamLDU": 0
+    }
+  ],
+  "old51RingReadback": {
+    "source": "carrier51-and-94-rejection.zip:bowl94-subassembly.mpd",
+    "SHA256": "779fa747c10ee5c329c59d22b8c7c5939fdc220ad0e10ff34ddc568be4aecf6e",
+    "rotatingRingMaxRadius": 76.753449,
+    "fixedRingMaxRadius": 67.004133,
+    "beamZMin": 91,
+    "lowerBoundRadialGap": 14.246551,
+    "scope": "only old ring vs candidate beams; not gear, cups, attachments or current assembly"
+  },
+  "historicalMotorInput": {
+    "keywayYStart": 220,
+    "nominalFullSectionOverlap": 11.5,
+    "actualHousingAndClocking": "not tested"
+  },
+  "gates": [
+    "No positive axial separation from full 69779 envelope has been proved by layout; first beam face at Y170.",
+    "The proposed shaft misses first 6.5 LDU of the wheel bore with its full section. No minimum driving engagement established.",
+    "Actual fixed frame ears and fasteners, shaft retention in both directions, operational mesh and full service sweep remain unverified.",
+    "Current Y349 machine save not reconstructed."
+  ],
+  "primarySources": [
+    "https://library.ldraw.org/library/official/parts/69779.dat",
+    "https://library.ldraw.org/library/official/parts/s/32523s01.dat",
+    "https://library.ldraw.org/library/official/parts/3705.dat"
+  ]
+}
