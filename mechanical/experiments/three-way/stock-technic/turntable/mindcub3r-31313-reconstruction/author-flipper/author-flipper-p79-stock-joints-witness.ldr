@@ -1,10 +1,10 @@
 0 Original MindCub3r 31313 - P79 paired pivot interface, prior to frame install
 0 !HOLD Both physical 32271 instances use same orientation; no mirroring needed.
 0 !HOLD Owner-supplied stock-only requirement. All rows are genuine library part references. No mesh resize or invented hardware.
-0 !HOLD P79 paired round lower bores really share Y=152,Z=24 (the penultimate hole); LDraw stock 55013 has strict intersections at two small nominal mesh features there. Do not infer that known author's original physical assembly fails.
+0 !HOLD P79 paired round lower bores really share Y=152,Z=24 (the penultimate hole); Authentic shaft radial clock 0.6/-0.8 now has no strict mating contact violations; old zero-clock result was negative control only.
 0 !HOLD The four reconstructed 32184 and two 4519 and two 32271 have no strict crossings against the P65 160 LDU rail skeleton. P72 head bridge and p81 fixed/actuated linkage still incomplete.
 0 !AXES X across rails; Y down; Z toward cup; upper 32271 keyed centres at X +/-60,Y20,Z40.
-0 !SCOPE Four seats on P62 and two P79 outer elbows; genuine lower axle only. Inner links, final pins and motor instance are omitted, not implied.
+0 !SCOPE Four seats on P62 and two P79 outer elbows; genuine lower axle only. Includes keyed inner links and 32068 cross blocks. Yellow end bushes omitted in this nominal skeleton due unclosed interference. Final pins and motor instance omitted.
 1 4 -80 20 40 0 0 -1 1 0 0 0 -1 0 32184.dat
 1 4 80 20 40 0 0 1 1 0 0 0 1 0 32184.dat
 1 4 -80 20 140 0 0 -1 1 0 0 0 -1 0 32184.dat
@@ -13,5 +13,10 @@
 1 0 60 20 40 0 -1 0 0 0 1 -1 0 0 32271.dat
 1 71 -60.5 20 40 1 0 0 0 1 0 0 0 1 4519.dat
 1 71 60.5 20 40 1 0 0 0 1 0 0 0 1 4519.dat
-1 72 0 152 24 1 0 0 0 1 0 0 0 1 55013.dat
+1 0 -20 120 -120 0 -1 0 1 0 0 0 0 1 32271.dat
+1 0 20 120 -120 0 -1 0 1 0 0 0 0 1 32271.dat
+1 71 -50 140 40 0 1 0 -0.8 0 -0.6 -0.6 0 0.8 32068.dat
+1 71 -10 140 40 0 1 0 -0.8 0 -0.6 -0.6 0 0.8 32068.dat
+1 71 30 140 40 0 1 0 -0.8 0 -0.6 -0.6 0 0.8 32068.dat
+1 72 0 152 24 1 0 0 0 0.6 0.8 0 -0.8 0.6 55013.dat
 0
