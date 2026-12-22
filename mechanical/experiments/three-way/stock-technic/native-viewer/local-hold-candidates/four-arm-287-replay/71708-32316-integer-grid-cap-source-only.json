@@ -1,0 +1,53 @@
+{
+  "status": "HOLD",
+  "scope": "Source-only alternative to 32523 half-grid sidewall cap; not part of the verified 287-piece scene",
+  "sources": {
+    "cap": "https://library.ldraw.org/library/official/parts/32316.dat",
+    "crossBlock": "https://library.ldraw.org/library/official/parts/6536.dat",
+    "carrier": "https://library.ldraw.org/library/official/parts/41239.dat",
+    "longerCarrier": "https://library.ldraw.org/library/official/parts/32278.dat"
+  },
+  "cap": {
+    "part": 32316,
+    "centre": "[128,j*(63.6+q),0]",
+    "rotationColumns": "[jY,jZ,X]",
+    "frontSolidFace": {
+      "source": "Whole local X=-9 LDU long side, opposite the explicit X=+9 quad; verify closure face in full library before contact-load acceptance",
+      "signedV": "60+q",
+      "rangeU": [
+        112,
+        144
+      ],
+      "rangeW": [
+        -4,
+        4
+      ],
+      "coveredHeadCentresU": [
+        128,
+        136
+      ]
+    },
+    "WAxisHoleCentresU": [
+      112,
+      120,
+      128,
+      136,
+      144
+    ],
+    "notes": "No half-grid offset; do not use the protected 32054s as cap roots."
+  },
+  "independentRoots": {
+    "existing": false,
+    "potentialU": [
+      144,
+      152
+    ],
+    "candidateCarrier": "32278 15L at U96 nominally keeps hole centres U40..152, but adds 16mm to existing 41239 aft extent and is not an approved available spare.",
+    "axisRelation": "6536 has perpendicular V/W bores with fixed 8mm separation along the common normal. Potential pairings carrier-U144 to cap-U136; carrier-U152 to cap-U144. Matching common normal does not establish mate body locations, axial travel or load path."
+  },
+  "required": [
+    "Find real two-root side frame without borrowing occupied U104/U112 or protected U128/U136; alternatively require both longer carrier tail and new fasteners to clear the whole retained mechanism.",
+    "Verify the true -V face, both head-back contacts, fasteners with explicit bilateral retention, and reverse W service under all moved and retained geometry.",
+    "Do not assume a structural carrier change or physical build from this record."
+  ]
+}
