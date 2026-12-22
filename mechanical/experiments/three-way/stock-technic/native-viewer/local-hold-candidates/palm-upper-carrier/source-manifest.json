@@ -745,6 +745,95 @@
             "status": "Proposed, not mesh tested; common axial edge at X60 needs radial clearance separately."
           },
           "status": "HOLD_SOURCE_BORE_AXIS_AND_BOX_ONLY"
+        },
+        "actualMotherBeam": {
+          "part": "40490.dat",
+          "position": [
+            64,
+            0,
+            40
+          ],
+          "rawAxisOrdering": "(x,y,z) -> (y,z,x)",
+          "parent": "upper",
+          "triangles": 3748,
+          "bbox": {
+            "X": [
+              60,
+              68
+            ],
+            "Y": [
+              -35.6,
+              35.6
+            ],
+            "Z": [
+              36.4,
+              43.6
+            ]
+          },
+          "bridge": {
+            "part": "43857.dat",
+            "pos": [
+              [
+                56,
+                32,
+                36
+              ],
+              [
+                56,
+                -32,
+                36
+              ]
+            ],
+            "negativePoseRelativeToPositive": "Rotate 180 degrees around the bridge local parent-aligned X through its center and set Y center negative.",
+            "trianglesEach": 696,
+            "positiveBox": {
+              "X": [
+                52,
+                60
+              ],
+              "Y": [
+                28.4,
+                35.6
+              ],
+              "Z": [
+                28.4,
+                43.6
+              ]
+            }
+          },
+          "X60PlanarClipping": {
+            "surfacesTriangles": [
+              100,
+              576
+            ],
+            "positiveOppositeWindingMm2": 1.59229523625811,
+            "positiveSameWindingMm2": 8.327364238088876,
+            "negativeOppositeWindingMm2": 9.91965705385826,
+            "negativeSameWindingMm2": 0.0000024204882720368914,
+            "caveat": "Actual finite planar overlap diagnostics, source BFC normal transforms have not been unified; validation does not treat these as proven force-bearing area. X open interiors are disjoint by exact mesh bounds."
+          },
+          "pinProposal": {
+            "part": "32062.dat",
+            "axes": [
+              {
+                "Y": 32,
+                "Z": 40
+              },
+              {
+                "Y": -32,
+                "Z": 40
+              }
+            ],
+            "actualX": [
+              52,
+              68
+            ],
+            "nominalEngagementMmPerLayer": 8,
+            "minimumAxisSeparationToProtectedPins": 16,
+            "status": "Through/flush pins, no positive end retention or entry motion proven."
+          },
+          "otherExclusions": "Full 18 moving body axial and radial conservative separation; stationary ring X<=50; nearby or replacement motor shell/guide/hardware not validated.",
+          "status": "HOLD_MOTHER_BEAM_INTERFACE_NOT_PHYSICALLY_FIXED"
         }
       }
     }
