@@ -21,7 +21,10 @@ for f,h in [('candidate.py','8d8afb59e15e700b29d38a89e32537cba37298ad'),('inputs
 sys.path[:0]=[str(args.mechanical),str(args.strict_path)]
 import candidate as C,geometry as G
 def read_part(f):
- return (args.ldraw/f).read_text().splitlines()
+ q=args.ldraw/f
+ if q.is_file():return q.read_text().splitlines()
+ RubberZ(f.split('/')[-1])
+ return C.files[f.split('/')[-1]]
 import zipfile
 if args.official_zip is None: raise SystemExit('Specify --official-zip for the official OEM parts archive.')
 _zip=zipfile.ZipFile(args.official_zip)
