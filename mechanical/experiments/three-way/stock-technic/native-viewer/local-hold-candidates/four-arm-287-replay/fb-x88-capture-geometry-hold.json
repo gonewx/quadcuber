@@ -1,0 +1,49 @@
+{
+  "status": "HOLD",
+  "source_commit": "fb511d6096095d56732a0a8191a96e90ff51729d",
+  "target": {
+    "part": "4519.dat",
+    "length_mm": 24,
+    "position_mm": [
+      88,
+      0,
+      "±(24+q)"
+    ],
+    "axis": "Y",
+    "end_y_mm": [
+      -12,
+      12
+    ],
+    "triangles_per_end": 16,
+    "planar_end_area_mm2": 12.29056
+  },
+  "backing": {
+    "part": "32523.dat",
+    "placement_mm": [
+      88,
+      "±16",
+      "±(24+q)"
+    ],
+    "fixture": "same moving F/B rear return bridge, mechanically connected to X96 crossbar by separate X axes",
+    "inner_faces_y_mm": [
+      -12.4,
+      12.4
+    ],
+    "actual_flat_rectangle_mm": {
+      "X": [
+        84,
+        92
+      ],
+      "Z": "shaft center ±8"
+    },
+    "covered_all_end_triangles_all_four_end_mirrors": true,
+    "each_end_free_travel_mm": 0.4
+  },
+  "longer_shaft_trial": "3706 instead of X88 original 4519 crosses the original two rear 32523 bodies; do not substitute",
+  "insertion": "With shared X96 crossbar installed, a rear bridge sliding from +X first intersects it at +15 mm (1 mm sampling); install bridge before X96 crossbar or change path. Positive capture of original rear X pins remains unverified.",
+  "remaining": [
+    "X64 and X80 common shafts require independently anchored end walls",
+    "rear X pin capture",
+    "whole machine loaded exercise"
+  ]
+}
