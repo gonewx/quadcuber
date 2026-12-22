@@ -351,6 +351,70 @@
       "strictNonmateWitnesses": 0,
       "limits": "Nominal repeated phase, not continuous span; deliberately not testing intended gear key or motor output key. Rotor omitted from this local fixed-support loop; prior 3:1 gear evidence is not whole wrist verification."
     },
-    "notAccepted": "Independent 6558 retention, spindle thrust, native key seating, turning under load, cup connection or two-axis handoff/solve."
+    "notAccepted": "Independent 6558 retention, spindle thrust, native key seating, turning under load, cup connection or two-axis handoff/solve.",
+    "retentionScreen": {
+      "frameOnlyPinTravel": {
+        "freeSamplesUpToMagnitude": 8,
+        "firstIntersectTestMagnitude": 12,
+        "witnesses": [
+          [
+            16.8,
+            -7.082056,
+            69.782533
+          ],
+          [
+            63.2,
+            -7.082056,
+            69.782533
+          ],
+          [
+            16.8,
+            8.917944,
+            101.782533
+          ],
+          [
+            63.2,
+            8.917944,
+            101.782533
+          ]
+        ],
+        "decision": "Reject bare F72/F104 as the independent anti-backout geometry at a small endplay."
+      },
+      "collarSearch": {
+        "stations": [
+          70,
+          72,
+          74,
+          76,
+          92,
+          94,
+          96,
+          98,
+          100,
+          102,
+          104,
+          106
+        ],
+        "angles": [
+          0,
+          22.5,
+          45,
+          67.5
+        ],
+        "fixedPhysicalMeshCount": "run includes full restored original scope, H assembly, offset pins and EV3",
+        "halfBush32123a": {
+          "clearStations": "all 12"
+        },
+        "fullBush3713": {
+          "clearStations": "11 of 12",
+          "rejectedCenterZ106": "all 4 phases hit EV3 at z110"
+        },
+        "rim42610": {
+          "clearStations": "none",
+          "firstCounterpart": "14720 H"
+        },
+        "decision": "Slim collars have room but no existing opposing thrust faces; the large rim that could reach the stock H faces does not clear. Neither is an independent spindle thrust stop."
+      }
+    }
   }
 }
