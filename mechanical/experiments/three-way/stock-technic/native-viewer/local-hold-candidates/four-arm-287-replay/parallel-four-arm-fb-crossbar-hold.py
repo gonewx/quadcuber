@@ -297,18 +297,25 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
      if any(abs(q[f]-r[f])>1e-6 for f in range(3) if f!=a):continue
      s=min(u,t)-max(w,v)
      if s>1e-6:overlaps.append([p0,p1,q,r,s])
+   pins=[]
+   for sy in [-1,1]:
+    N.append(('outerMother32524',M('32524',np.eye(3),[64,32*sy,0])))
+    for z in [-24,-8,8,24]:
+     R=np.array([[0,0,sy],[sy,0,0],[0,1,0]])
+     pins.append(('two_layer2780',M('2780',R,[64,28*sy,z])))
    OLD=[]
    fh=C.module(0,0)
    ff=D@C.m.ARM_ROT['F']
    for idx,p in enumerate(fh):
-    if idx in skip or idx in (115,116,117,118,119,154,155,156,157,162): continue
+    if idx in skip or idx in (98,99,100,101,102,103,104,107,108,109,110,111,112,113,115,116,117,118,119,154,155,156,157,162): continue
     OLD.append((str(idx)+'-'+p.name,C.world(p)@ff.T@CM))
+   N+=pins
    assembly_hits=[]
    for ii,(n,T) in enumerate([] if args.emit_overlay_poses else N):
     for m,V in out+N[:ii]+OLD:
      if h:=G.strict(T,V):assembly_hits.append([n,m,h['world_mm']])
    chosen['fb_crossbar_hold']=dict(added_part_count=len(N),total_part_count=len(N)+len(out),
-       strict_crossbar_witnesses=assembly_hits, axle_intervals=axles, coincident_axle_intervals=overlaps,
+       removed_original_fb_carrier_indices=[98,99,100,101,102,103,104,107,108,109,110,111,112,113], strict_crossbar_witnesses=assembly_hits, axle_intervals=axles, coincident_axle_intervals=overlaps,
        status='HOLD: check hard axle captures, complete whole-machine geometry and physically validate reaction forces')
    out+=N
   pairs=[]
