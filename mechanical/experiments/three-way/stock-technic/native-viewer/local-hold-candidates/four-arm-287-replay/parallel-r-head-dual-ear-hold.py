@@ -6,7 +6,8 @@ p.add_argument('mechanical',type=Path);p.add_argument('strict_path',type=Path)
 p.add_argument('ldraw',type=Path,help='LDraw library root containing official parts/32063.dat, parts/3737.dat, p/axleend2.dat')
 p.add_argument('--pose',type=int,default=0,choices=range(13))
 p.add_argument('--scan',action='store_true',help='Scan both true drive links in 13 discrete poses')
-p.add_argument('--asymmetric-closed-probe',action='store_true',help='Screen all six arm-arm pairs in deliberately unmounted asymmetric closed occupancy')
+p.add_argument('--asymmetric-closed-probe',action='store_true',help='All six pairs in unmounted asymmetric closing occupancy')
+p.add_argument('--fb-return',action='store_true',help='Include new F/B front and rear return construction (not restrained/actuated)')
 p.add_argument('--layer-budget',action='store_true',help='Bound neighbor-layer axial clearance using every original mesh triangle vertex')
 args=p.parse_args()
 for f,h in [('candidate.py','8d8afb59e15e700b29d38a89e32537cba37298ad'),('inputs/baseline_model.py','aae1f20d27b32b565268c822996623e05d6a838f')]:
@@ -118,6 +119,46 @@ for k,x in enumerate(np.linspace(71.750716,58.827645,13)):
       at_0p8mm_offset_and_57mm_cube=limiting[0]-0.8-1/6,
       at_1mm_offset_and_57mm_cube=limiting[0]-1-1/6,
       limiting_part=limiting[1],limiting_position_mm=limiting[2]))
+ if k==args.pose and args.fb_return:
+  i0=len(placements)
+  dz=travel
+  XQ=np.array([[0,0,1],[0,1,0],[-1,0,0]])
+  YQ=np.array([[0,0,1],[1,0,0],[0,1,0]])
+  out=[]
+  for sz,sy in itertools.product([-1,1],repeat=2):
+   z=sz*(32+dz);z2=z-8*sz
+   r=np.array([[1,0,0],[0,0,sz],[0,-sz,0]])
+   for y in [8*sy,16*sy]:
+    out.append(('3705.dat',M('3705',np.eye(3),[40,y,z])))
+    for x in [40,48]:out.append(('6536.dat',M('6536',r,[x,y,z])))
+  for sz in [-1,1]:
+   z=sz*(32+dz);z2=z-8*sz
+   out.append(('32524.dat',M('32524',XQ,[56,0,z2])))
+   for x in [40,48]:out.append(('3707.dat',M('3707',YQ,[x,0,z2])))
+
+  for sz in [-1,1]:
+   z=sz*(32+dz)-8*sz
+   for y in [-8,8]:
+    R0=np.array([[0,0,1],[1,0,0],[0,1,0]])
+    R1=np.array([[0,0,-1],[1,0,0],[0,-1,0]])
+    RQ=np.array([[0,1,0],[-1,0,0],[0,0,1]])
+    for idx,x in enumerate([64,72]):
+     out.append(('6536.dat',M('6536',R0 if idx==0 else R1,[x,y,z])))
+     out.append(('4519.dat',M('4519',YQ,[x,y/2,z])))
+     out.append(('3705.dat',M('3705',np.eye(3),[76,y,z+(8 if idx==0 else -8)])))
+    out.append(('32523.dat',M('32523',RQ,[80,y,z])))
+
+  hits=[]
+  for i,(n,V) in enumerate(out):
+   for m,T in out[:i]:
+    if h:=G.strict(V,T):hits.append([n,m,h['world_mm']])
+  local_parts=placements[i0:]
+  P0=D@C.m.ARM_ROT['R']
+  placements_by_arm={}
+  for arm in ('F','B'):
+   A0=D@C.m.ARM_ROT[arm]@C.m.rot_x(-90)@P0.T
+   placements_by_arm[arm]=[dict(part=p0['part'],position_mm=(A0@p0['position_mm']).tolist(),rotation=(A0@p0['rotation']).tolist()) for p0 in local_parts]
+  chosen['fb_return_hold']=dict(parts=placements_by_arm,local_count=len(local_parts),hits=hits,warning='F/B return linkage only; still excludes independent guide frame, drive inputs, shoe mounting, and positive capture.')
  if k==args.pose and args.asymmetric_closed_probe:
   assert args.pose==0, 'Closed frame only, not a mechanism'
   V=[(p['part'],p['position_mm'],C.mesh(p['part'])*.4@np.array(p['rotation']).T+p['position_mm'])
