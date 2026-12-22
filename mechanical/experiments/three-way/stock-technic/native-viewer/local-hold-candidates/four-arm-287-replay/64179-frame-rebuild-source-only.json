@@ -1,0 +1,91 @@
+{
+  "status": "HOLD",
+  "scope": "Whole carrier architecture alternative, not incorporated into native 283 or tested 287.",
+  "sources": [
+    "https://library.ldraw.org/library/official/parts/64179.dat",
+    "https://library.ldraw.org/library/official/parts/s/64179s01.dat"
+  ],
+  "holes": {
+    "localYaxes": "(local X, local Z)=(±40,±20) or (±40,±60) LDU",
+    "localBoundsMm": {
+      "X": [
+        -20,
+        20
+      ],
+      "Y": [
+        -4,
+        4
+      ],
+      "Z": [
+        -28,
+        28
+      ]
+    }
+  },
+  "options": [
+    {
+      "plane": "UW",
+      "origin": "[120,j*(48+q),16*j]",
+      "rotationColumns": "[j*Z,j*Y,-X]",
+      "V_axis_holes_U": [
+        96,
+        112,
+        128,
+        144
+      ],
+      "V_axis_holes_signed_W": [
+        0,
+        32
+      ],
+      "bounds": {
+        "U": [
+          92,
+          148
+        ],
+        "signedV": "44+q..52+q",
+        "signedW": [
+          -4,
+          36
+        ]
+      },
+      "result": "Negative-W guard starts W=-12, but positive side is unknown. A symmetric corridor from -12 to +12 could not accept a 40-mm-wide frame in this plane; symmetry is a condition, not an observation."
+    },
+    {
+      "plane": "UV",
+      "origin": "[120,j*(64+q),0]",
+      "rotationColumns": "[j*Y,j*Z,X]",
+      "W_axis_holes_U": [
+        96,
+        112,
+        128,
+        144
+      ],
+      "W_axis_holes_signed_V": "48+q or 80+q",
+      "bounds": {
+        "U": [
+          92,
+          148
+        ],
+        "signedV": "44+q..84+q",
+        "signedW": [
+          -4,
+          4
+        ]
+      },
+      "result": "Passes only nominal single-axis W projection; now must verify retained fixed guide and drive including positive-V corridor. Known old U96/W0 fixed 3706 starts signed-v60.2, intersects coarse box at q=0 and q=4.025; this does not prove real material collision at U96 because frame is hollow. Its local X=±20 rails have a near rail only v44..52, far rail only v76..84 at q0. Need true 3706 terminal/span and clock to resolve upper rail."
+    }
+  ],
+  "preserve": [
+    "Existing clamp contact U40/U48 pins and narrow faces",
+    "Existing fixed guide and spring system unless support redesign is separately approved"
+  ],
+  "removeInReplacementConcept": [
+    "Experimental 32140/71708 and 60483 local stop chain",
+    "Experimental U128/136 32054 and unanchored stops; this is a distinct architecture"
+  ],
+  "requires": [
+    "Two independent folded-frame hard connection roots for each configuration; new hole directions are not automatic mates.",
+    "CAD full retained envelope, intended contact report, two-sided axial retention and assembly order.",
+    "No motor/cable/hardware operation; fixed-drive model coordinates presently not recovered."
+  ]
+}
