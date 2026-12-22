@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "status": "HOLD",
+  "inputRef": "c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+  "parent": "upper",
+  "neverAttachTo": [
+    "palm rigidly",
+    "upper-dial"
+  ],
+  "motion": {
+    "alongParentX": [
+      0,
+      64
+    ],
+    "spin": "not layer-roll"
+  },
+  "source": [
+    "mechanical/experiments/three-way/in-hand/model.js",
+    "mechanical/inputs/baseline-machine-899.mpd",
+    "https://library.ldraw.org/library/official/parts/64178.dat",
+    "https://library.ldraw.org/library/official/parts/s/64178s01.dat"
+  ],
+  "axes": {
+    "motorX": [
+      {
+        "Y": -8,
+        "Z": -40
+      },
+      {
+        "Y": 8,
+        "Z": -40
+      }
+    ],
+    "ringZ": [
+      {
+        "X": 40,
+        "Y": -16
+      },
+      {
+        "X": 40,
+        "Y": 16
+      }
+    ]
+  },
+  "motorFrameDiagnostic": {
+    "part": "64178.dat",
+    "position": [
+      44,
+      0,
+      -56
+    ],
+    "quaternion": [
+      -0.5,
+      -0.5,
+      0.5,
+      0.5
+    ],
+    "localPreprocessing": "LDraw [x,y,z] -> scale 0.4*[x,-y,-z]",
+    "frameEndZAxes": [
+      {
+        "X": 44,
+        "Y": -40
+      },
+      {
+        "X": 44,
+        "Y": 40
+      }
+    ],
+    "minimumTransverseDistanceToCorrespondingRingAxis": 24.331050121192877,
+    "notes": "Centered symmetry. Real same-row spacing 16 matches medium front pair. Source-only orientation, no whole-mesh check. Axes do not directly match the stationary ring."
+  },
+  "ringForkDiagnostic": {
+    "part": "32524.dat",
+    "centers": [
+      [
+        40,
+        0,
+        -8
+      ],
+      [
+        40,
+        0,
+        8
+      ]
+    ],
+    "lengthAxisParent": "Y",
+    "boreAxisParent": "Z",
+    "matchHolesY": [
+      -16,
+      16
+    ],
+    "axialIntervalX": [
+      36.4,
+      43.6
+    ],
+    "notes": "Mapping aligns round holes only. Dynamic 18938 rotor witness uses raw [42,-29.2388,3.8268] LDU, transformed axial X36.30448 mm, radius ~16.87. Thus no axial separation proof; no collision or bearing/retention clearance inferred."
+  },
+  "remaining": [
+    "Solid swept-envelope clearance incl. original bracket and 18938 through full allowed rotation",
+    "Independently captured fixed ring pins and two non-rotating carrier roots",
+    "Join motor frame and ring fork on same sliding carrier; guide and clear 64 mm travel",
+    "No physical fit, loads or Rubik cube solve tested."
+  ]
+}
