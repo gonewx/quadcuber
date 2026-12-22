@@ -1,0 +1,12 @@
+{
+"title":"Historical R-layer candidate: four 32523 form-lock contact faces",
+"status":"HOLD / contact geometry only; NO installed fasteners, reaction path, loaded motion, hardware or release",
+"historical":"c5835d58116af13cf6fd6a9c3fecdbaa28d14f1f",
+"solver_script":"screen-historical-x-layer.py",
+"reference_cube":{"side_mm":56,"world_center_mm":[0,140,0],"positive_X_layer_min_mm":9.333333333333334},
+"shoes":{"part":"32523.dat","rotation_columns_world":[[0,0,1],[1,0,0],[0,1,0]],"centers_mm_relative_to_cube":[[24,-20,-31.6],[24,-20,31.6],[24,20,-31.6],[24,20,31.6]],"finite_face_per_shoe_mm2":128,"contact_X_minmax_mm":[20,28],"contact_abs_Y_minmax_mm":[12,28],"contact_abs_Z_mm":28,"normal_abs_X_torque_arm_mm_min":12,"faces_have_no_nominal_radial_clearance":true},
+"opening":{"source":"matching tire-body rigid transform, same historical R arm at 90°, not an installed attachment","index": [0,1,2,3,4,5,6,7,8,9,10,11,12],"min_abs_Z_mm":[28,28.6761,29.437,30.2823,31.2108,32.2209,33.31,34.4749,35.7115,37.0149,38.3792,39.7979,41.2637],"strict_crossings_vs_R_arm":0,"pair_checks":52,"not_checked":"shoes vs all other arms/tray during opening"},
+"turn":{"angles_deg":[0,15,30,45,60,75,90],"tested_signs":[-1,1],"strict_crossings_shoes_vs_four_arms_and_ideal_cube":0,"nominal_tires_except_intended_own_layer":true,"not_checked":"installed bridge, continuous motion, full fixture and load"},
+"root_rejection":{"original_axle":"32062.dat","axle_axis_world":"Y","axle_range_mm_relative_to_cube":[-8,8],"axle_center_XZ_mm":[24.08988,34.68],"shoe_hole_axis_world":"X","positive_y_shoe_hole_centers_Y_mm":[12,20,28],"shoe_hole_Z_mm":31.6,"result":"orthogonal and offset by 3.08mm in Z; cannot reuse as direct root"},
+"tolerance":"Y translation clips a planar face; in worst direction the finite contact height decreases from 16mm to 16mm - abs(dY), for abs(dY)<16mm. Z and Y biases are not interchangeable: Z translation can open one opposed side or interfere with the other at nominal hard contact. Need real adjustable preload or staged positive stop and measurable load path; cannot infer centered holding from planar area."
+}
