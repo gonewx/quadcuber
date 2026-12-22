@@ -1,0 +1,134 @@
+{
+  "status": "HOLD_2d_projection_not_joint_proof",
+  "description": "The reconstruction uses raw PDF raster pixel anchors; viewport zoom/screenshot resampling is not part of this evidence.",
+  "sources": {
+    "mainP65": {
+      "imageXref": 1977,
+      "size": [
+        1040,
+        463
+      ]
+    },
+    "p72": {
+      "imageXref": 2158,
+      "size": [
+        1144,
+        515
+      ]
+    },
+    "p81": {
+      "imageXref": 2389,
+      "size": [
+        1496,
+        1209
+      ],
+      "tx": 268.5967712402344,
+      "ty": -50.36187744140625,
+      "scaleX": 0.4796371051971925,
+      "scaleY": 0.47963707658059346
+    },
+    "p24": {
+      "imageXref": 846,
+      "size": [
+        1032,
+        867
+      ]
+    }
+  },
+  "measurements": {
+    "nearRailRear": [
+      248,
+      173
+    ],
+    "farRailRear": [
+      551,
+      57
+    ],
+    "nearRailFront": [
+      718,
+      355
+    ],
+    "farRailFront": [
+      1018,
+      240
+    ],
+    "headFrontMatchedBluePairApprox": [
+      [
+        832,
+        308
+      ],
+      [
+        1064,
+        217
+      ]
+    ],
+    "p81ArrowPointPdf": [
+      404.54766845703125,
+      248.28001403808594
+    ],
+    "p81ArrowImage": [
+      283.44532927848354,
+      622.6413804548977
+    ],
+    "p24MotorFaceBore": [
+      30,
+      78
+    ],
+    "p24CasingEarTopRound": [
+      131,
+      158
+    ],
+    "p24CasingEarMiddleKeyed": [
+      130,
+      190
+    ],
+    "p24CasingEarLowerPin": [
+      130,
+      222
+    ]
+  },
+  "headCandidate": {
+    "centerInRails": [
+      0,
+      -40,
+      240
+    ],
+    "headToRailsRotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "candidateMeasurementModel": {
+      "nearAndFarRailRearAtLocalZ": -60,
+      "headFrontBeamVisibleFaceAlongRailsZ": 30,
+      "railTopSideImageYAtLocalY": -10,
+      "estimatedHeadCenterFromOneView": [
+        0,
+        -40.7891075333,
+        237.8632478632
+      ]
+    },
+    "warning": "Reading the second view and proving the 87083/6536 lower joint solve are still required; do not move the cradle or cube from this candidate transform."
+  },
+  "groundCandidate": {
+    "basis": "EV3 existing stock 95658/99550/99550s01 face seaming and p24 adjacent hole guide",
+    "worldXZFromA0IfIndex": [
+      "[60,40] upper round ear",
+      "[60,60] keyed middle hole",
+      "[60,80] lower blue support"
+    ],
+    "selectedForValidation": "p59 top visible gray cross through the stationary keyed tip must not be assumed to share the nearby active p81 pointer axis; p81 exact arrow and lateral layers must disambiguate. No geometry here demonstrates the chosen real pivot."
+  }
+}
