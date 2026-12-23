@@ -17,6 +17,8 @@ def mpd(path,keep=False):
   elif name:models[name].append(l)
 models['model']=pathlib.Path(sys.argv[1]).read_text().splitlines()
 main='model'
+offset=next((n for n in (0,3) if models['model'][135+n].startswith('1 0 -10 -80 -200') and models['model'][658+n].startswith('1 4 30 -120 -180')),None)
+assert offset is not None, 'Unsupported parent line order'
 def find(name):
  for a in ['ldraw/parts/'+name,'ldraw/p/'+name,'ldraw/'+name]:
   if a in zmap:return Z.read(zmap[a]).decode(errors='replace').splitlines()
@@ -51,7 +53,7 @@ for i,l in enumerate(models[main]):
  if out is None:missing_parts.append([i+1,name]);continue
  if len(out):
   t=out@np.array(w[5:14],float).reshape(3,3).T+np.array(w[2:5],float)
-  parts.append((i+1-3,name,t,t.min((0,1)),t.max((0,1))))
+  parts.append((i+1-offset,name,t,t.min((0,1)),t.max((0,1))))
 
 E=1e-8
 def cross(a,b):
@@ -80,15 +82,15 @@ def placed(line,n,R,t):
  return (line,n,a)
 new=[]
 for i,j in [(138,136),(139,137),(142,140),(143,141)]:
- w=models['model'][i+2].split()
+ w=models['model'][i+offset-1].split()
  new.append(placed(i,'32316.dat',[float(x) for x in w[5:14]],np.array([float(x) for x in w[2:5]])+[20,0,0]))
- w=models['model'][j+2].split()
+ w=models['model'][j+offset-1].split()
  new.append(placed(1000+j,'45590.dat',[float(x) for x in w[5:14]],np.array([float(x) for x in w[2:5]])+[40,0,0]))
  for k,x in enumerate([30,50]):
   y=np.sign(float(w[3]));z=float(w[4])
   new.append(placed(2000+j*10+k,'32062.dat',[[0,1,0],[1,0,0],[0,0,1]],[x,y*90,z]))
 for i in [659,660,661,662,663,664,666,667]:
- w=models['model'][i+2].split()
+ w=models['model'][i+offset-1].split()
  new.append(placed(i,w[-1],[float(x) for x in w[5:14]],np.array([float(x) for x in w[2:5]])+[40,0,0]))
 replace={i for i,*_ in new}
 old=[(i,n,t+[40 if i in {694,697} else 20 if i in {695,696,698,699} else 0,0,0]) for i,n,t,*_ in parts if i not in replace]
