@@ -55,6 +55,8 @@ function bottom(s,q){
 const reposition=(s,rotations)=>rotations.reduce((v,cmd)=>allTurn(v,rotate[cmd]),s);
 const qTurns=m=>m.endsWith('2')?2:m.endsWith("'")?-1:1;
 const held=Object.freeze({
+ 'H90':'from low q0 OPEN unload on seated cup; positively hold open; undock; rise empty with A, high support & couple; rotate empty +90; settle; decouple and lower empty to size-adjusted seat; dock q90 and close independently; confirm pressure restricted to upper two layers before bottom turn',
+ 'H0':'after D turn stop B and verify bottom movement; support/cup seated; release q90 jaws and positively retain open; undock; lift empty; high latch/engage rotation; rotate empty −90; settle/disengage/lower low q0',
  'Y+':'cube seated; both wrists open and clear; B whole yaw; settle, orientation check',
  'Y-':'cube seated; both wrists open and clear; B whole yaw; settle, orientation check',
  'F+':'q0 seat/close and retain both jaws; undock; lift with A support; high latch; engage rotor; rotate +90; settle; disengage; support/lower; q90 seat verified; dock/open and retain; empty lift, reverse and lower q0',
@@ -75,11 +77,12 @@ async function plan(facelets) {
   assert.equal(orientation(world)[3],move[0]);
   let q=qTurns(move);
   const worldBeforeTurn=world;
+  const gripAction={sequence:['H90','D','H0'],reorientationOfCube:false,required:[held.H90,held.D,held.H0],status:'HOLD: q90 grip plane and forward empty motion not qualified'};
   world=bottom(world,q);
   logical=C.applyMove(logical,move);
   assert.equal(world,reposition(logical,rotations),'wrong layer or signed turn');
   assert.equal(C.validateState(logical).valid,true);
-  steps.push({move,before,route,orientationEvidence,worldBottom:'D',signedQuarterTurns:q,nominalWorldZDegrees:-90*q,worldBeforeTurn,worldAfterTurn:world,logicalAfter:logical,requires:held.D});
+  steps.push({move,before,route,orientationEvidence,worldBottom:'D',signedQuarterTurns:q,nominalWorldZDegrees:-90*q,worldBeforeTurn,worldAfterTurn:world,logicalAfter:logical,requires:held.D,gripAction});
  }
  assert.equal(logical,C.SOLVED);
  assert.equal(world,reposition(C.SOLVED,rotations));
