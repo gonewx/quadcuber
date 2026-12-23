@@ -6,6 +6,8 @@ High 0..90 moves with new parts against everything modeled. Only new interfaces 
 queried; no whole frame, clamp force, axial stop, dock actuator, cup/gear or loaded solve signoff.
 """
 import zipfile,collections,itertools,json,pathlib,re,sys
+SHELF_OUT="--shelf-out" in sys.argv
+CUP_STUDS_REMOVED="--counterfactual-cup" in sys.argv
 import numpy as np
 ROOT=pathlib.Path(sys.argv[2]); Z=zipfile.ZipFile(ROOT); zmap={x.lower():x for x in Z.namelist()}; models={}
 def norm(s):return s.replace(chr(92),'/').lower()
@@ -94,7 +96,10 @@ for i in [659,660,661,662,663,664,666,667]:
  w=models['model'][i-1].split()
  new.append(placed(i,w[-1],[float(x) for x in w[5:14]],np.array([float(x) for x in w[2:5]])+[40,0,0]))
 replace={i for i,*_ in new}
-old=[(i,n,t) for i,n,t,*_ in parts if i not in replace]
+old=[(i,n,t) for i,n,t,*_ in parts if i not in replace and not(CUP_STUDS_REMOVED and i in {104,112})]
+if SHELF_OUT:
+ old=[(i,n,t+[40 if i in {694,697} else 20 if i in {695,696,698,699} else 0,0,0]) for i,n,t in old]
+ print(json.dumps(dict(caution='HOLD: original X100 beams unchanged; shelves outward X120; pin centers X110; optional cup-stud removal is counterfactual only',counterfactualCup=CUP_STUDS_REMOVED)),flush=True)
 rotor=set([*range(136,150),*range(182,228),*range(659,668),*replace]);slider={*range(136,144),*range(659,665),666,667,*replace}
 # new entries share local transform; geometric contacts with intended guide own shafts only.
 own=set()
