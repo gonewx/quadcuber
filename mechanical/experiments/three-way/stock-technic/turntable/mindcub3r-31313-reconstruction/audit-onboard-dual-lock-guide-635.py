@@ -1,0 +1,180 @@
+"""HOLD: 635 source ea3fbcbc, two genuine anti-rotation guide rails, closed/retract legal geometry only. Run: python audit-onboard-dual-lock-guide-635.py active-610-revised-rotating-cup-hold.mpd complete.zip geekservo.dat. This does not establish load, physical or electrically passive release evidence."""
+import zipfile,collections,itertools,json,pathlib,re,sys
+import numpy as np
+Z=zipfile.ZipFile(pathlib.Path(sys.argv[2])); zmap={x.lower():x for x in Z.namelist()}; models={}
+def norm(s):return s.replace(chr(92),'/').lower()
+def mpd(path,keep=False):
+ name=None
+ for l in pathlib.Path(path).read_text(errors='replace').splitlines():
+  if l.upper().startswith('0 FILE '):
+   name=norm(l[7:].strip())
+   if keep or name not in models: models[name]=[]
+   else: name=None
+  elif l.startswith('0 NOFILE'):name=None
+  elif name:models[name].append(l)
+models['model']=pathlib.Path(sys.argv[1]).read_text().splitlines()
+models['geekservo.dat']=pathlib.Path(sys.argv[3]).read_text().splitlines()
+main='model'
+def find(name):
+ for a in ['ldraw/parts/'+name,'ldraw/p/'+name,'ldraw/'+name]:
+  if a in zmap:return Z.read(zmap[a]).decode(errors='replace').splitlines()
+ return models.get(name)
+miss=set()
+cache={}
+def expand(id,seen=()):
+ if id in cache:return cache[id]
+ f=find(id)
+ if f is None:miss.add(id);return None
+ if id in seen:raise ValueError(id)
+ out=[];skip=False
+ for l in f:
+  w=l.split()
+  if not w:continue
+  if w[0]=='1' and len(w)>=15:
+   aa=expand(norm(' '.join(w[14:])),seen+(id,))
+   if aa is None:skip=True;continue
+   loc=np.array(w[2:5],float);m=np.array(w[5:14],float).reshape(3,3)
+   if len(aa):out.extend(aa@m.T+loc)
+  elif w[0] in ('3','4'):
+   q=np.array(w[2:],float).reshape(-1,3)
+   out.append(q[:3])
+   if len(q)==4:out.append(q[[0,2,3]])
+ cache[id]=None if skip else np.array(out).reshape(-1,3,3)
+ return cache[id]
+parts=[];missing_parts=[]
+for i,l in enumerate(models[main]):
+ w=l.split()
+ if not w or w[0]!='1':continue
+ name=norm(' '.join(w[14:]));out=expand(name)
+ if out is None:missing_parts.append([i+1,name]);continue
+ if len(out):
+  t=out@np.array(w[5:14],float).reshape(3,3).T+np.array(w[2:5],float)
+  parts.append((i+1,name,t,t.min((0,1)),t.max((0,1))))
+
+E=1e-8
+def cross(a,b):
+ for i in range(0,len(a),64):
+  v=a[i:i+64]
+  k,j=np.nonzero((v.min(1)[:,None,:]<=b.max(1)[None,:,:]+E).all(2)&(b.min(1)[None,:,:]<=v.max(1)[:,None,:]+E).all(2))
+  if not len(k):continue
+  s=v[k];p=b[j,0];u=b[j,1]-p;v=b[j,2]-p
+  for n in range(3):
+   o=s[:,n]; d=s[:,(n+1)%3]-o;q=o-p
+   h=np.cross(d,v); V=np.einsum('ij,ij->i',u,h);safe=np.where(abs(V)>E,V,1.)
+   a0=np.einsum('ij,ij->i',q,h)/safe
+   H=np.cross(q,u);b0=np.einsum('ij,ij->i',H,d)/safe
+   T=np.einsum('ij,ij->i',H,v)/safe
+   m=(abs(V)>E)&(a0>E)&(b0>E)&(a0+b0<1-E)&(T>E)&(T<1-E)
+   if m.any():
+    q=np.flatnonzero(m)[0];return (o[q]+T[q]*d[q]).tolist()
+def witness(a,b):
+ q=cross(a,b)
+ return q if q is not None else cross(b,a)
+
+
+# Test extended 5L carrier in real motion.
+def placed(line,n,R,t):
+ a=expand(n); a=a@np.array(R).reshape(3,3).T+t
+ return (line,n,a)
+new=[]
+for i,j in [(138,136),(139,137),(142,140),(143,141)]:
+ w=models['model'][i-1].split()
+ new.append(placed(i,'32316.dat',[float(x) for x in w[5:14]],np.array([float(x) for x in w[2:5]])+[20,0,0]))
+ w=models['model'][j-1].split()
+ new.append(placed(1000+j,'45590.dat',[float(x) for x in w[5:14]],np.array([float(x) for x in w[2:5]])+[40,0,0]))
+ for k,x in enumerate([30,50]):
+  y=np.sign(float(w[3]));z=float(w[4])
+  new.append(placed(2000+j*10+k,'32062.dat',[[0,1,0],[1,0,0],[0,0,1]],[x,y*90,z]))
+for i in [659,660,661,662,663,664,666,667]:
+ w=models['model'][i-1].split()
+ new.append(placed(i,w[-1],[float(x) for x in w[5:14]],np.array([float(x) for x in w[2:5]])+[40,0,0]))
+replace={i for i,*_ in new}
+old=[(i,n,t+[40 if i in {694,697} else 20 if i in {695,696,698,699} else 0,0,0]) for i,n,t,*_ in parts if i not in replace]
+rotor=set([*range(136,150),*range(182,228),*range(659,668),*replace]);slider={*range(136,144),*range(659,665),666,667,*replace}
+# new entries share local transform; geometric contacts with intended guide own shafts only.
+own=set()
+for i,j,axes in [(138,136,[182,183]),(139,137,[194,195]),(142,140,[184,185]),(143,141,[196,197])]:
+ for a in axes:own.add(frozenset([i,a]))
+ # original rubber on same expected axle(s) stays unchanged; new 5L body merely contacts old rubber
+ own.add(frozenset([i,j]))
+ for a in [2000+10*j,2000+10*j+1]:
+  own.add(frozenset([i,a]));own.add(frozenset([1000+j,a]))
+for a,b,c in [(659,660,138),(659,661,142),(662,663,139),(662,664,143)]:
+ own.add(frozenset([a,b]));own.add(frozenset([b,c]))
+own.add(frozenset([666,659]));own.add(frozenset([667,662]))
+pivot=np.array([0,0,-180])
+def trans(i,t,R,d,op):
+ if i in rotor:
+  Y=op*np.sign(t[:,:,1].mean()) if i in slider else 0
+  return (t-pivot)@R.T+pivot+[0,Y,d]
+ return t
+
+
+
+# Use the same 7L carrier plus negative-axis short pickup rather than a long crossbridge.
+# Preserve all 20 existing pad and guide joints. Replace old 5L carrier instances only.
+for i in [138,139,142,143]:
+ w=models['model'][i-1].split();Q=np.array([float(x) for x in w[5:14]]).reshape(3,3)
+ new=[p for p in new if p[0]!=i]+[(i,'32524.dat',expand('32524.dat')@Q.T+np.array([float(x) for x in w[2:5]]))]
+for side in [-1,1]:
+ r0=np.diag([1,side,side])
+ i=9950 if side<0 else 9960
+ new.append((i,'32523.dat',expand('32523.dat')@r0.T+[-50,side*120,-180]))
+ for k,z in enumerate([-200,-160]):
+  w=models['model'][(660 if side<0 else 663)-1].split();R0=np.array([float(x) for x in w[5:14]]).reshape(3,3)
+  new.append((i+k+1,'2780.dat',expand('2780.dat')@R0.T+[-50,side*110,z]))
+ w=models['model'][(666 if side<0 else 667)-1].split();R0=np.array([float(x) for x in w[5:14]]).reshape(3,3)
+ new.append((i+3,'15100.dat',expand('15100.dat')@R0.T+[-50,side*140,-180]))
+ rotor.update(range(i,i+4));slider.update(range(i,i+4))
+
+# Full genuine 6536 and its circular X pin, new 635 parent, low/high swept with new 7L.
+for side in [-1,1]:
+ eye=9953 if side<0 else 9963
+ R0=np.diag([1,side,side])
+ new.append((9971 if side<0 else 9973,'6536.dat',expand('6536.dat')@R0.T+[-70,side*140,-180]))
+ # Use frictionless 3673 X axis, not axle-through round holes; 40LDU covers two real20LDU layers.
+ new.append((9972 if side<0 else 9974,'3673.dat',expand('3673.dat')+[-60,side*140,-180]))
+rotor.update(range(9971,9975));slider.update(range(9971,9975))
+own={frozenset([9971,9972]),frozenset([9953,9972]),frozenset([9973,9974]),frozenset([9963,9974])}
+
+
+for side in [-1,1]:
+ Rz=np.array([[0,0,1],[1,0,0],[0,1,0]])
+ Rx=np.array([[0,0,1],[0,1,0],[-1,0,0]])
+ Ry=np.array([[0,1,0],[0,0,1],[1,0,0]])
+ F=[]
+ def add(i,n,R,t):F.append(placed(i,n+'.dat',R,t))
+ # original roots at X20/Y200,220 hold new X-directed rear rails. 
+ for k,Y in enumerate([200,220]):
+  add(11000+k,'40490',Rz,[ -60,side*Y,-260])
+  add(11010+k,'6558',Ry,[20,side*Y,-240])
+ # cross rails at Z−280, longitudinal Y direction, true Z holes
+ Q=np.array([[1,0,0],[0,0,1],[0,-1,0]])
+ for k,X in enumerate([-120,-40]):
+  add(11020+k,'32316',Q,[X,side*200,-240])
+  add(11030+k,'6558',Ry,[X,side*200,-260])
+  add(11040+k,'6558',Ry,[X,side*220,-260])
+  # orthogonal eye independently supported via keyed Y shaft.
+  R=np.array([[0,0,1],[side,0,0],[0,side,0]])
+  add(11050+k,'15100',np.array([[0,1,0],[0,0,-1],[-1,0,0]]),[X,side*160,-220])
+
+
+ for k,X in enumerate([-120,-40]):
+  add(11300+k,'32316',Q,[X,side*200,-280])
+
+  add(11330+k,'15100',np.array([[0,1,0],[0,0,-1],[-1,0,0]]),[X,side*160,-260])
+ print('side',side,flush=True)
+ O=[(i,n,t) for i,n,t in old+new if i not in {687,688,689,690,691,692,694,695,696,697,699,698,(223 if side<0 else 225),(226 if side<0 else 227)}]+F
+ for dd in [0,5,10]:
+  for op in ([0] if dd!=10 else [0,2,10,20]):
+   L=[placed(12000,'32316.dat',np.eye(3),[-80-dd,side*180,-200]),placed(12001,'6536.dat',np.array([[1 if side<0 else -1,0,0],[0,0,side],[0,1,0]]),[-80-dd,side*160,-220]),placed(12002,'2780.dat',np.array([[0,1,0],[1,0,0],[0,0,-1]]),[-80-dd,side*170,-200]),placed(12003,'3707.dat',np.eye(3),[-85-dd,side*160,-220]),placed(12004,'6536.dat',np.array([[1 if side<0 else -1,0,0],[0,0,side],[0,1,0]]),[-80-dd,side*160,-260]),placed(12005,'2780.dat',np.array([[0,1,0],[1,0,0],[0,0,-1]]),[-80-dd,side*170,-240]),placed(12006,'3707.dat',np.eye(3),[-85-dd,side*160,-260])]
+   others=[(i,n,t+[0,np.sign(t[:,:,1].mean())*op if i in slider else 0,0]) for i,n,t in O]
+   hit=[]
+   expected={(12002,12000),(12002,12001),(12003,12001),(12003,11050),(12003,11051),(12005,12000),(12005,12004),(12006,12004),(12006,11330),(12006,11331)}
+   for k,(i,n,U) in enumerate(L):
+    for j,m,V in others+L[:k]:
+     if (i,j) in expected:continue
+     if(np.maximum(U.min((0,1)),V.min((0,1)))>=np.minimum(U.max((0,1)),V.max((0,1)))).any():continue
+     w=witness(U,V)
+     if w is not None:hit.append([i,j,m,w])
+   print(json.dumps(dict(dd=dd,op=op,hit=hit)),flush=True)
