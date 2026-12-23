@@ -3077,6 +3077,201 @@
             },
             "test": "Against real dual EV3 carriage and the two side spines, each of three offset stations gives 4 strict intended crossings from transverse-to-spine pins and no new crossing. It is not yet attached to the EV3 group. X160/X176 overlaps original crossmembers. Additional Z pins through existing X160/X176 Y-pin stations create strict pin-pair strikes, e.g. [162.22408,-23.6,23.11616] and [178.22408,-23.6,23.11616], not accepted.",
             "limitedRearRadialScan": "One true 32524 outer rear spoke was checked across X136,144,152,160,168,176 and 24 roll angles against two actual Y±48 side spines. All 288 comparisons zero strict intersection. Other rotating parts and clamping movements are unverified."
+          },
+          "centralSpineCandidate": {
+            "status": "HOLD",
+            "supersedes": "Y±48 spines found to interfere with radial rear components at 60,120,240,300 degrees (16 scoped strict intersections). Y±80/104 exterior alternative blocked by radial spokes or front crossmember; use centered actual uninterrupted 32278.",
+            "positions": {
+              "spine": [
+                "32278",
+                [
+                  152,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    -1
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "frontCross": [
+                "32525",
+                [
+                  88,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "frontRingPins": [
+                "2780",
+                [
+                  92,
+                  "±16",
+                  0
+                ],
+                "X"
+              ],
+              "frontEyes": [
+                "15100",
+                [
+                  96,
+                  "±8",
+                  0
+                ],
+                [
+                  [
+                    -1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    -1
+                  ]
+                ]
+              ],
+              "frontThroughPin": [
+                "6558",
+                [
+                  96,
+                  0,
+                  0
+                ],
+                "Y"
+              ],
+              "rearTransverse": [
+                "32278",
+                [
+                  "168 or 184",
+                  0,
+                  8
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "rearEyes": [
+                "15100",
+                [
+                  "168 or 184",
+                  -8,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "rearEyePins": [
+                "2780",
+                [
+                  "168 or 184",
+                  -8,
+                  4
+                ],
+                "Z"
+              ],
+              "rearSpacers": [
+                "32523",
+                [
+                  "168 or 184",
+                  -24,
+                  16
+                ],
+                [
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "rearThroughPins": [
+                "6558",
+                [
+                  "168 or 184",
+                  -24,
+                  16
+                ],
+                "Z"
+              ]
+            },
+            "validation": "31 scoped strict mesh pair intersections, all designated seat/mate pairs. No unwanted strict crossing for 51 moving structural pieces (18938 + 50 rebuilt fore/rear frame parts; fasteners and pinion not all included) ×24 roll angles relative to complete new centered stator and translating motor subassembly; 25 X-travel samples (0..48 step2) for centered stator and motor carriage against the updated rear saddle/legs/lower beams gave zero unintended crossing. Authentic MPD parts from five-x-level-shoe-stock-outboard-inspection.mpd and baseline-machine-899.mpd. Strict noncoplanar mesh intersection only, not physical rigidity.",
+            "groundCollision": "Separate full-roll ×7 travel screen of 51 moving structural parts against real rear ground frame found 88 intersections, first at travel24/roll30, at outerrail vs rear-ground and overlap pin. Need ground beam reroute or validated discrete retraction/rotation sequencing; do not approve full mechanism.",
+            "pending": "Assembly insertion order; torque, axial stops; pinion/shaft and all fasteners; simultaneous X and Z holding, tolerances, loaded actions and suspended solve."
           }
         }
       },
