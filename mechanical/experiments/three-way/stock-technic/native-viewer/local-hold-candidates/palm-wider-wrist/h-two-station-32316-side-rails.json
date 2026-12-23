@@ -3393,6 +3393,98 @@
             "axis": "Y"
           },
           "checked": "24 strict intended intersections in 12-piece lower subgroups per sign, no other mesh intersections. Existing original X40/X48 spacer/true frame reference unchanged. Main departure: both lower rails moved far enough to support X256 and remain anchored X40/X48. Does not verify combined entire assembly or inclined real load."
+        },
+        "lowerGroundCorrection": {
+          "status": "HOLD",
+          "reason": "Rerun revealed 88 strict outer-rail vs previous rear-ground cases at retraction24+ and roll30/60 etc.",
+          "newGeometry": {
+            "uprights": [
+              "40490",
+              [
+                "224 or 256",
+                -72,
+                "±24"
+              ],
+              [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ]
+              ]
+            ],
+            "footPins": [
+              "2780",
+              [
+                "224 or 256",
+                -108,
+                "±24"
+              ],
+              "Y"
+            ],
+            "rearGround": [
+              "32278",
+              [
+                200,
+                -112,
+                "±24"
+              ]
+            ],
+            "middleGround": [
+              "32278",
+              [
+                96,
+                -120,
+                "±24"
+              ]
+            ],
+            "overlapPins": [
+              "2780",
+              [
+                "144 or 152",
+                -116,
+                "±24"
+              ],
+              "Y"
+            ],
+            "frontTransfer": [
+              "32524",
+              [
+                "40 or 48",
+                -112,
+                "±40"
+              ]
+            ],
+            "frontPins": [
+              "2780",
+              [
+                "40 or 48",
+                -116,
+                "±24"
+              ],
+              "Y"
+            ],
+            "unchangedExistingRoot": [
+              "6558",
+              [
+                "40 or 48",
+                -104,
+                "±48"
+              ],
+              "Y"
+            ]
+          },
+          "test": "56 designated strict intersections among revised saddle, leg, floor and original root transfer pieces; zero other strict mesh crossings in this local fixed group. 51 reconstructed rotating parts ×24 roll positions ×7 X translation positions (8568 component/pose combinations before pair filtering) yielded zero strict crossing with the revised rear ground/fixed saddle and original transfer/spacer geometry. Actual original frame behind the root, Z cup and full pinion+fasteners not all included. No load or physical release."
         }
       }
     }
