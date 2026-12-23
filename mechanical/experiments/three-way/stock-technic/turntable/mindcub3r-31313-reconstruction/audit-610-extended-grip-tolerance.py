@@ -118,7 +118,7 @@ def trans(i,t,R,d,op):
  return t
 
 # Real moving wrist only, closed q90 at 3 sizes, roll ±1 deg, Z ±0.5mm,
-# horizontal error modeled as a conservative expanded rotating target box.
+# horizontal world x/y error ±0.5mm mapped conservatively by sqrt(2) into rotated box.
 def inside(T,lo,hi):
  for t in T[(np.maximum(T.min(1),lo)<np.minimum(T.max(1),hi)+1e-8).all(1)]:
   p=t
@@ -137,7 +137,7 @@ total=0
 for mm in [55.9,56,56.1]:
  a=mm/.8; d=111-a
  for q in [89,90,91]:
-  th=np.radians(q);co,si=np.cos(th);R=np.array([[co,0,si],[0,1,0],[-si,0,co]])
+  th=np.radians(q);co,si=np.cos(th),np.sin(th);R=np.array([[co,0,si],[0,1,0],[-si,0,co]])
   grip=[]
   for i,n,t in old+new:
    if i not in rotor:continue
@@ -148,7 +148,8 @@ for mm in [55.9,56,56.1]:
    for phi in range(0,91,5):
     total+=1
     ph=np.deg2rad(phi);c0,s0=np.cos(ph),np.sin(ph);RB=np.array([[c0,-s0,0],[s0,c0,0],[0,0,1]])
-    lo=np.array([-a-1.25,-a-1.25,a/3+1e-5]);hi=np.array([a+1.25,a+1.25,a-1e-5])
+    e=np.sqrt(2)*1.25
+    lo=np.array([-a-e,-a-e,a/3+1e-5]);hi=np.array([a+e,a+e,a-1e-5])
     for i,n,x in grip:
      T=(x-[0,0,-69-a+dz])@RB
      w=inside(T,lo,hi)
