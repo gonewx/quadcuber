@@ -83,3 +83,16 @@ for mm in [55.9,56.,56.1]:
   if q==0: assert out[2]['bottom']>20 and out[3]['bottom']>20
   else: assert all(x['bottom']==0 and x['top']==0 and x['z']==[-19,19] for x in out)
   print(json.dumps(dict(status='HOLD',cube=mm,q=q,pads=out)),flush=True)
+  if q==90:
+   extra=[]
+   for line,name,T,_,__ in parts:
+    if line not in [136,137,140,141]:continue
+    s=np.sign(T[:,:,1].mean());T=(T+[40,0,0]-[0,0,-180])@W.T
+    T[:,:,1]+=s*(a-70)
+    cap=T[np.all(abs(T[:,:,1]-s*a)<1e-8,axis=1)]
+    A=sum(ar(t) for t in cap)*.16
+    D=sum(ar(clip(t,2,a/3)) for t in cap)*.16
+    U=sum(ar(clip(t,2,-a/3,-1)) for t in cap)*.16
+    assert D==0 and U>57 and U<A
+    extra.append(dict(line=line,totalCap=round(A,8),bottom=round(D,8),top=round(U,8),z=[round(x,6) for x in [cap[:,:,2].min(),cap[:,:,2].max()]]))
+   print(json.dumps(dict(status='HOLD_EXTENSION_CANDIDATE',cube=mm,q=q,pads=extra)),flush=True)
