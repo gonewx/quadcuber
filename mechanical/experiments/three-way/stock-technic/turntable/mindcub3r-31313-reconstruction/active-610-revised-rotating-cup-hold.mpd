@@ -1,7 +1,7 @@
 0 FILE active-610-revised-rotating-cup-hold.ldr
-0 !HOLD Independent stock rotating cup, long opposing walls, true grounded exterior deck frame. Based on 597f8489; 73879 previous iteration retained in history.
+0 !HOLD Independent stock rotating cup, long opposing walls, true grounded exterior deck frame and positive molded-shoulder axial capture. Previous source 9a2ea25d.
 0 !HOLD Target cube bottom datum Z-69. Cup module and 32-item grounded four-root exterior frame rotate clearance sampled separately then jointly; no completed mechanism, load, continuous tolerance or physical tests.
-0 !HOLD A-drive, grip/retention, B-axis thrust shoulders, gear fine phase and actual full-solve all still unverified.
+0 !HOLD Shaft and cross-headed axial stop are true stock candidate geometry; endpoint and interference sampled but tolerances, load, durability and gear fine phase remain unverified. A, grips, full solve remain unverified.
 0 !HOLD 330 rotary rows raised by 7 LDU to coherent height, coupling sleeve at current high engaged; DO NOT lower until fully disengaged.
 0 !HOLD Original demo bearing roots 199-203/205-209 removed: two new re-grounded moving cage bearings replace them.
 0 !HOLD At phase 0 no added third-piece surface crossing in swept approach; rotating round intended axle/bore pair may register nominal faceting.
@@ -50,10 +50,10 @@
 0 HOLD replaced historical source row 50
 0 HOLD replaced historical source row 51
 1 0 -20 0 20 0 0 1 1 0 0 0 1 0 32278.dat
-1 0 -20 0 100 0 0 1 1 0 0 0 1 0 32278.dat
-1 14 0 0 35 1 0 0 0 1 0 0 0 1 32123a.dat
-1 71 0 0 60 1 0 0 0 1 0 0 0 1 4716.dat
-1 14 0 0 85 1 0 0 0 1 0 0 0 1 32123a.dat
+0 HOLD old shaft lower spacing row 53 replaced by rooted molded-shoulder assembly (no gear meshes to 4716)
+0 HOLD old shaft lower spacing row 54 replaced by rooted molded-shoulder assembly (no gear meshes to 4716)
+0 HOLD old shaft lower spacing row 55 replaced by rooted molded-shoulder assembly (no gear meshes to 4716)
+0 HOLD old shaft lower spacing row 56 replaced by rooted molded-shoulder assembly (no gear meshes to 4716)
 1 0 -100 20 60 1 0 0 0 1 0 0 0 1 32524.dat
 1 0 -100 0 40 0 0 1 0 1 0 -1 0 0 15100.dat
 1 0 -100 10 40 0 0 1 1 0 0 0 1 0 2780.dat
@@ -698,7 +698,7 @@
 1 0 90 180 -140 1 0 0 0 1 0 0 0 1 3673.dat
 1 0 90 200 -140 1 0 0 0 1 0 0 0 1 3673.dat
 0 BEGIN independently developed long-wall rotating cup; four Y-wall three-layer pins replace two intersecting short pins per station
-1 72 0 0 50.5 0 0 1 0 1 0 -1 0 0 3708.dat
+0 HOLD replaced previous unheaded rotating drive shaft by molded-shoulder 55013; new shaft row below
 1 4 0 0 -39 1 0 0 0 0 1 0 -1 0 7229.dat
 1 0 0 -20 -49 0 1 0 0 0 1 1 0 0 3673.dat
 1 0 0 20 -49 0 1 0 0 0 1 1 0 0 3673.dat
@@ -780,4 +780,42 @@
 1 4 140 220 -40 -1.0 0.0 0.0 0.0 0.0 1.0 0.0 1.0 0.0 15100.dat
 1 0 140 220 -30 0 1 0 0 0 1 1 0 0 3673.dat
 0 END STATIONARY FRAME
+0 BEGIN independently developed 36-item grounded B-axis shoulder and horizontal headed stop; old worm spacer and two thin collars no meshing use
+1 72 0 0 13 0 0 -1 0 1 0 1 0 0 55013.dat
+1 4 0 0 80 -1.0 0.0 0.0 0.0 0.0 1.0 0.0 1.0 0.0 32316.dat
+1 4 0 -40 100 0 0 1 1 0 0 0 1 0 40490.dat
+1 0 0 -40 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 -80 -40 120 0 1 0 0 0 -1 -1 0 0 15100.dat
+1 4 -100 -40 120 0 1 0 0 0 1 1 0 0 15100.dat
+1 0 -90 -40 120 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 2780.dat
+1 4 80 -40 120 0 1 0 0 0 -1 -1 0 0 15100.dat
+1 4 100 -40 120 0 1 0 0 0 1 1 0 0 15100.dat
+1 0 90 -40 120 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 2780.dat
+1 4 0 40 100 0 0 1 1 0 0 0 1 0 40490.dat
+1 0 0 40 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 -80 40 120 0 1 0 0 0 -1 -1 0 0 15100.dat
+1 4 -100 40 120 0 1 0 0 0 1 1 0 0 15100.dat
+1 0 -90 40 120 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 2780.dat
+1 4 80 40 120 0 1 0 0 0 -1 -1 0 0 15100.dat
+1 4 100 40 120 0 1 0 0 0 1 1 0 0 15100.dat
+1 0 90 40 120 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 2780.dat
+1 4 -20 0 100 1 0 0 0 1 0 0 0 1 6536.dat
+1 4 -20 20 120 -1.0 0.0 0.0 0.0 0.0 1.0 0.0 1.0 0.0 32523.dat
+1 0 -20 20 110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 40 110 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 20 0 100 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 4 20 -20 120 -1.0 0.0 0.0 0.0 0.0 1.0 0.0 1.0 0.0 32523.dat
+1 0 20 -20 110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 20 -40 110 0 1 0 0 0 1 1 0 0 2780.dat
+1 72 -7 0 100 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 87083.dat
+1 4 40 -20 100 0 1 0 0 0 1 1 0 0 6632.dat
+1 4 60 -20 100 1 0 0 0 0 -1 0 1 0 6536.dat
+1 72 50 -20 100 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 32062.dat
+1 4 60 -40 120 0 0 1 1 0 0 0 1 0 15100.dat
+1 0 60 -40 110 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 60 20 100 1 0 0 0 0 -1 0 1 0 6536.dat
+1 72 50 20 100 1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 32062.dat
+1 4 60 40 120 0 0 1 -1 0 0 0 1 0 15100.dat
+1 0 60 40 110 0 1 0 0 0 1 1 0 0 2780.dat
+0 END B POSITIVE AXIAL CAPTURE
 0 NOFILE
